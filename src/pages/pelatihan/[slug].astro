@@ -79,11 +79,33 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
   <section class="catalog-hero catalog-detail-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/pelatihan/">Program</a><span>/</span><a href={categoryUrl}>{program.category}</a><span>/</span>{program.title}</p>
-      <p class="catalog-overline">{program.sourceLabel} · {program.category}</p>
-      <h1>{program.title}</h1>
-      <p class="catalog-lead">{programEntry?.data.excerpt ?? 'Kenali ruang lingkup program, kebutuhan kompetensi, dan jadwal pelaksanaan yang tercatat pada kalender Adyuta.'}</p>
-      <div class="catalog-hero-stats"><span><strong>{program.schedules.length}</strong> jadwal tercatat</span><span><strong>{program.category}</strong> bidang program</span></div>
-      <a class="catalog-button" href={whatsappLink(message)} target="_blank" rel="noopener noreferrer">Tanyakan program ini <span aria-hidden="true">↗</span></a>
+      <div class="training-hero-grid">
+        <div class="training-hero-copy">
+          <p class="catalog-overline">{program.sourceLabel} · {program.category}</p>
+          <h1>{program.title}</h1>
+          <p class="catalog-lead">{programEntry?.data.excerpt ?? 'Kenali ruang lingkup program, kebutuhan kompetensi, dan jadwal pelaksanaan yang tercatat pada kalender Adyuta.'}</p>
+          <div class="catalog-hero-stats"><span><strong>{program.schedules.length}</strong> jadwal tercatat</span><span><strong>{program.category}</strong> bidang program</span></div>
+          <a class="catalog-button" href="#pendaftaran">Daftar / konsultasi <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="hero-training__registration" id="pendaftaran" aria-labelledby="registration-title">
+          <p class="catalog-overline">PENDAFTARAN PELATIHAN</p>
+          <h2 id="registration-title">Daftar {program.title}</h2>
+          <p class="registration-intro">Isi informasi berikut. Tim Adyuta akan menerima detail kebutuhan Anda melalui WhatsApp.</p>
+          <form class="training-registration-form" data-registration-form data-whatsapp={site.whatsapp} data-program={program.title}>
+            <label>Nama lengkap<input name="name" type="text" autocomplete="name" placeholder="Nama Anda" required /></label>
+            <label>Nomor WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="08xxxxxxxxxx" required /></label>
+            <label>Asal perusahaan <span>(opsional)</span><input name="company" type="text" autocomplete="organization" placeholder="Nama perusahaan" /></label>
+            <label>Pilihan jadwal
+              <select name="schedule">
+                <option value="">Belum menentukan jadwal</option>
+                {program.schedules.map((schedule) => <option value={formatScheduleDate(schedule.startDate, schedule.endDate)}>{formatScheduleDate(schedule.startDate, schedule.endDate)}</option>)}
+              </select>
+            </label>
+            <button class="registration-submit" type="submit">Kirim pendaftaran via WhatsApp <span aria-hidden="true">↗</span></button>
+            <small class="registration-disclaimer">Dengan mengirim formulir, WhatsApp akan terbuka dengan detail pendaftaran untuk Anda periksa sebelum dikirim.</small>
+          </form>
+        </aside>
+      </div>
     </div>
   </section>
 
@@ -124,3 +146,27 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
   </div></section>}
   <section class="catalog-cta-band"><div class="catalog-container"><div><p class="catalog-overline">KONSULTASI PROGRAM</p><h2>Pastikan program sesuai kebutuhan pekerjaan.</h2><p>Konfirmasikan persyaratan, kurikulum, biaya, jadwal, dan dokumen kelulusan kepada tim Adyuta.</p></div><a href={whatsappLink(message)} target="_blank" rel="noopener noreferrer" class="catalog-button-light">Hubungi Adyuta <span aria-hidden="true">↗</span></a></div></section>
 </SiteLayout>
+
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-registration-form]').forEach((form) => {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const data = new FormData(form);
+      const program = form.dataset.program ?? 'program pelatihan';
+      const schedule = String(data.get('schedule') || 'Belum menentukan jadwal');
+      const message = [
+        'Halo PT Adyuta Buana Mandiri, saya ingin mendaftar pelatihan.',
+        '',
+        `Program: ${program}`,
+        `Nama: ${data.get('name')}`,
+        `Nomor WhatsApp: ${data.get('phone')}`,
+        `Perusahaan: ${data.get('company') || '-'}`,
+        `Pilihan jadwal: ${schedule}`,
+      ].join('\\n');
+      const number = form.dataset.whatsapp;
+      if (number) window.location.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+    });
+  });
+</script>
