@@ -40,7 +40,7 @@ const graph = createPageGraph({
 });
 const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && article.data.relatedTerms.some((term) => term === data.id || term === (data.termCode?.toLowerCase() ?? '')));
 ---
-<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate?.toISOString()} modifiedAt={article.data.updatedDate?.toISOString() ?? article.data.pubDate?.toISOString()} articleSection={article.data.category} articleTags={article.data.tags}>
   <section class="catalog-hero catalog-detail-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/artikel/">Artikel</a><span>/</span>{article.data.title}</p>
