@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { loadScheduleData, loadTrainingCatalog } from '../lib/training-catalog';
+import { loadScheduleData, loadTrainingCatalog, slugify } from '../lib/training-catalog';
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.toString().replace(/\/$/, '') ?? 'https://adyuta.info';
@@ -15,15 +15,17 @@ export const GET: APIRoute = async ({ site }) => {
   add('/glosarium/');
   add('/panduan/');
 
-  const [programs, schedules, articles, glossary, guides] = await Promise.all([
+  const [programs, schedules, trainingEntries, articles, glossary, guides] = await Promise.all([
     loadTrainingCatalog(),
     loadScheduleData(),
+    getCollection('trainings'),
     getCollection('articles', ({ data }) => !data.draft),
     getCollection('glossary', ({ data }) => !data.draft),
     getCollection('guides', ({ data }) => !data.draft),
   ]);
 
-  for (const program of programs) add(`/pelatihan/${program.slug}/`);
+  const indexableProgramSlugs = new Set(trainingEntries.filter((entry) => !entry.data.draft && Boolean(entry.body?.trim())).map((entry) => slugify(entry.data.title)));
+  for (const program of programs) if (indexableProgramSlugs.has(program.slug)) add(`/pelatihan/${program.slug}/`);
   for (const category of new Set(programs.map((program) => program.categorySlug))) add(`/kategori/${category}/`);
 
   const years = new Set<string>();
