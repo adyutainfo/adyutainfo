@@ -16,8 +16,9 @@ interface Props {
   articleSection?: string;
   articleTags?: string[];
   breadcrumbItems?: Array<{ name: string; item: string }>;
+  noindex?: boolean;
 }
-const { title, description, canonical, active, jsonLd, ogType = 'website', publishedAt, modifiedAt, articleSection, articleTags = [], breadcrumbItems = [] } = Astro.props;
+const { title, description, canonical, active, jsonLd, ogType = 'website', publishedAt, modifiedAt, articleSection, articleTags = [], breadcrumbItems = [], noindex = false } = Astro.props;
 const pageJsonLd = jsonLd ?? createPageGraph({ url: canonical, title, description, breadcrumbs: breadcrumbItems });
 const navItems = [
   { label: 'Beranda', href: '/' },
@@ -38,7 +39,8 @@ const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan inf
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#101a2b" />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <meta property="og:type" content={ogType} />
