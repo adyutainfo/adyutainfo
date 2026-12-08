@@ -1,0 +1,5 @@
+[
+  { "colorIndex": 0, "bg": "#0B1220", "textOnBg": "#FFFFFF", "bgSoft": "#101A2B", "textOnSoft": "#CBD5E1", "border": "#1C2537", "focusRing": "#F78828" },
+  { "colorIndex": 1, "bg": "#1E3A5F", "textOnBg": "#FFFFFF", "bgSoft": "#2C527D", "textOnSoft": "#94A3B8", "border": "#3876A9", "focusRing": "#F78828" },
+  { "colorIndex": 2, "bg": "#2E6C59", "textOnBg": "#FFFFFF", "bgSoft": "#3E8C73", "textOnSoft": "#A5D6A7", "border": "#489F84", "focusRing": "#F78828" }
+]

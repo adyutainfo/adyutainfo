@@ -1,0 +1,25 @@
+---
+export const render = (props) => {
+  const { eyebrow, heading, description, items, align } = props;
+  let html = '';
+  if (eyebrow) html += '<span class="eyebrow">' + eyebrow + '</span>';
+  if (heading) html += '<h2>' + heading + '</h2>';
+  if (description) html += '<p>' + description + '</p>';
+  if (items && items.length > 0) {
+    html += '<div class="category-grid" style="align-items: ' + (align || 'stretch') + '">';
+    for (const item of items) {
+      html += '<div class="category-card" style="background: ' + (item.colorIndex !== undefined ? categoryClasses(item.colorIndex).bg : '#0B1220') + '; color: ' + (item.colorIndex !== undefined ? categoryClasses(item.colorIndex).textOnBg : '#FFFFFF') + '">';
+      html += '<h3>' + (item.title || '') + '</h3>';
+      if (item.description) html += '<p>' + item.description + '</p>';
+      if (item.href) html += '<a href="' + item.href + '">Baca selengkapnya</a>';
+      if (item.count !== undefined) html += '<span>' + item.count + '</span>';
+      html += '</div>';
+    }
+    html += '</div>';
+  }
+  return html;
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}

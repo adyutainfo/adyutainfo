@@ -1,0 +1,14 @@
+---
+export const render = (props) => {
+  const { items } = props;
+  let html = '<div class="stats-strip">';
+  for (const item of items) {
+    html += '<div class="stat-item">' + item + '</div>';
+  }
+  html += '</div>';
+  return html;
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}
