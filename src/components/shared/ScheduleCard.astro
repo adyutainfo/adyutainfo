@@ -1,0 +1,24 @@
+---
+import type { TrainingSchedule } from '../../lib/training-catalog';
+import { formatScheduleDate } from '../../lib/training-catalog';
+interface Props { schedule: TrainingSchedule; }
+const { schedule } = Astro.props;
+---
+<article class="schedule-card" data-month={schedule.startDate.slice(0, 7)} data-source={schedule.source}>
+  <div class="schedule-card-date">
+    <span>{schedule.month}</span>
+    <strong>{schedule.startDate.slice(8, 10)}</strong>
+    <small>{schedule.startDate.slice(0, 4)}</small>
+  </div>
+  <div class="schedule-card-body">
+    <p class="catalog-overline">{schedule.sourceLabel}{schedule.field ? ` · ${schedule.field}` : ''}</p>
+    <h2><a href={`/pelatihan/${schedule.programSlug}/`}>{schedule.program}</a></h2>
+    <p class="schedule-card-range">{formatScheduleDate(schedule.startDate, schedule.endDate)}{schedule.days ? ` · ${schedule.days}` : ''}</p>
+    {schedule.note && <p class="schedule-card-note">{schedule.note}</p>}
+  </div>
+  <div class="schedule-card-facts">
+    {schedule.duration && <span>{schedule.duration} hari</span>}
+    {schedule.jp && <span>{schedule.jp} JP</span>}
+    <a href={`/pelatihan/${schedule.programSlug}/`}>Detail <span aria-hidden="true">→</span></a>
+  </div>
+</article>

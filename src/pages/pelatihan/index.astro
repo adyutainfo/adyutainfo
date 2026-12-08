@@ -1,0 +1,53 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ProgramCard from '../../components/shared/ProgramCard.astro';
+import { loadTrainingCatalog } from '../../lib/training-catalog';
+const programs = await loadTrainingCatalog();
+const categories = [...new Set(programs.map((program) => program.category))].sort((a, b) => a.localeCompare(b, 'id'));
+const title = `Program Pelatihan K3 | ${(await import('../../config/site')).site.name}`;
+const description = 'Jelajahi katalog program pelatihan K3 dan PAA berdasarkan data jadwal resmi yang tersedia di Adyuta.';
+const canonical = new URL('/pelatihan/', (await import('../../config/site')).site.domain).href;
+---
+<SiteLayout title={title} description={description} canonical={canonical} active="program">
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Program Pelatihan</p>
+      <p class="catalog-overline">KATALOG PROGRAM / ADYUTA</p>
+      <h1>Temukan program yang sesuai dengan kebutuhan kompetensi Anda.</h1>
+      <p class="catalog-lead">Daftar program dihimpun dari jadwal pelatihan 2027 yang tersedia. Pilih program untuk melihat tanggal pelaksanaan dan informasi yang tercatat.</p>
+      <div class="catalog-hero-stats"><span><strong>{programs.length}</strong> program tercatat</span><span><strong>{categories.length}</strong> bidang program</span></div>
+    </div>
+  </section>
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading"><div><p class="catalog-overline">DAFTAR PROGRAM</p><h2>Program pelatihan</h2></div><p>Gunakan pencarian untuk menemukan program berdasarkan nama atau bidang.</p></div>
+      <div class="catalog-toolbar">
+        <label class="catalog-search-label" for="program-search">Cari program</label>
+        <input id="program-search" class="catalog-search" type="search" placeholder="Contoh: Ahli K3, Boiler, Forklift…" autocomplete="off" />
+        <span class="catalog-result-count" id="program-count">{programs.length} program</span>
+      </div>
+      <div class="program-grid" id="program-grid">
+        {programs.map((program) => <ProgramCard program={program} />)}
+      </div>
+      <p class="catalog-empty" id="program-empty" hidden>Program tidak ditemukan. Coba kata kunci lain.</p>
+    </div>
+  </section>
+  <section class="catalog-cta-band"><div class="catalog-container"><div><p class="catalog-overline">BUTUH BANTUAN?</p><h2>Belum yakin program yang tepat?</h2><p>Hubungi tim Adyuta untuk mendiskusikan kebutuhan pelatihan Anda.</p></div><a href="/#kontak" class="catalog-button-light">Hubungi tim Adyuta <span aria-hidden="true">↗</span></a></div></section>
+  <script>
+    const search = document.querySelector<HTMLInputElement>('#program-search');
+    const cards = [...document.querySelectorAll<HTMLElement>('.program-card')];
+    const count = document.querySelector<HTMLElement>('#program-count');
+    const empty = document.querySelector<HTMLElement>('#program-empty');
+    search?.addEventListener('input', () => {
+      const query = search.value.trim().toLocaleLowerCase('id');
+      let visible = 0;
+      cards.forEach((card) => {
+        const match = card.textContent?.toLocaleLowerCase('id').includes(query) ?? false;
+        card.hidden = !match;
+        if (match) visible++;
+      });
+      if (count) count.textContent = `${visible} program`;
+      if (empty) empty.hidden = visible > 0;
+    });
+  </script>
+</SiteLayout>

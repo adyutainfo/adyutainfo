@@ -1,0 +1,27 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ProgramCard from '../../components/shared/ProgramCard.astro';
+import { loadTrainingCatalog, slugify } from '../../lib/training-catalog';
+import { site } from '../../config/site';
+export async function getStaticPaths() {
+  const programs = await loadTrainingCatalog();
+  const groups = [...new Set(programs.map((program) => program.categorySlug))];
+  return groups.map((slug) => ({ params: { slug }, props: { programs: programs.filter((program) => program.categorySlug === slug) } }));
+}
+const { programs } = Astro.props;
+const category = programs[0]?.category || 'Kategori';
+const title = `${category} | Kategori Program ${site.shortName}`;
+const description = `Daftar program pelatihan bidang ${category} berdasarkan jadwal Adyuta.`;
+const canonical = new URL(`/kategori/${slugify(category)}/`, site.domain).href;
+---
+<SiteLayout title={title} description={description} canonical={canonical} active="kategori">
+  <section class="catalog-hero"><div class="catalog-container">
+    <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/kategori/">Kategori</a><span>/</span>{category}</p>
+    <p class="catalog-overline">BIDANG PROGRAM</p><h1>{category}</h1>
+    <p class="catalog-lead">Program pelatihan yang tercatat pada bidang ini.</p>
+  </div></section>
+  <section class="catalog-section"><div class="catalog-container">
+    <div class="program-grid">{programs.map((program) => <ProgramCard program={program} />)}</div>
+    <a class="catalog-back-link" href="/kategori/">← Semua kategori</a>
+  </div></section>
+</SiteLayout>

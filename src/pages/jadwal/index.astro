@@ -1,0 +1,58 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ScheduleCard from '../../components/shared/ScheduleCard.astro';
+import { loadScheduleData } from '../../lib/training-catalog';
+import { site } from '../../config/site';
+const schedules = await loadScheduleData();
+const title = `Jadwal Pelatihan 2027 | ${site.name}`;
+const description = 'Kalender jadwal program pelatihan K3 dan Pesawat Angkat dan Angkut (PAA) Adyuta tahun 2027.';
+const canonical = new URL('/jadwal/', site.domain).href;
+const months = [...new Set(schedules.map((item) => item.startDate.slice(0, 7)))];
+---
+<SiteLayout title={title} description={description} canonical={canonical} active="jadwal">
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Jadwal Pelatihan</p>
+      <p class="catalog-overline">KALENDER PELATIHAN / 2027</p>
+      <h1>Rencanakan pengembangan kompetensi Anda.</h1>
+      <p class="catalog-lead">Seluruh jadwal di halaman ini bersumber dari file CSV pada repository. Konfirmasikan ketersediaan kelas dan detail pendaftaran kepada tim Adyuta.</p>
+      <div class="catalog-hero-stats"><span><strong>{schedules.length}</strong> jadwal tercatat</span><span><strong>{months.length}</strong> bulan pelaksanaan</span></div>
+    </div>
+  </section>
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading"><div><p class="catalog-overline">KALENDER 2027</p><h2>Semua jadwal pelatihan</h2></div><p>Filter berdasarkan bulan atau jenis program untuk mempersempit daftar.</p></div>
+      <div class="catalog-toolbar catalog-filter-toolbar">
+        <label for="month-filter">Bulan</label>
+        <select id="month-filter" class="catalog-select"><option value="">Semua bulan</option>{months.map((month) => <option value={month}>{new Intl.DateTimeFormat('id-ID', { month: 'long', timeZone: 'Asia/Jakarta' }).format(new Date(month + '-01T12:00:00Z'))}</option>)}</select>
+        <label for="source-filter">Jenis</label>
+        <select id="source-filter" class="catalog-select"><option value="">Semua jenis</option><option value="training">Pelatihan K3</option><option value="paa">PAA</option></select>
+        <span id="schedule-count" class="catalog-result-count">{schedules.length} jadwal</span>
+      </div>
+      <div class="schedule-list" id="schedule-list">
+        {schedules.map((schedule) => <ScheduleCard schedule={schedule} />)}
+      </div>
+      <p class="catalog-empty" id="schedule-empty" hidden>Tidak ada jadwal untuk filter tersebut.</p>
+    </div>
+  </section>
+  <script>
+    const monthFilter = document.querySelector<HTMLSelectElement>('#month-filter');
+    const sourceFilter = document.querySelector<HTMLSelectElement>('#source-filter');
+    const cards = [...document.querySelectorAll<HTMLElement>('.schedule-card')];
+    const count = document.querySelector<HTMLElement>('#schedule-count');
+    const empty = document.querySelector<HTMLElement>('#schedule-empty');
+    const filter = () => {
+      let visible = 0;
+      cards.forEach((card) => {
+        const matchesMonth = !monthFilter?.value || card.dataset.month === monthFilter.value;
+        const matchesSource = !sourceFilter?.value || card.dataset.source === sourceFilter.value;
+        card.hidden = !(matchesMonth && matchesSource);
+        if (!card.hidden) visible++;
+      });
+      if (count) count.textContent = `${visible} jadwal`;
+      if (empty) empty.hidden = visible > 0;
+    };
+    monthFilter?.addEventListener('change', filter);
+    sourceFilter?.addEventListener('change', filter);
+  </script>
+</SiteLayout>

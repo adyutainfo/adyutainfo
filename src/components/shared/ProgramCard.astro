@@ -1,0 +1,13 @@
+---
+import type { TrainingProgram } from '../../lib/training-catalog';
+interface Props { program: TrainingProgram; }
+const { program } = Astro.props;
+const scheduleCount = program.schedules.length;
+---
+<article class="program-card">
+  <div class="program-card-top"><span class="catalog-overline">{program.sourceLabel}</span><span class="program-card-count">{scheduleCount} jadwal</span></div>
+  <p class="program-card-category">{program.category}</p>
+  <h2><a href={`/pelatihan/${program.slug}/`}>{program.title}</a></h2>
+  <p class="program-card-meta">Jadwal tersedia pada kalender 2027 sesuai data yang tercatat.</p>
+  <a class="catalog-card-link" href={`/pelatihan/${program.slug}/`}>Lihat detail program <span aria-hidden="true">↗</span></a>
+</article>

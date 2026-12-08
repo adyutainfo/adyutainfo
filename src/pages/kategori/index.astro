@@ -1,0 +1,26 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { loadTrainingCatalog, slugify } from '../../lib/training-catalog';
+import { site } from '../../config/site';
+const programs = await loadTrainingCatalog();
+const groups = [...new Map(programs.map((program) => [program.categorySlug, { slug: program.categorySlug, title: program.category, programs: programs.filter((item) => item.categorySlug === program.categorySlug) }])).values()].sort((a, b) => a.title.localeCompare(b.title, 'id'));
+const title = `Kategori Program | ${site.name}`;
+const description = 'Jelajahi program pelatihan berdasarkan bidang kompetensi K3 dan PAA.';
+const canonical = new URL('/kategori/', site.domain).href;
+---
+<SiteLayout title={title} description={description} canonical={canonical} active="kategori">
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Kategori</p>
+      <p class="catalog-overline">BIDANG KOMPETENSI / ADYUTA</p>
+      <h1>Jelajahi program berdasarkan bidang.</h1>
+      <p class="catalog-lead">Kategori mengikuti bidang yang tercantum pada sumber jadwal pelatihan.</p>
+      <div class="catalog-hero-stats"><span><strong>{groups.length}</strong> bidang</span><span><strong>{programs.length}</strong> program</span></div>
+    </div>
+  </section>
+  <section class="catalog-section"><div class="catalog-container">
+    <div class="category-grid">
+      {groups.map((group) => <a class="category-card" href={`/kategori/${group.slug}/`}><span class="catalog-overline">{group.programs.length} PROGRAM</span><h2>{group.title}</h2><span class="catalog-card-link">Jelajahi bidang ↗</span></a>)}
+    </div>
+  </div></section>
+</SiteLayout>

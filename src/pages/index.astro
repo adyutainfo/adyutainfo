@@ -1,6 +1,10 @@
 ---
 import { site, whatsappLink } from '../config/site';
 import '../styles/global.css';
+import { loadTrainingCatalog, loadScheduleData, formatScheduleDate } from '../lib/training-catalog';
+
+const featuredPrograms = (await loadTrainingCatalog()).slice(0, 5);
+const upcomingSchedules = (await loadScheduleData()).slice(0, 3);
 
 const pageTitle = `${site.name} | Pelatihan K3 & Konsultansi HSE`;
 const pageDescription = 'PT Adyuta Buana Mandiri menyediakan informasi dan layanan pelatihan K3 serta konsultansi HSE untuk mendukung kompetensi dan keselamatan kerja. Berbasis di Cilegon, Banten.';
@@ -75,8 +79,10 @@ const structuredData = {
         </a>
         <nav class="main-nav" aria-label="Navigasi utama">
           <a href="#tentang">Tentang</a>
-          <a href="#layanan">Layanan</a>
-          <a href="#pelatihan">Program</a>
+          <a href="/layanan/">Layanan</a>
+          <a href="/pelatihan/">Program</a>
+          <a href="/jadwal/">Jadwal</a>
+          <a href="/kategori/">Kategori</a>
           <a href="#kontak">Kontak</a>
         </nav>
         <a class="button button-small header-cta" href={whatsappLink(contactMessage)} target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
@@ -158,21 +164,34 @@ const structuredData = {
             <p class="eyebrow">03 / Program Pelatihan</p>
             <h2>Temukan program yang relevan dengan peran Anda.</h2>
             <p>Beberapa bidang program yang tersedia dalam katalog pelatihan kami. Hubungi tim untuk memastikan jadwal, persyaratan, dan ketersediaan kelas terbaru.</p>
-            <a class="button button-dark" href={whatsappLink('Halo Adyuta, saya ingin meminta katalog program pelatihan K3.')} target="_blank" rel="noopener noreferrer">Minta katalog pelatihan <span aria-hidden="true">↗</span></a>
+            <a class="button button-dark" href="/pelatihan/">Jelajahi semua program <span aria-hidden="true">↗</span></a>
           </div>
           <div class="training-list">
-            {[
-              ['01', 'Calon Ahli K3 Umum', 'Program bidang K3 umum'],
-              ['02', 'Calon Ahli K3 Listrik', 'Program keselamatan bidang kelistrikan'],
-              ['03', 'Operator Boiler Kelas I & II', 'Program kompetensi operator boiler'],
-              ['04', 'Operator Penggerak Mula', 'Program kompetensi operator peralatan'],
-              ['05', 'TKBT & TKPK', 'Program bekerja pada ketinggian dan ruang terbatas'],
-            ].map(([number, name, description]) => (
-              <a class="training-row" href={whatsappLink(`Halo Adyuta, saya ingin informasi mengenai ${name}, termasuk jadwal dan persyaratannya.`)} target="_blank" rel="noopener noreferrer">
-                <span class="training-number">{number}</span><span class="training-name"><strong>{name}</strong><small>{description}</small></span><span class="training-arrow" aria-hidden="true">↗</span>
+            {featuredPrograms.map((program, index) => (
+              <a class="training-row" href={`/pelatihan/${program.slug}/`}>
+                <span class="training-number">{String(index + 1).padStart(2, '0')}</span><span class="training-name"><strong>{program.title}</strong><small>{program.category} · {program.schedules.length} jadwal</small></span><span class="training-arrow" aria-hidden="true">↗</span>
               </a>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section class="section home-schedule-section" id="jadwal">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="eyebrow">04 / Jadwal Terdekat</p><h2>Rencanakan pelatihan berikutnya.</h2></div>
+            <p>Jadwal berikut diambil langsung dari kalender pelatihan 2027.</p>
+          </div>
+          <div class="home-schedule-list">
+            {upcomingSchedules.map((schedule) => (
+              <a class="home-schedule-row" href={`/pelatihan/${schedule.programSlug}/`}>
+                <span><strong>{schedule.program}</strong><small>{schedule.sourceLabel} · {schedule.field}</small></span>
+                <span>{formatScheduleDate(schedule.startDate, schedule.endDate)}</span>
+                <b aria-hidden="true">↗</b>
+              </a>
+            ))}
+          </div>
+          <a class="underlined-link" href="/jadwal/">Lihat seluruh jadwal <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
@@ -278,6 +297,13 @@ const structuredData = {
   .training-name strong { font: 750 15px var(--font-display); }
   .training-name small { color: #7b8796; font-size: 11px; }
   .training-arrow { color: #d96c12; font-size: 20px; }
+  .home-schedule-list { border-top: 1px solid #e1e6eb; margin-bottom: 24px; }
+  .home-schedule-row { display: grid; grid-template-columns: 1.2fr 1fr 24px; align-items: center; gap: 20px; padding: 18px 0; border-bottom: 1px solid #e1e6eb; color: #17263a; text-decoration: none; font-size: 12px; }
+  .home-schedule-row strong, .home-schedule-row small { display: block; }
+  .home-schedule-row small { margin-top: 5px; color: #778394; font-size: 10px; }
+  .home-schedule-row > span:nth-child(2) { color: #647184; font-size: 11px; }
+  .home-schedule-row b { color: #d96c12; }
+  .home-schedule-row:hover strong { color: #c45d0d; }
   .contact-section { padding-block: clamp(72px, 9vw, 108px); background: #111d2e; color: #fff; }
   .contact-grid { display: grid; grid-template-columns: 1fr .72fr; gap: 100px; }
   .eyebrow-light { color: #f5a15a; }
@@ -303,6 +329,9 @@ const structuredData = {
     .header-cta { display: none; }
   }
   @media (max-width: 680px) {
+    .home-schedule-row { grid-template-columns: 1fr 24px; gap: 6px; }
+    .home-schedule-row > span:nth-child(2) { grid-column: 1; grid-row: 2; }
+    .home-schedule-row b { grid-column: 2; grid-row: 1 / span 2; }
     .container { width: min(100% - 36px, 520px); }
     .header-inner { min-height: 72px; }
     .brand img { width: 145px; }
