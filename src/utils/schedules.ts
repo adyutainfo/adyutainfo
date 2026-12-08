@@ -44,6 +44,7 @@ export function upcomingSchedules(items: any[], now: Date, limit?: number): any[
 }
 
 export function buildNav({ hasSchedules }: { hasSchedules: boolean }): { label: string; href: string }[] {
+  if (!hasSchedules) return [];
   const base: { label: string; href: string }[] = [
     { label: 'Beranda', href: '/' },
     { label: 'Pelatihan', href: '/pelatihan/' },
@@ -51,6 +52,5 @@ export function buildNav({ hasSchedules }: { hasSchedules: boolean }): { label: 
     { label: 'Kategori', href: '/kategori/sertifikasi/' },
     { label: 'Kontak', href: '/kontak/' },
   ];
-  if (hasSchedules) return base;
-  return base.filter(n => n.label !== 'Jadwal');
+  return base;
 }
