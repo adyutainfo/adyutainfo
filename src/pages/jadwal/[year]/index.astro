@@ -14,7 +14,7 @@ const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' 
 const months = [...new Set(schedules.map((item) => item.startDate.slice(0, 7)))];
 const canonical = new URL(`/jadwal/${year}/`, site.domain).href;
 ---
-<SiteLayout title={`Arsip Jadwal Pelatihan ${year} | ${site.name}`} description={`Daftar jadwal pelatihan Adyuta tahun ${year}.`} canonical={canonical} active="jadwal">
+<SiteLayout title={`Arsip Jadwal Pelatihan ${year} | ${site.name}`} description={`Daftar jadwal pelatihan Adyuta tahun ${year}.`} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: canonical }]}>
   <section class="catalog-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span> {year}</p>
