@@ -604,13 +604,28 @@ test('rentang tanggal satu bulan diformat ringkas', () =>
 ### Task 10: Migrasi konten dari situs lama
 
 **Files:**
-- Create: `docs/MIGRASI-URL-LAMA.md`, `src/content/trainings/*.md` (±25), `src/data/redirects.json` (lengkap)
+- Create: `docs/MIGRASI-URL-LAMA.md`, `scripts/import-schedule-csv.mjs`,
+  `src/content/trainings/*.md` (28 program), `src/content/schedules/*.md` (336 batch),
+  `src/data/redirects.json` (lengkap)
 - Modify: `src/content/pages/*.md` (tentang, mitra, galeri)
 
 **Interfaces:**
-- Consumes: skema Task 3, `generate-ulid.mjs`, `redirects.json` Task 9.
+- Consumes: skema Task 3, `generate-ulid.mjs`, `redirects.json` Task 9, dan dua berkas sumber
+  `docs/jadwal-training.csv` (9 kolom, 264 baris) + `docs/jadwal-paa.csv` (8 kolom, 72 baris).
+- Produces: `parseScheduleCsv(text: string, source: 'training' | 'paa'): ScheduleRow[]` dengan
+  `ScheduleRow = { month: string; program: string; dateRange: string; days: string;
+  durationDays: number; field?: string; jp?: number; start: string; end: string; note?: string }`,
+  dan `normalizeProgramName(raw: string): string` (trim, rapikan spasi, gabungkan varian
+  "Kelas I/II" menjadi satu program dengan `level` terpisah).
 
-- [ ] **Step 1: Inventaris URL** — ambil dari situs hidup (sitemap 404):
+- [ ] **Step 1: Normalisasi CSV** — kedua berkas memakai pemisah `;`, tanggal `dd/mm/yyyy`,
+  bulan berbahasa Indonesia, dan kolom berbeda (`JP` hanya di `paa`, `Bidang`+`Keterangan`
+  hanya di `training`). Tulis `parseScheduleCsv` mendukung kedua bentuk; uji dengan
+  `tests/schedule-csv.test.ts`: 264 baris dari `training`, 72 dari `paa`, `26/01/2027` →
+  `2027-01-26`, `26–28 Januari 2027` → rentang dua tanggal yang konsisten dengan kolom
+  `Mulai`/`Selesai`.
+
+- [ ] **Step 2: Inventaris URL** — ambil dari situs hidup (sitemap 404):
 
 ```bash
 curl -s https://adyutabuanamandiri.com/ | grep -oE 'href="https://adyutabuanamandiri\.com[^"]*"' | sort -u
@@ -618,16 +633,22 @@ curl -s https://adyutabuanamandiri.com/ | grep -oE 'href="https://adyutabuanaman
 Ulangi untuk tiap halaman kategori dan arsip; tulis hasilnya ke `docs/MIGRASI-URL-LAMA.md`
 dengan tabel `URL lama | jenis | tujuan baru | status`.
 
-- [ ] **Step 2: Tulis training** dari fakta yang bisa dibaca publik (nama resmi, kategori, badan
-  sertifikasi, mode). Field yang tidak terverifikasi **dikosongkan**, bukan dikarang.
-- [ ] **Step 3: `draft: true` untuk semua training** sampai pemilik setuju. Build tetap hijau;
-  halaman katalog menampilkan empty state dari frontmatter.
-- [ ] **Step 4: Serahkan daftar ke pemilik** — satu pesan ringkas: jumlah program, kategori, field
-  yang kosong, dan field yang butuh konfirmasi. **Berhenti di sini sampai ada persetujuan.**
-- [ ] **Step 5: Setelah disetujui** — ubah `draft: false` per program yang disetujui, lengkapi
+- [ ] **Step 3: Tulis training** — 28 program dari hasil normalisasi Step 1, dikelompokkan ke
+  tiga kategori. `certification`, `deliveryModes`, `durationLabel` hanya diisi bila terbaca dari
+  CSV atau dikonfirmasi pemilik. Field yang tidak terverifikasi **dikosongkan**, bukan dikarang.
+- [ ] **Step 4: Tulis schedules** — 336 baris CSV → 336 `schedules/*.md` lewat
+  `import-schedule-csv.mjs`; `note` dari kolom `Keterangan` disimpan sebagai field, bukan
+  ditempel ke deskripsi program.
+- [ ] **Step 5: `draft: true` untuk semua training + schedule** sampai pemilik setuju. Build tetap
+  hijau; halaman katalog menampilkan empty state dari frontmatter.
+- [ ] **Step 6: Serahkan daftar ke pemilik** — satu pesan ringkas: jumlah program, jumlah batch,
+  kategori, field yang kosong, dan field yang butuh konfirmasi. **Berhenti di sini sampai ada
+  persetujuan.**
+- [ ] **Step 7: Setelah disetujui** — ubah `draft: false` per program yang disetujui, lengkapi
   `redirects.json` untuk setiap URL di inventaris, jalankan `npm run build`.
-- [ ] **Step 6: Verifikasi** — `grep -c '^draft: false' src/content/trainings/*.md` > 0;
-  `node scripts/check-redirects.mjs` exit 0; tidak ada URL di inventaris yang belum punya tujuan.
+- [ ] **Step 8: Verifikasi** — `grep -c '^draft: false' src/content/trainings/*.md` > 0;
+  `ls dist/jadwal/index.html` ada; `node scripts/check-redirects.mjs` exit 0; tidak ada URL di
+  inventaris yang belum punya tujuan.
 
 ---
 

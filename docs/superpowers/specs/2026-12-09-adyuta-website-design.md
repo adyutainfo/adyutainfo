@@ -455,14 +455,18 @@ memakai teks + ikon + warna).
 ## 10. Migrasi konten dan URL
 
 1. Inventaris URL lama diambil manual (sitemap WordPress 404): beranda, 8 halaman, 3 kategori,
-   ± 25 post program, arsip tanggal/penulis, dan URL media.
-2. Post program → `src/content/trainings/*.md`; kategori → `categories`; halaman → `pages`.
+   seluruh post program, arsip tanggal/penulis, dan URL media.
+2. Daftar program diambil dari **data jadwal 2027** yang disediakan pemilik
+   (`docs/jadwal-training.csv` + `docs/jadwal-paa.csv`): 28 program unik, 336 baris batch
+   (22 program × 12 bulan + 6 program × 12 bulan), bukan dari hitungan perkiraan.
+3. Post program → `src/content/trainings/*.md`; kategori → `categories`; halaman → `pages`;
+   setiap baris CSV → satu `schedules/*.md`.
    Judul resmi dipertahankan; deskripsi ditulis ulang agar sesuai fakta.
-3. Setiap URL lama dipetakan di `src/data/redirects.json` dengan tujuan terdekat yang nyata;
+4. Setiap URL lama dipetakan di `src/data/redirects.json` dengan tujuan terdekat yang nyata;
    URL tanpa padanan diarahkan ke halaman relevan (bukan ke beranda secara massal).
-4. `generate-redirects.mjs` menulis `vercel.json` dan `.htaccess`; `check-redirects.mjs`
+5. `generate-redirects.mjs` menulis `vercel.json` dan `.htaccess`; `check-redirects.mjs`
    memastikan tidak ada tujuan mati.
-5. Foto lama disalin hanya bila hak pakainya jelas; nama file baru, `alt` baru, WebP.
+6. Foto lama disalin hanya bila hak pakainya jelas; nama file baru, `alt` baru, WebP.
 
 ---
 
@@ -486,7 +490,7 @@ memakai teks + ikon + warna).
 | 2 | Schema konten, 6 blok inti, 1 halaman contoh, 4 pemeriksa awal | `npm run build` hijau |
 | 3 | Halaman inti (beranda, katalog, kategori, detail, kontak, tentang, 404) | Semua rute ada, tautan bersih |
 | 4 | Jadwal, galeri, cek sertifikat, mitra, gerak, OG image, tes unit | Audit kontras & keyboard lulus |
-| 5 | Migrasi 25 program, redirect, SEO, sitemap, deploy | Build produksi hijau; URL lama tidak 404 |
+| 5 | Migrasi 28 program + 336 batch, redirect, SEO, sitemap, deploy | Build produksi hijau; URL lama tidak 404 |
 
 ---
 
@@ -511,11 +515,14 @@ dan struktur tes di luar §7.2.
 
 ## 14. Yang masih menunggu pemilik (tidak boleh ditebak)
 
-1. **Daftar fakta program.** Boleh pelaksana merangkum ±25 program dari situs lama (nama resmi,
-   kategori, badan sertifikasi, mode, silabus, persyaratan), lalu Anda memeriksa daftar itu
-   sebelum tayang? Tanpa persetujuan ini, migrasi berhenti di draf.
-2. **Data batch/jadwal.** Ada tanggal batch yang benar-benar dibuka? Bila belum, `/jadwal/`
-   tetap tidak dirilis (bukan diisi contoh).
+1. **Daftar fakta program.** Sumber daftar sudah ada: 28 program unik dari dua berkas jadwal 2027.
+   Yang dibutuhkan: konfirmasi nama resmi, kategori (Sertifikasi / Non Sertifikasi / Lain-Lain),
+   badan sertifikasi, dan mode tiap program. Tanpa persetujuan ini, migrasi berhenti di draf.
+2. **Data batch/jadwal.** 336 baris batch 2027 sudah tersedia dan tampak lengkap (Jan–Des).
+   Yang perlu dipastikan: apakah jadwal rencana ini boleh tayang apa adanya, dan apakah kolom
+   `Keterangan` (catatan libur nasional, "kelas bersama I, II") ikut ditampilkan.
+   Enam program non-sertifikasi dari situs lama (leadership, presentation, warehouse, English,
+   pra purnabakti, outbound) **tidak ada** di CSV — apakah tetap dipromosikan tanpa jadwal?
 3. **Cek sertifikat.** Sudah ada sistem/daftar verifikasi yang berjalan, atau cukup form ke
    WhatsApp seperti keputusan §13?
 4. **Aset.** Logo resolusi tinggi (versi terang + terbalik), foto pelatihan milik sendiri, dan
