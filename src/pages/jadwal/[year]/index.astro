@@ -1,0 +1,31 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import ScheduleCard from '../../../components/shared/ScheduleCard.astro';
+import { loadScheduleData, formatMonth } from '../../../lib/training-catalog';
+import { site } from '../../../config/site';
+
+export async function getStaticPaths() {
+  const schedules = await loadScheduleData();
+  const years = [...new Set(schedules.map((item) => item.startDate.slice(0, 4)))];
+  return years.map((year) => ({ params: { year }, props: { year, schedules: schedules.filter((item) => item.startDate.startsWith(year)) } }));
+}
+const { year, schedules } = Astro.props;
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
+const months = [...new Set(schedules.map((item) => item.startDate.slice(0, 7)))];
+const canonical = new URL(`/jadwal/${year}/`, site.domain).href;
+---
+<SiteLayout title={`Arsip Jadwal Pelatihan ${year} | ${site.name}`} description={`Daftar jadwal pelatihan Adyuta tahun ${year}.`} canonical={canonical} active="jadwal">
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span> {year}</p>
+      <p class="catalog-overline">ARSIP JADWAL PELATIHAN</p>
+      <h1>Jadwal pelatihan {year}.</h1>
+      <p class="catalog-lead">Telusuri jadwal pelatihan yang tercatat pada tahun {year}, lalu buka detail batch untuk melihat informasi pelaksanaannya.</p>
+      <div class="catalog-hero-stats"><span><strong>{schedules.length}</strong> jadwal tersedia</span><span><strong>{months.length}</strong> bulan pelaksanaan</span></div>
+    </div>
+  </section>
+  <section class="catalog-section"><div class="catalog-container">
+    <div class="catalog-section-heading"><div><p class="catalog-overline">ARSIP TAHUN {year}</p><h2>Jadwal berdasarkan tanggal</h2></div></div>
+    <div class="schedule-list">{schedules.map((schedule) => <ScheduleCard schedule={schedule} today={today} />)}</div>
+  </div></section>
+</SiteLayout>
