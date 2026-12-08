@@ -1,0 +1,108 @@
+# Panduan Konten dan SEO Adyuta
+
+Dokumen ini menjelaskan cara menambah dan memelihara konten tanpa mengubah struktur URL, sumber jadwal, tema, atau sistem metadata.
+
+## Prinsip utama
+
+1. **Jadwal dan editorial adalah dua sumber data berbeda.** Jadwal hanya berasal dari `docs/jadwal-training.csv` dan `docs/jadwal-paa.csv`. Jangan menulis tanggal, kuota, lokasi, biaya, atau status kelas secara manual di Markdown program.
+2. **Markdown adalah sumber konten editorial.** Artikel, panduan, istilah glosarium, dan penjelasan program ditulis di `src/content/`.
+3. **Jangan mengarang informasi formal.** Persyaratan peserta, kurikulum resmi, durasi, biaya, lembaga penerbit, pengakuan sertifikat, dan kewenangan harus diverifikasi kepada sumber yang berwenang sebelum dipublikasikan.
+4. **Structured data harus menggambarkan konten yang terlihat.** FAQPage hanya dibuat dari FAQ yang ditampilkan. DefinedTerm hanya dibuat dari entri glosarium yang dipublikasikan. Course hanya digunakan untuk halaman program.
+5. **Satu topik, satu halaman utama.** Hindari membuat banyak halaman tipis yang menargetkan kata kunci sama. Gunakan tautan internal untuk menghubungkan artikel, program, jadwal, kategori, dan glosarium.
+
+## Koleksi konten
+
+| Koleksi | Folder | URL |
+| --- | --- | --- |
+| Program pelatihan | `src/content/trainings/` | `/pelatihan/{slug}/` |
+| Artikel | `src/content/articles/` | `/artikel/{slug}/` |
+| Panduan | `src/content/guides/` | `/panduan/{slug}/` |
+| Glosarium | `src/content/glossary/` | `/glosarium/{slug}/` |
+
+Schema setiap koleksi didefinisikan di `src/content.config.ts`. Astro memvalidasi frontmatter ketika sinkronisasi tipe dan build berjalan.
+
+## Menulis artikel dan panduan
+
+Gunakan frontmatter berikut:
+
+```yaml
+---
+title: "Judul yang spesifik dan menjawab kebutuhan pembaca"
+description: "Ringkasan unik sekitar 140–250 karakter yang menjelaskan manfaat halaman."
+excerpt: "Ringkasan singkat untuk kartu artikel."
+pubDate: 2026-12-10T01:00:00Z
+updatedDate: 2026-12-10T02:00:00Z
+author: "Tim Editorial Adyuta"
+category: "Manajemen Risiko"
+tags: ["K3", "manajemen risiko"]
+relatedTerms: ["k3", "hiradc"]
+relatedPrograms: ["calon-ahli-k3-umum"]
+draft: false
+featured: false
+---
+```
+
+- `pubDate` dan `updatedDate` harus berupa timestamp UTC unik dengan format `YYYY-MM-DDTHH:mm:ssZ`.
+- `updatedDate` harus lebih baru daripada `pubDate`.
+- Tulis isi artikel sebagai Markdown setelah frontmatter.
+- Gunakan H2 untuk bagian utama dan H3 untuk subbagian. Daftar isi dibuat dari heading.
+- Tambahkan FAQ hanya jika pertanyaannya benar-benar dijawab dalam isi.
+- Gunakan tautan internal ke program dan istilah yang relevan, bukan menjejalkan kata kunci.
+- Cantumkan penulis atau reviewer yang benar-benar bertanggung jawab. Jangan mengarang identitas ahli.
+
+## Menulis halaman program
+
+File program harus cocok dengan slug program yang berasal dari katalog CSV. Judul frontmatter dipakai untuk mencocokkan entri katalog.
+
+Field tambahan yang tersedia:
+- `description`, `excerpt`
+- `audience`: kelompok peserta yang relevan
+- `learningOutcomes`: hasil pembelajaran yang dituju
+- `learningScope`: ruang lingkup topik yang relevan
+- `prerequisites`: persyaratan yang sudah diverifikasi atau instruksi untuk konfirmasi
+- `faq`: pasangan pertanyaan dan jawaban yang juga ditampilkan di halaman
+- `relatedTerms`, `relatedPrograms`
+- `contentStatus`: `needs-review`, `editorial`, atau `verified`
+
+Bedakan dengan tegas antara **orientasi editorial** dan **kurikulum resmi**. Jangan menulis durasi, sertifikasi, nomor peraturan, persyaratan, atau kewenangan jika belum diverifikasi. Data jadwal tetap berasal dari CSV.
+
+## Menulis istilah glosarium
+
+Satu file Markdown untuk satu istilah. Contoh:
+
+```yaml
+---
+title: "Identifikasi Bahaya dan Penilaian Risiko"
+description: "Definisi singkat yang berdiri sendiri dan menjelaskan istilah secara akurat."
+termCode: "IBPR"
+alternateNames: ["Hazard Identification and Risk Assessment"]
+category: "Manajemen Risiko"
+relatedTerms: ["k3", "smk3"]
+draft: false
+---
+```
+
+Halaman glosarium menghasilkan schema.org `DefinedTerm`. Nama, kode istilah, deskripsi, alias, dan relasi diambil dari frontmatter yang sama dengan konten terlihat. Jangan membuat DefinedTerm manual di komponen lain karena akan menghasilkan dua sumber kebenaran.
+
+## SEO dan metadata
+
+- Setiap halaman harus mempunyai title, meta description, canonical, Open Graph, Twitter Card, dan satu graph JSON-LD yang valid.
+- Title harus menjelaskan halaman dan konteks merek secara natural.
+- Description harus unik dan sesuai isi, bukan daftar keyword.
+- Jangan menerbitkan konten duplikat atau halaman yang hanya mengganti lokasi/kata kunci.
+- Gunakan tanggal publikasi dan pembaruan yang benar.
+- Breadcrumb harus mengikuti struktur navigasi dan URL.
+- Sitemap dibuat otomatis dari route dan koleksi yang dipublikasikan.
+- Halaman draft tidak dibuat menjadi route publik atau sitemap.
+- Gambar konten harus mempunyai alt text yang menjelaskan fungsi atau isi gambar.
+
+## Pemeriksaan sebelum merge/deploy
+
+Jalankan:
+
+```bash
+npm test
+npm run build
+```
+
+Build menjalankan pemeriksaan frontmatter, tanggal editorial, tipe Astro, internal link, metadata SEO, JSON-LD, gambar, dan konten terlarang/placeholder. Perbaiki semua kegagalan sebelum menyatakan rilis siap.
