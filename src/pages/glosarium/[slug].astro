@@ -34,10 +34,9 @@ const graph = createPageGraph({
     inLanguage: 'id-ID',
     url: canonical,
     inDefinedTermSet: { '@id': new URL('/glosarium/#defined-term-set', site.domain).href },
-    ...(term.data.category ? { termSet: term.data.category } : {}),
   },
 });
-const related = await getCollection('glossary', ({ data }) => !data.draft && term.data.relatedTerms.includes(data.termCode?.toLowerCase() ?? data.id));
+const related = await getCollection('glossary', ({ data }) => !data.draft && (term.data.relatedTerms.includes(data.id) || term.data.relatedTerms.includes(data.termCode?.toLowerCase() ?? '')));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
   <section class="catalog-hero catalog-detail-hero">
