@@ -3,6 +3,7 @@ import path from 'node:path';
 
 export interface TrainingSchedule {
   id: string;
+  slug: string;
   source: 'training' | 'paa';
   sourceLabel: string;
   month: string;
@@ -89,6 +90,7 @@ async function readScheduleFile(filename: string, source: 'training' | 'paa'): P
     const sourceLabel = source === 'paa' ? 'Pesawat Angkat dan Angkut (PAA)' : 'Pelatihan K3';
     return {
       id: `${source}-${index + 1}`,
+      slug: `${slugify(program)}-${startDate}-${source}`,
       source,
       sourceLabel,
       month: row.Bulan || '',
