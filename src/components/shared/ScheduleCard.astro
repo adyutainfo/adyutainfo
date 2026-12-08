@@ -6,6 +6,7 @@ const { schedule, today } = Astro.props;
 const status = schedule.endDate < today ? 'past' : schedule.startDate <= today ? 'ongoing' : 'upcoming';
 const statusLabel = status === 'past' ? 'Selesai' : status === 'ongoing' ? 'Berlangsung' : 'Akan datang';
 const searchable = [schedule.program, schedule.sourceLabel, schedule.field, schedule.note].join(' ').toLocaleLowerCase('id');
+const detailUrl = `/jadwal/${schedule.startDate.slice(0, 4)}/${schedule.slug}/`;
 ---
 <article class="schedule-card" data-month={schedule.startDate.slice(0, 7)} data-source={schedule.source} data-field={schedule.field.toLocaleLowerCase('id')} data-search={searchable} data-status={status}>
   <div class="schedule-card-date">
@@ -18,13 +19,13 @@ const searchable = [schedule.program, schedule.sourceLabel, schedule.field, sche
       <p class="catalog-overline">{schedule.sourceLabel}{schedule.field ? ` · ${schedule.field}` : ''}</p>
       <span class="schedule-status schedule-status-${status}"><i></i>{statusLabel}</span>
     </div>
-    <h2><a href={`/pelatihan/${schedule.programSlug}/`}>{schedule.program}</a></h2>
+    <h2><a href={detailUrl}>{schedule.program}</a></h2>
     <p class="schedule-card-range">{formatScheduleDate(schedule.startDate, schedule.endDate)}{schedule.days ? ` · ${schedule.days}` : ''}</p>
     {schedule.note && <p class="schedule-card-note">{schedule.note}</p>}
   </div>
   <div class="schedule-card-facts">
     {schedule.duration && <span>{schedule.duration} hari</span>}
     {schedule.jp && <span>{schedule.jp} JP</span>}
-    <a href={`/pelatihan/${schedule.programSlug}/`}>Detail program <span aria-hidden="true">→</span></a>
+    <a href={detailUrl}>Detail jadwal <span aria-hidden="true">→</span></a>
   </div>
 </article>
