@@ -31,7 +31,6 @@ const graph = createPageGraph({
     description,
     ...(term.data.termCode ? { termCode: term.data.termCode } : {}),
     ...(term.data.alternateNames.length ? { alternateName: term.data.alternateNames } : {}),
-    inLanguage: 'id-ID',
     url: canonical,
     inDefinedTermSet: { '@id': new URL('/glosarium/#defined-term-set', site.domain).href },
   },
