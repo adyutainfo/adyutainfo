@@ -15,7 +15,7 @@ const description = guide.data.description;
 const graph = createPageGraph({
   url: canonical, title, description,
   breadcrumbs: [{ name: 'Beranda', item: new URL('/',site.domain).href },{ name: 'Panduan', item: new URL('/panduan/',site.domain).href },{ name: guide.data.title, item: canonical }],
-  primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id:': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate.toISOString() } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate.toISOString() } : {}) },
+  primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate.toISOString() } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate.toISOString() } : {}) },
 });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
