@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title"><title id="title">Adyuta monogram</title><rect x="8" y="8" width="240" height="240" rx="52" fill="#14243a"/><path d="M58 178 128 48l70 130h-38l-32-61-32 61Z" fill="#fff"/><path d="m128 178 39-73 39 73h-35l-4-9-5 9Z" fill="#f78828"/><path d="M65 202h126" stroke="#f78828" stroke-width="11" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Adyuta — simbol perusahaan</title>
+  <circle cx="15.5" cy="14.5" r="9" fill="#F28C28"/>
+  <g fill="#08AEB7">
+    <path d="M25 5.5h9.2c5.4 0 9.8 4.4 9.8 9.8v12.2H25z"/>
+    <path d="M44.5 5.5h5.2c6.2 0 11.3 5.1 11.3 11.3v10.7H44.5z"/>
+    <path d="M4 37.5h21v22H14.5C8.7 59.5 4 54.8 4 49z"/>
+    <path d="M25 30.5h9.2v29H25z"/>
+    <path d="M44.5 30.5H61v18.2c0 6-4.8 10.8-10.8 10.8h-5.7z"/>
+  </g>
+</svg>
