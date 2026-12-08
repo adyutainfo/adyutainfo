@@ -28,13 +28,16 @@ export const PLACEHOLDER_TERMS: string[] = [
 
 export function findPlaceholders(text: string): string[] {
   const found: string[] = [];
-  const lower = text.toLowerCase();
+  // HTML input placeholder attributes are interface hints, not unfinished page copy.
+  // Exclude those attributes so valid form fields do not trigger the content check.
+  const content = text.replace(/\\splaceholder\\s*=\\s*(["']).*?\\1/gi, '');
+  const lower = content.toLowerCase();
   for (const term of PLACEHOLDER_TERMS) {
     const lowerTerm = term.toLowerCase();
     if (lowerTerm === 'nomor whatsapp' || lowerTerm === 'nomor telepon') {
       // Cek pattern nomor di teks
       const nomorPattern = /\b(08\d{8}|628\d{8}|\+628\d{8})\b/g;
-      const matches = text.match(nomorPattern);
+      const matches = content.match(nomorPattern);
       if (matches) {
         found.push(...matches);
       }
