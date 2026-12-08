@@ -1,0 +1,80 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { site } from '../../config/site';
+import { createPageGraph, createItemList } from '../../lib/structured-data';
+
+const terms = (await getCollection('glossary', ({ data }) => !data.draft))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, 'id'));
+const title = `Glosarium K3: Istilah Keselamatan dan Kesehatan Kerja | ${site.name}`;
+const description = 'Kamus istilah K3 untuk memahami konsep keselamatan kerja, manajemen risiko, pengendalian bahaya, dan sistem manajemen K3.';
+const canonical = new URL('/glosarium/', site.domain).href;
+const graph = createPageGraph({
+  url: canonical,
+  title,
+  description,
+  breadcrumbs: [
+    { name: 'Beranda', item: new URL('/', site.domain).href },
+    { name: 'Glosarium K3', item: canonical },
+  ],
+  primaryEntity: {
+    '@type': 'DefinedTermSet',
+    '@id': `${canonical}#defined-term-set`,
+    name: 'Glosarium Keselamatan dan Kesehatan Kerja',
+    description,
+    inLanguage: 'id-ID',
+    hasDefinedTerm: terms.map((term) => ({ '@id': new URL(`/glosarium/${term.id}/#term`, site.domain).href })),
+  },
+});
+graph['@graph'] = [
+  ...(graph['@graph'] as Record<string, unknown>[]),
+  createItemList(terms.map((term) => ({ name: term.data.title, url: new URL(`/glosarium/${term.id}/`, site.domain).href })), `${canonical}#terms`),
+];
+---
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Glosarium K3</p>
+      <p class="catalog-overline">PUSAT PENGETAHUAN / ADYUTA</p>
+      <h1>Glosarium Keselamatan dan Kesehatan Kerja.</h1>
+      <p class="catalog-lead">Pahami istilah, konsep, dan pendekatan yang sering digunakan dalam pengelolaan K3. Setiap entri menghubungkan definisi ringkas dengan penjelasan, contoh penerapan, dan istilah terkait.</p>
+      <div class="catalog-hero-stats"><span><strong>{terms.length}</strong> istilah tersedia</span><span><strong>Terstruktur</strong> dan saling terhubung</span></div>
+    </div>
+  </section>
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading"><div><p class="catalog-overline">DAFTAR ISTILAH</p><h2>Jelajahi istilah K3</h2></div><p>Gunakan pencarian untuk menemukan istilah berdasarkan nama atau penjelasan.</p></div>
+      <div class="catalog-toolbar">
+        <label class="sr-only" for="term-search">Cari istilah K3</label>
+        <input class="catalog-search" id="term-search" type="search" placeholder="Cari istilah, singkatan, atau konsep…" autocomplete="off" />
+        <span class="catalog-result-count" id="term-count" aria-live="polite">{terms.length} istilah</span>
+      </div>
+      <div class="editorial-card-grid" id="term-grid">
+        {terms.map((term) => <article class="editorial-card" data-search={`${term.data.title} ${term.data.description} ${term.data.alternateNames.join(' ')}`.toLocaleLowerCase('id')}>
+          <p class="catalog-overline">{term.data.category}</p>
+          <h2><a href={`/glosarium/${term.id}/`}>{term.data.title}</a></h2>
+          <p>{term.data.description}</p>
+          <a class="catalog-card-link" href={`/glosarium/${term.id}/`}>Baca definisi <span aria-hidden="true">↗</span></a>
+        </article>)}
+      </div>
+      <p class="catalog-empty" id="term-empty" hidden>Istilah tidak ditemukan. Coba kata kunci lain.</p>
+    </div>
+  </section>
+  <script>
+    const input = document.querySelector<HTMLInputElement>('#term-search');
+    const cards = [...document.querySelectorAll<HTMLElement>('.editorial-card')];
+    const count = document.querySelector<HTMLElement>('#term-count');
+    const empty = document.querySelector<HTMLElement>('#term-empty');
+    input?.addEventListener('input', () => {
+      const query = input.value.trim().toLocaleLowerCase('id');
+      let visible = 0;
+      cards.forEach((card) => {
+        const match = (card.dataset.search ?? '').includes(query);
+        card.hidden = !match;
+        if (match) visible++;
+      });
+      if (count) count.textContent = `${visible} istilah`;
+      if (empty) empty.hidden = visible > 0;
+    });
+  </script>
+</SiteLayout>
