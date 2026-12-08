@@ -38,7 +38,7 @@ const graph = createPageGraph({
     ...(article.data.tags.length ? { keywords: article.data.tags.join(', ') } : {}),
   },
 });
-const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && article.data.relatedTerms.some((term) => term === data.id || term === data.data?.termCode));
+const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && article.data.relatedTerms.some((term) => term === data.id || term === data.termCode?.toLowerCase()));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
   <section class="catalog-hero catalog-detail-hero">
