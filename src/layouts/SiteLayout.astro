@@ -7,12 +7,11 @@ interface Props {
   title: string;
   description: string;
   canonical: string;
-  active?: 'program' | 'jadwal' | 'kategori' | 'layanan';
+  active?: 'program' | 'jadwal' | 'kategori';
 }
 const { title, description, canonical, active } = Astro.props;
 const navItems = [
   { label: 'Beranda', href: '/' },
-  { label: 'Layanan', href: '/layanan/', key: 'layanan' },
   { label: 'Program', href: '/pelatihan/', key: 'program' },
   { label: 'Jadwal', href: '/jadwal/', key: 'jadwal' },
   { label: 'Kategori', href: '/kategori/', key: 'kategori' },
@@ -66,7 +65,7 @@ const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan inf
         <a href="/" class="catalog-footer-brand"><img src={site.logo.horizontalLight} alt={`Logo ${site.name}`} width="160" height="60" /></a>
         <p>{site.description}</p>
         <div class="catalog-footer-links">
-          <a href="/pelatihan/">Program</a><a href="/jadwal/">Jadwal</a><a href="/layanan/">Layanan</a><a href="/#kontak">Kontak</a>
+          <a href="/pelatihan/">Program</a><a href="/jadwal/">Jadwal</a><a href="/kategori/">Kategori</a><a href="/#kontak">Kontak</a>
         </div>
         <div class="catalog-footer-contact"><a href={`mailto:${site.email}`}>{site.email}</a><a href={whatsappLink()} target="_blank" rel="noopener noreferrer">{site.whatsappDisplay}</a></div>
       </div>
