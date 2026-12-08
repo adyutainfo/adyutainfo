@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { site } from '../../config/site';
+import { createPageGraph, createItemList } from '../../lib/structured-data';
+const guides = (await getCollection('guides', ({ data }) => !data.draft)).sort((a,b) => (b.data.pubDate?.getTime() ?? 0) - (a.data.pubDate?.getTime() ?? 0));
+const title = `Panduan K3 dan HSE | ${site.name}`;
+const description = 'Panduan langkah demi langkah untuk membantu perusahaan merencanakan, menerapkan, dan mengevaluasi praktik keselamatan dan kesehatan kerja.';
+const canonical = new URL('/panduan/', site.domain).href;
+const graph = createPageGraph({ url: canonical, title, description, breadcrumbs: [{ name: 'Beranda', item: new URL('/',site.domain).href },{ name: 'Panduan', item: canonical }], primaryEntity: createItemList(guides.map((guide) => ({ name: guide.data.title, url: new URL(`/panduan/${guide.id}/`,site.domain).href })), `${canonical}#guides`) });
+---
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
+  <section class="catalog-hero"><div class="catalog-container"><p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Panduan</p><p class="catalog-overline">PANDUAN PRAKTIS / ADYUTA</p><h1>Langkah yang jelas untuk pengelolaan K3.</h1><p class="catalog-lead">Panduan terstruktur untuk membantu tim memahami proses, menyiapkan pekerjaan, dan meningkatkan praktik keselamatan secara sistematis.</p></div></section>
+  <section class="catalog-section"><div class="catalog-container"><div class="editorial-card-grid">
+    {guides.map((guide) => <article class="editorial-card"><p class="catalog-overline">{guide.data.category ?? 'Panduan K3'}</p><h2><a href={`/panduan/${guide.id}/`}>{guide.data.title}</a></h2><p>{guide.data.excerpt ?? guide.data.description}</p><a class="catalog-card-link" href={`/panduan/${guide.id}/`}>Baca panduan <span aria-hidden="true">↗</span></a></article>)}
+  </div></div></section>
+</SiteLayout>
