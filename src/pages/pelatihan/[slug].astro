@@ -62,8 +62,9 @@ if (programEntry?.data.faq.length) {
     })),
   });
 }
+const relatedTermSlugs = programEntry?.data.relatedTerms ?? [];
 const relatedTerms = await getCollection('glossary', ({ data }) =>
-  !data.draft && (programEntry?.data.relatedTerms.includes(data.id) || programEntry?.data.relatedTerms.includes(data.termCode?.toLowerCase() ?? '')),
+  !data.draft && (relatedTermSlugs.includes(data.id) || relatedTermSlugs.includes(data.termCode?.toLowerCase() ?? '')),
 );
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph}>
