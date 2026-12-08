@@ -1,58 +1,121 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import ScheduleCard from '../../components/shared/ScheduleCard.astro';
-import { loadScheduleData } from '../../lib/training-catalog';
-import { site } from '../../config/site';
+import { loadScheduleData, formatMonth } from '../../lib/training-catalog';
+import { site, whatsappLink } from '../../config/site';
+
 const schedules = await loadScheduleData();
-const title = `Jadwal Pelatihan 2027 | ${site.name}`;
-const description = 'Kalender jadwal program pelatihan K3 dan Pesawat Angkat dan Angkut (PAA) Adyuta tahun 2027.';
+const years = [...new Set(schedules.map((item) => item.startDate.slice(0, 4)))];
+const yearLabel = years.join(' / ') || '2027';
+const title = `Jadwal Pelatihan ${yearLabel} | ${site.name}`;
+const description = `Kalender jadwal program pelatihan K3 dan Pesawat Angkat dan Angkut (PAA) Adyuta tahun ${yearLabel}.`;
 const canonical = new URL('/jadwal/', site.domain).href;
 const months = [...new Set(schedules.map((item) => item.startDate.slice(0, 7)))];
+const fields = [...new Set(schedules.map((item) => item.field).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'id'));
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
+const upcomingCount = schedules.filter((item) => item.endDate >= today).length;
+const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ketersediaan program pelatihan.';
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="jadwal">
   <section class="catalog-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Jadwal Pelatihan</p>
-      <p class="catalog-overline">KALENDER PELATIHAN / 2027</p>
-      <h1>Rencanakan pengembangan kompetensi Anda.</h1>
-      <p class="catalog-lead">Seluruh jadwal di halaman ini bersumber dari file CSV pada repository. Konfirmasikan ketersediaan kelas dan detail pendaftaran kepada tim Adyuta.</p>
-      <div class="catalog-hero-stats"><span><strong>{schedules.length}</strong> jadwal tercatat</span><span><strong>{months.length}</strong> bulan pelaksanaan</span></div>
+      <p class="catalog-overline">KALENDER PELATIHAN / {yearLabel}</p>
+      <h1>Temukan jadwal pelatihan yang tepat untuk Anda.</h1>
+      <p class="catalog-lead">Jelajahi kalender pelatihan K3 dan Pesawat Angkat dan Angkut (PAA) Adyuta. Cari program, pilih bidang, dan periksa periode pelaksanaannya. Konfirmasikan ketersediaan kelas kepada tim kami.</p>
+      <div class="catalog-hero-stats">
+        <span><strong>{schedules.length}</strong> jadwal tercatat</span>
+        <span><strong>{upcomingCount}</strong> jadwal aktif / mendatang</span>
+        <span><strong>{months.length}</strong> bulan pelaksanaan</span>
+      </div>
+      <a class="catalog-button schedule-hero-cta" href={whatsappLink(whatsappMessage)} target="_blank" rel="noopener noreferrer">Tanyakan ketersediaan kelas <span aria-hidden="true">↗</span></a>
     </div>
   </section>
+
   <section class="catalog-section">
     <div class="catalog-container">
-      <div class="catalog-section-heading"><div><p class="catalog-overline">KALENDER 2027</p><h2>Semua jadwal pelatihan</h2></div><p>Filter berdasarkan bulan atau jenis program untuk mempersempit daftar.</p></div>
-      <div class="catalog-toolbar catalog-filter-toolbar">
-        <label for="month-filter">Bulan</label>
-        <select id="month-filter" class="catalog-select"><option value="">Semua bulan</option>{months.map((month) => <option value={month}>{new Intl.DateTimeFormat('id-ID', { month: 'long', timeZone: 'Asia/Jakarta' }).format(new Date(month + '-01T12:00:00Z'))}</option>)}</select>
-        <label for="source-filter">Jenis</label>
-        <select id="source-filter" class="catalog-select"><option value="">Semua jenis</option><option value="training">Pelatihan K3</option><option value="paa">PAA</option></select>
-        <span id="schedule-count" class="catalog-result-count">{schedules.length} jadwal</span>
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">KALENDER {yearLabel}</p><h2>Semua jadwal pelatihan</h2></div>
+        <p>Gunakan pencarian dan filter untuk menemukan jadwal berdasarkan nama program, bulan, bidang, atau jenis pelatihan.</p>
       </div>
+
+      <div class="catalog-toolbar catalog-filter-toolbar" aria-label="Filter jadwal pelatihan">
+        <label class="sr-only" for="schedule-search">Cari program pelatihan</label>
+        <input id="schedule-search" class="catalog-search" type="search" placeholder="Cari nama program pelatihan…" autocomplete="off" />
+        <label class="sr-only" for="month-filter">Filter bulan</label>
+        <select id="month-filter" class="catalog-select">
+          <option value="">Semua bulan</option>
+          {months.map((month) => <option value={month}>{formatMonth(month)}</option>)}
+        </select>
+        <label class="sr-only" for="field-filter">Filter bidang</label>
+        <select id="field-filter" class="catalog-select">
+          <option value="">Semua bidang</option>
+          {fields.map((field) => <option value={field.toLocaleLowerCase('id')}>{field}</option>)}
+        </select>
+        <label class="sr-only" for="source-filter">Filter jenis pelatihan</label>
+        <select id="source-filter" class="catalog-select">
+          <option value="">Semua jenis</option>
+          <option value="training">Pelatihan K3</option>
+          <option value="paa">Pesawat Angkat dan Angkut (PAA)</option>
+        </select>
+        <button id="reset-filters" class="catalog-filter-reset" type="button">Reset filter</button>
+        <span id="schedule-count" class="catalog-result-count" aria-live="polite">{schedules.length} dari {schedules.length} jadwal</span>
+      </div>
+
+      <div class="schedule-status-legend" aria-label="Keterangan status jadwal">
+        <span><i class="status-dot status-upcoming"></i>Akan datang</span>
+        <span><i class="status-dot status-ongoing"></i>Berlangsung</span>
+        <span><i class="status-dot status-past"></i>Selesai</span>
+      </div>
+
       <div class="schedule-list" id="schedule-list">
-        {schedules.map((schedule) => <ScheduleCard schedule={schedule} />)}
+        {schedules.map((schedule) => <ScheduleCard schedule={schedule} today={today} />)}
       </div>
-      <p class="catalog-empty" id="schedule-empty" hidden>Tidak ada jadwal untuk filter tersebut.</p>
+      <div class="catalog-empty" id="schedule-empty" hidden>
+        <strong>Jadwal tidak ditemukan.</strong>
+        <p>Coba ubah kata kunci atau pilihan filter Anda.</p>
+        <button class="catalog-filter-reset" type="button" data-reset-filters>Hapus semua filter</button>
+      </div>
+      <p class="schedule-data-note">Informasi jadwal bersumber dari kalender internal Adyuta dan dapat berubah. Hubungi tim kami untuk memastikan kuota, persyaratan, dan detail pendaftaran.</p>
     </div>
   </section>
   <script>
+    const searchInput = document.querySelector<HTMLInputElement>('#schedule-search');
     const monthFilter = document.querySelector<HTMLSelectElement>('#month-filter');
+    const fieldFilter = document.querySelector<HTMLSelectElement>('#field-filter');
     const sourceFilter = document.querySelector<HTMLSelectElement>('#source-filter');
     const cards = [...document.querySelectorAll<HTMLElement>('.schedule-card')];
     const count = document.querySelector<HTMLElement>('#schedule-count');
     const empty = document.querySelector<HTMLElement>('#schedule-empty');
-    const filter = () => {
+    const resetButtons = document.querySelectorAll<HTMLButtonElement>('#reset-filters, [data-reset-filters]');
+
+    const filterSchedules = () => {
+      const query = searchInput?.value.trim().toLocaleLowerCase('id') ?? '';
       let visible = 0;
       cards.forEach((card) => {
+        const matchesQuery = !query || (card.dataset.search ?? '').includes(query);
         const matchesMonth = !monthFilter?.value || card.dataset.month === monthFilter.value;
+        const matchesField = !fieldFilter?.value || card.dataset.field === fieldFilter.value;
         const matchesSource = !sourceFilter?.value || card.dataset.source === sourceFilter.value;
-        card.hidden = !(matchesMonth && matchesSource);
+        card.hidden = !(matchesQuery && matchesMonth && matchesField && matchesSource);
         if (!card.hidden) visible++;
       });
-      if (count) count.textContent = `${visible} jadwal`;
+      if (count) count.textContent = `${visible} dari ${cards.length} jadwal`;
       if (empty) empty.hidden = visible > 0;
     };
-    monthFilter?.addEventListener('change', filter);
-    sourceFilter?.addEventListener('change', filter);
+
+    const resetFilters = () => {
+      if (searchInput) searchInput.value = '';
+      if (monthFilter) monthFilter.value = '';
+      if (fieldFilter) fieldFilter.value = '';
+      if (sourceFilter) sourceFilter.value = '';
+      filterSchedules();
+    };
+
+    searchInput?.addEventListener('input', filterSchedules);
+    monthFilter?.addEventListener('change', filterSchedules);
+    fieldFilter?.addEventListener('change', filterSchedules);
+    sourceFilter?.addEventListener('change', filterSchedules);
+    resetButtons.forEach((button) => button.addEventListener('click', resetFilters));
   </script>
 </SiteLayout>
