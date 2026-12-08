@@ -215,8 +215,8 @@ berpasangan; `image` wajib `imageAlt`; tanpa placeholder di konten terbit.
 | `/pelatihan/` | `pages/pelatihan` | katalog + filter kategori/metode via query URL |
 | `/pelatihan/<slug>/` | `trainings` | `TrainingLayout` + JSON-LD `Course` |
 | `/kategori/<slug>/` | `categories` | daftar training per kategori |
-| `/jadwal/` | `pages/jadwal` | indeks batch, filter bulan/kategori. **Rute dibangun, tetapi tidak dirilis** (tidak ada di nav/sitemap, `noindex`) sampai minimal satu batch terverifikasi ada |
-| `/jadwal/<yyyy-mm>/` | `schedules` | batch per bulan; rute hanya dihasilkan bila bulan itu punya batch terbit |
+| `/jadwal/` | `pages/jadwal` | indeks batch 2027, filter bulan/kategori. **Dirilis penuh** di nav + sitemap (data 336 batch sudah disetujui pemilik) |
+| `/jadwal/<yyyy-mm>/` | `schedules` | batch per bulan; rute dihasilkan untuk 12 bulan 2027 yang punya batch terbit |
 | `/tentang-kami/` | `pages/tentang` | profil, legalitas, mitra ringkas |
 | `/mitra-perusahaan/` | `pages/mitra` | `partner-logos` |
 | `/galeri/dokumentasi/` | `pages/galeri-dokumentasi` | `gallery` + lightbox |
@@ -498,7 +498,7 @@ memakai teks + ikon + warna).
 
 | Pertanyaan | Keputusan | Alasan |
 | --- | --- | --- |
-| Perilaku `/jadwal/` saat data batch belum ada | Mekanisme dibangun penuh, tetapi rute **tidak dirilis**: tidak masuk nav, sitemap, dan `noindex`. Rute bulanan hanya dihasilkan bila ada batch terbit | Bukan halaman kosong permanen, dan tidak menahan pekerjaan model data |
+| Perilaku `/jadwal/` saat data batch belum ada | Bila `schedules` terbit kosong: rute **tidak dirilis** (tidak masuk nav, sitemap, `noindex`). Saat ada batch terbit: rilis penuh. Rute bulanan mengikuti bulan yang punya batch | Bukan halaman kosong permanen, dan tidak menahan pekerjaan model data |
 | Cek sertifikat fase 1 | Form statis yang menyusun pesan WhatsApp (nomor sertifikat + nama). Tanpa data sertifikat, tanpa backend | Konsisten dengan batasan "tanpa backend"; dapat ditingkatkan bila daftar verifikasi tersedia |
 | Sumber inventaris URL lama | Diambil oleh pelaksana dari situs lama yang masih hidup (crawl halaman, kategori, post, arsip) dan ditulis ke `src/data/redirects.json`; pemilik hanya mengonfirmasi daftar | Sitemap WordPress 404, jadi crawl adalah satu-satunya jalan; konfirmasi tetap di pemilik |
 | Redirect domain lama → `adyuta.info` | Redirect tingkat domain (DNS/hosting) dicatat sebagai langkah di luar repo; yang masuk repo hanya pemetaan *path* | Dua hal berbeda; mencampurnya membuat repo mengklaim sesuatu yang tidak dikendalikannya |
@@ -513,23 +513,25 @@ dan struktur tes di luar §7.2.
 
 ---
 
-## 14. Yang masih menunggu pemilik (tidak boleh ditebak)
+## 14. Keputusan pemilik dan yang masih terbuka
 
-1. **Daftar fakta program.** Sumber daftar sudah ada: 28 program unik dari dua berkas jadwal 2027.
-   Yang dibutuhkan: konfirmasi nama resmi, kategori (Sertifikasi / Non Sertifikasi / Lain-Lain),
-   badan sertifikasi, dan mode tiap program. Tanpa persetujuan ini, migrasi berhenti di draf.
-2. **Data batch/jadwal.** 336 baris batch 2027 sudah tersedia dan tampak lengkap (Jan–Des).
-   Yang perlu dipastikan: apakah jadwal rencana ini boleh tayang apa adanya, dan apakah kolom
-   `Keterangan` (catatan libur nasional, "kelas bersama I, II") ikut ditampilkan.
-   Enam program non-sertifikasi dari situs lama (leadership, presentation, warehouse, English,
-   pra purnabakti, outbound) **tidak ada** di CSV — apakah tetap dipromosikan tanpa jadwal?
-3. **Cek sertifikat.** Sudah ada sistem/daftar verifikasi yang berjalan, atau cukup form ke
+### Sudah diputuskan (2026-12-09)
+
+1. **Publikasikan semua.** 28 program dan 336 batch dari dua CSV dinyatakan boleh tayang.
+   Kolom `Keterangan` (catatan libur nasional, "kelas bersama I, II") **ikut ditampilkan**
+   sebagai catatan batch, apa adanya. Tidak ada program yang dihapus.
+2. **Enam program non-sertifikasi situs lama** (leadership, presentation, warehouse, English,
+   pra purnabakti, outbound) tetap ditampilkan sebagai program, tanpa batch — karena memang
+   tidak ada data jadwalnya. Statusnya jujur: "jadwal menyusul", bukan dikarang.
+3. **Berkas CSV di-commit** ke repo meskipun repo publik.
+
+### Masih terbuka (tidak memblokir fase 1–4)
+
+4. **Cek sertifikat.** Sudah ada sistem/daftar verifikasi yang berjalan, atau cukup form ke
    WhatsApp seperti keputusan §13?
-4. **Aset.** Logo resolusi tinggi (versi terang + terbalik), foto pelatihan milik sendiri, dan
+5. **Aset.** Logo resolusi tinggi (versi terang + terbalik), foto pelatihan milik sendiri, dan
    daftar mitra yang boleh ditampilkan. Sebelum ada, wordmark tipografis dan ilustrasi SVG
    dipakai, dan halaman galeri/mitra tidak dirilis.
-5. **Klaim.** Apakah 100+ klien / 500+ proyek / 2500+ peserta masih akurat, dan apakah status
+6. **Klaim.** Apakah 100+ klien / 500+ proyek / 2500+ peserta masih akurat, dan apakah status
    PJK3 boleh ditampilkan (di halaman mana)?
-6. **Sosial.** Konfirmasi empat tautan Facebook, Instagram, LinkedIn, YouTube masih aktif.
-
-Poin 1 menentukan apakah fase 5 bisa dimulai. Poin 2–6 tidak memblokir fase 1–4.
+7. **Sosial.** Konfirmasi empat tautan Facebook, Instagram, LinkedIn, YouTube masih aktif.

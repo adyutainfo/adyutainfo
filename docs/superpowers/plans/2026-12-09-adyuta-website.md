@@ -605,7 +605,7 @@ test('rentang tanggal satu bulan diformat ringkas', () =>
 
 **Files:**
 - Create: `docs/MIGRASI-URL-LAMA.md`, `scripts/import-schedule-csv.mjs`,
-  `src/content/trainings/*.md` (28 program), `src/content/schedules/*.md` (336 batch),
+  `src/content/trainings/*.md` (34 program: 28 dari CSV + 6 non-sertifikasi), `src/content/schedules/*.md` (336 batch),
   `src/data/redirects.json` (lengkap)
 - Modify: `src/content/pages/*.md` (tentang, mitra, galeri)
 
@@ -639,16 +639,20 @@ dengan tabel `URL lama | jenis | tujuan baru | status`.
 - [ ] **Step 4: Tulis schedules** — 336 baris CSV → 336 `schedules/*.md` lewat
   `import-schedule-csv.mjs`; `note` dari kolom `Keterangan` disimpan sebagai field, bukan
   ditempel ke deskripsi program.
-- [ ] **Step 5: `draft: true` untuk semua training + schedule** sampai pemilik setuju. Build tetap
-  hijau; halaman katalog menampilkan empty state dari frontmatter.
-- [ ] **Step 6: Serahkan daftar ke pemilik** — satu pesan ringkas: jumlah program, jumlah batch,
-  kategori, field yang kosong, dan field yang butuh konfirmasi. **Berhenti di sini sampai ada
-  persetujuan.**
-- [ ] **Step 7: Setelah disetujui** — ubah `draft: false` per program yang disetujui, lengkapi
-  `redirects.json` untuk setiap URL di inventaris, jalankan `npm run build`.
-- [ ] **Step 8: Verifikasi** — `grep -c '^draft: false' src/content/trainings/*.md` > 0;
-  `ls dist/jadwal/index.html` ada; `node scripts/check-redirects.mjs` exit 0; tidak ada URL di
-  inventaris yang belum punya tujuan.
+- [ ] **Step 5: Terbitkan langsung** — pemilik sudah menyetujui publikasi (spec §14):
+  `draft: false` untuk 28 program dan 336 batch. Enam program non-sertifikasi situs lama
+  (leadership, presentation, warehouse, English, pra purnabakti, outbound) tetap dibuat dengan
+  `draft: false` tetapi **tanpa** batch; halaman detailnya menampilkan "jadwal menyusul"
+  dari `ui.ts`, bukan jadwal karangan.
+- [ ] **Step 6: Verifikasi isi** — daftar periksa sebelum rilis, dicetak ke
+  `docs/MIGRASI-URL-LAMA.md` sebagai tabel: setiap program punya `categorySlug`, nama resmi,
+  dan jumlah batch; tidak ada program dengan batch ganda pada bulan yang sama; tidak ada
+  `priceLabel`/`quotaLabel` yang dikarang.
+- [ ] **Step 7: Redirect + build** — lengkapi `redirects.json` untuk setiap URL di inventaris,
+  jalankan `npm run build`.
+- [ ] **Step 8: Verifikasi** — `grep -c '^draft: false' src/content/trainings/*.md` = 28;
+  `ls dist/jadwal/*/index.html` = 12 bulan; `ls dist/pelatihan/*/index.html` = 34;
+  `node scripts/check-redirects.mjs` exit 0; tidak ada URL di inventaris yang belum punya tujuan.
 
 ---
 
@@ -756,8 +760,8 @@ Task 5 (komponen tanpa teks) + Task 11 (`check-published-content`). §6.3 koleks
 Task 3, 7, 8, 11. §7.2 tes: Task 2, 3, 4, 7, 8, 9, 11. §7.3 hook/skrip: Task 3, 9, 12.
 §8 visual: Task 2, 5, 6, 13. §9 SEO: Task 4, 7, 8, 11, 12. §10 migrasi: Task 9, 10.
 §11 deployment: Task 13. §13 keputusan pelaksana: tercermin (jadwal noindex di Task 8,
-cek sertifikat statis di Task 9, aset sementara di Task 4/12). §14 menunggu pemilik: Task 10
-berhenti di Step 4.
+cek sertifikat statis di Task 9, aset sementara di Task 4/12). §14 keputusan pemilik: publikasi
+28 program + 336 batch dan tampilan `Keterangan` dikerjakan langsung di Task 10 Step 5.
 
 **Type consistency** — `contrastRatio`, `parseHex`, `wcagLevel` (Task 2) dipakai Task 2 & 11;
 `validateDates`, `findDuplicateDates` (Task 3) dipakai skrip Task 3; `canonicalUrl` (Task 4)
