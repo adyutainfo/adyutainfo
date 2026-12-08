@@ -25,6 +25,7 @@ const contentResult = programEntry?.body?.trim() ? await render(programEntry) : 
 const Content = contentResult?.Content;
 const headings = contentResult?.headings ?? [];
 const title = `${program.title} | Program Pelatihan ${site.shortName}`;
+const hasEditorialContent = Boolean(programEntry?.body?.trim());
 const description = programEntry?.data.description ?? `Informasi program ${program.title}, ruang lingkup pelatihan, dan jadwal yang tercatat pada kalender Adyuta.`;
 const canonical = new URL(`/pelatihan/${program.slug}/`, site.domain).href;
 const categoryUrl = new URL(`/kategori/${program.categorySlug}/`, site.domain).href;
@@ -40,7 +41,7 @@ const graph = createPageGraph({
   title,
   description,
   breadcrumbs,
-  primaryEntity: {
+  primaryEntity: hasEditorialContent ? {
     '@type': 'Course',
     '@id': `${canonical}#course`,
     name: program.title,
@@ -49,9 +50,9 @@ const graph = createPageGraph({
     inLanguage: 'id-ID',
     provider: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.name },
     courseCode: program.slug,
-  },
+  } : undefined,
 });
-if (programEntry?.data.faq.length) {
+if (hasEditorialContent && programEntry?.data.faq.length) {
   (graph['@graph'] as Record<string, unknown>[]).push({
     '@type': 'FAQPage',
     '@id': `${canonical}#faq`,
@@ -67,7 +68,7 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
   !data.draft && (relatedTermSlugs.includes(data.id) || relatedTermSlugs.includes(data.termCode?.toLowerCase() ?? '')),
 );
 ---
-<SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph}>
+<SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph} noindex={!hasEditorialContent}>
   <section class="catalog-hero catalog-detail-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/pelatihan/">Program</a><span>/</span><a href={categoryUrl}>{program.category}</a><span>/</span>{program.title}</p>
