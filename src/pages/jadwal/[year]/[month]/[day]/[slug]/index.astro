@@ -14,7 +14,7 @@ const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;
 const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.program} tanggal ${dateLabel}.`;
 ---
-<SiteLayout title={`Jadwal ${schedule.program} ${year} | ${site.name}`} description={`Detail jadwal ${schedule.program}, ${dateLabel}. Informasi program pelatihan Adyuta.`} canonical={canonical} active="jadwal">
+<SiteLayout title={`Jadwal ${schedule.program} ${year} | ${site.name}`} description={`Detail jadwal ${schedule.program}, ${dateLabel}. Informasi program pelatihan Adyuta.`} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
 <section class="catalog-hero catalog-detail-hero"><div class="catalog-container">
 <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span><a href={`/jadwal/${year}/${month}/`}>{formatMonth(`${year}-${month}`)}</a><span>/</span><a href={`/jadwal/${year}/${month}/${day}/`}>{day}</a><span>/</span>{schedule.program}</p>
 <p class="catalog-overline">{schedule.sourceLabel}{schedule.field?` / ${schedule.field}`:''}</p><h1>{schedule.program}</h1>
