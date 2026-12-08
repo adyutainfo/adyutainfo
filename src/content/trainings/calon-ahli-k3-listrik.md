@@ -3,104 +3,261 @@ title: "Calon Ahli K3 Listrik"
 draft: false
 categorySlug: "Listrik"
 ulid: ""
-description: "Informasi program Calon Ahli K3 Listrik, ruang lingkup keselamatan pekerjaan kelistrikan, kompetensi yang relevan, persiapan peserta, dan jadwal Adyuta."
-excerpt: "Pelajari aspek keselamatan pekerjaan kelistrikan, pengendalian bahaya listrik, dan persiapan kompetensi personel."
+description: "Pelatihan Calon Ahli K3 Listrik untuk memahami pembinaan dan pengawasan keselamatan kelistrikan, pengendalian risiko, serta persyaratan K3 pada instalasi dan peralatan listrik di tempat kerja."
+excerpt: "Pelajari pengawasan norma K3 listrik, keselamatan instalasi, sistem proteksi, pemeriksaan, pengendalian risiko, dan prosedur kerja aman."
 audience:
-  - "Personel yang memiliki atau dipersiapkan untuk tanggung jawab K3 pada pekerjaan kelistrikan."
-  - "Pengawas, teknisi, dan praktisi yang terlibat dalam pengendalian risiko listrik."
-  - "Perusahaan yang memetakan kebutuhan kompetensi keselamatan kelistrikan."
+  - "Praktisi K3 dan personel HSE yang menangani risiko kelistrikan di tempat kerja."
+  - "Pengawas, penanggung jawab, dan personel teknis yang terlibat dalam pengelolaan keselamatan instalasi listrik."
+  - "Personel perusahaan yang dipersiapkan untuk menjalankan fungsi Ahli K3 bidang Listrik sesuai persyaratan dan mekanisme penunjukan yang berlaku."
+  - "Perusahaan yang perlu memperkuat pengawasan K3 pada kegiatan pembangkitan, transmisi, distribusi, atau pemanfaatan tenaga listrik."
 learningOutcomes:
-  - "Memahami karakteristik bahaya listrik dan potensi konsekuensinya."
-  - "Mengenali kebutuhan pengendalian risiko pada aktivitas kelistrikan."
-  - "Memahami pentingnya prosedur, kompetensi, inspeksi, dan koordinasi pekerjaan."
+  - "Menjelaskan kerangka peraturan dan prinsip pembinaan serta pengawasan K3 listrik di tempat kerja."
+  - "Mengidentifikasi bahaya listrik dan menilai risiko pada instalasi, perlengkapan, peralatan, serta aktivitas kerja."
+  - "Memahami persyaratan K3 pada perencanaan, pemasangan, penggunaan, perubahan, dan pemeliharaan instalasi listrik."
+  - "Memahami fungsi sistem proteksi, instalasi pembumian, instalasi penerangan, perlengkapan hubung bagi dan kendali, serta peralatan uji listrik."
+  - "Menjelaskan prinsip pemeriksaan, pengujian, pelaporan, dan tindak lanjut temuan K3 listrik sesuai kewenangan."
+  - "Memahami penyusunan prosedur kerja aman, kesiapsiagaan, dan pencegahan kecelakaan akibat listrik."
 learningScope:
-  - "Dasar bahaya listrik dan jalur paparan."
-  - "Identifikasi bahaya dan penilaian risiko pekerjaan kelistrikan."
-  - "Pengendalian operasional, isolasi energi, dan prosedur kerja aman."
-  - "Kompetensi personel, inspeksi, pemeliharaan, dan kesiapsiagaan."
+  - "Kebijakan K3, peraturan perundang-undangan, pembinaan, dan pengawasan norma K3 bidang listrik."
+  - "Persyaratan K3 pada instalasi pembangkitan, transmisi, distribusi, dan pemanfaatan tenaga listrik."
+  - "Persyaratan keselamatan rancangan instalasi, perlengkapan, peralatan, dan sistem proteksi listrik."
+  - "Instalasi penerangan, instalasi tenaga, perlengkapan hubung bagi dan kendali (PHB), serta ruang dan instalasi khusus."
+  - "Sistem pembumian, proteksi terhadap arus lebih dan gangguan, serta proteksi petir."
+  - "Penggunaan peralatan ukur dan uji listrik serta prinsip pemeriksaan dan pengujian."
+  - "Identifikasi bahaya, penilaian risiko, dan pengendalian risiko pekerjaan kelistrikan."
+  - "Prosedur kerja aman, pengendalian energi, koordinasi pekerjaan, dan penggunaan alat pelindung diri."
+  - "Pencegahan, pelaporan, dan analisis kecelakaan kerja bidang listrik."
+  - "Praktik lapangan, pembahasan kasus, seminar, dan evaluasi sesuai kurikulum penyelenggara."
 prerequisites:
-  - "Verifikasi persyaratan pendidikan, pengalaman, dan dokumen kepada penyelenggara."
-  - "Pastikan latar belakang dan tugas peserta relevan dengan ruang lingkup program."
-relatedTerms: ["k3", "hiradc", "apd", "izin-kerja"]
+  - "Konfirmasikan persyaratan pendidikan dan pengalaman kerja yang ditetapkan dalam ketentuan serta program pembinaan yang sedang berlaku."
+  - "Siapkan identitas, ijazah, pas foto, dan surat keterangan kerja atau dokumen lain apabila diminta penyelenggara."
+  - "Pastikan nama program, kurikulum, penyelenggara/PJK3, mekanisme evaluasi, serta dokumen yang diterbitkan sebelum melakukan pendaftaran."
+  - "Sampaikan latar belakang pekerjaan dan pengalaman kelistrikan calon peserta agar kesesuaian program dapat diperiksa."
+relatedTerms: ["k3", "hiradc", "loto", "apd", "instalasi-listrik"]
 contentStatus: "needs-review"
 faq:
-  - question: "Apa bahaya utama pada pekerjaan kelistrikan?"
-    answer: "Bahaya dapat mencakup sengatan listrik, luka bakar, busur listrik, kebakaran, ledakan, serta bahaya sekunder akibat reaksi atau jatuh. Risiko aktual bergantung pada sistem, tegangan, kondisi peralatan, lingkungan, dan metode kerja."
-  - question: "Apakah pelatihan menggantikan prosedur kerja aman?"
-    answer: "Tidak. Pelatihan membangun pengetahuan dan kompetensi, sedangkan pekerjaan tetap harus mengikuti prosedur, otorisasi, pengendalian energi, peralatan yang sesuai, dan ketentuan keselamatan yang berlaku."
-  - question: "Apa yang harus diverifikasi sebelum pendaftaran?"
-    answer: "Konfirmasikan persyaratan peserta, kurikulum resmi, metode evaluasi, penyelenggara dan penerbit dokumen, pengakuan sertifikat, jadwal, serta biaya."
+  - question: "Apa yang dimaksud dengan Ahli K3 bidang Listrik?"
+    answer: "Permenaker Nomor 12 Tahun 2015 mendefinisikan Ahli K3 bidang Listrik sebagai tenaga teknis dari luar instansi yang membidangi ketenagakerjaan, yang memiliki keahlian di bidang K3 listrik dan ditunjuk oleh Menteri atau pejabat yang ditunjuk. Penunjukan dan kewenangannya harus mengikuti ketentuan yang berlaku."
+  - question: "Apa perbedaan Ahli K3 bidang Listrik dan Teknisi K3 Listrik?"
+    answer: "Keduanya merupakan peran yang berbeda. Dalam Permenaker Nomor 12 Tahun 2015, Ahli K3 bidang Listrik memiliki keahlian di bidang K3 listrik dan penunjukan sesuai ketentuan, sedangkan Teknisi K3 Listrik merupakan tenaga teknis yang memiliki keterampilan di bidang K3 listrik dan lisensi dari Menteri atau pejabat yang ditunjuk. Persyaratan dan lingkup tugas masing-masing tidak boleh disamakan."
+  - question: "Apa saja ruang lingkup K3 listrik di tempat kerja?"
+    answer: "Ruang lingkupnya meliputi perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan, dan pengujian instalasi, perlengkapan, serta peralatan listrik pada kegiatan pembangkitan, transmisi, distribusi, dan pemanfaatan tenaga listrik sesuai ketentuan."
+  - question: "Apakah peserta langsung menjadi Ahli K3 bidang Listrik setelah mengikuti pelatihan?"
+    answer: "Tidak otomatis. Keikutsertaan atau kelulusan pembinaan harus dibedakan dari proses penunjukan, penerbitan dokumen, dan pemberian kewenangan sesuai ketentuan pemerintah. Pastikan mekanisme dan dokumen akhir kepada penyelenggara sebelum mendaftar."
+  - question: "Berapa lama program Calon Ahli K3 Listrik berlangsung?"
+    answer: "Kalender pelatihan Adyuta mencatat durasi 12 hari kerja untuk program ini. Tanggal kelas dan rincian pelaksanaan mengikuti jadwal yang tersedia dan perlu dikonfirmasi sebelum pendaftaran."
+  - question: "Apakah program ini sama dengan pelatihan Teknisi K3 Listrik?"
+    answer: "Tidak. Keduanya memiliki nama, sasaran kompetensi, dan ketentuan kewenangan yang berbeda. Pilih program berdasarkan fungsi pekerjaan dan persyaratan resmi yang berlaku."
+  - question: "Apakah biaya pelatihan sudah tercantum?"
+    answer: "CSV jadwal yang menjadi sumber kalender Adyuta tidak memuat nominal biaya. Hubungi tim Adyuta untuk meminta penawaran dan rincian fasilitas kelas yang akan diikuti."
 ---
 
 ## Mengenal program Calon Ahli K3 Listrik
 
-Pekerjaan kelistrikan memiliki karakteristik bahaya yang memerlukan pengendalian khusus. Kesalahan identifikasi sumber energi, kondisi peralatan, metode isolasi, atau koordinasi pekerjaan dapat menimbulkan konsekuensi serius. Karena itu, pengelolaan keselamatan kelistrikan membutuhkan pemahaman teknis, prosedur yang disiplin, serta pembagian tanggung jawab yang jelas.
+Instalasi dan peralatan listrik mendukung hampir seluruh kegiatan operasional perusahaan. Namun, kesalahan dalam perencanaan, pemasangan, penggunaan, perubahan, atau pemeliharaannya dapat menimbulkan sengatan listrik, luka bakar, kebakaran, kerusakan aset, hingga kecelakaan kerja yang berdampak pada banyak orang.
 
-Program Calon Ahli K3 Listrik berkaitan dengan pengembangan pemahaman keselamatan pada aktivitas kelistrikan. Halaman ini memberikan orientasi mengenai konteks dan tema kompetensi yang relevan. Rincian kurikulum, persyaratan formal, evaluasi, dan dokumen kelulusan harus dikonfirmasi kepada penyelenggara.
+Karena itu, perusahaan perlu mengelola keselamatan kelistrikan secara sistematis. Pengelolaan tersebut tidak cukup hanya dengan menyediakan alat pelindung diri. Perusahaan perlu memastikan instalasi memenuhi persyaratan, personel memiliki kompetensi yang sesuai, pekerjaan mengikuti prosedur aman, serta pemeriksaan dan pengujian dilakukan oleh pihak yang berwenang.
 
-## Mengapa keselamatan kelistrikan membutuhkan perhatian khusus?
+Program **Calon Ahli K3 Listrik** membahas prinsip pembinaan dan pengawasan keselamatan kelistrikan di tempat kerja. Peserta mempelajari kerangka regulasi, ruang lingkup pengendalian, persyaratan keselamatan instalasi, identifikasi risiko, hingga pencegahan kecelakaan kerja bidang listrik.
 
-Energi listrik tidak selalu dapat dikenali secara visual. Peralatan yang tampak tidak aktif belum tentu bebas energi. Risiko dapat muncul ketika seseorang menyentuh bagian bertegangan, terjadi kegagalan isolasi, peralatan tidak sesuai, atau pekerjaan dilakukan tanpa koordinasi dan pengendalian energi yang memadai.
+Halaman ini menjelaskan ruang lingkup program dan tema pembelajaran. Kurikulum final, persyaratan peserta, evaluasi, serta dokumen yang diterbitkan tetap mengacu pada ketentuan dan informasi resmi penyelenggara untuk angkatan yang diikuti.
 
-Bahaya juga tidak terbatas pada sengatan listrik. Gangguan kelistrikan dapat memicu panas, kebakaran, busur listrik, kerusakan peralatan, atau reaksi pekerja yang menyebabkan cedera sekunder.
+## Mengapa perusahaan membutuhkan kompetensi K3 listrik?
 
-## Ruang lingkup kompetensi yang relevan
+Risiko listrik dapat muncul pada berbagai tahap siklus hidup instalasi: sejak perencanaan dan pemasangan, selama pengoperasian, ketika perusahaan melakukan perubahan, hingga kegiatan pemeliharaan. Risiko juga dapat meningkat ketika pekerjaan berlangsung bersamaan, lingkungan kerja berubah, atau personel tidak memahami batas kewenangannya.
 
-### 1. Memahami karakteristik bahaya listrik
+Pengelolaan K3 listrik membantu perusahaan untuk:
 
-Peserta perlu memahami bagaimana paparan listrik dapat terjadi, faktor yang memengaruhi tingkat risiko, dan mengapa kondisi instalasi serta peralatan harus diperiksa sebelum pekerjaan dilakukan.
+- Mengidentifikasi sumber bahaya pada instalasi, perlengkapan, peralatan, dan aktivitas kerja.
+- Memastikan perencanaan, pemasangan, penggunaan, perubahan, dan pemeliharaan memperhatikan persyaratan keselamatan.
+- Menetapkan tanggung jawab, kompetensi, dan otorisasi personel.
+- Mengendalikan pekerjaan berisiko melalui prosedur, koordinasi, dan pengendalian energi.
+- Menindaklanjuti hasil pemeriksaan, pengujian, inspeksi, dan investigasi kecelakaan.
+- Membangun kesiapsiagaan terhadap keadaan darurat yang berkaitan dengan listrik.
 
-### 2. Mengidentifikasi bahaya dan menilai risiko
+## Dasar regulasi K3 listrik
 
-Analisis perlu memperhatikan sumber energi, kondisi lingkungan, kompetensi personel, akses ke bagian berbahaya, pekerjaan bersamaan, serta kemungkinan perubahan kondisi. Prinsip [HIRADC](/glosarium/hiradc/) membantu menstrukturkan proses identifikasi dan pengendalian.
+Salah satu rujukan utama program ini adalah **Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja**. JDIH Kementerian Ketenagakerjaan mencatat peraturan tersebut berstatus berlaku. Peraturan ini mengatur pelaksanaan K3 listrik, termasuk pembinaan, pengawasan, serta pemeriksaan dan pengujian instalasi, perlengkapan, dan peralatan listrik.
 
-### 3. Pengendalian energi dan prosedur kerja
+Ketentuan tersebut diubah melalui **Permenaker Nomor 33 Tahun 2015**, khususnya ketentuan mengenai pihak yang melakukan pemeriksaan dan pengujian. Karena itu, pembahasan K3 listrik perlu membaca kedua peraturan tersebut secara bersamaan, bukan hanya mengandalkan ringkasan materi dari penyelenggara.
 
-Pekerjaan kelistrikan memerlukan prosedur yang sesuai dengan sistem dan peralatan. Isolasi energi, pengamanan terhadap pengaktifan kembali, verifikasi kondisi aman, dan otorisasi harus mengikuti standar serta prosedur yang disahkan organisasi. Jangan menggunakan uraian umum sebagai instruksi teknis untuk melakukan pekerjaan listrik.
+Rujukan lain yang dapat berkaitan dengan pembinaan dan penerapan K3 antara lain:
 
-### 4. Kompetensi dan batas kewenangan
+- Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.
+- Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja.
+- Ketentuan teknis dan standar bidang kelistrikan yang relevan dengan jenis instalasi serta kegiatan perusahaan.
 
-Personel perlu memahami batas tugas, kualifikasi, otorisasi, dan tanggung jawabnya. Penugasan pekerjaan harus mempertimbangkan kompetensi yang dibuktikan dan ketentuan yang berlaku, bukan hanya keikutsertaan dalam pelatihan.
+Penerapan standar teknis harus memperhatikan jenis sistem, desain instalasi, ketentuan yang berlaku, dan penilaian pihak yang berwenang. Daftar ini merupakan orientasi regulasi, bukan pengganti pemeriksaan status dan naskah peraturan terbaru.
 
-### 5. Inspeksi dan pemeliharaan
+## Materi dan ruang lingkup pembelajaran
 
-Pemeriksaan peralatan, kondisi isolasi, sistem proteksi, pembumian, dan sarana keselamatan merupakan bagian dari pengelolaan risiko. Metode serta interval pemeriksaan perlu mengikuti desain sistem, rekomendasi pabrikan, prosedur organisasi, dan ketentuan yang relevan.
+Materi berikut merangkum tema yang lazim ditemukan dalam program pembinaan Ahli K3 bidang Listrik. Urutan, alokasi jam, praktik, dan kedalaman setiap modul dapat berbeda menurut kurikulum resmi penyelenggara.
 
-### 6. Kesiapsiagaan dan respons
+### 1. Kebijakan dan peraturan K3
 
-Organisasi perlu memiliki rencana tanggap darurat yang sesuai dengan bahaya kelistrikan, fasilitas, kompetensi penolong, dan koordinasi dengan layanan darurat. Respons harus dilatih dan dievaluasi secara berkala.
+Peserta mempelajari prinsip keselamatan kerja, kerangka peraturan K3, tanggung jawab pengusaha dan pengurus, serta hubungan antara kebijakan perusahaan dan pengawasan K3 listrik.
 
-## Siapa yang dapat mempertimbangkan program ini?
+### 2. Pembinaan dan pengawasan norma K3 listrik
 
-Program dapat relevan bagi personel yang memiliki tanggung jawab pengelolaan keselamatan pekerjaan kelistrikan, pengawas, teknisi, atau perusahaan yang sedang memetakan kebutuhan kompetensi. Kesesuaian peserta tetap bergantung pada persyaratan resmi dan lingkup tanggung jawab yang akan dijalankan.
+Pembahasan mencakup tujuan pembinaan dan pengawasan, penerapan persyaratan K3 listrik di tempat kerja, peran personel terkait, serta tindak lanjut atas ketidaksesuaian.
 
-## Persiapan sebelum mendaftar
+### 3. Persyaratan K3 instalasi pembangkitan
 
-- Identifikasi jenis pekerjaan dan sistem kelistrikan yang terkait dengan tugas peserta.
-- Verifikasi persyaratan pendidikan, pengalaman, dan dokumen administrasi.
-- Minta informasi kurikulum resmi dan metode pembelajaran.
-- Pastikan metode evaluasi mencakup kompetensi yang dibutuhkan program.
-- Periksa identitas penyelenggara, lembaga penerbit, dan ruang lingkup pengakuan dokumen.
-- Pastikan perusahaan memahami batas kewenangan setelah peserta menyelesaikan program.
+Peserta mengenali aspek keselamatan pada fasilitas pembangkitan tenaga listrik. Pembahasannya dapat mencakup generator, panel, sistem proteksi, ruang kerja, pemeliharaan, dan pengendalian bahaya sesuai karakteristik fasilitas.
 
-## Jadwal program
+### 4. Persyaratan K3 instalasi transmisi dan distribusi
 
-Jadwal yang tersedia ditampilkan dari kalender pelatihan Adyuta. Ketersediaan kelas, lokasi, biaya, persyaratan, dan rincian pelaksanaan harus dikonfirmasi kepada tim sebelum pendaftaran.
+Modul ini membahas risiko pada jaringan transmisi dan distribusi, termasuk instalasi, perlengkapan, akses kerja, pemeliharaan, serta koordinasi pekerjaan. Pengendalian harus mempertimbangkan karakteristik jaringan dan prosedur teknis yang berlaku.
 
-## Pertanyaan umum
+### 5. Persyaratan K3 instalasi pemanfaatan tenaga listrik
 
-### Apakah semua teknisi listrik harus mengikuti program yang sama?
+Peserta mempelajari aspek keselamatan pada instalasi yang digunakan untuk mendukung kegiatan operasional, gedung, fasilitas produksi, dan peralatan kerja. Fokusnya adalah kesesuaian instalasi, perlindungan personel, dan pengelolaan perubahan.
 
-Tidak. Kebutuhan kompetensi dipengaruhi oleh jenis instalasi, tingkat risiko, pekerjaan yang dilakukan, dan tanggung jawab personel. Perusahaan perlu memetakan kebutuhan sebelum menentukan program.
+### 6. Sistem proteksi instalasi listrik
 
-### Apakah pelatihan membuat seseorang otomatis berwenang melakukan semua pekerjaan listrik?
+Pembahasan memperkenalkan fungsi sistem proteksi terhadap gangguan listrik, arus lebih, hubungan singkat, kebocoran arus, dan kondisi abnormal lainnya. Peserta perlu memahami tujuan koordinasi proteksi dan pentingnya pemilihan perangkat sesuai desain serta standar.
 
-Tidak. Kewenangan kerja bergantung pada kompetensi, penugasan, otorisasi, prosedur, dan ketentuan yang berlaku. Sertifikat pelatihan tidak boleh ditafsirkan melampaui ruang lingkup pengakuannya.
+### 7. Sistem pembumian dan proteksi petir
 
-### Apakah prosedur isolasi energi dapat dipelajari hanya dari artikel ini?
+Peserta mengenali fungsi pembumian dalam keselamatan instalasi dan perlindungan terhadap bahaya listrik. Pembahasan juga dapat mencakup sistem proteksi petir, inspeksi, dan pemeliharaan berdasarkan standar teknis yang berlaku.
 
-Tidak. Artikel ini hanya memberi konteks konseptual. Prosedur teknis harus berasal dari dokumen resmi organisasi, desain sistem, petunjuk pabrikan, dan instruksi personel yang berwenang.
+### 8. Instalasi penerangan dan instalasi ruang khusus
 
-## Konsultasikan kebutuhan pelatihan
+Modul ini membahas persyaratan keselamatan instalasi penerangan serta perhatian khusus pada area dengan kondisi lingkungan atau karakteristik bahaya tertentu. Penentuan persyaratan harus mengikuti klasifikasi area dan standar teknis yang relevan.
 
-Hubungi tim Adyuta dengan menyampaikan bidang pekerjaan, latar belakang calon peserta, serta tujuan program. Tim dapat membantu memberikan informasi jadwal yang tercatat dan hal-hal yang perlu diverifikasi sebelum pendaftaran.
+### 9. Peralatan instalasi tenaga dan daya
+
+Peserta mempelajari potensi bahaya dan aspek keselamatan pada peralatan tenaga, panel, kabel, sambungan, serta komponen instalasi. Pemeriksaan kondisi dan pemeliharaan perlu mengikuti spesifikasi peralatan dan prosedur perusahaan.
+
+### 10. Perlengkapan Hubung Bagi dan Kendali (PHB)
+
+Pembahasan mencakup fungsi PHB dan komponennya, risiko saat pengoperasian atau pemeliharaan, serta pentingnya pengamanan, identifikasi, dan pemeriksaan kondisi perlengkapan.
+
+### 11. Peralatan ukur dan uji listrik
+
+Peserta mengenali penggunaan peralatan ukur dan uji dalam konteks keselamatan, termasuk kesesuaian alat, kondisi alat, kompetensi pengguna, serta prosedur pengujian. Pengoperasian alat uji harus mengikuti instruksi pabrikan dan prosedur kerja yang disahkan.
+
+### 12. Identifikasi bahaya dan penilaian risiko listrik
+
+Peserta mempelajari cara mengenali sumber bahaya, menentukan siapa yang dapat terdampak, menilai tingkat risiko, dan memilih pengendalian. Pendekatan ini dapat diintegrasikan dengan proses HIRADC perusahaan.
+
+### 13. Prosedur kerja aman dan pengendalian energi
+
+Pembahasan mencakup pentingnya izin kerja, pembagian tanggung jawab, koordinasi, isolasi energi, pengamanan dari pengaktifan kembali, dan verifikasi kondisi aman sesuai prosedur yang berlaku. Artikel ini tidak dimaksudkan sebagai instruksi teknis untuk melakukan pekerjaan pada instalasi listrik.
+
+### 14. Pencegahan dan penanganan kecelakaan kerja listrik
+
+Peserta mengenali skenario kecelakaan yang dapat berkaitan dengan sengatan, busur listrik, kebakaran, dan bahaya sekunder. Pembahasan menekankan pencegahan, pelaporan, investigasi, pembelajaran dari insiden, serta kesiapsiagaan darurat.
+
+### 15. Praktik lapangan, seminar, dan evaluasi
+
+Program sejenis dapat memuat praktik lapangan, pembahasan kasus, seminar, dan evaluasi. Bentuk kegiatan, lokasi, bobot penilaian, serta syarat kelulusan harus dikonfirmasi dari kurikulum angkatan yang diselenggarakan.
+
+## Kompetensi yang diharapkan
+
+Setelah mengikuti pembelajaran sesuai kurikulum dan menyelesaikan evaluasi yang ditetapkan, peserta diharapkan memiliki pemahaman untuk:
+
+- Menjelaskan kerangka regulasi dan tanggung jawab K3 listrik.
+- Mengidentifikasi bahaya pada instalasi dan pekerjaan kelistrikan.
+- Memahami persyaratan keselamatan pada pembangkitan, transmisi, distribusi, dan pemanfaatan listrik.
+- Mengenali fungsi sistem proteksi, pembumian, PHB, serta peralatan ukur dan uji.
+- Memahami proses pemeriksaan, pengujian, pelaporan, dan tindak lanjut temuan.
+- Mendukung penerapan prosedur kerja aman dan pengendalian risiko di perusahaan.
+
+Capaian pembelajaran tersebut tidak dengan sendirinya memberikan kewenangan untuk merancang, memasang, mengoperasikan, memeriksa, atau menguji instalasi. Setiap pekerjaan harus dilakukan oleh personel yang memenuhi kompetensi, lisensi, penunjukan, dan otorisasi sesuai ketentuan.
+
+## Siapa yang perlu mengikuti program ini?
+
+Program ini dapat dipertimbangkan oleh:
+
+- Praktisi K3 atau HSE yang bertanggung jawab mengelola risiko kelistrikan.
+- Pengawas dan penanggung jawab fasilitas yang mengawasi pekerjaan atau instalasi listrik.
+- Personel teknis yang dipersiapkan perusahaan untuk menjalankan fungsi pengelolaan K3 listrik.
+- Perusahaan yang mengoperasikan fasilitas pembangkitan, transmisi, distribusi, atau pemanfaatan tenaga listrik.
+
+Kesesuaian calon peserta tetap harus diperiksa terhadap persyaratan pendidikan, pengalaman, dan ketentuan penunjukan yang berlaku. Jangan menganggap seluruh teknisi listrik otomatis memenuhi persyaratan sebagai calon Ahli K3 bidang Listrik.
+
+## Persyaratan dan dokumen calon peserta
+
+Persyaratan formal dapat berubah mengikuti ketentuan dan mekanisme pembinaan yang berlaku. Sebelum mendaftar, calon peserta sebaiknya menyiapkan atau mengonfirmasi:
+
+1. Ijazah atau bukti pendidikan terakhir.
+2. Identitas diri.
+3. Pas foto sesuai ketentuan penyelenggara.
+4. Surat keterangan kerja atau bukti pengalaman apabila dipersyaratkan.
+5. Dokumen pendukung lain yang diminta penyelenggara atau instansi terkait.
+
+**Penting:** daftar di atas merupakan daftar persiapan awal, bukan pernyataan bahwa semua dokumen tersebut pasti menjadi syarat resmi untuk setiap angkatan. Minta daftar persyaratan tertulis sebelum mengirimkan dokumen pribadi.
+
+## Durasi dan jadwal pelatihan
+
+Kalender pelatihan Adyuta mencatat program Calon Ahli K3 Listrik dengan durasi **12 hari kerja**. Jadwal pelaksanaan ditampilkan pada halaman ini berdasarkan data kalender yang tersedia.
+
+Tanggal, lokasi, metode pembelajaran, kuota, dan ketersediaan kelas dapat berubah. Konfirmasikan kembali jadwal kepada tim Adyuta sebelum melakukan pendaftaran atau mengatur perjalanan peserta.
+
+## Sertifikat, penunjukan, dan kewenangan
+
+Istilah sertifikat pelatihan, surat keterangan lulus, sertifikat pembinaan, lisensi, dan surat keputusan penunjukan tidak boleh diperlakukan sebagai dokumen yang sama.
+
+Permenaker Nomor 12 Tahun 2015 mendefinisikan Ahli K3 bidang Listrik sebagai tenaga teknis dari luar instansi ketenagakerjaan yang memiliki keahlian K3 listrik dan ditunjuk oleh Menteri atau pejabat yang ditunjuk. Peraturan yang sama juga membedakan Teknisi K3 Listrik sebagai tenaga teknis yang memiliki keterampilan K3 listrik dan lisensi dari Menteri atau pejabat yang ditunjuk.
+
+Dengan demikian, mengikuti pelatihan atau memperoleh sertifikat keikutsertaan tidak otomatis berarti seseorang telah memperoleh penunjukan atau seluruh kewenangan Ahli K3 bidang Listrik. Sebelum mendaftar, mintalah penjelasan tertulis mengenai:
+
+- Nama dan jenis dokumen yang diterbitkan.
+- Lembaga atau pejabat penerbit dokumen.
+- Tahapan pembinaan dan evaluasi.
+- Proses pengajuan penunjukan atau lisensi jika relevan.
+- Ruang lingkup kewenangan setelah seluruh persyaratan dipenuhi.
+
+## Perbedaan Calon Ahli K3 Listrik dan Teknisi K3 Listrik
+
+Kedua program berkaitan dengan keselamatan kelistrikan, tetapi sasaran peran dan ketentuan kewenangannya berbeda.
+
+| Aspek | Calon Ahli K3 Listrik | Teknisi K3 Listrik |
+|---|---|---|
+| Fokus peran | Pengelolaan, pembinaan, dan pengawasan K3 bidang listrik sesuai penunjukan | Keterampilan teknis K3 listrik sesuai lisensi dan lingkup tugas |
+| Dasar pembeda | Definisi Ahli K3 bidang Listrik dalam Permenaker 12/2015 | Definisi Teknisi K3 Listrik dalam Permenaker 12/2015 |
+| Dokumen/kewenangan | Mengikuti mekanisme penunjukan yang berlaku | Mengikuti persyaratan lisensi yang berlaku |
+| Pemilihan program | Disesuaikan dengan fungsi dan persyaratan calon Ahli K3 | Disesuaikan dengan tugas teknis dan persyaratan Teknisi K3 |
+
+Perusahaan sebaiknya memetakan kebutuhan jabatan dan tugas sebelum menentukan program. Nama pelatihan saja tidak cukup untuk menyimpulkan kewenangan seseorang.
+
+## FAQ Calon Ahli K3 Listrik
+
+### Apa yang dimaksud dengan Ahli K3 bidang Listrik?
+
+Ahli K3 bidang Listrik adalah tenaga teknis dari luar instansi ketenagakerjaan yang mempunyai keahlian di bidang K3 listrik dan ditunjuk oleh Menteri atau pejabat yang ditunjuk, sebagaimana definisi dalam Permenaker Nomor 12 Tahun 2015.
+
+### Apa perbedaan Ahli K3 Listrik dan Teknisi K3 Listrik?
+
+Ahli K3 bidang Listrik dan Teknisi K3 Listrik memiliki definisi serta ketentuan kewenangan yang berbeda. Ahli K3 bidang Listrik terkait keahlian dan penunjukan, sedangkan Teknisi K3 Listrik terkait keterampilan teknis dan lisensi. Perusahaan perlu memilih program berdasarkan fungsi pekerjaan yang dibutuhkan.
+
+### Apakah peserta langsung menjadi Ahli K3 Listrik setelah mengikuti pelatihan?
+
+Tidak otomatis. Keikutsertaan atau kelulusan pembinaan harus dibedakan dari proses penunjukan dan penerbitan dokumen kewenangan sesuai ketentuan. Tanyakan tahapan setelah pelatihan kepada penyelenggara.
+
+### Apa saja materi yang dipelajari?
+
+Tema pembelajaran dapat mencakup kebijakan dan pengawasan K3 listrik, instalasi pembangkitan hingga pemanfaatan, sistem proteksi, pembumian, instalasi penerangan, PHB, peralatan ukur dan uji, penilaian risiko, prosedur kerja aman, pencegahan kecelakaan, praktik lapangan, seminar, dan evaluasi. Kurikulum final mengikuti penyelenggara.
+
+### Berapa lama durasi pelatihan?
+
+Data kalender Adyuta mencatat durasi 12 hari kerja. Pastikan tanggal dan rincian pelaksanaan untuk kelas yang dipilih.
+
+### Siapa yang dapat mendaftar?
+
+Calon peserta yang memenuhi persyaratan pendidikan, pengalaman, dan dokumen sesuai ketentuan serta persyaratan angkatan. Konfirmasikan kelayakan peserta sebelum melakukan pendaftaran.
+
+### Apakah pelatihan ini sama dengan sertifikasi kompetensi BNSP?
+
+Jangan menyamakan pembinaan Ahli K3 bidang Listrik dengan sertifikasi kompetensi dari skema atau lembaga sertifikasi lain. Periksa nama program, skema, lembaga penerbit, dan pengakuan dokumen yang ditawarkan.
+
+### Apakah biaya pelatihan tercantum dalam jadwal?
+
+CSV jadwal yang menjadi sumber kalender Adyuta tidak memuat nominal biaya. Hubungi tim Adyuta untuk meminta penawaran biaya, fasilitas, dan ketentuan pembayaran kelas yang tersedia.
+
+## Konsultasikan kebutuhan Calon Ahli K3 Listrik
+
+Sampaikan bidang usaha, jenis instalasi yang dikelola, latar belakang calon peserta, dan kebutuhan perusahaan kepada tim Adyuta. Informasi tersebut membantu tim menjelaskan jadwal yang tersedia serta hal-hal yang perlu diverifikasi mengenai persyaratan, kurikulum, dan dokumen program.
+
+**PT Adyuta Buana Mandiri** membantu perusahaan memperoleh informasi program pelatihan K3 listrik dan menyesuaikan pilihan kelas dengan kebutuhan pengembangan kompetensi personel. Konfirmasikan seluruh persyaratan dan mekanisme penunjukan kepada penyelenggara sebelum pendaftaran.
