@@ -1,0 +1,24 @@
+---
+import { getCollection, render } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { site } from '../../config/site';
+import { createPageGraph } from '../../lib/structured-data';
+export async function getStaticPaths() {
+  const guides = await getCollection('guides', ({ data }) => !data.draft);
+  return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
+}
+const { guide } = Astro.props;
+const { Content, headings } = await render(guide);
+const canonical = new URL(`/panduan/${guide.id}/`, site.domain).href;
+const title = `${guide.data.title} | Panduan K3 ${site.shortName}`;
+const description = guide.data.description;
+const graph = createPageGraph({
+  url: canonical, title, description,
+  breadcrumbs: [{ name: 'Beranda', item: new URL('/',site.domain).href },{ name: 'Panduan', item: new URL('/panduan/',site.domain).href },{ name: guide.data.title, item: canonical }],
+  primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id:': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate.toISOString() } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate.toISOString() } : {}) },
+});
+---
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
+  <section class="catalog-hero catalog-detail-hero"><div class="catalog-container"><p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/panduan/">Panduan</a><span>/</span>{guide.data.title}</p><p class="catalog-overline">{guide.data.category ?? 'Panduan K3'}</p><h1>{guide.data.title}</h1><p class="catalog-lead">{description}</p></div></section>
+  <section class="catalog-section editorial-section"><div class="catalog-container editorial-layout"><article class="editorial-prose"><Content /></article>{headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Daftar isi</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}</div></section>
+</SiteLayout>
