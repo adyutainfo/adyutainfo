@@ -94,6 +94,20 @@ for (const collection of ['articles', 'guides', 'services', 'pages']) {
   }
 }
 
+try {
+  const fallbackSvg = path.join(root, 'public/images/og-default.svg');
+  const fallbackWebp = path.join(root, 'public/images/og-default.webp');
+  const source = await stat(fallbackSvg);
+  if (!source.isFile()) throw new Error('fallback SVG is not a file');
+  await sharp(fallbackSvg)
+    .resize(1200, 630, { fit: 'cover' })
+    .webp({ quality: 82 })
+    .toFile(fallbackWebp);
+  console.log('Default social preview generated: public/images/og-default.webp');
+} catch (err) {
+  errors.push(`Default social preview generation failed: ${err.message}`);
+}
+
 if (errors.length) {
   console.error('Social image generation failed:');
   for (const error of errors) console.error(`- ${error}`);
