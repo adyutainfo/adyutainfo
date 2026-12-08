@@ -6,7 +6,8 @@ const { schedule, today } = Astro.props;
 const status = schedule.endDate < today ? 'past' : schedule.startDate <= today ? 'ongoing' : 'upcoming';
 const statusLabel = status === 'past' ? 'Selesai' : status === 'ongoing' ? 'Berlangsung' : 'Akan datang';
 const searchable = [schedule.program, schedule.sourceLabel, schedule.field, schedule.note].join(' ').toLocaleLowerCase('id');
-const detailUrl = `/jadwal/${schedule.startDate.slice(0, 4)}/${schedule.slug}/`;
+const [year, month, day] = schedule.startDate.split('-');
+const detailUrl = `/jadwal/${year}/${month}/${day}/${schedule.slug}/`;
 ---
 <article class="schedule-card" data-month={schedule.startDate.slice(0, 7)} data-source={schedule.source} data-field={schedule.field.toLocaleLowerCase('id')} data-search={searchable} data-status={status}>
   <div class="schedule-card-date">
