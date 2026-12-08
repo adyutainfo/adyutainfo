@@ -35,10 +35,10 @@ const navItems = [
 
 const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai program pelatihan K3.';
 const pathname = Astro.url.pathname;
-const programPath = /^\\/pelatihan\\/([^/]+)\\/?$/.exec(pathname);
-const schedulePath = /^\\/jadwal\\/(\\d{4})\\/(\\d{2})\\/(\\d{2})\\/([^/]+)\\/?$/.exec(pathname);
-const articlePath = /^\\/artikel\\/([^/]+)\\/?$/.exec(pathname);
-const guidePath = /^\\/panduan\\/([^/]+)\\/?$/.exec(pathname);
+const programPath = /^\/pelatihan\/([^/]+)\/?$/.exec(pathname);
+const schedulePath = /^\/jadwal\/(\\d{4})\/(\\d{2})\/(\\d{2})\/([^/]+)\/?$/.exec(pathname);
+const articlePath = /^\/artikel\/([^/]+)\/?$/.exec(pathname);
+const guidePath = /^\/panduan\/([^/]+)\/?$/.exec(pathname);
 const [footerCatalog, footerScheduleData] = await Promise.all([loadTrainingCatalog(), loadScheduleData()]);
 const footerToday = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
 let footerProgram = programPath ? footerCatalog.find((item) => item.slug === programPath[1]) : undefined;
