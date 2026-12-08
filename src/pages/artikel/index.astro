@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { site } from '../../config/site';
+import { createPageGraph, createItemList } from '../../lib/structured-data';
+
+const articles = (await getCollection('articles', ({ data }) => !data.draft))
+  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || (b.data.pubDate?.getTime() ?? 0) - (a.data.pubDate?.getTime() ?? 0));
+const title = `Artikel K3 dan HSE | Wawasan Keselamatan Kerja ${site.name}`;
+const description = 'Artikel dan wawasan praktis mengenai keselamatan dan kesehatan kerja, manajemen risiko, kompetensi, dan penerapan HSE.';
+const canonical = new URL('/artikel/', site.domain).href;
+const graph = createPageGraph({
+  url: canonical,
+  title,
+  description,
+  breadcrumbs: [
+    { name: 'Beranda', item: new URL('/', site.domain).href },
+    { name: 'Artikel', item: canonical },
+  ],
+  primaryEntity: createItemList(articles.map((article) => ({ name: article.data.title, url: new URL(`/artikel/${article.id}/`, site.domain).href })), `${canonical}#articles`),
+});
+---
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Artikel</p>
+      <p class="catalog-overline">WAWASAN / PRAKTIK K3</p>
+      <h1>Pengetahuan yang membantu pekerjaan menjadi lebih aman.</h1>
+      <p class="catalog-lead">Bacaan praktis untuk memahami konsep K3, mengenali risiko, merencanakan kompetensi, dan memperkuat penerapan keselamatan kerja.</p>
+      <div class="catalog-hero-stats"><span><strong>{articles.length}</strong> artikel tersedia</span><span><strong>Berbasis praktik</strong> dan konteks kerja</span></div>
+    </div>
+  </section>
+  <section class="catalog-section"><div class="catalog-container">
+    <div class="editorial-card-grid">
+      {articles.map((article) => <article class="editorial-card editorial-card-featured">
+        <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${article.data.pubDate.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
+        <h2><a href={`/artikel/${article.id}/`}>{article.data.title}</a></h2>
+        <p>{article.data.excerpt ?? article.data.description}</p>
+        {article.data.tags.length > 0 && <div class="editorial-tags">{article.data.tags.map((tag) => <span>{tag}</span>)}</div>}
+        <a class="catalog-card-link" href={`/artikel/${article.id}/`}>Baca artikel <span aria-hidden="true">↗</span></a>
+      </article>)}
+    </div>
+  </div></section>
+</SiteLayout>
