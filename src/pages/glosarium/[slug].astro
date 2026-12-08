@@ -1,0 +1,60 @@
+---
+import { getCollection, render } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { site } from '../../config/site';
+import { createPageGraph } from '../../lib/structured-data';
+
+export async function getStaticPaths() {
+  const terms = await getCollection('glossary', ({ data }) => !data.draft);
+  return terms.map((term) => ({ params: { slug: term.id }, props: { term } }));
+}
+
+const { term } = Astro.props;
+const { Content, headings } = await render(term);
+const canonical = new URL(`/glosarium/${term.id}/`, site.domain).href;
+const title = `${term.data.title} | Glosarium K3 ${site.shortName}`;
+const description = term.data.description;
+const breadcrumbs = [
+  { name: 'Beranda', item: new URL('/', site.domain).href },
+  { name: 'Glosarium K3', item: new URL('/glosarium/', site.domain).href },
+  { name: term.data.title, item: canonical },
+];
+const graph = createPageGraph({
+  url: canonical,
+  title,
+  description,
+  breadcrumbs,
+  primaryEntity: {
+    '@type': 'DefinedTerm',
+    '@id': `${canonical}#term`,
+    name: term.data.title,
+    description,
+    ...(term.data.termCode ? { termCode: term.data.termCode } : {}),
+    ...(term.data.alternateNames.length ? { alternateName: term.data.alternateNames } : {}),
+    inLanguage: 'id-ID',
+    url: canonical,
+    inDefinedTermSet: { '@id': new URL('/glosarium/#defined-term-set', site.domain).href },
+    ...(term.data.category ? { termSet: term.data.category } : {}),
+  },
+});
+const related = await getCollection('glossary', ({ data }) => !data.draft && term.data.relatedTerms.includes(data.termCode?.toLowerCase() ?? data.id));
+---
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
+  <section class="catalog-hero catalog-detail-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/glosarium/">Glosarium K3</a><span>/</span>{term.data.title}</p>
+      <p class="catalog-overline">{term.data.category}</p>
+      <h1>{term.data.title}</h1>
+      <p class="catalog-lead">{description}</p>
+      {term.data.alternateNames.length > 0 && <p class="editorial-alternates">Dikenal juga sebagai: {term.data.alternateNames.join(' · ')}</p>}
+    </div>
+  </section>
+  <section class="catalog-section editorial-section">
+    <div class="catalog-container editorial-layout">
+      <article class="editorial-prose"><Content /></article>
+      {headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Di halaman ini</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li class:list={[heading.depth === 3 && 'is-subheading']}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}
+    </div>
+  </section>
+  {related.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">ISTILAH TERKAIT</p><h2>Perluas pemahaman Anda</h2></div></div><div class="editorial-card-grid">{related.map((item) => <article class="editorial-card"><h2><a href={`/glosarium/${item.id}/`}>{item.data.title}</a></h2><p>{item.data.description}</p><a class="catalog-card-link" href={`/glosarium/${item.id}/`}>Baca istilah <span aria-hidden="true">↗</span></a></article>)}</div></div></section>}
+  <section class="catalog-cta-band"><div class="catalog-container"><div><p class="catalog-overline">BUTUH INFORMASI LEBIH LANJUT?</p><h2>Hubungkan pengetahuan dengan kompetensi kerja.</h2><p>Diskusikan kebutuhan pelatihan K3 sesuai bidang dan tanggung jawab pekerjaan Anda.</p></div><a href="/pelatihan/" class="catalog-button-light">Jelajahi program <span aria-hidden="true">↗</span></a></div></section>
+</SiteLayout>
