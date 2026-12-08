@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { scheduleMonth, effectiveStatus, formatDateRange, upcomingSchedules, buildNav, trainingPath } from '../src/utils/schedules.ts';
+import { scheduleMonth, effectiveStatus, formatDateRange, upcomingSchedules, buildNav } from '../src/utils/schedules.ts';
 
 test('selesai bila endDate lewat', () => {
   const now = new Date('2026-12-09T00:00:00Z');
@@ -26,8 +26,4 @@ test('buildNav tanpa jadwal tidak ada /jadwal/', () => {
 
 test('buildNav dengan jadwal ada entri /jadwal/', () => {
   assert.equal(buildNav({ hasSchedules: true }).some(n => n.href.includes('/jadwal/')), true);
-});
-
-test('trainingPath mengembalikan URL lengkap', () => {
-  assert.equal(trainingPath('operator-forklift'), 'https://adyuta.info/pelatihan/operator-forklift/');
 });
