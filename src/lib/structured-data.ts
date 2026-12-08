@@ -59,6 +59,7 @@ export function createPageGraph({
       inLanguage: 'id-ID',
       isPartOf: { '@id': websiteId },
       about: { '@id': organizationId },
+      ...(breadcrumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
       ...(primaryEntity ? { mainEntity: { '@id': (primaryEntity['@id'] as string) || url + '#primary' } } : {}),
     },
   ];
