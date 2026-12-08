@@ -1,10 +1,10 @@
 ---
-title: "Calon Ahli K3 Listrik"
+title: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
 draft: false
 categorySlug: "Listrik"
 ulid: ""
-description: "Pelatihan Calon Ahli K3 Listrik untuk memahami pembinaan dan pengawasan keselamatan kelistrikan, pengendalian risiko, serta persyaratan K3 pada instalasi dan peralatan listrik di tempat kerja."
-excerpt: "Pelajari pengawasan norma K3 listrik, keselamatan instalasi, sistem proteksi, pemeriksaan, pengendalian risiko, dan prosedur kerja aman."
+description: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI untuk calon Ahli K3 bidang Listrik. Pelajari regulasi, pengawasan instalasi, sistem proteksi, pemeriksaan, pengujian, dan pengendalian risiko sesuai ketentuan."
+excerpt: "Program pembinaan calon Ahli K3 bidang Listrik dengan materi regulasi Kemnaker, pengawasan instalasi, sistem proteksi, pemeriksaan dan pengujian, praktik, serta evaluasi."
 audience:
   - "Praktisi K3 dan personel HSE yang menangani risiko kelistrikan di tempat kerja."
   - "Pengawas, penanggung jawab, dan personel teknis yang terlibat dalam pengelolaan keselamatan instalasi listrik."
@@ -52,13 +52,13 @@ faq:
     answer: "CSV jadwal yang menjadi sumber kalender Adyuta tidak memuat nominal biaya. Hubungi tim Adyuta untuk meminta penawaran dan rincian fasilitas kelas yang akan diikuti."
 ---
 
-## Mengenal program Calon Ahli K3 Listrik
+## Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI
 
 Instalasi dan peralatan listrik mendukung hampir seluruh kegiatan operasional perusahaan. Namun, kesalahan dalam perencanaan, pemasangan, penggunaan, perubahan, atau pemeliharaannya dapat menimbulkan sengatan listrik, luka bakar, kebakaran, kerusakan aset, hingga kecelakaan kerja yang berdampak pada banyak orang.
 
 Karena itu, perusahaan perlu mengelola keselamatan kelistrikan secara sistematis. Pengelolaan tersebut tidak cukup hanya dengan menyediakan alat pelindung diri. Perusahaan perlu memastikan instalasi memenuhi persyaratan, personel memiliki kompetensi yang sesuai, pekerjaan mengikuti prosedur aman, serta pemeriksaan dan pengujian dilakukan oleh pihak yang berwenang.
 
-Program **Calon Ahli K3 Listrik** membahas prinsip pembinaan dan pengawasan keselamatan kelistrikan di tempat kerja. Peserta mempelajari kerangka regulasi, ruang lingkup pengendalian, persyaratan keselamatan instalasi, identifikasi risiko, hingga pencegahan kecelakaan kerja bidang listrik.
+Program **Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI** ini merupakan pembinaan bagi calon Ahli K3 bidang Listrik. Peserta mempelajari prinsip pengawasan keselamatan kelistrikan di tempat kerja, persyaratan instalasi, sistem proteksi, serta proses pemeriksaan dan pengujian sesuai batas kewenangan. Peserta mempelajari kerangka regulasi, ruang lingkup pengendalian, persyaratan keselamatan instalasi, identifikasi risiko, hingga pencegahan kecelakaan kerja bidang listrik.
 
 Halaman ini menjelaskan ruang lingkup program dan tema pembelajaran. Kurikulum final, persyaratan peserta, evaluasi, serta dokumen yang diterbitkan tetap mengacu pada ketentuan dan informasi resmi penyelenggara untuk angkatan yang diikuti.
 
@@ -191,7 +191,7 @@ Persyaratan formal dapat berubah mengikuti ketentuan dan mekanisme pembinaan yan
 
 ## Durasi dan jadwal pelatihan
 
-Kalender pelatihan Adyuta mencatat program Calon Ahli K3 Listrik dengan durasi **12 hari kerja**. Jadwal pelaksanaan ditampilkan pada halaman ini berdasarkan data kalender yang tersedia.
+Kalender pelatihan Adyuta mencatat program ini dengan durasi **12 hari kerja**. Jadwal pelaksanaan ditampilkan pada halaman ini berdasarkan data kalender yang tersedia.
 
 Tanggal, lokasi, metode pembelajaran, kuota, dan ketersediaan kelas dapat berubah. Konfirmasikan kembali jadwal kepada tim Adyuta sebelum melakukan pendaftaran atau mengatur perjalanan peserta.
 
@@ -222,7 +222,7 @@ Kedua program berkaitan dengan keselamatan kelistrikan, tetapi sasaran peran dan
 
 Perusahaan sebaiknya memetakan kebutuhan jabatan dan tugas sebelum menentukan program. Nama pelatihan saja tidak cukup untuk menyimpulkan kewenangan seseorang.
 
-## FAQ Calon Ahli K3 Listrik
+## FAQ Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI
 
 ### Apa yang dimaksud dengan Ahli K3 bidang Listrik?
 
@@ -256,7 +256,7 @@ Jangan menyamakan pembinaan Ahli K3 bidang Listrik dengan sertifikasi kompetensi
 
 CSV jadwal yang menjadi sumber kalender Adyuta tidak memuat nominal biaya. Hubungi tim Adyuta untuk meminta penawaran biaya, fasilitas, dan ketentuan pembayaran kelas yang tersedia.
 
-## Konsultasikan kebutuhan Calon Ahli K3 Listrik
+## Konsultasikan kebutuhan Pelatihan Ahli K3 Listrik
 
 Sampaikan bidang usaha, jenis instalasi yang dikelola, latar belakang calon peserta, dan kebutuhan perusahaan kepada tim Adyuta. Informasi tersebut membantu tim menjelaskan jadwal yang tersedia serta hal-hal yang perlu diverifikasi mengenai persyaratan, kurikulum, dan dokumen program.
 
