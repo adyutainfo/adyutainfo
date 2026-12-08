@@ -15,9 +15,10 @@ interface Props {
   modifiedAt?: string;
   articleSection?: string;
   articleTags?: string[];
+  breadcrumbItems?: Array<{ name: string; item: string }>;
 }
-const { title, description, canonical, active, jsonLd, ogType = 'website', publishedAt, modifiedAt, articleSection, articleTags = [] } = Astro.props;
-const pageJsonLd = jsonLd ?? createPageGraph({ url: canonical, title, description });
+const { title, description, canonical, active, jsonLd, ogType = 'website', publishedAt, modifiedAt, articleSection, articleTags = [], breadcrumbItems = [] } = Astro.props;
+const pageJsonLd = jsonLd ?? createPageGraph({ url: canonical, title, description, breadcrumbs: breadcrumbItems });
 const navItems = [
   { label: 'Beranda', href: '/' },
   { label: 'Program', href: '/pelatihan/', key: 'program' },
