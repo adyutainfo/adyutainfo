@@ -12,6 +12,7 @@ import { resolveSiteUrl } from '../../scripts/site-url.mjs';
 const domain = resolveSiteUrl();
 
 export const site = {
+  legalName: 'PT Adyuta Buana Mandiri',
   name: 'PT Adyuta Buana Mandiri',
   shortName: 'Adyuta',
   tagline: 'Professional HSE Training & Consulting',
