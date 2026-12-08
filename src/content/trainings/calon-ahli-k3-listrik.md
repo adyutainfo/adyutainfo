@@ -33,7 +33,7 @@ prerequisites:
   - "Siapkan identitas, ijazah, pas foto, dan surat keterangan kerja atau dokumen lain apabila diminta penyelenggara."
   - "Pastikan nama program, kurikulum, penyelenggara/PJK3, mekanisme evaluasi, serta dokumen yang diterbitkan sebelum melakukan pendaftaran."
   - "Sampaikan latar belakang pekerjaan dan pengalaman kelistrikan calon peserta agar kesesuaian program dapat diperiksa."
-relatedTerms: ["k3", "hiradc", "loto", "apd", "instalasi-listrik"]
+relatedTerms: ["k3", "hiradc", "loto", "apd"]
 contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud dengan Ahli K3 bidang Listrik?"
