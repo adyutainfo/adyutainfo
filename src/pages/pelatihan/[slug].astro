@@ -49,7 +49,6 @@ const graph = createPageGraph({
     inLanguage: 'id-ID',
     provider: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.name },
     courseCode: program.slug,
-    educationalCredentialAwarded: undefined,
   },
 });
 if (programEntry?.data.faq.length) {
@@ -79,7 +78,7 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
     </div>
   </section>
 
-  {(programEntry?.data.audience.length || programEntry?.data.learningOutcomes.length) && <section class="catalog-section">
+  {programEntry && (programEntry.data.audience.length > 0 || programEntry.data.learningOutcomes.length > 0) && <section class="catalog-section">
     <div class="catalog-container">
       <div class="program-grid editorial-fact-grid">
         {programEntry.data.audience.length > 0 && <article class="program-card"><p class="catalog-overline">SASARAN PESERTA</p><h2>Untuk siapa program ini?</h2><ul>{programEntry.data.audience.map((item) => <li>{item}</li>)}</ul></article>}
@@ -109,7 +108,7 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
     <div class="editorial-card-grid">{relatedTerms.map((term) => <article class="editorial-card"><h2><a href={`/glosarium/${term.id}/`}>{term.data.title}</a></h2><p>{term.data.description}</p><a class="catalog-card-link" href={`/glosarium/${term.id}/`}>Baca definisi <span aria-hidden="true">↗</span></a></article>)}</div>
   </div></section>}
 
-  {programEntry?.data.faq.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
+  {programEntry && programEntry.data.faq.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
     <div class="catalog-section-heading"><div><p class="catalog-overline">PERTANYAAN UMUM</p><h2>Hal yang sering ditanyakan</h2></div></div>
     <div class="editorial-faq">{programEntry.data.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div>
   </div></section>}
