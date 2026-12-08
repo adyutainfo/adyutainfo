@@ -8,8 +8,9 @@ interface Props {
   description: string;
   canonical: string;
   active?: 'program' | 'jadwal' | 'kategori';
+  jsonLd?: Record<string, unknown>;
 }
-const { title, description, canonical, active } = Astro.props;
+const { title, description, canonical, active, jsonLd } = Astro.props;
 const navItems = [
   { label: 'Beranda', href: '/' },
   { label: 'Program', href: '/pelatihan/', key: 'program' },
@@ -40,6 +41,7 @@ const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan inf
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={new URL('/images/og-default.webp', site.domain).href} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body class="catalog-site">
     <a class="catalog-skip" href="#konten">Lewati ke konten utama</a>
