@@ -30,7 +30,7 @@ export function findPlaceholders(text: string): string[] {
   const found: string[] = [];
   // HTML input placeholder attributes are interface hints, not unfinished page copy.
   // Exclude those attributes so valid form fields do not trigger the content check.
-  const content = text.replace(/\\splaceholder\\s*=\\s*(["']).*?\\1/gi, '');
+  const content = text.replace(/\splaceholder\s*=\s*(["']).*?\1/gi, '');
   const lower = content.toLowerCase();
   for (const term of PLACEHOLDER_TERMS) {
     const lowerTerm = term.toLowerCase();
