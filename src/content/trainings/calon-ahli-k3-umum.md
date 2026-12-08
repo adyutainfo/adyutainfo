@@ -29,7 +29,7 @@ prerequisites:
   - "Siapkan identitas, ijazah, riwayat hidup, keterangan pengalaman kerja, dan dokumen lain yang diminta setelah memperoleh daftar persyaratan resmi."
   - "Pastikan perusahaan memahami proses pembinaan, evaluasi, pengusulan, dan penunjukan setelah pelatihan."
 relatedTerms: ["k3", "smk3", "hiradc", "audit-smk3", "kecelakaan-kerja", "pengawasan-k3"]
-contentStatus: "reviewed"
+contentStatus: "editorial"
 faq:
   - question: "Apa yang dimaksud dengan Calon Ahli K3 Umum?"
     answer: "Calon Ahli K3 Umum adalah peserta pembinaan yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja secara lintas bidang. Mengikuti pembinaan tidak dengan sendirinya berarti seseorang telah ditunjuk sebagai Ahli K3."
