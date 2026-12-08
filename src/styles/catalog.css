@@ -156,3 +156,14 @@
 .editorial-faq summary{color:#17263a;font-size:14px;font-weight:800;cursor:pointer}
 .editorial-faq details p{margin:12px 0 0;color:#5c697a;font-size:13px;line-height:1.8}
 .editorial-fact-grid .program-card{min-height:0}
+
+/* Contextual, program-specific footer */
+.catalog-footer-main{grid-template-columns:1fr 1.5fr 1.15fr 1.2fr 1.35fr}
+.catalog-footer-intro p{max-width:380px;margin:0;color:#c5cfda;font-size:12px;line-height:1.85}
+.catalog-footer-intro>a{display:inline-flex;gap:8px;margin-top:16px;color:#f5a15a;font-size:11px;font-weight:800;text-decoration:none}
+.catalog-footer-column{display:grid;align-content:start;gap:11px}
+.catalog-footer-column h2{margin:0 0 5px;color:#f3a05a;font-size:9px;font-weight:850;letter-spacing:.12em}
+.catalog-footer-column a{font-size:10px;line-height:1.6}
+@media(max-width:1000px){.catalog-footer-main{grid-template-columns:1fr 1fr 1fr}.catalog-footer-brand{grid-column:1/-1}}
+@media(max-width:700px){.catalog-footer-main{grid-template-columns:1fr 1fr;gap:24px}.catalog-footer-brand{grid-column:1/-1}.catalog-footer-intro{grid-column:1/-1}.catalog-footer-column{grid-row:auto}}
+@media(max-width:420px){.catalog-footer-main{grid-template-columns:1fr}.catalog-footer-column{grid-column:1}}
