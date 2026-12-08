@@ -1,5 +1,6 @@
 ---
 import { site, whatsappLink } from '../config/site';
+import { createPageGraph } from '../lib/structured-data';
 import '../styles/global.css';
 import '../styles/catalog.css';
 
@@ -11,6 +12,7 @@ interface Props {
   jsonLd?: Record<string, unknown>;
 }
 const { title, description, canonical, active, jsonLd } = Astro.props;
+const pageJsonLd = jsonLd ?? createPageGraph({ url: canonical, title, description });
 const navItems = [
   { label: 'Beranda', href: '/' },
   { label: 'Program', href: '/pelatihan/', key: 'program' },
@@ -18,6 +20,7 @@ const navItems = [
   { label: 'Kategori', href: '/kategori/', key: 'kategori' },
   { label: 'Artikel', href: '/artikel/' },
   { label: 'Glosarium', href: '/glosarium/' },
+  { label: 'Panduan', href: '/panduan/' },
   { label: 'Kontak', href: '/#kontak' },
 ];
 const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai program pelatihan K3.';
@@ -43,7 +46,7 @@ const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan inf
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={new URL('/images/og-default.webp', site.domain).href} />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script type="application/ld+json" set:html={JSON.stringify(pageJsonLd)} />
   </head>
   <body class="catalog-site">
     <a class="catalog-skip" href="#konten">Lewati ke konten utama</a>
@@ -69,7 +72,7 @@ const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan inf
         <a href="/" class="catalog-footer-brand"><img src={site.logo.horizontalLight} alt={`Logo ${site.name}`} width="160" height="60" /></a>
         <p>{site.description}</p>
         <div class="catalog-footer-links">
-          <a href="/pelatihan/">Program</a><a href="/jadwal/">Jadwal</a><a href="/kategori/">Kategori</a><a href="/artikel/">Artikel</a><a href="/glosarium/">Glosarium</a><a href="/#kontak">Kontak</a>
+          <a href="/pelatihan/">Program</a><a href="/jadwal/">Jadwal</a><a href="/kategori/">Kategori</a><a href="/artikel/">Artikel</a><a href="/glosarium/">Glosarium</a><a href="/panduan/">Panduan</a><a href="/#kontak">Kontak</a>
         </div>
         <div class="catalog-footer-contact"><a href={`mailto:${site.email}`}>{site.email}</a><a href={whatsappLink()} target="_blank" rel="noopener noreferrer">{site.whatsappDisplay}</a></div>
       </div>
