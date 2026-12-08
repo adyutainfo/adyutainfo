@@ -2,13 +2,14 @@
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import ProgramCard from '../../components/shared/ProgramCard.astro';
 import { loadTrainingCatalog } from '../../lib/training-catalog';
+import { site } from '../../config/site';
 const programs = await loadTrainingCatalog();
 const categories = [...new Set(programs.map((program) => program.category))].sort((a, b) => a.localeCompare(b, 'id'));
-const title = `Program Pelatihan K3 | ${(await import('../../config/site')).site.name}`;
+const title = `Program Pelatihan K3 | ${site.name}`;
 const description = 'Jelajahi katalog program pelatihan K3 dan PAA berdasarkan data jadwal resmi yang tersedia di Adyuta.';
-const canonical = new URL('/pelatihan/', (await import('../../config/site')).site.domain).href;
+const canonical = new URL('/pelatihan/', site.domain).href;
 ---
-<SiteLayout title={title} description={description} canonical={canonical} active="program" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', (await import('../../config/site')).site.domain).href }, { name: 'Program Pelatihan', item: canonical }]}>
+<SiteLayout title={title} description={description} canonical={canonical} active="program" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Program Pelatihan', item: canonical }]}>
   <section class="catalog-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Program Pelatihan</p>
