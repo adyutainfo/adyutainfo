@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { site } from '../../config/site';
 import { createPageGraph } from '../../lib/structured-data';
+import { loadTrainingCatalog } from '../../lib/training-catalog';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
@@ -38,6 +39,8 @@ const graph = createPageGraph({
     ...(article.data.tags.length ? { keywords: article.data.tags.join(', ') } : {}),
   },
 });
+const catalogPrograms = await loadTrainingCatalog();
+const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedPrograms.includes(program.slug));
 const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && article.data.relatedTerms.some((term) => term === data.id || term === (data.termCode?.toLowerCase() ?? '')));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate?.toISOString()} modifiedAt={article.data.updatedDate?.toISOString() ?? article.data.pubDate?.toISOString()} articleSection={article.data.category} articleTags={article.data.tags}>
@@ -54,6 +57,7 @@ const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft &
     <article class="editorial-prose"><Content /></article>
     {headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Daftar isi</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li class:list={[heading.depth === 3 && 'is-subheading']}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}
   </div></section>
+  {relatedPrograms.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">PROGRAM TERKAIT</p><h2>Hubungkan dengan program pelatihan</h2></div></div><div class="editorial-card-grid">{relatedPrograms.map((program) => <article class="editorial-card"><h2><a href={`/pelatihan/${program.slug}/`}>{program.title}</a></h2><p>{program.category} · {program.schedules.length} jadwal tercatat</p><a class="catalog-card-link" href={`/pelatihan/${program.slug}/`}>Lihat program <span aria-hidden="true">↗</span></a></article>)}</div></div></section>}
   {relatedTerms.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">KAMUS K3</p><h2>Istilah dalam artikel ini</h2></div></div><div class="editorial-card-grid">{relatedTerms.map((term) => <article class="editorial-card"><h2><a href={`/glosarium/${term.id}/`}>{term.data.title}</a></h2><p>{term.data.description}</p><a class="catalog-card-link" href={`/glosarium/${term.id}/`}>Baca definisi <span aria-hidden="true">↗</span></a></article>)}</div></div></section>}
   <section class="catalog-cta-band"><div class="catalog-container"><div><p class="catalog-overline">PROGRAM PELATIHAN</p><h2>Bangun kompetensi K3 yang relevan dengan pekerjaan.</h2><p>Jelajahi program pelatihan dan tanyakan informasi sesuai kebutuhan Anda.</p></div><a href="/pelatihan/" class="catalog-button-light">Lihat program <span aria-hidden="true">↗</span></a></div></section>
 </SiteLayout>
