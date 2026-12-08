@@ -369,8 +369,14 @@ lapang, terpercaya. Bukan template training generik, bukan brosur diskon.
 ```
 
 Aturan: jingga `#f78828` hanya untuk aksen besar, ikon, garis, dan latar tombol; teks di atas
-jingga memakai `--ink-950` (bukan putih). Setiap pasangan teks/latar diuji ≥ 4.5:1; pasangan
-gagal di `generate-category-colors.mjs` menggagalkan build.
+jingga memakai `--ink-950` (bukan putih, karena putih di atas jingga hanya 2,47 : 1). Setiap
+pasangan teks/latar diuji ≥ 4.5:1; pasangan gagal di `generate-category-colors.mjs`
+menggagalkan build.
+
+**Keputusan warna:** palet jingga–tinta dipertahankan; teal `#06AFB8` dari logo tidak dipakai
+sebagai warna antarmuka, hanya berada di dalam mark. Warna status memakai teal gelap `#0F766E`
+agar tidak tertukar dengan teal logo, dan status selalu disertai teks + ikon, bukan warna saja.
+Rincian di `docs/ASET-LOGO-DAN-FAVICON.md` §5.
 
 ### 8.2 Tipografi
 

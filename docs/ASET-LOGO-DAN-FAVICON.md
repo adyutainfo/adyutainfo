@@ -99,23 +99,27 @@ identitas dan tetap terbaca di keduanya (6,98 : 1 dan 8,88 : 1 terhadap latar ge
 
 ---
 
-## 5. Konsekuensi ke palet situs
+## 5. Keputusan warna (ditetapkan)
 
-Logo memakai **teal** sebagai warna utama dan **jingga** sebagai aksen, sedangkan WordPress lama
-memakai jingga `#F78828` sebagai warna tema. Logo yang menang. Palet di design doc perlu
-disesuaikan:
+Palet **rencana awal dipertahankan**: jingga–tinta. Teal hanya hidup **di dalam mark logo**,
+tidak dipakai sebagai warna antarmuka. Dengan begitu logo tetap setia pada berkas aslinya,
+sementara situs punya wajah sendiri yang tidak mengikuti warna mark.
 
-| Peran | Nilai usulan | Alasan |
-| --- | --- | --- |
-| Aksen utama (mark, garis, ikon) | `#06AFB8` | warna mark |
-| Teal gelap untuk teks/tautan di putih | `#067C82` (4,98 : 1) | `#06AFB8` gagal sebagai teks (2,68 : 1) |
-| Tombol utama | latar `#06AFB8`, teks `#0B1220` | 6,98 : 1 — aman, dan jingga tidak cukup kontras |
-| Aksen hangat / status "segera" | `#F4A65A` di latar gelap, `#B4560A` di latar terang | menjaga kontras |
-| Fondasi gelap | `#0B1220` | sudah dipakai di design doc |
-| Netral | `#F6F7F9`, `#E2E8F0`, `#475569` | netral tanpa warna merek |
+| Peran | Nilai | Kontras | Catatan |
+| --- | --- | --- | --- |
+| Aksen utama (tombol, garis, ikon besar) | `#F78828` | 2,47 : 1 di putih · 7,58 : 1 di `#0B1220` | Bukan untuk teks di putih |
+| Teks di atas tombol jingga | `#0B1220` | 7,58 : 1 | Putih di atas jingga gagal (2,47 : 1) |
+| Jingga gelap (hover/press) | `#D96C12` | — | Turunan, bukan warna baru |
+| Jingga lembut (latar badge) | `#FFF4E8` | — | Latar, bukan teks |
+| Fondasi gelap | `#0B1220` / `#1C2537` | — | Header topbar, hero, footer |
+| Teal status | `#0F766E` | — | Lebih gelap dari teal mark `#06AFB8`, agar tidak terbaca sebagai logo |
+| Teks utama/sekunder | `#0B1220` / `#475569` | — | Netral tanpa warna merek |
 
-Artinya nuansa bergeser dari "jingga–tinta" menjadi **teal–jingga di atas tinta**. Arahnya tetap
-"safety editorial": tegas, lapang, terpercaya.
+Konsekuensi yang harus dijaga: teal mark (8,88 : 1 di latar gelap, 2,11 : 1 di putih) tetap
+terbaca di kedua latar karena bentuknya padat, tetapi **tidak boleh dipakai sebagai satu-satunya
+penanda status** — status selalu disampaikan dengan teks + ikon + warna sekaligus.
+
+Rincian token lengkap ada di design doc §8.1.
 
 ---
 
