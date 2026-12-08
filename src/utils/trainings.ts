@@ -1,18 +1,26 @@
-import categoryColors from '../data/category-colors.json';
-
-export function categoryClasses(colorIndex: number) {
-  const color = categoryColors.find(c => c.colorIndex === colorIndex);
-  if (!color) {
-    return { bg: '#0B1220', textOnBg: '#FFFFFF', bgSoft: '#101A2B', textOnSoft: '#CBD5E1', border: '#1C2537', focusRing: '#F78828' };
-  }
-  return color;
+export function trainingPath(slug: string): string {
+  return 'https://adyuta.info/pelatihan/' + slug + '/';
 }
 
-export function getCategoryColorIndex(programCategory: string): number {
-  const map: Record<string, number> = {
-    'sertifikasi': 0,
-    'non-sertifikasi': 1,
-    'lain-lain': 2,
-  };
-  return map[programCategory] ?? 0;
+export function categoryPath(slug: string): string {
+  return 'https://adyuta.info/kategori/' + slug + '/';
+}
+
+export function publishedTrainings<T extends { data: { draft: boolean } }>(items: T[]): T[] {
+  return items.filter(item => !item.data.draft);
+}
+
+export function trainingBreadcrumb(training: { data: { title: string; slug: string } }, category: { data: { title: string; slug: string } }): { label: string; href: string }[] {
+  return [
+    { label: 'Pelatihan', href: 'https://adyuta.info/pelatihan/' },
+    { label: category.data.title, href: 'https://adyuta.info/kategori/' + category.data.slug + '/' },
+    { label: training.data.title, href: 'https://adyuta.info/pelatihan/' + training.data.slug + '/' },
+  ];
+}
+
+export function groupTrainingsByCategory(trainings: any[], categories: any[]): { category: any; trainings: any[] }[] {
+  return categories.map(category => ({
+    category,
+    trainings: publishedTrainings(trainings.filter(t => t.data.category === category.slug)),
+  }));
 }
