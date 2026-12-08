@@ -1,0 +1,37 @@
+{
+  "name": "adyuta-website",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "prebuild": "node scripts/generate-social-images.mjs",
+    "typecheck": "astro sync && tsc --noEmit",
+    "build": "node scripts/check-frontmatter-integrity.mjs && node scripts/check-content-dates.mjs && npm run typecheck && astro build && node scripts/check-internal-links.mjs && node scripts/check-seo-output.mjs && node scripts/check-image-alt.mjs && node scripts/check-published-content.mjs",
+    "preview": "astro preview",
+    "test": "node --test tests/*.test.ts",
+    "hooks:install": "git config core.hooksPath .githooks",
+    "content:dates": "node scripts/update-content-dates.mjs",
+    "images:illustration": "node scripts/svg-to-raster.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs"
+  },
+  "overrides": {
+    "astro": "7.4.0",
+    "@astrojs/compiler-binding": "0.5.2",
+    "vite": "8.3.4",
+    "rolldown": "1.2.14",
+    "@rolldown/binding-linux-x64-gnu": "1.2.14"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/public-sans": "^5.3.0",
+    "@tailwindcss/vite": "4.3.3",
+    "astro": "7.4.0",
+    "sharp": "^0.34.5",
+    "tailwindcss": "4.3.3",
+    "typescript": "^7.0.2"
+  }
+}
