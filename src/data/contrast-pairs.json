@@ -1,0 +1,9 @@
+[
+  { "name": "text-primary-on-surface-page", "fg": "#0B1220", "bg": "#FFFFFF", "min": 4.5 },
+  { "name": "text-secondary-on-surface-page", "fg": "#64748B", "bg": "#FFFFFF", "min": 4.5 },
+  { "name": "ink-950-on-brand-500", "fg": "#0B1220", "bg": "#F78828", "min": 4.5 },
+  { "name": "brand-700-on-white", "fg": "#B4560A", "bg": "#FFFFFF", "min": 4.5 },
+  { "name": "signal-600-on-signal-50", "fg": "#0F766E", "bg": "#F0FDFA", "min": 4.5 },
+  { "name": "danger-600-on-danger-50", "fg": "#BE123C", "bg": "#FFF1F2", "min": 4.5 },
+  { "name": "text-inverse-on-ink-950", "fg": "#FFFFFF", "bg": "#0B1220", "min": 4.5 }
+]
