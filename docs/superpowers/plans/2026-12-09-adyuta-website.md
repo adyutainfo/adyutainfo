@@ -11,7 +11,7 @@ di `src/components/blocks/`. Semua teks terlihat berasal dari frontmatter atau `
 komponen theme hanya markup. Build dirantai dengan pemeriksa (`scripts/check-*.mjs`) sehingga
 konten rusak, tautan mati, kontak lama, atau kontras gagal menolak rilis.
 
-**Tech Stack:** Node ≥ 22.18, npm, Astro 7.4, TypeScript 7 (strict), Tailwind CSS 4.3 via
+**Tech Stack:** Node ≥ 22.22, npm, Astro 7.4.0, TypeScript 7 (strict), Tailwind CSS 4.3.3 via
 `@tailwindcss/vite`, `sharp`, `@fontsource-variable/archivo` + `@fontsource-variable/public-sans`,
 `node --test` untuk logika murni.
 
@@ -20,10 +20,31 @@ konten rusak, tautan mati, kontak lama, atau kontras gagal menolak rilis.
 
 ## Global Constraints
 
-- Node `>=22.18.0` (native TypeScript type stripping dibutuhkan agar `node --test` dan skrip
-  `.mjs` bisa mengimpor `src/lib/*.ts`). npm saja — jangan pnpm/yarn.
-- Astro `^7.4.0`, Tailwind `^4.3.3` lewat `@tailwindcss/vite` (bukan `@astrojs/tailwind`),
-  TypeScript `^7.0.2`, `sharp` `^0.34.5`.
+- Node `>=22.22.0` (native TypeScript type stripping dibutuhkan agar `node --test` dan skrip
+  `.mjs` bisa mengimpor `src/lib/*.ts`; versi ini juga yang dipakai repo Astro lain di server).
+  npm saja — jangan pnpm/yarn.
+- Versi paket **mengikuti repo Astro lain di server ini** (`damkar`, `pusattraining`,
+  `confinedspace`): Astro `7.4.0` (pin eksak), Tailwind `4.3.3` + `@tailwindcss/vite` `4.3.3`
+  (pin eksak), TypeScript `^7.0.2`, `sharp` `^0.34.5`.
+- **Tanpa `overrides` build tidak jalan di server ini.** CPU tidak punya AVX2
+  (`/proc/cpuinfo` hanya `sse4_2 avx`), sedangkan `@astrojs/compiler-binding-linux-x64-gnu@0.5.3`
+  dan `@rolldown/binding-linux-x64-gnu` versi baru memakai instruksi AVX2 → Node mati dengan
+  SIGILL tanpa pesan. Empat pin yang sama dengan repo lain:
+
+  ```json
+  "overrides": {
+    "astro": "7.4.0",
+    "@astrojs/compiler-binding": "0.5.2",
+    "vite": "8.3.4",
+    "rolldown": "1.2.14",
+    "@rolldown/binding-linux-x64-gnu": "1.2.14"
+  }
+  ```
+
+  Gejala kalau pin ini dilepas: `npx astro build` keluar dengan kode 132 / "Illegal instruction"
+  dan tanpa keluaran sama sekali. Jangan "memperbaiki" dengan menaikkan versi.
+- URL kanonik dibaca lewat `scripts/site-url.mjs` (`SITE_URL` → `VERCEL_PROJECT_PRODUCTION_URL`
+  → `https://adyuta.info`), bukan `process.env` di dalam `src/**`.
 - Tanpa React/Vue/Svelte, tanpa pustaka animasi, tanpa paket ikon (SVG inline).
 - Bahasa Indonesia untuk semua teks terlihat. `lang="id"`.
 - Kontak hanya di `src/config/site.ts`: WhatsApp `628138201173`, email `adyutainfo@gmail.com`.
@@ -121,17 +142,27 @@ data untuk halaman (impor `astro:content`, tidak diuji unit; diverifikasi lewat 
     "images:illustration": "node scripts/svg-to-raster.mjs",
     "check:contrast": "node scripts/check-contrast.mjs"
   },
-  "engines": { "node": ">=22.18.0" },
-  "dependencies": {
-    "@fontsource-variable/archivo": "^5.2.8",
-    "@fontsource-variable/public-sans": "^5.2.8",
-    "astro": "^7.4.0",
-    "sharp": "^0.34.5",
-    "typescript": "^7.0.2"
+  "engines": { "node": ">=22.22.0" },
+  "overrides": {
+    "astro": "7.4.0",
+    "@astrojs/compiler-binding": "0.5.2",
+    "vite": "8.3.4",
+    "rolldown": "1.2.14",
+    "@rolldown/binding-linux-x64-gnu": "1.2.14"
   },
-  "devDependencies": { "@tailwindcss/vite": "^4.3.3", "tailwindcss": "^4.3.3" }
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/public-sans": "^5.3.0",
+    "@tailwindcss/vite": "4.3.3",
+    "astro": "7.4.0",
+    "sharp": "^0.34.5",
+    "tailwindcss": "4.3.3",
+    "typescript": "^7.0.2"
+  }
 }
 ```
+
+Pin eksak + `overrides` wajib: lihat Global Constraints (CPU tanpa AVX2).
 
 Skrip `prebuild`, `build`, dan perintah `node scripts/…` belum ada berkasnya; itu disengaja —
 `npm run dev`, `npm run typecheck`, dan `npm test` jalan lebih dulu. `npm run build` baru dipakai
@@ -143,11 +174,20 @@ sejak Task 3 punya skripnya, dan rantai lengkapnya difinalkan di Task 11.
 // astro.config.mjs
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
+import { resolveSiteUrl } from './scripts/site-url.mjs';
 
-const siteUrl = process.env.SITE_URL || 'https://adyuta.info';
-
-export default defineConfig({ site: siteUrl, vite: { plugins: [tailwindcss()] } });
+export default defineConfig({
+  site: resolveSiteUrl(),
+  trailingSlash: 'always',
+  build: { format: 'directory' },
+  vite: { plugins: [tailwindcss()] },
+});
 ```
+
+`scripts/site-url.mjs` mengekspor `PRODUCTION_SITE_URL` dan `resolveSiteUrl(env = process.env)`:
+`SITE_URL` → `VERCEL_PROJECT_PRODUCTION_URL` → `https://adyuta.info`. Pola ini sama dengan
+`pusattraining/scripts/site-url.mjs`, dan menjaga `process` tetap di luar `src/**` supaya
+`tsc --noEmit` tidak menuntut `@types/node`.
 
 `tsconfig.json`: `{ "extends": "astro/tsconfigs/strict", "include": [".astro/types.d.ts", "**/*"], "exclude": ["dist"] }`.
 
@@ -155,7 +195,7 @@ export default defineConfig({ site: siteUrl, vite: { plugins: [tailwindcss()] } 
   `logo: { horizontalLight: '/images/logo-adyuta-horizontal-light.svg', horizontalDark:
   '/images/logo-adyuta-horizontal-dark.svg', mark: '/images/logo-adyuta-mark.svg',
   stackedLight: '/images/logo-adyuta-stacked-light.png', stackedDark: '/images/logo-adyuta-stacked-dark.png' }`
-  dan `domain: siteUrl` dibaca dari env (`process.env.SITE_URL || 'https://adyuta.info'`).
+  dan `domain: resolveSiteUrl()` yang diimpor dari `../../scripts/site-url.mjs`.
 
 - [ ] **Step 4: Tulis `src/styles/tokens.css` dan `src/styles/global.css`**
 

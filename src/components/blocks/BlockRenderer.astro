@@ -1,0 +1,19 @@
+---
+const { blocks } from '../../components/blocks.ts';
+const { breadcrumbTrail } = '../../utils/paths.ts';
+---
+
+{{#blocks}}
+  {{#if block.component}}
+    {{#let Component=blocks[block.component]}}
+      {{#if Component}}
+        {{#if block.data}}
+          <section data-block="{{block.component}}">
+            {{#Component block.data /}}
+          </section>
+        {{/if}}
+      {{/if}}
+    {{/let}}
+  {{/if}}
+{{/if}}
+{{/blocks}}

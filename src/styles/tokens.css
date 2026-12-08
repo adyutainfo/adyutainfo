@@ -1,0 +1,98 @@
+/*
+ * Token desain "safety editorial".
+ * Palet jingga–tinta: jingga #F78828 adalah warna merek dari situs lama,
+ * teal hanya hidup di dalam mark logo dan tidak dipakai sebagai warna antarmuka.
+ * Setiap pasangan teks/latar diperiksa scripts/check-contrast.mjs (>= 4.5:1).
+ */
+
+:root {
+  /* fondasi gelap */
+  --ink-950: #0b1220;
+  --ink-900: #101a2b;
+  --ink-800: #1c2537;
+  --ink-700: #2a3548;
+
+  /* netral */
+  --neutral-600: #475569;
+  --neutral-500: #64748b;
+  --neutral-400: #94a3b8;
+  --neutral-300: #cbd5e1;
+  --neutral-200: #e2e8f0;
+  --neutral-100: #f1f5f9;
+  --neutral-50: #f6f7f9;
+
+  /* merek */
+  --brand-700: #b4560a;
+  --brand-600: #d96c12;
+  --brand-500: #f78828;
+  --brand-400: #ffa24d;
+  --brand-100: #ffe6cc;
+  --brand-50: #fff4e8;
+
+  /* status */
+  --signal-700: #0f5f59;
+  --signal-600: #0f766e;
+  --signal-50: #f0fdfa;
+  --warning-700: #b45309;
+  --warning-600: #d97706;
+  --warning-50: #fffbeb;
+  --danger-700: #9f1239;
+  --danger-600: #be123c;
+  --danger-50: #fff1f2;
+
+  /* semantik permukaan & teks */
+  --surface-page: #ffffff;
+  --surface-subtle: var(--neutral-50);
+  --surface-raised: #ffffff;
+  --text-primary: var(--ink-950);
+  --text-secondary: var(--neutral-600);
+  --text-tertiary: var(--neutral-500);
+  --text-inverse: #ffffff;
+  --border-default: var(--neutral-200);
+  --border-strong: var(--neutral-300);
+  --focus-ring: var(--brand-600);
+
+  /* tipografi */
+  --font-display: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Public Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Menlo', monospace;
+
+  /* skala tipe */
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: clamp(1.5rem, 2.2vw, 1.875rem);
+  --step-3: clamp(1.75rem, 2.6vw, 2.5rem);
+  --step-4: clamp(2.25rem, 4.2vw, 3.5rem);
+  --label-size: 0.75rem;
+  --label-tracking: 0.12em;
+
+  /* ruang, bentuk, bayangan */
+  --container: 1240px;
+  --gutter: 1.25rem;
+  --section-gap: clamp(3rem, 6vw, 6rem);
+  --radius-control: 12px;
+  --radius-card: 16px;
+  --radius-panel: 24px;
+  --shadow-card: 0 8px 24px rgb(15 23 42 / 0.06);
+  --shadow-card-hover: 0 16px 36px rgb(15 23 42 / 0.12);
+  --shadow-panel: 0 24px 60px rgb(15 23 42 / 0.16);
+  --reading-width: 68ch;
+
+  /* gerak */
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  --duration-fast: 150ms;
+  --duration-base: 180ms;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 2rem;
+  }
+}

@@ -67,9 +67,9 @@ bisa dipindai, jadwal yang nyata (bila datanya ada), dan tampilan yang terasa di
 | --- | --- |
 | Astro 7 + Tailwind v4 (`@tailwindcss/vite`), TypeScript | Tidak memakai `@astrojs/tailwind` atau konfigurasi v3 |
 | `npm` + `package-lock.json` | Jangan pnpm/yarn |
-| Node ≥ 22.12 | Sama seperti repo acuan |
-| Repo `adyutainfo` dipakai sebagai repo situs | README lama (template GitHub) diganti README proyek |
-| Domain fallback `https://adyuta.info`, dibaca dari `SITE_URL` | Pindah domain tanpa ubah kode |
+| Node ≥ 22.22 | Menyamai repo Astro lain di server; `node --test` butuh type stripping |
+| Versi paket dipin seperti repo lain (`astro` 7.4.0, `tailwindcss` 4.3.3, `vite` 8.3.4, `rolldown` 1.2.14) | CPU server tidak punya AVX2; binding compiler/rolldown versi lebih baru memicu SIGILL saat build. Naikkan hanya bersama seluruh repo lain |
+| Domain fallback `https://adyuta.info`, dibaca dari `SITE_URL` lewat `scripts/site-url.mjs` | Pindah domain tanpa ubah kode |
 | Konten dari situs lama milik klien | Boleh dimigrasi; aset pihak ketiga tidak |
 | Klaim (angka, PJK3, sertifikasi) harus terverifikasi | Bila belum, jangan tampilkan |
 | Tanpa backend | Cek sertifikat statis dulu |

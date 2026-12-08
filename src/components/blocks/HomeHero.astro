@@ -1,0 +1,27 @@
+---
+export const render = (props) => {
+  const { eyebrow, title, description, primaryBtn, secondaryBtn, facts, image, nextSchedule } = props;
+  let html = '<section class="home-hero" data-block="home-hero">';
+  if (eyebrow) html += '<span class="eyebrow">' + eyebrow + '</span>';
+  if (title) html += '<h1>' + title + '</h1>';
+  if (description) html += '<p>' + description + '</p>';
+  if (primaryBtn || secondaryBtn) {
+    html += '<div class="home-hero-buttons">';
+    if (primaryBtn) html += '<a href="' + primaryBtn.href + '" class="btn btn-primary">' + primaryBtn.label + '</a>';
+    if (secondaryBtn) html += '<a href="' + secondaryBtn.href + '" class="btn btn-secondary">' + secondaryBtn.label + '</a>';
+    html += '</div>';
+  }
+  if (image) html += '<img src="' + image.src + '" alt="' + (image.alt || '') + '" />';
+  if (facts && facts.length > 0) {
+    html += '<div class="home-hero-facts">';
+    for (const fact of facts) html += '<div class="fact">' + fact + '</div>';
+    html += '</div>';
+  }
+  if (nextSchedule) html += '<a href="' + nextSchedule.href + '" class="home-hero-schedule">Jadwal terdekat</a>';
+  html += '</section>';
+  return html;
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}

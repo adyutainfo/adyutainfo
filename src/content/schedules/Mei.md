@@ -1,0 +1,19 @@
+---
+
+title: "Jadwal Pelatihan Mei 2027"
+
+draft: false
+
+month: "Mei"
+
+trainingCount: 1
+
+---
+
+
+## Operator Crane Kelas I
+
+- **2027-05-24–2027-05-28**: 24-28 Mei 2027
+   - Durasi: 5 hari
+   - Hari: Senin – Jumat
+   - JP: 50

@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { trainingPath, categoryPath, publishedTrainings, trainingBreadcrumb, groupTrainingsByCategory } from '../src/utils/trainings.ts';
+
+test('path pelatihan dan kategori', () => {
+  assert.equal(trainingPath('operator-forklift'), 'https://adyuta.info/pelatihan/operator-forklift/');
+  assert.equal(categoryPath('sertifikasi'), 'https://adyuta.info/kategori/sertifikasi/');
+});
+
+test('draft tidak pernah muncul di daftar', () => {
+  const rows = [{ data: { draft: true } }, { data: { draft: false } }];
+  assert.equal(publishedTrainings(rows).length, 1);
+});
+
+test('breadcrumb selalu berakhir di pelatihan', () => {
+  const trail = trainingBreadcrumb({ data: { title: 'X', slug: 'x' } } as never,
+    { data: { title: 'Sertifikasi', slug: 'sertifikasi' } } as never);
+  assert.deepEqual(trail.map((i) => i.href), ['https://adyuta.info/pelatihan/', 'https://adyuta.info/kategori/sertifikasi/', 'https://adyuta.info/pelatihan/x/']);
+});

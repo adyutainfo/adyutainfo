@@ -1,0 +1,14 @@
+---
+export const render = (props) => {
+  const { eyebrow, title, description, image } = props;
+  let html = '';
+  if (eyebrow) html += '<span class="eyebrow">' + eyebrow + '</span>';
+  if (title) html += '<h1>' + title + '</h1>';
+  if (description) html += '<p>' + description + '</p>';
+  if (image) html += '<img src="' + image + '" alt="' + (image.alt || '') + '" />';
+  return html;
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}

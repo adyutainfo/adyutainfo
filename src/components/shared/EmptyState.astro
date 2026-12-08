@@ -1,0 +1,13 @@
+---
+export const render = (props) => {
+  const { title, description, image } = props;
+  let html = '<div class="empty-state">';
+  if (title) html += '<h3>' + title + '</h3>';
+  if (description) html += '<p>' + description + '</p>';
+  html += '</div>';
+  return html;
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}
