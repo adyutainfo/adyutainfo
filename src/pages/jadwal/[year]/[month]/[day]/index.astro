@@ -1,0 +1,24 @@
+---
+import SiteLayout from '../../../../../layouts/SiteLayout.astro';
+import ScheduleCard from '../../../../../components/shared/ScheduleCard.astro';
+import { loadScheduleData, formatScheduleDate, formatMonth } from '../../../../../lib/training-catalog';
+import { site } from '../../../../../config/site';
+export async function getStaticPaths() {
+ const schedules=await loadScheduleData();
+ const keys=[...new Set(schedules.map((s)=>s.startDate))];
+ return keys.map((date)=>{const [year,month,day]=date.split('-');return {params:{year,month,day},props:{year,month,day,schedules:schedules.filter((s)=>s.startDate===date)}};});
+}
+const {year,month,day,schedules}=Astro.props;
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jakarta'});
+const date=`${year}-${month}-${day}`;
+const label=formatScheduleDate(date,date);
+const canonical=new URL(`/jadwal/${year}/${month}/${day}/`,site.domain).href;
+---
+<SiteLayout title={`Jadwal Pelatihan ${label} | ${site.name}`} description={`Daftar batch pelatihan Adyuta tanggal ${label}.`} canonical={canonical} active="jadwal">
+<section class="catalog-hero"><div class="catalog-container">
+<p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span><a href={`/jadwal/${year}/${month}/`}>{formatMonth(`${year}-${month}`)}</a><span>/</span>{day}</p>
+<p class="catalog-overline">JADWAL HARIAN</p><h1>Jadwal pelatihan {label}.</h1><p class="catalog-lead">Pilih program untuk melihat detail batch dan informasi pelaksanaannya.</p>
+<div class="catalog-hero-stats"><span><strong>{schedules.length}</strong> jadwal tersedia</span></div>
+</div></section>
+<section class="catalog-section"><div class="catalog-container"><div class="schedule-list">{schedules.map((schedule)=><ScheduleCard schedule={schedule} today={today}/>)}</div></div></section>
+</SiteLayout>
