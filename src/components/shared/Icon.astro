@@ -1,0 +1,9 @@
+---
+export const render = (props) => {
+  const { name, size = 16 } = props;
+  return '<svg class="icon-' + name + '" width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 3L2 12h3v9L12 21l9-3v-3L21 12l-3 9V3L12 3z"/></svg>';
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}

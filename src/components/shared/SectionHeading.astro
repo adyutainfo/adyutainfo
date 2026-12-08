@@ -1,0 +1,14 @@
+---
+export const render = (props) => {
+  const { eyebrow, title, description, align } = props;
+  let html = '';
+  if (eyebrow) html += '<span class="eyebrow">' + eyebrow + '</span>';
+  if (title) html += '<h2>' + title + '</h2>';
+  if (description) html += '<p>' + description + '</p>';
+  if (align === 'center') html += '<div class="align-center">';
+  return html + (align === 'center' ? '</div>' : '');
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}

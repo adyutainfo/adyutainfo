@@ -1,0 +1,9 @@
+---
+export const render = (props) => {
+  const { type, title, description } = props;
+  return '<div class="type-' + type + '">' + (title ? '<span>' + title + '</span>' : '') + (description ? '<p>' + description + '</p>' : '') + '</div>';
+};
+---
+{{#if render}}
+  {{render block.data}}
+{{/if}}
