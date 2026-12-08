@@ -167,3 +167,23 @@
 @media(max-width:1000px){.catalog-footer-main{grid-template-columns:1fr 1fr 1fr}.catalog-footer-brand{grid-column:1/-1}}
 @media(max-width:700px){.catalog-footer-main{grid-template-columns:1fr 1fr;gap:24px}.catalog-footer-brand{grid-column:1/-1}.catalog-footer-intro{grid-column:1/-1}.catalog-footer-column{grid-row:auto}}
 @media(max-width:420px){.catalog-footer-main{grid-template-columns:1fr}.catalog-footer-column{grid-column:1}}
+
+
+/* Registration panel in the training detail hero */
+.training-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,.72fr);align-items:center;gap:clamp(36px,6vw,84px)}
+.training-hero-copy{min-width:0}
+.training-hero-copy .catalog-button{margin-top:28px}
+.hero-training__registration{scroll-margin-top:110px;padding:28px;border:1px solid #e2e8ef;border-radius:12px;background:#fff;box-shadow:0 20px 55px #17263a12}
+.hero-training__registration .catalog-overline{margin-bottom:10px}
+.hero-training__registration h2{margin:0;color:#142238;font:750 clamp(23px,2.4vw,30px)/1.15 var(--font-display);letter-spacing:-.035em}
+.registration-intro{margin:12px 0 20px;color:#647184;font-size:12px;line-height:1.7}
+.training-registration-form{display:grid;gap:13px}
+.training-registration-form label{display:grid;gap:7px;color:#27364a;font-size:11px;font-weight:750}
+.training-registration-form label span{display:inline;color:#8792a1;font-size:10px;font-weight:500}
+.training-registration-form input,.training-registration-form select{width:100%;min-height:43px;padding:0 12px;border:1px solid #dce3ea;border-radius:6px;background:#fff;color:#17263a;font:500 12px var(--font-body)}
+.training-registration-form input:focus,.training-registration-form select:focus{outline:2px solid #f5a15a;outline-offset:1px;border-color:#d96c12}
+.registration-submit{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;margin-top:4px;padding:0 14px;border:0;border-radius:7px;background:#e9781c;color:#fff;font:800 12px var(--font-body);cursor:pointer}
+.registration-submit:hover{background:#c45d0d}
+.registration-disclaimer{color:#8490a0;font-size:9px;line-height:1.6}
+@media(max-width:850px){.training-hero-grid{grid-template-columns:1fr;gap:34px}.hero-training__registration{max-width:560px}}
+@media(max-width:520px){.hero-training__registration{padding:21px}.training-hero-grid{gap:28px}}
