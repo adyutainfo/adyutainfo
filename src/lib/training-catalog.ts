@@ -90,7 +90,7 @@ async function readScheduleFile(filename: string, source: 'training' | 'paa'): P
     const sourceLabel = source === 'paa' ? 'Pesawat Angkat dan Angkut (PAA)' : 'Pelatihan K3';
     return {
       id: `${source}-${index + 1}`,
-      slug: `${slugify(program)}-${startDate}-${source}`,
+      slug: slugify(program),
       source,
       sourceLabel,
       month: row.Bulan || '',
@@ -113,7 +113,16 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
     readScheduleFile('jadwal-training.csv', 'training'),
     readScheduleFile('jadwal-paa.csv', 'paa'),
   ]);
-  return [...training, ...paa].sort((a, b) => a.startDate.localeCompare(b.startDate) || a.program.localeCompare(b.program));
+  const combined = [...training, ...paa].sort((a, b) => a.startDate.localeCompare(b.startDate) || a.program.localeCompare(b.program));
+  const seen = new Map<string, number>();
+  for (const item of combined) {
+    const dateKey = item.startDate.replace(/-/g, '/');
+    const key = `${dateKey}/${item.slug}`;
+    const count = (seen.get(key) ?? 0) + 1;
+    seen.set(key, count);
+    if (count > 1) item.slug = `${item.slug}-${count}`;
+  }
+  return combined;
 }
 
 export async function loadTrainingCatalog(): Promise<TrainingProgram[]> {
