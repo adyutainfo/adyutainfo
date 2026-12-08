@@ -1,0 +1,41 @@
+---
+import SiteLayout from '../../../../layouts/SiteLayout.astro';
+import { loadScheduleData, formatScheduleDate } from '../../../../lib/training-catalog';
+import { site, whatsappLink } from '../../../../config/site';
+
+export async function getStaticPaths() {
+  const schedules = await loadScheduleData();
+  return schedules.map((schedule) => ({
+    params: { year: schedule.startDate.slice(0, 4), slug: schedule.slug },
+    props: { schedule },
+  }));
+}
+const { schedule } = Astro.props;
+const year = schedule.startDate.slice(0, 4);
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
+const status = schedule.endDate < today ? 'Selesai' : schedule.startDate <= today ? 'Berlangsung' : 'Akan datang';
+const canonical = new URL(`/jadwal/${year}/${schedule.slug}/`, site.domain).href;
+const message = `Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.program} tanggal ${formatScheduleDate(schedule.startDate, schedule.endDate)}.`;
+---
+<SiteLayout title={`Jadwal ${schedule.program} ${year} | ${site.name}`} description={`Detail jadwal ${schedule.program}, ${formatScheduleDate(schedule.startDate, schedule.endDate)}. Informasi program pelatihan Adyuta.`} canonical={canonical} active="jadwal">
+  <section class="catalog-hero catalog-detail-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span> {schedule.program}</p>
+      <p class="catalog-overline">{schedule.sourceLabel}{schedule.field ? ` / ${schedule.field}` : ''}</p>
+      <h1>{schedule.program}</h1>
+      <p class="catalog-lead">Jadwal pelaksanaan: {formatScheduleDate(schedule.startDate, schedule.endDate)}{schedule.days ? ` · ${schedule.days}` : ''}.</p>
+      <div class="catalog-hero-stats"><span><strong>{status}</strong> status jadwal</span>{schedule.duration && <span><strong>{schedule.duration}</strong> hari pelatihan</span>{schedule.jp && <span><strong>{schedule.jp}</strong> JP</span>}</div>
+      <a class="catalog-button" href={whatsappLink(message)} target="_blank" rel="noopener noreferrer">Tanyakan jadwal ini <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="catalog-section"><div class="catalog-container">
+    <div class="catalog-section-heading"><div><p class="catalog-overline">INFORMASI PELAKSANAAN</p><h2>Detail jadwal</h2></div></div>
+    <div class="program-grid">
+      <article class="program-card"><p class="catalog-overline">TANGGAL PELAKSANAAN</p><h2>{formatScheduleDate(schedule.startDate, schedule.endDate)}</h2><p class="program-card-meta">{schedule.days || 'Tanggal sesuai kalender pelatihan'}</p></article>
+      <article class="program-card"><p class="catalog-overline">JENIS PROGRAM</p><h2>{schedule.sourceLabel}</h2><p class="program-card-meta">{schedule.field || 'Bidang pelatihan'}</p></article>
+      <article class="program-card"><p class="catalog-overline">DURASI & JAM PELAJARAN</p><h2>{schedule.duration ? `${schedule.duration} hari` : 'Mengikuti program'}</h2><p class="program-card-meta">{schedule.jp ? `${schedule.jp} JP` : 'Informasi JP dapat dikonfirmasi kepada tim kami.'}</p></article>
+    </div>
+    {schedule.note && <p class="catalog-lead">{schedule.note}</p>}
+    <a class="catalog-back-link" href={`/pelatihan/${schedule.programSlug}/`}>Lihat detail program pelatihan →</a>
+  </div></section>
+</SiteLayout>
