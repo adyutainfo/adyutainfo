@@ -16,7 +16,7 @@ const structuredData = {
       '@id': `${canonicalUrl}#organization`,
       name: site.name,
       url: canonicalUrl,
-      logo: new URL('/images/logo-adyuta.png', site.domain).href,
+      logo: new URL(site.logo.horizontalDark, site.domain).href,
       email: site.email,
       telephone: site.whatsappDisplay,
       address: {
@@ -48,8 +48,8 @@ const structuredData = {
     <meta name="description" content={pageDescription} />
     <meta name="theme-color" content="#101a2b" />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/png" href="/images/favicon-adyuta.png" />
-    <link rel="preload" as="image" href="/images/logo-adyuta.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/images/logo-adyuta-horizontal-dark.svg" />
     <title>{pageTitle}</title>
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="id_ID" />
@@ -71,7 +71,7 @@ const structuredData = {
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="/" aria-label={`Beranda ${site.name}`}>
-          <img src="/images/logo-adyuta.png" alt={`Logo ${site.name}`} width="190" height="72" />
+          <img src="/images/logo-adyuta-horizontal-dark.svg" alt={`Logo ${site.name}`} width="190" height="72" />
         </a>
         <nav class="main-nav" aria-label="Navigasi utama">
           <a href="#tentang">Tentang</a>
@@ -196,7 +196,7 @@ const structuredData = {
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <a class="footer-brand" href="/"><img src="/images/logo-adyuta.png" alt={`Logo ${site.name}`} width="150" height="57" /></a>
+        <a class="footer-brand" href="/"><img src="/images/logo-adyuta-horizontal-light.svg" alt={`Logo ${site.name}`} width="150" height="57" /></a>
         <p>© {new Date().getFullYear()} {site.name}. Hak cipta dilindungi.</p>
         <a href="#konten">Kembali ke atas ↑</a>
       </div>
@@ -292,7 +292,7 @@ const structuredData = {
   .contact-details a:hover { color: #ffb16f; }
   .site-footer { background: #0b1422; }
   .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 96px; }
-  .footer-brand img { width: 145px; filter: brightness(0) invert(1); }
+  .footer-brand img { width: 145px; }
   .footer-inner p { margin: 0; color: #8491a2; font-size: 10px; }
   .footer-inner a { color: #c3ccd6; font-size: 10px; }
   @media (max-width: 900px) {
