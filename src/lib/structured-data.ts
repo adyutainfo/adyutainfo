@@ -90,7 +90,7 @@ export function createItemList(items: Array<{ name: string; url: string }>, id: 
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      url: item.url,
+      item: item.url,
     })),
   };
 }
