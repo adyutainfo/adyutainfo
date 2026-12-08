@@ -94,6 +94,7 @@ Halaman glosarium menghasilkan schema.org `DefinedTerm`. Nama, kode istilah, des
 - Breadcrumb harus mengikuti struktur navigasi dan URL.
 - Sitemap dibuat otomatis dari route dan koleksi yang dipublikasikan.
 - Halaman draft tidak dibuat menjadi route publik atau sitemap.
+- Detail program yang belum memiliki isi editorial substantif diberi `noindex,follow` dan tidak dimasukkan ke sitemap. Setelah narasi program disusun dan ditinjau, halaman dapat dibuka untuk indeks dengan menambahkan konten Markdown yang layak.
 - Gambar konten harus mempunyai alt text yang menjelaskan fungsi atau isi gambar.
 
 ## Pemeriksaan sebelum merge/deploy
