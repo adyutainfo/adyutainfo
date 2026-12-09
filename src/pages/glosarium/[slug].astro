@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 }
 
 const { term } = Astro.props;
-const headings = term.data.contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: block.text.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }));
+const headings = term.data.contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: block.text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }));
 const canonical = new URL(`/glosarium/${term.id}/`, site.domain).href;
 const title = `${term.data.title} | Glosarium K3 ${site.shortName}`;
 const description = term.data.description;
