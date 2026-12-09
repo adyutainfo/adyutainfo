@@ -8,12 +8,15 @@ month: "Maret"
 
 trainingCount: 1
 
+contentBlocks:
+  - type: heading
+    level: 2
+    text: "Operator Crane Kelas I"
+  - type: list
+    ordered: false
+    items:
+      - "2027-03-01–2027-03-05: 01-05 Maret 2027"
+      - "Durasi: 5 hari"
+      - "Hari: Senin – Jumat"
+      - "JP: 50"
 ---
-
-
-## Operator Crane Kelas I
-
-- **2027-03-01–2027-03-05**: 01-05 Maret 2027
-   - Durasi: 5 hari
-   - Hari: Senin – Jumat
-   - JP: 50
