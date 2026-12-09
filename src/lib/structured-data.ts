@@ -5,19 +5,94 @@ export interface BreadcrumbItem {
   item: string;
 }
 
-interface PageGraphOptions {
+export interface MentionedTerm {
+  id: string;
+  title: string;
+  description: string;
+  termCode?: string;
+  alternateNames?: string[];
+}
+
+export interface PageGraphOptions {
   url: string;
   title: string;
   description: string;
   breadcrumbs?: BreadcrumbItem[];
   primaryEntity?: Record<string, unknown>;
-  mentionedTerms?: Array<{ id: string; title: string; description: string; termCode?: string; alternateNames?: string[] }>;
+  mentionedTerms?: MentionedTerm[];
+  pageType?: 'WebPage' | 'CollectionPage' | 'AboutPage' | 'ContactPage';
+}
+
+export interface CourseInstanceInput {
+  id: string;
+  name: string;
+  url: string;
+  startDate: string;
+  endDate: string;
+  courseMode?: string;
+  location?: Record<string, unknown>;
+}
+
+export interface CourseGraphOptions {
+  page: PageGraphOptions;
+  course: {
+    id: string;
+    name: string;
+    description: string;
+    url: string;
+    image?: string;
+    courseCode?: string;
+  };
+  instances?: CourseInstanceInput[];
+  faq?: Array<{ question: string; answer: string }>;
 }
 
 const homeUrl = new URL('/', site.domain).href;
-const organizationId = `${homeUrl}#organization`;
-const websiteId = `${homeUrl}#website`;
+export const organizationId = `${homeUrl}#organization`;
+export const websiteId = `${homeUrl}#website`;
 
+function organizationNode(): Record<string, unknown> {
+  return {
+    '@type': 'Organization',
+    '@id': organizationId,
+    name: site.legalName,
+    legalName: site.legalName,
+    url: homeUrl,
+    logo: {
+      '@type': 'ImageObject',
+      url: new URL(site.logo.horizontalDark, site.domain).href,
+    },
+    email: site.email,
+    telephone: site.whatsappDisplay,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: site.address.street,
+      addressLocality: site.address.city,
+      addressRegion: site.address.province,
+      addressCountry: site.address.country,
+      ...(site.address.postalCode ? { postalCode: site.address.postalCode } : {}),
+    },
+    sameAs: Object.values(site.socials),
+  };
+}
+
+function websiteNode(): Record<string, unknown> {
+  return {
+    '@type': 'WebSite',
+    '@id': websiteId,
+    name: site.legalName,
+    url: homeUrl,
+    inLanguage: 'id-ID',
+    publisher: { '@id': organizationId },
+  };
+}
+
+function termFragmentId(pageUrl: string, termId: string): string {
+  const safeId = termId.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+  return `${pageUrl}#term-${safeId}`;
+}
+
+/** Creates the shared, connected graph used by every page rendered through SiteLayout. */
 export function createPageGraph({
   url,
   title,
@@ -25,36 +100,15 @@ export function createPageGraph({
   breadcrumbs = [],
   primaryEntity,
   mentionedTerms = [],
+  pageType = 'WebPage',
 }: PageGraphOptions): Record<string, unknown> {
+  const pageId = `${url}#webpage`;
   const graph: Record<string, unknown>[] = [
+    organizationNode(),
+    websiteNode(),
     {
-      '@type': 'Organization',
-      '@id': organizationId,
-      name: site.name,
-      url: homeUrl,
-      logo: new URL(site.logo.horizontalDark, site.domain).href,
-      email: site.email,
-      telephone: site.whatsappDisplay,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: site.address.street,
-        addressLocality: site.address.city,
-        addressRegion: site.address.province,
-        addressCountry: site.address.country,
-      },
-      sameAs: Object.values(site.socials),
-    },
-    {
-      '@type': 'WebSite',
-      '@id': websiteId,
-      name: site.name,
-      url: homeUrl,
-      inLanguage: 'id-ID',
-      publisher: { '@id': organizationId },
-    },
-    {
-      '@type': 'WebPage',
-      '@id': `${url}#webpage`,
+      '@type': pageType,
+      '@id': pageId,
       url,
       name: title,
       description,
@@ -62,8 +116,8 @@ export function createPageGraph({
       isPartOf: { '@id': websiteId },
       about: { '@id': organizationId },
       ...(breadcrumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
-      ...(primaryEntity ? { mainEntity: { '@id': (primaryEntity['@id'] as string) || url + '#primary' } } : {}),
-      ...(mentionedTerms.length ? { mentions: mentionedTerms.map((term) => ({ '@id': new URL(`/glosarium/${term.id}/#term`, site.domain).href })) } : {}),
+      ...(primaryEntity?.['@id'] ? { mainEntity: { '@id': primaryEntity['@id'] } } : {}),
+      ...(mentionedTerms.length ? { mentions: mentionedTerms.map((term) => ({ '@id': termFragmentId(url, term.id) })) } : {}),
     },
   ];
 
@@ -81,25 +135,81 @@ export function createPageGraph({
   }
 
   if (primaryEntity) {
-    if (mentionedTerms.length) {
-      primaryEntity.mentions = mentionedTerms.map((term) => ({ '@id': new URL(`/glosarium/${term.id}/#term`, site.domain).href }));
-    }
-    graph.push(primaryEntity);
-  }
-  for (const term of mentionedTerms) {
-    const termUrl = new URL(`/glosarium/${term.id}/`, site.domain).href;
     graph.push({
-      '@type': 'DefinedTerm',
-      '@id': `${termUrl}#term`,
-      name: term.title,
-      description: term.description,
-      url: termUrl,
-      ...(term.termCode ? { termCode: term.termCode } : {}),
-      ...(term.alternateNames?.length ? { alternateName: term.alternateNames } : {}),
-      inDefinedTermSet: { '@id': new URL('/glosarium/#defined-term-set', site.domain).href },
+      ...primaryEntity,
+      ...(mentionedTerms.length
+        ? { mentions: mentionedTerms.map((term) => ({ '@id': termFragmentId(url, term.id) })) }
+        : {}),
     });
   }
+
+  // DefinedTerm nodes are page-local: no standalone glossary URL or route is implied.
+  for (const term of mentionedTerms) {
+    graph.push({
+      '@type': 'DefinedTerm',
+      '@id': termFragmentId(url, term.id),
+      name: term.title,
+      description: term.description,
+      ...(term.termCode ? { termCode: term.termCode } : {}),
+      ...(term.alternateNames?.length ? { alternateName: term.alternateNames } : {}),
+      inLanguage: 'id-ID',
+    });
+  }
+
   return { '@context': 'https://schema.org', '@graph': graph };
+}
+
+/** Adds Course and CourseInstance nodes to the shared page graph. */
+export function createCourseGraph({
+  page,
+  course,
+  instances = [],
+  faq = [],
+}: CourseGraphOptions): Record<string, unknown> {
+  const courseNode: Record<string, unknown> = {
+    '@type': 'Course',
+    '@id': course.id,
+    name: course.name,
+    description: course.description,
+    url: course.url,
+    inLanguage: 'id-ID',
+    provider: { '@id': organizationId },
+    ...(course.image ? { image: course.image } : {}),
+    ...(course.courseCode ? { courseCode: course.courseCode } : {}),
+    ...(instances.length ? { hasCourseInstance: instances.map((instance) => ({ '@id': instance.id })) } : {}),
+  };
+
+  const graph = createPageGraph({
+    ...page,
+    primaryEntity: courseNode,
+  });
+  const nodes = graph['@graph'] as Record<string, unknown>[];
+  for (const instance of instances) {
+    nodes.push({
+      '@type': 'CourseInstance',
+      '@id': instance.id,
+      name: instance.name,
+      url: instance.url,
+      startDate: instance.startDate,
+      endDate: instance.endDate,
+      inLanguage: 'id-ID',
+      about: { '@id': course.id },
+      ...(instance.courseMode ? { courseMode: instance.courseMode } : {}),
+      ...(instance.location ? { location: instance.location } : {}),
+    });
+  }
+  if (faq.length) {
+    nodes.push({
+      '@type': 'FAQPage',
+      '@id': `${page.url}#faq`,
+      mainEntity: faq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
+      })),
+    });
+  }
+  return graph;
 }
 
 export function createItemList(items: Array<{ name: string; url: string }>, id: string) {
@@ -111,7 +221,7 @@ export function createItemList(items: Array<{ name: string; url: string }>, id: 
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: item.url,
+      url: item.url,
     })),
   };
 }
