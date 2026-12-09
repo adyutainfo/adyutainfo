@@ -137,6 +137,12 @@ contentBlocks:
     text: "7. Sistem pembumian dan proteksi petir"
   - type: paragraph
     text: "Peserta mengenali fungsi pembumian dalam keselamatan instalasi dan perlindungan terhadap bahaya listrik. Pembahasan juga dapat mencakup sistem proteksi petir, inspeksi, dan pemeliharaan berdasarkan standar teknis yang berlaku."
+  - type: cta
+    eyebrow: "KONSULTASI KEBUTUHAN K3 LISTRIK"
+    title: "Sedang menyiapkan personel untuk pengawasan K3 listrik?"
+    text: "Ceritakan jenis instalasi dan kegiatan kelistrikan di tempat kerja, tanggung jawab calon peserta, serta kebutuhan kompetensi perusahaan. Tim Adyuta dapat membantu menjelaskan informasi program, jadwal, dan hal-hal yang perlu diverifikasi sebelum pendaftaran."
+    buttonLabel: "Konsultasikan program ini"
+    href: "#pendaftaran"
   - type: heading
     level: 3
     text: "8. Instalasi penerangan dan instalasi ruang khusus"
