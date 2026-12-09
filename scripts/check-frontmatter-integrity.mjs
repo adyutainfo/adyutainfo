@@ -44,6 +44,12 @@ for (const collection of collections) {
       continue;
     }
 
+    const frontmatter = lines.slice(1, delimiters[1]).join('\n');
+    const markdownViolations = findMarkdownInFrontmatter(frontmatter);
+    for (const violation of markdownViolations) {
+      errors.push(label + ': sintaks Markdown tidak boleh berada di frontmatter (baris ' + (violation.line + 2) + '): ' + violation.reason);
+    }
+
     const body = lines.slice(delimiters[1] + 1).join('\n').trim();
     if (!body) continue;
 
@@ -78,4 +84,25 @@ async function markdownFiles(directory) {
 
 function relative(from, to) {
   return path.relative(from, to).split(path.sep).join('/');
+}
+
+function findMarkdownInFrontmatter(source) {
+  const patterns = [
+    { regex: /!?\[[^\]\n]+\]\([^\)\n]+\)/g, reason: 'tautan atau gambar Markdown' },
+    { regex: /\*\*[^*\n]+\*\*|__[^_\n]+__/g, reason: 'teks tebal Markdown' },
+    { regex: /(?<!\*)\*[^*\n]+\*(?!\*)|(?<!_)_[^_\n]+_(?!_)/g, reason: 'teks miring Markdown' },
+    { regex: /~~[^~\n]+~~/g, reason: 'teks coret Markdown' },
+    { regex: /`{1,3}[^\n`]+`{1,3}/g, reason: 'kode inline Markdown' },
+    { regex: /^\s{0,3}#{1,6}\s+\S/gm, reason: 'heading Markdown' },
+    { regex: /^\s{0,3}>\s+\S/gm, reason: 'blockquote Markdown' },
+    { regex: /^\s{0,3}(?:\*\s+|\+\s+)\S/gm, reason: 'daftar Markdown (gunakan struktur YAML)' },
+    { regex: /^\s{0,3}`{3,}.*$/gm, reason: 'code fence Markdown' },
+  ];
+  const violations = [];
+  for (const { regex, reason } of patterns) {
+    for (const match of source.matchAll(regex)) {
+      violations.push({ line: source.slice(0, match.index).split('\n').length - 1, reason });
+    }
+  }
+  return violations;
 }
