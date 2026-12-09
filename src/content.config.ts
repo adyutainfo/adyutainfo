@@ -73,22 +73,4 @@ const guides = defineCollection({
   schema: z.object(editorialFields),
 });
 
-const glossary = defineCollection({
-  loader: glob({ base: './src/content/glossary', pattern: '**/*.md' }),
-  schema: z.object({
-    ...identityFields,
-    ...publicationDateFields,
-    contentBlocks: z.array(contentBlockSchema).default([]),
-    title: z.string().min(2),
-    description: z.string().min(30).max(320),
-    termCode: z.string().optional(),
-    alternateNames: z.array(z.string()).default([]),
-    category: z.string().default('Keselamatan dan Kesehatan Kerja'),
-    relatedTerms: z.array(z.string()).default([]),
-    references: z.array(z.object({ name: z.string(), url: z.string().url().optional() })).default([]),
-    draft: z.boolean().default(false),
-    reviewedAt: z.coerce.date().optional(),
-  }),
-});
-
-export const collections = { trainings, articles, guides, glossary };
+export const collections = { trainings, articles, guides };
