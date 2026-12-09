@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Kebakaran"
 description: "Pelatihan Petugas Damkar Kelas D mengacu pada Paket D atau tingkat Dasar I dalam KEP.186/MEN/1999, untuk Petugas Peran Kebakaran dengan materi dasar K3, teori api, pencegahan, sistem proteksi, prosedur darurat, dan praktik APAR/hidran selama 25 JP."
 excerpt: "Pembinaan tingkat Dasar I (Paket D) bagi Petugas Peran Kebakaran, dengan 25 jam pelajaran untuk identifikasi bahaya, pemadaman tahap awal, evakuasi, dan pengamanan lokasi."
+definition: "Pelatihan Petugas Pemadam Kebakaran Kelas D adalah program pembinaan untuk memberikan pengetahuan dasar kepada petugas mengenai pencegahan kebakaran, respons awal, pengenalan sarana proteksi, prosedur pelaporan, dan evakuasi sesuai tugas serta batas kompetensi yang ditetapkan."
+glossary:
+  - term: "Pencegahan Kebakaran"
+    definition: "Upaya mengenali dan mengendalikan sumber penyalaan serta kondisi yang dapat memicu kebakaran."
+  - term: "Alarm Kebakaran"
+    definition: "Perangkat untuk mendeteksi atau memberi peringatan kepada penghuni ketika terjadi indikasi kebakaran."
+  - term: "Respons Awal"
+    definition: "Tindakan pertama yang dilakukan sesuai prosedur untuk melindungi jiwa dan mengaktifkan sistem tanggap darurat."
 audience:
   - "Tenaga kerja yang ditunjuk perusahaan sebagai Petugas Peran Kebakaran di unit kerjanya."
   - "Karyawan yang diberi tugas tambahan untuk mengenali bahaya kebakaran dan melakukan respons awal sesuai prosedur."
@@ -58,7 +66,7 @@ faq:
     answer: "Tidak. Halaman ini membahas kursus teknis penanggulangan kebakaran untuk unit K3 di tempat kerja berdasarkan KEP.186/MEN/1999. Pendidikan aparatur pemadam kebakaran pemerintah daerah memiliki kerangka penyelenggaraan tersendiri."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas Damkar Kelas D adalah pembinaan tingkat Dasar I (Paket D) dalam kursus teknis penanggulangan kebakaran di tempat kerja. Berdasarkan KEP.186/MEN/1999, jenjang ini berkaitan dengan persyaratan Petugas Peran Kebakaran, yaitu tenaga kerja yang ditunjuk dan diberi tugas tambahan untuk mengidentifikasi sumber bahaya serta melakukan upaya penanggulangan kebakaran di unit kerjanya."
+    text: "Pelatihan Petugas Pemadam Kebakaran Kelas D adalah program pembinaan untuk memberikan pengetahuan dasar kepada petugas mengenai pencegahan kebakaran, respons awal, pengenalan sarana proteksi, prosedur pelaporan, dan evakuasi sesuai tugas serta batas kompetensi yang ditetapkan."
   - type: note
     variant: warning
     title: "Paket D adalah tingkat Dasar I"
