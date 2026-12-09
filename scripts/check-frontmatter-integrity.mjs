@@ -1,88 +1,50 @@
-// Memastikan setiap berkas konten benar-benar menaruh seluruh datanya di dalam frontmatter.
-// Konten di luar frontmatter tidak pernah dirender oleh layout, sehingga apa pun yang berada
-// di body (termasuk frontmatter yang terpotong akibat delimiter "---" nyasar) adalah data hilang.
+// Enforce that every content .md file is a single YAML metadata document.
+// The .md extension is retained for Astro collection compatibility; Markdown formatting and body are forbidden.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const contentRoot = path.resolve('src/content');
-// Editorial collections (articles/guides/trainings/glossary) render Markdown bodies.
-// This legacy guard applies only to block-driven page and service records.
-const collections = ['pages', 'services'];
-const frontmatterKeyPattern = /^(?:id|slug|parent|ulid|title|description|pubDate|updatedDate|draft|image|featuredImage|featuredImageAlt|socialImage|contentType|serviceArea|relatedArticles|relatedType|relatedId|blocks):\s/m;
 const errors = [];
 let checked = 0;
 
-// Reject Markdown presentation syntax in metadata across every editorial collection.
-// The body remains Markdown-capable; only the YAML frontmatter is checked here.
 for (const file of await markdownFiles(contentRoot)) {
-    const source = await readFile(file, 'utf8');
-    const lines = source.split(/\r?\n/);
-    if (lines[0]?.trim() !== '---') continue;
-    const closing = lines.findIndex((line, index) => index > 0 && /^---\s*$/.test(line));
-    if (closing < 0) continue;
-    const frontmatter = lines.slice(1, closing).join('\n');
-  for (const violation of findMarkdownInFrontmatter(frontmatter)) {
-    errors.push(relative(process.cwd(), file) + ': sintaks Markdown tidak boleh berada di frontmatter (baris ' + (violation.line + 2) + '): ' + violation.reason);
+  checked++;
+  const source = await readFile(file, 'utf8');
+  const lines = source.split(/\r?\n/);
+  const label = relative(process.cwd(), file);
+
+  if (lines[0]?.trim() !== '---') {
+    errors.push(label + ': baris pertama harus "---"; seluruh isi file wajib berupa YAML frontmatter');
+    continue;
   }
-}
 
-for (const collection of collections) {
-  for (const file of await markdownFiles(path.join(contentRoot, collection))) {
-    checked++;
-    const source = await readFile(file, 'utf8');
-    const lines = source.split(/\r?\n/);
-    const label = relative(process.cwd(), file);
+  const delimiters = [];
+  lines.forEach((line, index) => {
+    if (/^---\s*$/.test(line)) delimiters.push(index);
+  });
 
-    if (lines[0]?.trim() !== '---') {
-      errors.push(label + ': baris pertama harus "---" (frontmatter wajib berada di awal berkas)');
-      continue;
-    }
+  if (delimiters.length !== 2) {
+    errors.push(label + ': harus memiliki tepat dua delimiter "---" (pembuka dan penutup); ditemukan ' + delimiters.length);
+    continue;
+  }
 
-    const delimiters = [];
-    lines.forEach((line, index) => {
-      if (/^---\s*$/.test(line)) delimiters.push(index);
-    });
+  const yaml = lines.slice(1, delimiters[1]).join('\n');
+  for (const violation of findMarkdownInYaml(yaml)) {
+    errors.push(label + ': format Markdown dilarang; gunakan data YAML (baris ' + (violation.line + 2) + '): ' + violation.reason);
+  }
 
-    if (delimiters.length < 2) {
-      errors.push(label + ': frontmatter tidak ditutup; tambahkan baris "---" penutup');
-      continue;
-    }
-
-    if (delimiters.length > 2) {
-      errors.push(
-        label + ': ditemukan ' + delimiters.length + ' baris "---" pada baris ' +
-        delimiters.map((index) => index + 1).join(', ') +
-        '; frontmatter hanya boleh dibuka dan ditutup sekali. Hapus delimiter berlebih setelah baris ' +
-        (delimiters[1] + 1) + ' dan pindahkan isinya ke dalam frontmatter',
-      );
-      continue;
-    }
-
-    const frontmatter = lines.slice(1, delimiters[1]).join('\n');
-    const markdownViolations = findMarkdownInFrontmatter(frontmatter);
-    for (const violation of markdownViolations) {
-      errors.push(label + ': sintaks Markdown tidak boleh berada di frontmatter (baris ' + (violation.line + 2) + '): ' + violation.reason);
-    }
-
-    const body = lines.slice(delimiters[1] + 1).join('\n').trim();
-    if (!body) continue;
-
-    const truncatedFrontmatter = frontmatterKeyPattern.test(body);
-    errors.push(
-      label + ': ada konten setelah frontmatter penutup (mulai baris ' + (delimiters[1] + 2) + ')' +
-      (truncatedFrontmatter
-        ? '. Isi tersebut tampak seperti frontmatter yang terpotong (mis. key "blocks:" atau "title:"), sehingga seluruh data blok tidak akan dirender'
-        : '. Konten di luar frontmatter tidak pernah dirender; pindahkan data ke frontmatter atau hapus body'),
-    );
+  const body = lines.slice(delimiters[1] + 1).join('\n').trim();
+  if (body) {
+    errors.push(label + ': terdapat isi setelah delimiter penutup pada baris ' + (delimiters[1] + 2) + '; body Markdown maupun teks biasa tidak diperbolehkan—pindahkan seluruh konten ke struktur YAML sebelum delimiter penutup');
   }
 }
 
 if (errors.length) {
-  console.error('Frontmatter integrity check failed: ' + errors.length + ' issue(s) across ' + checked + ' Markdown files.\n');
+  console.error('YAML-only content check failed: ' + errors.length + ' issue(s) across ' + checked + ' Markdown files.\n');
   console.error(errors.join('\n'));
   process.exitCode = 1;
 } else {
-  console.log('Frontmatter integrity check passed: ' + checked + ' Markdown files checked.');
+  console.log('YAML-only content check passed: ' + checked + ' files checked.');
 }
 
 async function markdownFiles(directory) {
@@ -100,7 +62,7 @@ function relative(from, to) {
   return path.relative(from, to).split(path.sep).join('/');
 }
 
-function findMarkdownInFrontmatter(source) {
+function findMarkdownInYaml(source) {
   const patterns = [
     { regex: /!?\[[^\]\n]+\]\([^\)\n]+\)/g, reason: 'tautan atau gambar Markdown' },
     { regex: /\*\*[^*\n]+\*\*|__[^_\n]+__/g, reason: 'teks tebal Markdown' },
@@ -109,7 +71,7 @@ function findMarkdownInFrontmatter(source) {
     { regex: /`{1,3}[^\n`]+`{1,3}/g, reason: 'kode inline Markdown' },
     { regex: /^\s{0,3}#{1,6}\s+\S/gm, reason: 'heading Markdown' },
     { regex: /^\s{0,3}>\s+\S/gm, reason: 'blockquote Markdown' },
-    { regex: /^\s{0,3}(?:\*\s+|\+\s+)\S/gm, reason: 'daftar Markdown (gunakan struktur YAML)' },
+    { regex: /^\s{0,3}(?:\*\s+|\+\s+)\S/gm, reason: 'daftar Markdown; gunakan sequence YAML dengan tanda minus' },
     { regex: /^\s{0,3}`{3,}.*$/gm, reason: 'code fence Markdown' },
   ];
   const violations = [];
