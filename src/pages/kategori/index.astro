@@ -8,7 +8,7 @@ const groups = [...new Map(programs.map((program) => [program.categorySlug, { sl
 const title = `Kategori Program | ${site.name}`;
 const description = 'Jelajahi program pelatihan berdasarkan bidang kompetensi K3 dan PAA.';
 const canonical = new URL('/kategori/', site.domain).href;
-const graph = createPageGraph({ url: canonical, title, description, breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: canonical }], primaryEntity: createItemList(groups.map((group) => ({ name: group.title, url: new URL('/kategori/' + group.slug + '/', site.domain).href })), canonical + '#categories') });
+const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: canonical }], primaryEntity: createItemList(groups.map((group) => ({ name: group.title, url: new URL('/kategori/' + group.slug + '/', site.domain).href })), canonical + '#categories') });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="kategori" jsonLd={graph}>
   <section class="catalog-hero">
