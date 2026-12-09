@@ -1,8 +1,9 @@
 ---
+id: 27
+ulid: "01M9C1K400000000000000000V"
 title: "Pelatihan Operator Boiler Kelas II"
 draft: false
 categorySlug: "PUBT"
-ulid: ""
 description: "Pelatihan Operator Boiler Kelas II untuk memahami K3 pesawat uap, perlengkapan ketel, pengolahan air umpan, pengoperasian aman, pemeriksaan, troubleshooting, bahan bakar, serta evaluasi teori dan praktik."
 excerpt: "Pembinaan operator pesawat uap kelas II dengan materi 40 jam pelajaran sesuai Lampiran II Permenaker Nomor 4 Tahun 2025, mencakup kelompok dasar, inti, serta evaluasi teori dan praktik."
 audience:
