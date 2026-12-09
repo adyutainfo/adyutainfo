@@ -34,7 +34,7 @@
 .program-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px #18243814}
 .program-card[hidden],.schedule-card[hidden]{display:none}
 .program-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.program-card-top .catalog-overline{margin:0;font-size:8px}
+.program-card-top .catalog-overline{margin:0;font-size:10px}
 .program-card-count{color:#697789;font-size:10px;font-weight:700}
 .program-card-category{margin:24px 0 8px;color:#b45b15;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .program-card h2{margin:0;color:#17263a;font:750 20px/1.25 var(--font-display);letter-spacing:-.025em}
@@ -47,7 +47,7 @@
 .schedule-card-date span{font-size:9px;font-weight:800;text-transform:uppercase}
 .schedule-card-date strong{font:800 29px/1.15 var(--font-display)}
 .schedule-card-date small{font-size:10px;font-weight:700}
-.schedule-card-body .catalog-overline{margin:0 0 7px;font-size:8px}
+.schedule-card-body .catalog-overline{margin:0 0 7px;font-size:10px}
 .schedule-card-body h2{margin:0;color:#17263a;font:750 18px/1.25 var(--font-display)}
 .schedule-card-body h2 a{text-decoration:none}
 .schedule-card-range{margin:7px 0 0;color:#647184;font-size:11px}
@@ -65,7 +65,7 @@
 .category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .category-card{display:flex;min-height:190px;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:26px;border:1px solid #e4e9ee;border-radius:9px;background:linear-gradient(145deg,#fff,#f7f8fa);text-decoration:none;transition:border-color .18s ease,transform .18s ease}
 .category-card:hover{transform:translateY(-3px);border-color:#e9781c}
-.category-card .catalog-overline{margin:0;font-size:8px}
+.category-card .catalog-overline{margin:0;font-size:10px}
 .category-card h2{margin:18px 0;color:#17263a;font:750 24px/1.2 var(--font-display)}
 .catalog-detail-hero .catalog-button{margin-top:26px}
 .catalog-footer{background:#0b1422;color:#d4dce5}
