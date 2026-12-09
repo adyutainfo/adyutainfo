@@ -1,5 +1,6 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { countH1 } from './html-structure.mjs';
 
 const root = path.resolve('dist');
 const failures = [];
@@ -20,7 +21,7 @@ try {
   if (pages.length === 0) failures.push('Tidak ada halaman HTML di dist/.');
   for (const file of pages) {
     const html = await readFile(file, 'utf8');
-    const headings = [...html.matchAll(/<h1\\b[^>]*>/gi)];
+    const headings = countH1(html);
     const page = path.relative(root, file).split(path.sep).join('/');
     if (headings.length !== 1) {
       failures.push(`${page}: harus memiliki tepat satu elemen H1; ditemukan ${headings.length}.`);
