@@ -15,7 +15,7 @@ export async function getStaticPaths() {
     params: { slug: program.slug },
     props: {
       program,
-      programEntry: editorialEntries.find((entry) => !entry.data.draft && entry.data.id === program.trainingId),
+      programEntry: editorialEntries.find((entry) => entry.data.id === program.trainingId),
     },
   }));
 }
@@ -54,7 +54,9 @@ const graph = createCourseGraph({
   instances: courseInstances,
   definition: programEntry?.data.definition,
   glossary: programEntry?.data.glossary ?? [],
-  faq: programEntry?.data.faq ?? [],
+  definition: programEntry?.data.definition,
+  glossary: programEntry?.data.glossary ?? [],
+  faq: programEntry && !programEntry.data.draft ? programEntry.data.faq : [],
   howTo: {
     name: `Cara mengikuti ${displayTitle}`,
     description: `Langkah konsultasi dan pendaftaran ${displayTitle} melalui PT Adyuta Buana Mandiri.`,
@@ -66,7 +68,7 @@ const graph = createCourseGraph({
     ],
   },
 });
-const hasEditorialContent = Boolean(programEntry && (
+const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && (
   programEntry.data.contentBlocks.length > 0 ||
   programEntry.data.audience.length > 0 ||
   programEntry.data.learningOutcomes.length > 0 ||
