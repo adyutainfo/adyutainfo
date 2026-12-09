@@ -14,7 +14,9 @@ interface Props {
 }
 
 const { program, programEntry, relatedArticles, categoryUrl } = Astro.props;
-const contentBlocks = programEntry && !programEntry.data.draft ? programEntry.data.contentBlocks : [];
+const sourceContentBlocks = programEntry && !programEntry.data.draft ? programEntry.data.contentBlocks : [];
+// Definition is already displayed as the catalog lead below the H1; omit its duplicate from the editorial body.
+const contentBlocks = sourceContentBlocks.filter((block) => !(programEntry && block.type === 'paragraph' && block.text === programEntry.data.definition));
 const headings = contentBlocks
   .filter((block) => block.type === 'heading')
   .map((block) => ({ text: block.text, depth: block.level, slug: slugify(block.text) }));
