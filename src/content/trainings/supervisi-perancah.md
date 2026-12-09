@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan Supervisi Perancah mengacu pada program Pengawas Scaffolding KKNI Jenjang 5 dari Kemnaker, dengan 40 JP berbasis SKKNI 46 Tahun 2022 untuk perencanaan, pemeriksaan gambar, pengawasan operasi, verifikasi pemasangan, pengendalian risiko, dan pelaporan."
 excerpt: "Pembinaan kompetensi Pengawas Scaffolding KKNI Jenjang 5 dengan 40 jam pelajaran, 9 unit kompetensi, serta fokus pada gambar kerja, jadwal, inspeksi, kelayakan struktur, dan komunikasi teknis."
-definition: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh."
+definition: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh secara terencana."
 glossary:
   - term: "Perancah"
     definition: "Struktur sementara yang digunakan sebagai tempat kerja atau akses bagi pekerja selama pekerjaan konstruksi, pemeliharaan, atau kegiatan sejenis."
@@ -69,7 +69,7 @@ faq:
     answer: "Nominal biaya, lokasi praktik, jenis perancah, alat ukur, dan fasilitas asesmen mengikuti penawaran angkatan. Pastikan rincian 40 JP, porsi praktik, dan dokumen akhir dijelaskan tertulis."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh."
+    text: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh secara terencana."
   - type: note
     variant: info
     title: "Acuan program resmi"
