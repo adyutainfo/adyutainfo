@@ -61,7 +61,7 @@ contentBlocks:
     level: 2
     text: "Mengenal program Teknisi K3 Listrik"
   - type: paragraph
-    text: "Pekerjaan kelistrikan memiliki risiko yang dapat muncul saat pemasangan, pengoperasian, perubahan, maupun pemeliharaan instalasi. Kontak dengan bagian bertegangan dapat menyebabkan sengatan dan luka bakar. Gangguan pada instalasi juga dapat memicu busur listrik, kebakaran, kerusakan peralatan, atau menghentikan kegiatan operasional."
+    text: "Pelatihan Teknisi K3 Listrik adalah program pembinaan bagi tenaga teknis yang perlu memahami penerapan keselamatan pada pemasangan dan pemeliharaan instalasi listrik, mengenali bahaya kelistrikan, menerapkan pengendalian energi, serta bekerja sesuai kompetensi dan kewenangan yang berlaku."
   - type: paragraph
     text: "Risiko tersebut tidak cukup dikendalikan dengan mengandalkan kehati-hatian pekerja. Perusahaan perlu memastikan pekerjaan direncanakan, personel memiliki kompetensi yang sesuai, sumber energi dikendalikan, peralatan dalam kondisi layak, dan prosedur kerja aman diterapkan secara konsisten."
   - type: paragraph
