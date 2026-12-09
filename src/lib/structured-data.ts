@@ -205,8 +205,11 @@ export function createCourseGraph({
       name: `Glosarium ${course.name}`,
       description: `Definisi utama dan istilah teknis yang berkaitan dengan ${course.name}.`,
       inLanguage: 'id-ID',
+      about: { '@id': course.id },
       hasDefinedTerm: termIds.map((id) => ({ '@id': id })),
     });
+    const courseNodeInGraph = nodes.find((node) => node['@id'] === course.id);
+    if (courseNodeInGraph) courseNodeInGraph.mentions = termIds.map((id) => ({ '@id': id }));
     for (const term of terms) {
       nodes.push({
         '@type': 'DefinedTerm',
