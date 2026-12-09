@@ -76,6 +76,15 @@ for (const file of await walk(root)) {
   if (isTrainingPage && courses.length !== 1) {
     failures.push(`${page}: training detail must contain exactly one Course node`);
   }
+  if (isTrainingPage) {
+    const howTos = types('HowTo');
+    if (howTos.length !== 1 || !Array.isArray(howTos[0]?.step) || howTos[0].step.length < 2) {
+      failures.push(`${page}: training detail must contain one HowTo node with at least two steps`);
+    } else if (howTos[0].step.some((step) => !step.name || !step.text)) {
+      failures.push(`${page}: every HowToStep must contain name and text`);
+    }
+  }
+
   if (isSchedulePage && (instances.length !== 1 || courses.length !== 1)) {
     failures.push(`${page}: schedule detail must contain exactly one Course and one CourseInstance node`);
   }
