@@ -6,7 +6,7 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator PTP II membahas klasifikasi operator Pesawat Tenaga dan Produksi kelas II, kewenangan pada penggerak mula hingga 214,47 HP, mesin perkakas konvensional, serta tanur di bawah 50 ton sesuai Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 operator Pesawat Tenaga dan Produksi kelas II dengan penekanan pada kategori peralatan, batas kewenangan, persyaratan lisensi, pemeriksaan, dan pengendalian risiko."
-definition: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas II adalah program pembinaan untuk meningkatkan kemampuan personel mengoperasikan pesawat tenaga dan produksi sesuai ruang lingkup kelasnya, termasuk pemeriksaan awal, pengenalan bahaya mekanis, pemantauan proses, dan penerapan pengamanan mesin."
+definition: "Pelatihan Operator PTP II adalah program pembinaan untuk meningkatkan kemampuan personel mengoperasikan pesawat tenaga dan produksi sesuai ruang lingkup kelasnya, termasuk pemeriksaan awal, pengenalan bahaya mekanis, pemantauan proses, penggunaan pengaman, dan penerapan prosedur keselamatan."
 glossary:
   - term: "Pesawat Tenaga dan Produksi"
     definition: "Mesin atau peralatan yang menghasilkan tenaga atau digunakan dalam proses produksi."
@@ -67,7 +67,7 @@ faq:
     answer: "Durasi, jumlah jam, biaya, dan fasilitas mengikuti program serta angkatan yang ditawarkan. Permenaker Nomor 38 Tahun 2016 menetapkan ketentuan operator dan kewenangannya, bukan satu harga atau durasi komersial untuk seluruh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas II adalah program pembinaan untuk meningkatkan kemampuan personel mengoperasikan pesawat tenaga dan produksi sesuai ruang lingkup kelasnya, termasuk pemeriksaan awal, pengenalan bahaya mekanis, pemantauan proses, dan penerapan pengamanan mesin."
+    text: "Pelatihan Operator PTP II adalah program pembinaan untuk meningkatkan kemampuan personel mengoperasikan pesawat tenaga dan produksi sesuai ruang lingkup kelasnya, termasuk pemeriksaan awal, pengenalan bahaya mekanis, pemantauan proses, penggunaan pengaman, dan penerapan prosedur keselamatan."
   - type: note
     variant: warning
     title: "Kelas II PTP bukan satu lisensi untuk semua mesin"
