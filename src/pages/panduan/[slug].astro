@@ -20,7 +20,7 @@ const graph = createPageGraph({
   primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, mainEntityOfPage: { '@id': `${canonical}#webpage` }, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate } : {}) },
 });
 const programs = await loadTrainingCatalog();
-const relatedPrograms = programs.filter((program) => guide.data.relatedPrograms.includes(program.slug));
+const relatedPrograms = programs.filter((program) => guide.data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={guide.data.pubDate} modifiedAt={guide.data.updatedDate ?? guide.data.pubDate} articleSection={guide.data.category} articleTags={guide.data.tags}>
   <section class="catalog-hero catalog-detail-hero"><div class="catalog-container"><p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/panduan/">Panduan</a><span>/</span>{guide.data.title}</p><p class="catalog-overline">{guide.data.category ?? 'Panduan K3'}</p><h1>{guide.data.title}</h1><p class="catalog-lead">{description}</p></div></section>
