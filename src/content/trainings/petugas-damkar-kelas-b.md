@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Kebakaran"
 description: "Pelatihan Petugas Damkar Kelas B mengacu pada Paket B atau tingkat Ahli K3 Pratama dalam KEP.186/MEN/1999, untuk menyiapkan Koordinator Unit Penanggulangan Kebakaran dengan kompetensi pengawasan, inspeksi, perencanaan proteksi, pelaporan, dan tanggap darurat."
 excerpt: "Pembinaan tingkat Ahli K3 Pratama (Paket B) bagi calon Koordinator Unit Penanggulangan Kebakaran, dengan 60 jam pelajaran dan prasyarat Paket D serta C."
+definition: "Pelatihan Petugas Pemadam Kebakaran Kelas B adalah program pembinaan untuk meningkatkan kesiapan petugas dalam mencegah dan menangani kebakaran di tempat kerja, dengan materi pengenalan risiko, sistem proteksi, penggunaan peralatan, koordinasi regu, dan tindakan darurat sesuai kompetensi kelasnya."
+glossary:
+  - term: "Proteksi Kebakaran"
+    definition: "Sistem dan tindakan untuk mencegah kebakaran serta membatasi dampaknya terhadap manusia, aset, dan lingkungan."
+  - term: "Hidran"
+    definition: "Sarana penyedia air untuk mendukung pemadaman kebakaran oleh petugas terlatih."
+  - term: "Regu Pemadam"
+    definition: "Kelompok petugas dengan pembagian peran dan koordinasi untuk merespons kejadian kebakaran."
 audience:
   - "Personel yang dipersiapkan menjadi Koordinator Unit Penanggulangan Kebakaran di tempat kerja."
   - "Anggota regu penanggulangan kebakaran yang memenuhi persyaratan pengalaman dan jenjang pembinaan."
@@ -60,7 +68,7 @@ faq:
     answer: "Nominal biaya, lokasi kunjungan, fasilitas praktik, dan metode kelas mengikuti penawaran angkatan. Pastikan agenda Paket B 60 JP dan dokumen akhir dijelaskan tertulis oleh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas Damkar Kelas B adalah pembinaan tingkat Ahli K3 Pratama (Paket B) dalam kursus teknis penanggulangan kebakaran di tempat kerja. Berdasarkan KEP.186/MEN/1999, jenjang ini ditujukan untuk menyiapkan Koordinator Unit Penanggulangan Kebakaran yang menyusun program kerja, mengoordinasikan kesiapsiagaan, dan memimpin penanggulangan sebelum bantuan instansi berwenang tiba."
+    text: "Pelatihan Petugas Pemadam Kebakaran Kelas B adalah program pembinaan untuk meningkatkan kesiapan petugas dalam mencegah dan menangani kebakaran di tempat kerja, dengan materi pengenalan risiko, sistem proteksi, penggunaan peralatan, koordinasi regu, dan tindakan darurat sesuai kompetensi kelasnya."
   - type: note
     variant: warning
     title: "Paket B adalah jenjang koordinator"
