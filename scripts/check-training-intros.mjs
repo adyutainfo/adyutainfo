@@ -75,6 +75,31 @@ for (const file of await markdownFiles(root)) {
   if (explanation.length < 30 || /^[.!?…]/.test(explanation)) {
     errors.push(label + ': setelah "' + normalizedTitle + ' adalah" harus ada penjelasan substantif (minimal 30 karakter), bukan pengulangan judul atau kalimat kosong.');
   }
+
+  const definition = readYamlString(source, 'definition');
+  if (!definition) {
+    errors.push(label + ': frontmatter wajib memiliki definition.');
+  } else if (normalize(definition) !== normalizedParagraph) {
+    errors.push(label + ': definition harus sama persis dengan paragraf pertama contentBlocks.');
+  } else {
+    const wordCount = definition.trim().split(/\\s+/).length;
+    if (wordCount < 35 || wordCount > 55) {
+      errors.push(label + ': definition harus ringkas, 35–55 kata; ditemukan ' + wordCount + ' kata.');
+    }
+  }
+
+  const glossaryBlock = source.match(/^glossary:\\s*\\r?\\n([\\s\\S]*?)(?=^[A-Za-z][A-Za-z0-9_]*:|^---\\s*$)/m)?.[1] ?? '';
+  const glossaryTerms = [...glossaryBlock.matchAll(/^\\s+- term:\\s*(.+)$/gm)].map((match) => {
+    const value = match[1].trim();
+    try { return JSON.parse(value); } catch { return value.replace(/^["']|["']$/g, ''); }
+  });
+  if (glossaryTerms.length < 3 || glossaryTerms.length > 10) {
+    errors.push(label + ': glossary wajib berisi 3–10 istilah kontekstual.');
+  }
+  const uniqueTerms = new Set(glossaryTerms.map((term) => normalize(term).toLocaleLowerCase('id-ID')));
+  if (uniqueTerms.size !== glossaryTerms.length) {
+    errors.push(label + ': glossary tidak boleh memiliki istilah duplikat.');
+  }
 }
 
 if (errors.length) {
