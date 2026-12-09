@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Adyuta Buana Mandiri">
+  <defs>
+    <!-- Isolate the near-black, low-luminance wordmark while leaving the colored emblem untouched. -->
+    <filter id="wordmark-mask" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 1
+        0 0 0 0 1
+        0 0 0 0 1
+        -0.6378 -2.1471 -0.2158 0 1.2"/>
+    </filter>
+    <filter id="outline-mask" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.8" result="expanded"/>
+      <feColorMatrix in="expanded" type="matrix" values="
+        0 0 0 0 0
+        0 0 0 0 0
+        0 0 0 0 0
+        0 0 0 1 0"/>
+    </filter>
+    <mask id="letters" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="300">
+      <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="none" filter="url(#wordmark-mask)"/>
+    </mask>
+    <mask id="letters-outline" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="300">
+      <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="none" filter="url(#wordmark-mask)"/>
+      <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="none" filter="url(#outline-mask)"/>
+    </mask>
+  </defs>
+  <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="xMidYMid meet"/>
+  <rect width="1200" height="300" fill="#fff" mask="url(#letters)"/>
+</svg>
