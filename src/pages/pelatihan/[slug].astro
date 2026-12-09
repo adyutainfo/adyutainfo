@@ -1,6 +1,7 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import StructuredContent from '../../components/shared/StructuredContent.astro';
 import ScheduleCard from '../../components/shared/ScheduleCard.astro';
 import GlossaryContext from '../../components/shared/GlossaryContext.astro';
 import { loadTrainingCatalog, slugify, formatScheduleDate } from '../../lib/training-catalog';
@@ -22,12 +23,11 @@ export async function getStaticPaths() {
 }
 
 const { program, programEntry } = Astro.props;
-const contentResult = programEntry?.body?.trim() ? await render(programEntry) : undefined;
-const Content = contentResult?.Content;
-const headings = contentResult?.headings ?? [];
+const contentBlocks = programEntry?.data.contentBlocks ?? [];
+const headings = contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: slugify(block.text) }));
 const displayTitle = programEntry?.data.title ?? program.title;
 const title = `${displayTitle} | Program Pelatihan ${site.shortName}`;
-const hasEditorialContent = Boolean(programEntry?.body?.trim());
+const hasEditorialContent = contentBlocks.length > 0;
 const description = programEntry?.data.description ?? `Informasi program ${program.title}, ruang lingkup pelatihan, dan jadwal yang tercatat pada kalender Adyuta.`;
 const canonical = new URL(`/pelatihan/${program.slug}/`, site.domain).href;
 const categoryUrl = new URL(`/kategori/${program.categorySlug}/`, site.domain).href;
@@ -122,9 +122,9 @@ const relatedArticles = await getCollection('articles', ({ data }) => !data.draf
     </div>
   </section>}
 
-  {Content && <section class="catalog-section editorial-section">
+  {hasEditorialContent && <section class="catalog-section editorial-section">
     <div class="catalog-container editorial-layout">
-      <article class="editorial-prose"><Content />{relatedTerms.length > 0 && <GlossaryContext terms={relatedTerms} />}</article>
+      <article class="editorial-prose"><StructuredContent blocks={contentBlocks} />{relatedTerms.length > 0 && <GlossaryContext terms={relatedTerms} />}</article>
       {headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Di halaman ini</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li class:list={[heading.depth === 3 && 'is-subheading']}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}
     </div>
   </section>}
