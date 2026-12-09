@@ -1,4 +1,6 @@
 ---
+id: 11
+ulid: "01M9C1K400000000000000000B"
 title: "Checklist Perencanaan Pekerjaan Berisiko: Sebelum Aktivitas Dimulai"
 description: "Kerangka pemeriksaan untuk membantu tim meninjau ruang lingkup pekerjaan, bahaya, pengendalian, kompetensi, koordinasi, dan kesiapsiagaan sebelum pekerjaan dimulai."
 excerpt: "Gunakan pertanyaan terstruktur untuk memastikan pekerjaan direncanakan berdasarkan kondisi aktual, bukan hanya kebiasaan atau dokumen lama."
