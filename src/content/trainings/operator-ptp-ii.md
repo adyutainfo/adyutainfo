@@ -6,6 +6,14 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator PTP II membahas klasifikasi operator Pesawat Tenaga dan Produksi kelas II, kewenangan pada penggerak mula hingga 214,47 HP, mesin perkakas konvensional, serta tanur di bawah 50 ton sesuai Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 operator Pesawat Tenaga dan Produksi kelas II dengan penekanan pada kategori peralatan, batas kewenangan, persyaratan lisensi, pemeriksaan, dan pengendalian risiko."
+definition: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas II adalah program pembinaan untuk meningkatkan kemampuan personel mengoperasikan pesawat tenaga dan produksi sesuai ruang lingkup kelasnya, termasuk pemeriksaan awal, pengenalan bahaya mekanis, pemantauan proses, dan penerapan pengamanan mesin."
+glossary:
+  - term: "Pesawat Tenaga dan Produksi"
+    definition: "Mesin atau peralatan yang menghasilkan tenaga atau digunakan dalam proses produksi."
+  - term: "Interlock"
+    definition: "Mekanisme pengaman yang mencegah suatu fungsi mesin berjalan ketika kondisi keselamatan yang ditentukan belum terpenuhi."
+  - term: "Pemeriksaan Praoperasi"
+    definition: "Pemeriksaan sebelum mesin digunakan untuk memastikan pengaman dan komponen utama berfungsi."
 audience:
   - "Tenaga kerja yang dipersiapkan menjalankan fungsi operator K3 Pesawat Tenaga dan Produksi kelas II."
   - "Operator dan personel utility, engineering, maintenance, serta produksi yang menangani penggerak mula, mesin perkakas dan produksi, atau tanur."
@@ -59,7 +67,7 @@ faq:
     answer: "Durasi, jumlah jam, biaya, dan fasilitas mengikuti program serta angkatan yang ditawarkan. Permenaker Nomor 38 Tahun 2016 menetapkan ketentuan operator dan kewenangannya, bukan satu harga atau durasi komersial untuk seluruh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator PTP II adalah program pembinaan K3 bagi personel yang dipersiapkan menjalankan fungsi operator Pesawat Tenaga dan Produksi kelas II. Ruang lingkup PTP dalam Permenaker Nomor 38 Tahun 2016 mencakup penggerak mula, mesin perkakas dan produksi, serta tanur. Setiap kategori memiliki kewenangan kelas II yang berbeda, sehingga kategori peralatan yang akan dioperasikan harus dipastikan sebelum pendaftaran dan pengajuan Lisensi K3."
+    text: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas II adalah program pembinaan untuk meningkatkan kemampuan personel mengoperasikan pesawat tenaga dan produksi sesuai ruang lingkup kelasnya, termasuk pemeriksaan awal, pengenalan bahaya mekanis, pemantauan proses, dan penerapan pengamanan mesin."
   - type: note
     variant: warning
     title: "Kelas II PTP bukan satu lisensi untuk semua mesin"
