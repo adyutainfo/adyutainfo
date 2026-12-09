@@ -1,4 +1,6 @@
 ---
+id: 1
+ulid: "01M9C1K4000000000000000001"
 title: "Hierarki Pengendalian Risiko K3: Mengapa APD Bukan Selalu Jawaban Pertama"
 description: "Memahami urutan pengendalian risiko dari eliminasi hingga alat pelindung diri, beserta cara menerapkannya dalam perencanaan pekerjaan."
 excerpt: "Pengendalian yang kuat berupaya mengurangi bahaya dari sumbernya, bukan hanya meminta pekerja lebih berhati-hati."
