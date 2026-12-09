@@ -5,7 +5,6 @@ import StructuredContent from '../../components/shared/StructuredContent.astro';
 import { site } from '../../config/site';
 import { createPageGraph } from '../../lib/structured-data';
 import { loadTrainingCatalog } from '../../lib/training-catalog';
-import GlossaryContext from '../../components/shared/GlossaryContext.astro';
 export async function getStaticPaths() {
   const guides = await getCollection('guides', ({ data }) => !data.draft);
   return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
@@ -15,20 +14,18 @@ const headings = guide.data.contentBlocks.filter((block) => block.type === 'head
 const canonical = new URL(`/panduan/${guide.id}/`, site.domain).href;
 const title = `${guide.data.title} | Panduan K3 ${site.shortName}`;
 const description = guide.data.description;
-const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && guide.data.relatedTerms.some((slug) => slug === data.id || slug === (data.termCode?.toLowerCase() ?? '')));
 const graph = createPageGraph({
   url: canonical, title, description,
   breadcrumbs: [{ name: 'Beranda', item: new URL('/',site.domain).href },{ name: 'Panduan', item: new URL('/panduan/',site.domain).href },{ name: guide.data.title, item: canonical }],
-  primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, mainEntityOfPage: { '@id': `${canonical}#webpage` }, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate.toISOString() } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate.toISOString() } : {}) },
-  mentionedTerms: relatedTerms.map((term) => ({ id: term.id, title: term.data.title, description: term.data.description, termCode: term.data.termCode, alternateNames: term.data.alternateNames })),
+  primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, mainEntityOfPage: { '@id': `${canonical}#webpage` }, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate } : {}) },
 });
 const programs = await loadTrainingCatalog();
 const relatedPrograms = programs.filter((program) => guide.data.relatedPrograms.includes(program.slug));
 ---
-<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={guide.data.pubDate?.toISOString()} modifiedAt={guide.data.updatedDate?.toISOString() ?? guide.data.pubDate?.toISOString()} articleSection={guide.data.category} articleTags={guide.data.tags}>
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={guide.data.pubDate} modifiedAt={guide.data.updatedDate ?? guide.data.pubDate} articleSection={guide.data.category} articleTags={guide.data.tags}>
   <section class="catalog-hero catalog-detail-hero"><div class="catalog-container"><p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/panduan/">Panduan</a><span>/</span>{guide.data.title}</p><p class="catalog-overline">{guide.data.category ?? 'Panduan K3'}</p><h1>{guide.data.title}</h1><p class="catalog-lead">{description}</p></div></section>
-  <section class="catalog-section editorial-section"><div class="catalog-container editorial-layout"><article class="editorial-prose"><StructuredContent blocks={guide.data.contentBlocks} />{relatedTerms.length > 0 && <GlossaryContext terms={relatedTerms} heading="Istilah K3 yang perlu dipahami dalam panduan ini" />}</article>{headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Daftar isi</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}</div></section>
-  {(relatedTerms.length > 0 || relatedPrograms.length > 0) && <section class="catalog-section editorial-related"><div class="catalog-container">
+  <section class="catalog-section editorial-section"><div class="catalog-container editorial-layout"><article class="editorial-prose"><StructuredContent blocks={guide.data.contentBlocks} /></article>{headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Daftar isi</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}</div></section>
+  {relatedPrograms.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
     {relatedPrograms.length > 0 && <><div class="catalog-section-heading"><div><p class="catalog-overline">PROGRAM TERKAIT</p><h2>Program pelatihan</h2></div></div><div class="editorial-card-grid">{relatedPrograms.map((program) => <article class="editorial-card"><h2><a href={`/pelatihan/${program.slug}/`}>{program.title}</a></h2><p>{program.category} · {program.schedules.length} jadwal tercatat</p><a class="catalog-card-link" href={`/pelatihan/${program.slug}/`}>Lihat program <span aria-hidden="true">↗</span></a></article>)}</div></>}
   </div></section>}
 </SiteLayout>
