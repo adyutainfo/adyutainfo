@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKBT I membekali tenaga kerja untuk bekerja pada lantai kerja tetap atau sementara dan menggunakan tangga dengan sistem pencegahan jatuh sesuai Permenaker 9 Tahun 2016, dengan kurikulum resmi 10 JP."
 excerpt: "Pembinaan Tenaga Kerja Bangunan Tinggi Tingkat 1 selama 10 JP untuk memahami bahaya jatuh, lantai kerja, perlindungan kolektif, work restraint, faktor jatuh, dan penggunaan tangga."
+definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat I adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian dengan memahami bahaya jatuh, pemilihan akses dan sistem perlindungan, pemeriksaan peralatan, prosedur kerja aman, serta tindakan darurat sesuai ruang lingkup kompetensinya."
+glossary:
+  - term: "Bekerja pada Ketinggian"
+    definition: "Pekerjaan pada lokasi atau kondisi yang memiliki potensi seseorang jatuh dan mengalami cedera."
+  - term: "Sistem Perlindungan Jatuh"
+    definition: "Rangkaian metode dan peralatan untuk mencegah pekerja jatuh atau mengurangi dampak jatuh."
+  - term: "Full Body Harness"
+    definition: "Alat pelindung tubuh yang mendistribusikan gaya penahan jatuh ke bagian tubuh yang dirancang untuk menahan beban."
 audience:
   - "Pekerja yang melakukan pekerjaan pada lantai kerja tetap atau sementara di bangunan tinggi."
   - "Pekerja konstruksi, pemeliharaan gedung, instalasi, dan fasilitas yang menggunakan tangga untuk akses ke tempat kerja."
@@ -55,7 +63,7 @@ faq:
     answer: "Nominal biaya, lokasi praktik, jenis tangga, perlengkapan perlindungan jatuh, dan dokumen akhir mengikuti penawaran angkatan. Pastikan agenda 10 JP dan evaluasi praktik dijelaskan tertulis."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) adalah pembinaan K3 bagi pekerja yang melaksanakan pekerjaan pada lantai kerja tetap dan/atau lantai kerja sementara dengan metode pencegahan jatuh. Sesuai Pasal 36 Permenaker Nomor 9 Tahun 2016, TKBT I menggunakan perlindungan jatuh berupa jala, bantalan, atau pembatas gerak (work restraint), serta tangga untuk bergerak menuju dan meninggalkan lantai kerja."
+    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat I adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian dengan memahami bahaya jatuh, pemilihan akses dan sistem perlindungan, pemeriksaan peralatan, prosedur kerja aman, serta tindakan darurat sesuai ruang lingkup kompetensinya."
   - type: note
     variant: info
     title: "TKBT menggunakan fall protection"
