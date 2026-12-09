@@ -1,7 +1,8 @@
 ---
+id: 34
+ulid: "01M9C1K4000000000000000012"
 title: "Pelatihan Petugas Damkar Kelas C"
 draft: false
 categorySlug: "Kebakaran"
-ulid: ""
 contentBlocks: []
 ---
