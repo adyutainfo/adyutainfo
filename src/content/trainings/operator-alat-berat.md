@@ -7,6 +7,14 @@ categorySlug: "PAA"
 description: "Pelatihan Operator Alat Berat membahas keselamatan pengoperasian excavator, loader, dozer, grader, roller, dan peralatan sejenis, termasuk pemeriksaan unit, pengendalian area, stabilitas, komunikasi, serta risiko pekerjaan."
 excerpt: "Pembelajaran K3 bagi operator alat berat untuk mengenali fungsi unit, melakukan pemeriksaan praoperasi, memahami batas operasi, dan mengendalikan risiko pada pekerjaan pemindahan material maupun pekerjaan tanah."
 contentStatus: "needs-review"
+definition: "Pelatihan Operator Alat Berat adalah program pembinaan untuk meningkatkan pengetahuan dan keterampilan mengoperasikan alat berat sesuai fungsi, kapasitas, prosedur kerja, dan kondisi lapangan, dengan memperhatikan pemeriksaan sebelum operasi, stabilitas unit, komunikasi kerja, serta pengendalian risiko."
+glossary:
+  - term: "Alat Berat"
+    definition: "Mesin bergerak bertenaga yang digunakan untuk pekerjaan konstruksi, pertambangan, pemindahan material, atau pekerjaan sejenis."
+  - term: "Pemeriksaan Praoperasi"
+    definition: "Pemeriksaan kondisi unit sebelum digunakan untuk mengenali kerusakan atau ketidaksesuaian yang dapat membahayakan operasi."
+  - term: "Blind Spot"
+    definition: "Area di sekitar alat berat yang tidak terlihat langsung oleh operator dari posisi pengoperasian normal."
 audience:
   - "Pekerja yang mengoperasikan atau dipersiapkan untuk mengoperasikan excavator, loader, dozer, grader, roller, dan alat berat sejenis."
   - "Operator dan personel lapangan pada proyek konstruksi, pertambangan, perkebunan, pekerjaan tanah, dan pemeliharaan infrastruktur."
@@ -52,7 +60,7 @@ faq:
     answer: "Ruang lingkup kompetensi operator memerlukan keterampilan yang relevan dengan unit. Namun, ketersediaan unit praktik, lokasi, durasi, rasio peserta, dan metode evaluasi kelas Adyuta perlu dikonfirmasi secara langsung."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Alat Berat adalah program pembelajaran untuk membangun pemahaman keselamatan dan keterampilan kerja operator pada jenis alat berat yang menjadi objek pelatihan. Operator perlu mengenali karakteristik mesin, memeriksa kelayakan unit sebelum digunakan, memahami batas operasi, membaca kondisi medan, dan menjaga jarak aman dari pekerja maupun peralatan lain. Penguasaan kendali alat saja tidak cukup tanpa kemampuan mengenali bahaya dan menghentikan pekerjaan ketika kondisi tidak aman."
+    text: "Pelatihan Operator Alat Berat adalah program pembinaan untuk meningkatkan pengetahuan dan keterampilan mengoperasikan alat berat sesuai fungsi, kapasitas, prosedur kerja, dan kondisi lapangan, dengan memperhatikan pemeriksaan sebelum operasi, stabilitas unit, komunikasi kerja, serta pengendalian risiko."
   - type: note
     variant: warning
     title: "Istilah alat berat bukan satu klasifikasi lisensi"
