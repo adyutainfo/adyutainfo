@@ -264,4 +264,23 @@ contentBlocks:
       - "Contoh susunan materi dan metode pembinaan — PelatihanK3."
   - type: paragraph
     text: "Rujukan penyelenggara lain digunakan untuk membandingkan pola penyajian informasi, bukan sebagai dasar untuk mengklaim bahwa Adyuta menyediakan fasilitas, durasi, jadwal, biaya, atau skema sertifikasi yang sama."
+
+  - type: heading
+    level: 2
+    text: "Dokumen resmi dan rujukan kurikulum"
+  - type: paragraph
+    text: "Periksa status peraturan dan dokumen rujukan langsung pada JDIH Kemnaker. Pedoman kurikulum yang beredar dalam bentuk salinan perlu dicocokkan dengan dokumen penyelenggaraan kelas dan arahan instansi yang berwenang."
+  - type: sourceLinks
+    items:
+      - label: "Permenaker PER-02/MEN/1992 — Tata Cara Penunjukan, Kewajiban, dan Wewenang Ahli K3 (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-tenaga-kerja-nomor-per-02-men-1992"
+      - label: "Naskah Permenaker PER-02/MEN/1992 (PDF JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf"
+      - label: "Permenaker PER-04/MEN/1995 — Perusahaan Jasa K3/PJK3 (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/236/peraturan-menteri-nomor-per-04-men-1995"
+      - label: "Pengumuman program pembinaan Ahli K3 Umum bersama ALPK3I, 14 Februari 2026 (Kemnaker)"
+        url: "https://kemnaker.go.id/news/detail/gebrakan-baru-kemnaker-buka-pelatihan-ahli-k3-umum-gratis"
+      - label: "Pedoman Pembinaan Calon Ahli K3 Umum, Kepdirjen 69/2015 (salinan dokumen)"
+        url: "https://k3indonesia.co.id/wp-content/uploads/2022/07/Kepdirjen-69-thn-2015-Pedoman-Pembinaan-Calon-Ahli-K3-Umum-Kemnaker-RI.pdf"
+
 ---
