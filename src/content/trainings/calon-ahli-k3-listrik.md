@@ -1,8 +1,9 @@
 ---
+id: 24
+ulid: "01M9C1K400000000000000000R"
 title: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
 draft: false
 categorySlug: "Listrik"
-ulid: ""
 description: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI untuk calon Ahli K3 bidang Listrik. Pelajari regulasi, pengawasan instalasi, sistem proteksi, pemeriksaan, pengujian, dan pengendalian risiko sesuai ketentuan."
 excerpt: "Program pembinaan calon Ahli K3 bidang Listrik dengan materi regulasi Kemnaker, pengawasan instalasi, sistem proteksi, pemeriksaan dan pengujian, praktik, serta evaluasi."
 audience:
