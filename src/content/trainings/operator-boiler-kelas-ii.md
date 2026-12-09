@@ -6,6 +6,14 @@ draft: false
 categorySlug: "PUBT"
 description: "Pelatihan Operator Boiler Kelas II untuk memahami K3 pesawat uap, perlengkapan ketel, pengolahan air umpan, pengoperasian aman, pemeriksaan, troubleshooting, bahan bakar, serta evaluasi teori dan praktik."
 excerpt: "Pembinaan operator pesawat uap kelas II dengan materi 40 jam pelajaran sesuai Lampiran II Permenaker Nomor 4 Tahun 2025, mencakup kelompok dasar, inti, serta evaluasi teori dan praktik."
+definition: "Pelatihan Operator Boiler Kelas II adalah program pembinaan untuk menyiapkan personel mengoperasikan ketel uap sesuai ruang lingkup klasifikasi Kelas II, termasuk memahami prinsip pembangkitan uap, pengawasan parameter operasi, fungsi pengaman, perawatan rutin, dan tindakan saat terjadi kondisi tidak normal."
+glossary:
+  - term: "Boiler"
+    definition: "Pesawat yang menghasilkan uap melalui pemanasan air untuk digunakan dalam proses atau penyediaan energi."
+  - term: "Level Air"
+    definition: "Ketinggian air di dalam boiler yang harus dipantau agar proses pembentukan uap berlangsung dalam batas operasi aman."
+  - term: "Blowdown"
+    definition: "Pembuangan sebagian air boiler untuk mengendalikan konsentrasi zat terlarut dan endapan sesuai prosedur operasi."
 audience:
   - "Tenaga kerja yang dipersiapkan untuk melayani dan mengoperasikan ketel uap sesuai kualifikasi Operator Pesawat Uap kelas II."
   - "Operator boiler, personel utility, engineering, maintenance, dan produksi yang terlibat dalam pengoperasian pesawat uap."
@@ -60,7 +68,7 @@ contentBlocks:
     level: 2
     text: "Gambaran umum program"
   - type: paragraph
-    text: "Pelatihan Operator Boiler Kelas II adalah program pembinaan keselamatan dan kesehatan kerja pesawat uap bagi personel yang dipersiapkan melayani serta mengoperasikan ketel uap sesuai batas kualifikasi kelas II, memahami perlengkapan keselamatan, memantau kondisi operasi, dan mengikuti prosedur kerja aman."
+    text: "Pelatihan Operator Boiler Kelas II adalah program pembinaan untuk menyiapkan personel mengoperasikan ketel uap sesuai ruang lingkup klasifikasi Kelas II, termasuk memahami prinsip pembangkitan uap, pengawasan parameter operasi, fungsi pengaman, perawatan rutin, dan tindakan saat terjadi kondisi tidak normal."
   - type: paragraph
     text: "Pelatihan Operator Boiler Kelas II membahas dasar keselamatan dan kesehatan kerja (K3) pesawat uap serta pengetahuan yang diperlukan untuk melayani dan mengoperasikan pesawat uap sesuai kualifikasi. Dalam peraturan terbaru, nomenklatur resminya adalah Operator Pesawat Uap kelas II. Istilah “Operator Boiler Kelas II” tetap digunakan pada judul program agar mudah dikenali oleh calon peserta yang mencari pelatihan operator ketel uap."
   - type: paragraph
