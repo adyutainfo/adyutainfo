@@ -6,6 +6,14 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator PTP I membahas klasifikasi operator Pesawat Tenaga dan Produksi kelas I, batas kewenangan penggerak mula, mesin perkakas dan produksi CNC, serta tanur sesuai Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 bidang Pesawat Tenaga dan Produksi kelas I dengan penekanan pada perbedaan kategori operator, persyaratan lisensi, pengendalian bahaya, dan penentuan ruang lingkup peralatan."
+definition: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas I adalah program pembinaan untuk membekali calon operator mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi dan batas kerja mesin, melakukan pemeriksaan, serta menerapkan prosedur keselamatan selama pengoperasian."
+glossary:
+  - term: "Pesawat Tenaga dan Produksi"
+    definition: "Peralatan atau mesin yang digunakan untuk membangkitkan tenaga atau menjalankan proses produksi di tempat kerja."
+  - term: "Bagian Bergerak"
+    definition: "Komponen mesin yang bergerak saat operasi dan dapat menimbulkan bahaya terjepit, tertarik, atau tersayat."
+  - term: "Pelindung Mesin"
+    definition: "Perangkat pengaman yang mencegah pekerja bersentuhan dengan bagian mesin yang berbahaya."
 audience:
   - "Personel perusahaan yang dipersiapkan menjalankan fungsi operator K3 Pesawat Tenaga dan Produksi kelas I."
   - "Operator dan personel utility, engineering, maintenance, serta produksi yang menangani penggerak mula, mesin perkakas dan produksi, atau tanur."
@@ -59,7 +67,7 @@ faq:
     answer: "Durasi, jumlah jam, biaya, dan fasilitas mengikuti program serta angkatan yang ditawarkan. Permenaker Nomor 38 Tahun 2016 menetapkan ketentuan operator dan kewenangannya, bukan satu harga atau durasi komersial untuk seluruh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator PTP I adalah program pembinaan K3 bagi personel yang dipersiapkan menjalankan fungsi operator Pesawat Tenaga dan Produksi kelas I. Ruang lingkup PTP dalam Permenaker Nomor 38 Tahun 2016 mencakup penggerak mula, mesin perkakas dan produksi, serta tanur. Setiap kategori memiliki kewenangan kelas I yang berbeda, sehingga kategori peralatan yang akan dioperasikan harus dipastikan sebelum pendaftaran dan pengajuan Lisensi K3."
+    text: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas I adalah program pembinaan untuk membekali calon operator mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi dan batas kerja mesin, melakukan pemeriksaan, serta menerapkan prosedur keselamatan selama pengoperasian."
   - type: note
     variant: warning
     title: "Kelas I PTP bukan satu lisensi untuk semua mesin"
