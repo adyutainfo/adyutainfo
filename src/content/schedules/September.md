@@ -1,5 +1,6 @@
 ---
-
+id: 23
+ulid: "01M9C1K400000000000000000Q"
 title: "Jadwal Pelatihan September 2027"
 
 draft: false
