@@ -12,15 +12,13 @@ export const GET: APIRoute = async ({ site }) => {
   add('/kategori/');
   add('/jadwal/');
   add('/artikel/');
-  add('/glosarium/');
   add('/panduan/');
 
-  const [programs, schedules, trainingEntries, articles, glossary, guides] = await Promise.all([
+  const [programs, schedules, trainingEntries, articles, guides] = await Promise.all([
     loadTrainingCatalog(),
     loadScheduleData(),
     getCollection('trainings'),
     getCollection('articles', ({ data }) => !data.draft),
-    getCollection('glossary', ({ data }) => !data.draft),
     getCollection('guides', ({ data }) => !data.draft),
   ]);
 
@@ -43,7 +41,6 @@ export const GET: APIRoute = async ({ site }) => {
   for (const day of days) add(`/jadwal/${day}/`);
 
   for (const article of articles) add(`/artikel/${article.id}/`, article.data.updatedDate?.toISOString() ?? article.data.pubDate?.toISOString());
-  for (const term of glossary) add(`/glosarium/${term.id}/`, term.data.reviewedAt?.toISOString());
   for (const guide of guides) add(`/panduan/${guide.id}/`, guide.data.updatedDate?.toISOString() ?? guide.data.pubDate?.toISOString());
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
