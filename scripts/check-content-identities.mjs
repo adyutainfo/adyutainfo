@@ -14,7 +14,7 @@ function walk(dir) {
     else if (entry.isFile() && entry.name.endsWith('.md') && entry.name !== '.keep') {
       const relative = path.relative(process.cwd(), file);
       const content = fs.readFileSync(file, 'utf8');
-      const match = content.match(/^---\r?\n([\s\\S]*?)\r?\n---(?:\r?\n|$)/);
+      const match = content.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
       if (!match) {
         errors.push(`${relative}: frontmatter tidak ditemukan.`);
         continue;
