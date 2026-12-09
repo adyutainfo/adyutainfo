@@ -1,10 +1,215 @@
 ---
 id: 45
 ulid: "01M9C1K400000000000000001D"
-title: "Pelatihan TKPK II"
+title: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II)"
 draft: false
 categorySlug: "Ketinggian"
+description: "Pelatihan TKPK II membekali tenaga kerja akses tali untuk membuat angkur mandiri, mengawasi TKPK I, dan melakukan pertolongan darurat pada ketinggian untuk tim kerja sesuai Permenaker 9 Tahun 2016, dengan kurikulum 35 JP."
+excerpt: "Pembinaan Tenaga Kerja Pada Ketinggian Tingkat 2 selama 35 JP untuk sistem angkur tingkat lanjut, pengawasan TKPK I, teknik rescue korban pada tali, pemanjatan lanjutan, dan perlindungan pihak ketiga."
+audience:
+  - "TKPK I yang akan meningkatkan kompetensi ke tingkat TKPK II."
+  - "Pekerja akses tali yang telah memiliki pengalaman kerja terdokumentasi dan lisensi TKPK I aktif."
+  - "Personel yang ditugaskan membuat angkur secara mandiri, mengawasi TKPK I, dan memimpin pertolongan darurat pada ketinggian untuk tim kerja."
+  - "Perusahaan yang melaksanakan pekerjaan rope access dengan kebutuhan pengawasan dan penyelamatan tim."
+learningOutcomes:
+  - "Menjelaskan persyaratan kompetensi dan kewenangan TKPK II."
+  - "Membuat angkur secara mandiri sesuai standar, kondisi struktur, dan penilaian risiko."
+  - "Mengawasi TKPK I dalam pembuatan angkur dan pelaksanaan pekerjaan akses tali."
+  - "Melaksanakan teknik penyelamatan korban pada tali sesuai skenario dan kompetensi."
+  - "Memahami sistem jalur penambat tingkat lanjut dan teknik pemanjatan struktur tingkat lanjut."
+  - "Menetapkan zona khusus terbatas (exclusion zone) dan perlindungan pihak ketiga."
+  - "Memimpin atau mengoordinasikan upaya pertolongan darurat pada ketinggian untuk tim kerja."
+  - "Mendokumentasikan pengalaman kerja, pemeriksaan peralatan, dan hasil evaluasi."
+learningScope:
+  - "Dasar-dasar K3 dan peraturan perundangan pekerjaan pada ketinggian."
+  - "Teknik penyelamatan korban pada tali."
+  - "Sistem jalur penambat (anchor line) tingkat lanjut."
+  - "Teknik pemanjatan pada struktur tingkat lanjut."
+  - "Penentuan zona khusus terbatas (exclusion zone) dan perlindungan pihak ketiga."
+  - "Pemeriksaan dan pengelolaan peralatan akses tali."
+  - "Pengawasan TKPK I dan pembuatan angkur."
+  - "Evaluasi teori dan praktik."
+prerequisites:
+  - "Lampiran Permenaker Nomor 9 Tahun 2016 menetapkan persyaratan TKPK II: pendidikan minimal SLTP atau sederajat; sehat jasmani dan rohani serta tidak memiliki kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja di ketinggian; memiliki sertifikat pelatihan K3 TKPK I dan Lisensi K3 yang masih berlaku; pengalaman 500 jam kerja pada ketinggian tingkat 1 yang dibuktikan dalam buku kerja; serta lulus evaluasi pembinaan TKPK II."
+  - "Pengalaman 500 jam harus dapat ditelusuri melalui buku kerja/logbook. Pastikan bukti pekerjaan, tanggal, durasi, jenis tugas, dan pengesahan sesuai persyaratan."
+  - "Persyaratan administrasi tambahan dapat ditetapkan penyelenggara atau skema sertifikasi dan perlu dikonfirmasi terpisah."
+relatedTerms: ["tkpk", "tenaga-kerja-pada-ketinggian", "rope-access", "akses-tali", "tkpk-ii", "angkur", "rescue"]
+contentStatus: "needs-review"
+faq:
+  - question: "Apa itu TKPK II?"
+    answer: "TKPK II adalah Tenaga Kerja Pada Ketinggian Tingkat 2. Pasal 38 memberi kewenangan membuat angkur secara mandiri, mengawasi TKPK I dalam pembuatan angkur dan pekerjaannya, serta melakukan upaya pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja."
+  - question: "Apa dasar hukum TKPK II?"
+    answer: "Acuan utamanya adalah Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian dan SKKNI Bidang K3 dalam Pekerjaan Ketinggian yang ditetapkan melalui Kepmenaker Nomor 393 Tahun 2020."
+  - question: "Apa persyaratan TKPK II?"
+    answer: "Lampiran Permenaker 9/2016 menetapkan pendidikan minimal SLTP/sederajat, sehat jasmani dan rohani, memiliki sertifikat pelatihan dan Lisensi K3 TKPK I yang masih berlaku, pengalaman 500 jam kerja TKPK I yang dibuktikan dalam buku kerja, serta lulus evaluasi TKPK II."
+  - question: "Berapa lama pembinaan TKPK II?"
+    answer: "Kurikulum resmi Lampiran Permenaker 9/2016 menetapkan 35 jam pelajaran. Satu JP setara 45 menit. Jumlah hari pelaksanaan mengikuti pembagian jadwal penyelenggara."
+  - question: "Apa saja materi TKPK II?"
+    answer: "Materinya meliputi dasar K3 dan peraturan (3 JP), teknik penyelamatan korban pada tali (12 JP), sistem jalur penambat tingkat lanjut (10 JP), pemanjatan struktur tingkat lanjut (2 JP), zona khusus terbatas dan perlindungan pihak ketiga (1 JP), evaluasi teori (2 JP), dan evaluasi praktik (5 JP)."
+  - question: "Apakah pengalaman 500 jam wajib?"
+    answer: "Ya. Lampiran Permenaker 9/2016 mensyaratkan pengalaman 500 jam kerja pada ketinggian tingkat 1 yang dibuktikan dalam buku kerja untuk mengikuti TKPK II."
+  - question: "Apakah TKPK II boleh membuat angkur sendiri?"
+    answer: "Ya. Pasal 38 huruf b memberi kewenangan kepada TKPK II untuk membuat angkur secara mandiri, sesuai kompetensi, standar, kondisi struktur, dan prosedur keselamatan."
+  - question: "Apakah TKPK II boleh mengawasi TKPK I?"
+    answer: "Ya. TKPK II berwenang mengawasi TKPK I dalam pembuatan angkur dan mengawasi pekerjaan TKPK I."
+  - question: "Apakah TKPK II dapat melakukan penyelamatan darurat?"
+    answer: "Ya. Pasal 38 huruf b memberikan kewenangan melakukan upaya pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja."
+  - question: "Apa perbedaan TKBT II dan TKPK II?"
+    answer: "TKBT II menggunakan metode fall protection pada struktur, posisi miring, katrol, dan pertolongan darurat. TKPK II merupakan tingkat akses tali (rope access) dengan kewenangan angkur mandiri, pengawasan TKPK I, dan penyelamatan tim pada ketinggian."
+  - question: "Apakah sertifikat pelatihan otomatis menjadi lisensi?"
+    answer: "Tidak. Sertifikat kompetensi diperoleh melalui uji kompetensi, sedangkan Lisensi K3 diterbitkan Direktur Jenderal sebagai bukti kewenangan. Keduanya merupakan dokumen berbeda."
+  - question: "Berapa masa berlaku Lisensi K3?"
+    answer: "Pasal 33 menetapkan Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan TKPK II adalah program pembinaan tenaga kerja pada ketinggian tingkat II bagi personel yang melaksanakan pekerjaan dengan kebutuhan kompetensi lanjutan sesuai tingkat tersebut, mencakup perencanaan pekerjaan, pemilihan sistem akses dan perlindungan jatuh, pengawasan kondisi kerja, serta kesiapsiagaan darurat."
+    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah pembinaan lanjutan bagi pekerja akses tali yang telah memenuhi pengalaman dan memiliki sertifikat serta Lisensi K3 TKPK I aktif. Pasal 38 Permenaker Nomor 9 Tahun 2016 memberi TKPK II kewenangan membuat angkur secara mandiri, mengawasi TKPK I, serta melakukan pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja."
+  - type: note
+    variant: warning
+    title: "TKPK II adalah jenjang lanjutan"
+    text: "TKPK II bukan kelas awal akses tali. Peserta harus memiliki sertifikat dan Lisensi K3 TKPK I yang masih berlaku serta pengalaman 500 jam kerja yang dibuktikan dalam buku kerja. Pengalaman tidak boleh diganti hanya dengan kehadiran atau klaim masa kerja."
+  - type: heading
+    level: 2
+    text: "Dasar hukum dan ruang lingkup"
+  - type: paragraph
+    text: "Acuan utama adalah Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian. Peraturan ini membedakan TKBT yang menggunakan metode fall protection dan TKPK yang memiliki kompetensi fall protection serta akses tali."
+  - type: paragraph
+    text: "Standar kompetensi nasional yang lebih baru adalah Kepmenaker Nomor 393 Tahun 2020 tentang SKKNI Bidang K3 dalam Pekerjaan Ketinggian. Keputusan ini mencabut KEP.325/MEN/XII/2011 dan menjadi acuan pendidikan, pelatihan, serta sertifikasi kompetensi."
+  - type: heading
+    level: 2
+    text: "Tugas dan kewenangan TKPK II"
+  - type: paragraph
+    text: "Pasal 38 huruf b menetapkan empat tugas dan kewenangan TKPK II:"
+  - type: list
+    ordered: false
+    items:
+      - "Membuat angkur secara mandiri."
+      - "Mengawasi TKPK I dalam pembuatan angkur."
+      - "Mengawasi TKPK I."
+      - "Melakukan upaya pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja."
+  - type: paragraph
+    text: "Kewenangan tersebut menempatkan TKPK II sebagai personel yang dapat mengawasi pekerjaan TKPK I dan melakukan tindakan penyelamatan tim sesuai kompetensi. Perencanaan sistem keselamatan pekerjaan secara menyeluruh dan pemeriksaan angkur untuk keperluan internal merupakan kewenangan TKPK III."
+  - type: heading
+    level: 2
+    text: "Persyaratan peserta"
+  - type: list
+    ordered: true
+    items:
+      - "Pendidikan minimal SLTP atau sederajat."
+      - "Sehat jasmani dan rohani serta tidak memiliki kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja di ketinggian."
+      - "Memiliki sertifikat pelatihan K3 TKPK I dan Lisensi K3 yang masih berlaku."
+      - "Memiliki pengalaman 500 jam kerja pada ketinggian tingkat 1 yang dibuktikan dalam buku kerja."
+      - "Lulus evaluasi pembinaan K3 TKPK II."
+  - type: paragraph
+    text: "Pengalaman 500 jam merupakan prasyarat yang dinyatakan dalam Lampiran Permenaker 9/2016. Catatan kerja harus dapat diverifikasi dan menggambarkan pengalaman aktual pada tingkat TKPK I."
+  - type: heading
+    level: 2
+    text: "Kurikulum resmi TKPK II — 35 JP"
+  - type: paragraph
+    text: "Lampiran Permenaker Nomor 9 Tahun 2016 menetapkan total 35 jam pelajaran. Satu jam pelajaran setara 45 menit."
+  - type: table
+    headers: ["Materi pembinaan", "Alokasi"]
+    rows:
+      - ["Dasar-dasar K3 dan peraturan terkait pekerjaan pada ketinggian", "3 JP"]
+      - ["Teknik penyelamatan korban pada tali", "12 JP"]
+      - ["Sistem jalur penambat (anchor line) tingkat lanjut", "10 JP"]
+      - ["Teknik pemanjatan pada struktur tingkat lanjut", "2 JP"]
+      - ["Penentuan zona khusus terbatas dan perlindungan pihak ketiga", "1 JP"]
+      - ["Evaluasi teori", "2 JP"]
+      - ["Evaluasi praktik", "5 JP"]
+      - ["Total", "35 JP"]
+  - type: heading
+    level: 2
+    text: "Pokok pembelajaran"
+  - type: heading
+    level: 3
+    text: "Pembuatan angkur mandiri"
+  - type: paragraph
+    text: "Peserta memperdalam pemilihan titik tambat, kondisi struktur, arah dan distribusi beban, redundansi, kompatibilitas perangkat, serta pemeriksaan sistem. Keputusan angkur harus berbasis penilaian teknis dan standar, bukan perkiraan atau kebiasaan."
+  - type: heading
+    level: 3
+    text: "Sistem jalur penambat tingkat lanjut"
+  - type: paragraph
+    text: "Materi mencakup sistem anchor line tingkat lanjut, pengaturan lintasan, perubahan arah, perlindungan terhadap abrasi, serta kompatibilitas perangkat. Sistem harus direncanakan agar tetap aman sepanjang lintasan dan sesuai skenario kerja."
+  - type: heading
+    level: 3
+    text: "Teknik penyelamatan korban pada tali"
+  - type: paragraph
+    text: "Kurikulum mengalokasikan 12 JP untuk teknik penyelamatan korban pada tali. Latihan mencakup pengorganisasian tim, komunikasi, pengamanan korban, dan penggunaan sistem yang sesuai skenario, fasilitas, serta kompetensi. Pelaksanaan harus di bawah instruktur dan mengikuti prosedur keselamatan."
+  - type: heading
+    level: 3
+    text: "Zona khusus terbatas dan perlindungan pihak ketiga"
+  - type: paragraph
+    text: "Peserta memahami penentuan exclusion zone untuk mengendalikan risiko benda jatuh, ayunan, lintasan tali, akses publik, dan aktivitas pekerjaan lain. Perlindungan pihak ketiga merupakan bagian dari perencanaan dan pengawasan area kerja."
+  - type: heading
+    level: 2
+    text: "Pengendalian risiko dan pengawasan TKPK I"
+  - type: list
+    ordered: false
+    items:
+      - "Memastikan pekerja TKPK I memiliki kompetensi dan lisensi yang sesuai serta bekerja di bawah pengawasan."
+      - "Memeriksa sistem angkur, jalur tali, peralatan, dan kompatibilitas komponen."
+      - "Memastikan komunikasi, pengawasan, dan rencana penyelamatan tersedia."
+      - "Menetapkan zona khusus terbatas dan mengendalikan akses pihak ketiga."
+      - "Memastikan kondisi cuaca, struktur, dan lingkungan tidak melampaui batas aman."
+      - "Menghentikan pekerjaan jika sistem, personel, atau peralatan tidak memenuhi persyaratan."
+  - type: note
+    variant: warning
+    title: "Pengalaman dan lisensi TKPK I harus aktif"
+    text: "Persyaratan TKPK II mencakup sertifikat dan Lisensi K3 TKPK I yang masih berlaku serta pengalaman 500 jam kerja yang terdokumentasi. Bukti tersebut harus diverifikasi sebelum peserta mengikuti pembinaan lanjutan."
+  - type: heading
+    level: 2
+    text: "Sertifikat kompetensi dan Lisensi K3"
+  - type: paragraph
+    text: "Pasal 32 menetapkan kompetensi dibuktikan dengan sertifikat kompetensi yang diperoleh melalui uji kompetensi oleh lembaga berwenang. Pasal 33 menetapkan kewenangan dibuktikan dengan Lisensi K3 yang diterbitkan Direktur Jenderal dan berlaku 5 tahun, serta dapat diperpanjang."
+  - type: paragraph
+    text: "Sertifikat pelatihan, sertifikat kompetensi, dan Lisensi K3 merupakan dokumen berbeda. Pastikan skema sertifikasi, lembaga uji, proses penerbitan, dan dokumen akhir kelas Adyuta telah dikonfirmasi."
+  - type: heading
+    level: 2
+    text: "Perbedaan TKPK I, TKPK II, dan TKPK III"
+  - type: table
+    headers: ["Aspek", "TKPK I", "TKPK II", "TKPK III"]
+    rows:
+      - ["Angkur", "Di bawah pengawasan TKPK II/III", "Mandiri", "Memeriksa angkur untuk keperluan internal"]
+      - ["Pengawasan", "Tidak mengawasi TKPK I", "Mengawasi TKPK I", "Mengawasi TKPK I dan/atau II"]
+      - ["Penyelamatan", "Pertolongan diri sendiri", "Pertolongan darurat untuk tim kerja", "Pertolongan darurat pada ketinggian"]
+      - ["Perencanaan sistem keselamatan", "Tidak", "Tidak sebagai kewenangan utama", "Menyusun perencanaan sistem keselamatan bekerja pada ketinggian"]
+      - ["Kurikulum", "30 JP", "35 JP", "35 JP"]
+  - type: heading
+    level: 2
+    text: "Pertanyaan yang sering diajukan"
+  - type: heading
+    level: 3
+    text: "Apakah 500 jam kerja harus dibuktikan?"
+  - type: paragraph
+    text: "Ya. Lampiran Permenaker 9/2016 secara eksplisit mensyaratkan pengalaman 500 jam kerja TKPK I yang dibuktikan dalam buku kerja."
+  - type: heading
+    level: 3
+    text: "Apakah TKPK II dapat membuat angkur mandiri?"
+  - type: paragraph
+    text: "Ya. Pasal 38 huruf b memberikan kewenangan membuat angkur secara mandiri, sesuai kompetensi dan standar teknis."
+  - type: heading
+    level: 3
+    text: "Apakah TKPK II dapat memimpin rescue?"
+  - type: paragraph
+    text: "TKPK II memiliki kewenangan melakukan upaya pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja. Sistem penyelamatan tetap harus direncanakan dan dilaksanakan sesuai skenario, kompetensi, peralatan, dan prosedur."
+  - type: heading
+    level: 3
+    text: "Apakah TKPK II sama dengan TKBT II?"
+  - type: paragraph
+    text: "Tidak. TKBT II merupakan kompetensi fall protection pada struktur bangunan. TKPK II merupakan tingkat akses tali (rope access) dengan kewenangan angkur mandiri, pengawasan TKPK I, dan pertolongan darurat tim."
+  - type: heading
+    level: 2
+    text: "Rujukan resmi"
+  - type: sourceLinks
+    items:
+      - label: "Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-nomor-9-tahun-2016"
+      - label: "Naskah Permenaker Nomor 9 Tahun 2016 beserta kurikulum TKBT I–II dan TKPK I–III (PDF JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/permen_9_tahun_2016.pdf"
+      - label: "Kepmenaker Nomor 393 Tahun 2020 — SKKNI Bidang K3 dalam Pekerjaan Ketinggian (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1993/keputusan-menteri-ketenagakerjaan-nomor-393-tahun-2020"
+      - label: "Naskah SKKNI Nomor 393 Tahun 2020 (PDF JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/download.php?id=1993"
+  - type: paragraph
+    text: "Sebelum mengikuti kelas, pastikan pengalaman 500 jam TKPK I, lisensi aktif, agenda pembinaan 35 JP, fasilitas praktik lanjutan, evaluasi penyelamatan, dan proses sertifikat serta Lisensi K3 dijelaskan secara tertulis."
 ---
