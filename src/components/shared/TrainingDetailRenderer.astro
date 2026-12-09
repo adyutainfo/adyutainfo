@@ -14,12 +14,12 @@ interface Props {
 }
 
 const { program, programEntry, relatedArticles, categoryUrl } = Astro.props;
-const contentBlocks = programEntry?.data.contentBlocks ?? [];
+const contentBlocks = programEntry && !programEntry.data.draft ? programEntry.data.contentBlocks : [];
 const headings = contentBlocks
   .filter((block) => block.type === 'heading')
   .map((block) => ({ text: block.text, depth: block.level, slug: slugify(block.text) }));
 const displayTitle = programEntry?.data.title ?? program.title;
-const hasEditorialContent = Boolean(programEntry && (
+const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && (
   contentBlocks.length > 0 ||
   programEntry.data.audience.length > 0 ||
   programEntry.data.learningOutcomes.length > 0 ||
@@ -62,7 +62,7 @@ const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, ter
   </div>
 </section>
 
-{programEntry && (programEntry.data.audience.length > 0 || programEntry.data.learningOutcomes.length > 0 || programEntry.data.learningScope.length > 0) && <section class="catalog-section">
+{programEntry && !programEntry.data.draft && (programEntry.data.audience.length > 0 || programEntry.data.learningOutcomes.length > 0 || programEntry.data.learningScope.length > 0) && <section class="catalog-section">
   <div class="catalog-container">
     <div class="program-grid editorial-fact-grid">
       {programEntry.data.audience.length > 0 && <article class="program-card"><p class="catalog-overline">SASARAN PESERTA</p><h2>Untuk siapa program ini?</h2><ul>{programEntry.data.audience.map((item) => <li>{item}</li>)}</ul></article>}
@@ -111,7 +111,7 @@ const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, ter
 </section>
 
 {relatedArticles.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">BACAAN TERKAIT</p><h2>Perluas wawasan sebelum mengikuti program</h2></div></div><div class="editorial-card-grid">{relatedArticles.map((article) => <article class="editorial-card"><h2><a href={`/artikel/${article.id}/`}>{article.data.title}</a></h2><p>{article.data.excerpt ?? article.data.description}</p><a class="catalog-card-link" href={`/artikel/${article.id}/`}>Baca artikel <span aria-hidden="true">↗</span></a></article>)}</div></div></section>}
-{programEntry && programEntry.data.faq.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
+{programEntry && !programEntry.data.draft && programEntry.data.faq.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
   <div class="catalog-section-heading"><div><p class="catalog-overline">PERTANYAAN UMUM</p><h2>Hal yang sering ditanyakan</h2></div></div>
   <div class="editorial-faq">{programEntry.data.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div>
 </div></section>}
