@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKPK I membekali tenaga kerja akses tali untuk bekerja pada ketinggian, membuat angkur di bawah pengawasan TKPK II/III, melakukan manuver pada tali, dan pertolongan diri sendiri sesuai Permenaker 9 Tahun 2016, dengan kurikulum 30 JP."
 excerpt: "Pembinaan Tenaga Kerja Pada Ketinggian Tingkat 1 selama 30 JP untuk dasar akses tali, identifikasi bahaya, peralatan, simpul, angkur, manuver, pemanjatan, dan self-rescue."
-definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat I adalah program pembinaan dasar untuk membekali pekerja mengenali bahaya jatuh dan menerapkan metode kerja aman pada ketinggian, termasuk penggunaan akses kerja, alat pelindung, pemeriksaan peralatan, pembatasan area, dan kepatuhan terhadap prosedur."
+definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) adalah program pembinaan dasar untuk membekali pekerja mengenali bahaya jatuh dan menerapkan metode kerja aman pada ketinggian, termasuk penggunaan akses kerja, alat pelindung, pemeriksaan peralatan, pembatasan area, dan kepatuhan prosedur."
 glossary:
   - term: "Tenaga Kerja Pada Ketinggian"
     definition: "Pekerja yang melakukan aktivitas pada lokasi dengan potensi jatuh dan memerlukan pengendalian khusus."
@@ -69,7 +69,7 @@ faq:
     answer: "Nominal biaya, lokasi, jenis tali dan perangkat, struktur latihan, instruktur, serta dokumen akhir mengikuti penawaran angkatan. Pastikan agenda 30 JP dan evaluasi praktik dijelaskan tertulis."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat I adalah program pembinaan dasar untuk membekali pekerja mengenali bahaya jatuh dan menerapkan metode kerja aman pada ketinggian, termasuk penggunaan akses kerja, alat pelindung, pemeriksaan peralatan, pembatasan area, dan kepatuhan terhadap prosedur."
+    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) adalah program pembinaan dasar untuk membekali pekerja mengenali bahaya jatuh dan menerapkan metode kerja aman pada ketinggian, termasuk penggunaan akses kerja, alat pelindung, pemeriksaan peralatan, pembatasan area, dan kepatuhan prosedur."
   - type: note
     variant: warning
     title: "TKPK I bekerja di bawah pengawasan"
