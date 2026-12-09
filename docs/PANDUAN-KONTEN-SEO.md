@@ -50,6 +50,29 @@ featured: false
 - Gunakan tautan internal ke program dan istilah yang relevan, bukan menjejalkan kata kunci.
 - Cantumkan penulis atau reviewer yang benar-benar bertanggung jawab. Jangan mengarang identitas ahli.
 
+## Definisi utama dan glosarium program
+
+Setiap halaman program wajib memiliki satu definisi utama dan glosarium kontekstual pada frontmatter:
+
+```yaml
+definition: "Judul program adalah ... (definisi ringkas yang menjelaskan tujuan dan ruang lingkup inti)."
+glossary:
+  - term: "Istilah teknis"
+    definition: "Definisi istilah yang jelas dan sesuai konteks program."
+  - term: "Istilah terkait"
+    definition: "Definisi istilah yang jelas dan sesuai konteks program."
+  - term: "Konsep utama"
+    definition: "Definisi istilah yang jelas dan sesuai konteks program."
+```
+
+Ketentuannya:
+- `definition` wajib diawali dengan judul frontmatter secara persis, diikuti kata **adalah**.
+- Definisi ditargetkan ringkas (sekitar 30–55 kata), menjelaskan pengertian, tujuan, dan ruang lingkup utama tanpa menjadi paragraf promosi.
+- Nilai `definition` harus sama dengan paragraf pertama `contentBlocks`; renderer menampilkannya sebagai `<p class="catalog-lead">` tepat setelah H1.
+- `glossary` wajib berisi 3–10 istilah khusus yang relevan dengan program. Setiap istilah mempunyai definisi mandiri dan tidak boleh kosong atau duplikat.
+- Definisi utama dan istilah glosarium yang sama ditampilkan kepada pembaca dan direpresentasikan dalam JSON-LD sebagai `DefinedTerm` di dalam satu `DefinedTermSet` khusus halaman.
+- Jangan membuat istilah atau kewenangan formal tanpa verifikasi. Glosarium bukan kumpulan kata kunci SEO dan tidak menjamin kemunculan pada AI Overview.
+
 ## Menulis halaman program
 
 File program harus cocok dengan slug program yang berasal dari katalog CSV. Judul frontmatter dipakai untuk mencocokkan entri katalog.
