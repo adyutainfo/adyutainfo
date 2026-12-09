@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import ScheduleCard from '../../components/shared/ScheduleCard.astro';
+import GlossaryContext from '../../components/shared/GlossaryContext.astro';
 import { loadTrainingCatalog, slugify, formatScheduleDate } from '../../lib/training-catalog';
 import { site, whatsappLink } from '../../config/site';
 import { createPageGraph } from '../../lib/structured-data';
@@ -36,6 +37,10 @@ const breadcrumbs = [
   { name: program.category, item: categoryUrl },
   { name: program.title, item: canonical },
 ];
+const relatedTermSlugs = programEntry?.data.relatedTerms ?? [];
+const relatedTerms = await getCollection('glossary', ({ data }) =>
+  !data.draft && (relatedTermSlugs.includes(data.id) || relatedTermSlugs.includes(data.termCode?.toLowerCase() ?? '')),
+);
 const graph = createPageGraph({
   url: canonical,
   title,
@@ -57,6 +62,7 @@ const graph = createPageGraph({
       endDate: schedule.endDate,
     })),
   } : undefined,
+  mentionedTerms: relatedTerms.map((term) => ({ id: term.id, title: term.data.title, description: term.data.description, termCode: term.data.termCode, alternateNames: term.data.alternateNames })),
 });
 if (hasEditorialContent && programEntry?.data.faq.length) {
   (graph['@graph'] as Record<string, unknown>[]).push({
@@ -69,11 +75,7 @@ if (hasEditorialContent && programEntry?.data.faq.length) {
     })),
   });
 }
-const relatedTermSlugs = programEntry?.data.relatedTerms ?? [];
 const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedPrograms.includes(program.slug));
-const relatedTerms = await getCollection('glossary', ({ data }) =>
-  !data.draft && (relatedTermSlugs.includes(data.id) || relatedTermSlugs.includes(data.termCode?.toLowerCase() ?? '')),
-);
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph} noindex={!hasEditorialContent}>
   <section class="catalog-hero catalog-detail-hero">
@@ -121,7 +123,7 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
 
   {Content && <section class="catalog-section editorial-section">
     <div class="catalog-container editorial-layout">
-      <article class="editorial-prose"><Content /></article>
+      <article class="editorial-prose"><Content />{relatedTerms.length > 0 && <GlossaryContext terms={relatedTerms} />}</article>
       {headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Di halaman ini</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li class:list={[heading.depth === 3 && 'is-subheading']}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}
     </div>
   </section>}
@@ -133,11 +135,6 @@ const relatedTerms = await getCollection('glossary', ({ data }) =>
       <a class="catalog-back-link" href="/pelatihan/">← Kembali ke seluruh program</a>
     </div>
   </section>
-
-  {relatedTerms.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
-    <div class="catalog-section-heading"><div><p class="catalog-overline">PENGETAHUAN TERKAIT</p><h2>Istilah K3 yang relevan</h2></div></div>
-    <div class="editorial-card-grid">{relatedTerms.map((term) => <article class="editorial-card"><h2><a href={`/glosarium/${term.id}/`}>{term.data.title}</a></h2><p>{term.data.description}</p><a class="catalog-card-link" href={`/glosarium/${term.id}/`}>Baca definisi <span aria-hidden="true">↗</span></a></article>)}</div>
-  </div></section>}
 
   {relatedArticles.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">BACAAN TERKAIT</p><h2>Perluas wawasan sebelum mengikuti program</h2></div></div><div class="editorial-card-grid">{relatedArticles.map((article) => <article class="editorial-card"><h2><a href={`/artikel/${article.id}/`}>{article.data.title}</a></h2><p>{article.data.excerpt ?? article.data.description}</p><a class="catalog-card-link" href={`/artikel/${article.id}/`}>Baca artikel <span aria-hidden="true">↗</span></a></article>)}</div></div></section>}
   {programEntry && programEntry.data.faq.length > 0 && <section class="catalog-section editorial-related"><div class="catalog-container">
