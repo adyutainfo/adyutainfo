@@ -735,8 +735,9 @@ Pada commit migrasi jadwal dan relasi, GitHub Actions menjalankan:
 - 15 jenis block lolos pemeriksaan schema, registry, dan renderer.
 - 28 master pelatihan dan 336 jadwal lolos pemeriksaan relasi.
 - 471 halaman HTML berhasil dibangun.
-- 17.864 referensi internal lolos pemeriksaan.
+- 18.188 referensi internal lolos pemeriksaan.
 - 471 halaman lolos pemeriksaan SEO, JSON-LD, dan satu H1 per halaman.
 - 942 gambar lolos pemeriksaan atribut alt.
+- 930 gambar sosial lokal tersedia dengan fallback WebP dan SVG.
 
 Perubahan berikutnya tetap harus menjalankan seluruh perintah validasi yang tercantum di `AGENTS.md`. Status lulus ini berlaku untuk commit yang diperiksa; setiap perubahan sesudahnya harus diuji ulang.
