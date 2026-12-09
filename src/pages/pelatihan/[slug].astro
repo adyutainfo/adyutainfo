@@ -26,7 +26,7 @@ const contentBlocks = programEntry?.data.contentBlocks ?? [];
 const headings = contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: slugify(block.text) }));
 const displayTitle = programEntry?.data.title ?? program.title;
 const title = `${displayTitle} | Program Pelatihan ${site.shortName}`;
-const hasEditorialContent = contentBlocks.length > 0;
+const hasEditorialContent = Boolean(programEntry && (contentBlocks.length > 0 || programEntry.data.audience.length > 0 || programEntry.data.learningOutcomes.length > 0 || programEntry.data.learningScope.length > 0 || programEntry.data.prerequisites.length > 0 || programEntry.data.faq.length > 0));
 const description = programEntry?.data.description ?? `Informasi program ${program.title}, ruang lingkup pelatihan, dan jadwal yang tercatat pada kalender Adyuta.`;
 const canonical = new URL(`/pelatihan/${program.slug}/`, site.domain).href;
 const categoryUrl = new URL(`/kategori/${program.categorySlug}/`, site.domain).href;
@@ -112,11 +112,12 @@ const relatedArticles = await getCollection('articles', ({ data }) => !data.draf
     </div>
   </section>
 
-  {programEntry && (programEntry.data.audience.length > 0 || programEntry.data.learningOutcomes.length > 0) && <section class="catalog-section">
+  {programEntry && (programEntry.data.audience.length > 0 || programEntry.data.learningOutcomes.length > 0 || programEntry.data.learningScope.length > 0) && <section class="catalog-section">
     <div class="catalog-container">
       <div class="program-grid editorial-fact-grid">
         {programEntry.data.audience.length > 0 && <article class="program-card"><p class="catalog-overline">SASARAN PESERTA</p><h2>Untuk siapa program ini?</h2><ul>{programEntry.data.audience.map((item) => <li>{item}</li>)}</ul></article>}
         {programEntry.data.learningOutcomes.length > 0 && <article class="program-card"><p class="catalog-overline">HASIL PEMBELAJARAN</p><h2>Kompetensi yang dituju</h2><ul>{programEntry.data.learningOutcomes.map((item) => <li>{item}</li>)}</ul></article>}
+        {programEntry.data.learningScope.length > 0 && <article class="program-card"><p class="catalog-overline">RUANG LINGKUP</p><h2>Materi dan ruang lingkup pembelajaran</h2><ul>{programEntry.data.learningScope.map((item) => <li>{item}</li>)}</ul></article>}
       </div>
       {programEntry.data.prerequisites.length > 0 && <div class="editorial-note"><strong>Persiapan dan persyaratan</strong><ul>{programEntry.data.prerequisites.map((item) => <li>{item}</li>)}</ul></div>}
     </div>
