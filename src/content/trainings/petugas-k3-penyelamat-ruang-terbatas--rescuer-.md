@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ruang Terbatas"
 description: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas membahas kompetensi penyelamatan pekerja, identifikasi bahaya, rencana tanggap darurat, komunikasi, peralatan rescue, dan lisensi sesuai Permenaker 11 Tahun 2023."
 excerpt: "Pembinaan bagi personel yang ditunjuk melakukan penyelamatan di ruang terbatas, dengan fokus pada kesiapan tim, rencana darurat, peralatan, koordinasi, dan batas kewenangan."
+definition: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah program pembinaan untuk menyiapkan personel melakukan penyelamatan darurat pada ruang terbatas melalui pemahaman bahaya atmosfer dan fisik, sistem izin masuk, komunikasi, penggunaan peralatan penyelamatan, serta koordinasi tim."
+glossary:
+  - term: "Ruang Terbatas"
+    definition: "Ruang yang tidak dirancang untuk hunian terus-menerus, memiliki akses keluar-masuk terbatas, dan berpotensi mengandung bahaya serius."
+  - term: "Rescuer"
+    definition: "Personel yang memiliki pelatihan dan penugasan untuk melaksanakan fungsi penyelamatan sesuai rencana serta prosedur darurat."
+  - term: "Rencana Penyelamatan"
+    definition: "Pengaturan personel, metode, peralatan, komunikasi, dan koordinasi untuk merespons keadaan darurat di ruang terbatas."
 audience:
   - "Pekerja yang ditunjuk Pengurus sebagai Petugas K3 Penyelamat Ruang Terbatas."
   - "Personel tanggap darurat, rescue team, dan HSE yang bertanggung jawab atas kesiapan penyelamatan di ruang terbatas."
@@ -62,7 +70,7 @@ faq:
     answer: "Permenaker Nomor 11 Tahun 2023 tidak menetapkan satu durasi hari atau harga komersial untuk semua penyelenggara. Jadwal, jam pembinaan, fasilitas simulasi, biaya, dan dokumen akhir mengikuti angkatan yang ditawarkan."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah program pembinaan bagi pekerja yang ditunjuk Pengurus untuk melakukan penyelamatan di ruang terbatas. Kompetensi ini mencakup identifikasi bahaya, kesiapan rencana tanggap darurat, koordinasi tim, penggunaan peralatan penyelamatan, pelaporan kondisi tidak aman, serta tanggung jawab atas kegiatan penyelamatan sesuai Permenaker Nomor 11 Tahun 2023."
+    text: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah program pembinaan untuk menyiapkan personel melakukan penyelamatan darurat pada ruang terbatas melalui pemahaman bahaya atmosfer dan fisik, sistem izin masuk, komunikasi, penggunaan peralatan penyelamatan, serta koordinasi tim."
   - type: note
     variant: warning
     title: "Penyelamatan ruang terbatas berisiko tinggi"
