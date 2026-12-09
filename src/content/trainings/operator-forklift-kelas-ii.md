@@ -7,6 +7,14 @@ categorySlug: "PAA"
 description: "Pelatihan Operator Forklift Kelas II membahas pengoperasian forklift berkapasitas sampai dengan 15 ton, pemeriksaan praoperasi, kestabilan beban, manuver, pemindahan material, dan pengendalian risiko sesuai Permenaker Nomor 8 Tahun 2020."
 excerpt: "Pembinaan operator forklift untuk memahami pemeriksaan unit, kapasitas angkat, kestabilan, teknik pemindahan material, komunikasi area kerja, dan praktik pengoperasian yang aman."
 contentStatus: "needs-review"
+definition: "Pelatihan Operator Forklift Kelas II adalah program pembinaan untuk membekali calon operator mengemudikan forklift secara aman sesuai kapasitas dan kondisi kerja, termasuk pemeriksaan unit, pengendalian beban, stabilitas, perjalanan, penempatan material, serta interaksi dengan pejalan kaki."
+glossary:
+  - term: "Forklift"
+    definition: "Kendaraan industri yang dilengkapi garpu atau attachment untuk mengangkat, membawa, dan menempatkan material."
+  - term: "Load Center"
+    definition: "Jarak horizontal dari sisi vertikal garpu ke pusat gravitasi beban yang memengaruhi kapasitas forklift."
+  - term: "Stabilitas Forklift"
+    definition: "Kemampuan forklift mempertahankan keseimbangan saat membawa dan memindahkan beban sesuai batas operasinya."
 audience:
   - "Pekerja yang bertugas atau dipersiapkan perusahaan untuk mengoperasikan forklift/lift truck kelas II."
   - "Personel gudang, logistik, manufaktur, pergudangan, pelabuhan, dan area material handling yang pekerjaannya melibatkan forklift."
@@ -51,7 +59,7 @@ faq:
     answer: "Tidak. Berdasarkan Permenaker Nomor 8 Tahun 2020, forklift/lift truck dengan kapasitas lebih dari 15 ton masuk kewenangan Operator Kelas I."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Forklift Kelas II adalah program pembelajaran bagi pekerja yang dipersiapkan untuk mengoperasikan forklift/lift truck secara aman sesuai jenis dan kapasitas unit. Pembelajaran tidak cukup hanya mengenal tuas kendali; operator perlu memahami batas kapasitas, kestabilan kendaraan dan muatan, pemeriksaan sebelum digunakan, kondisi area kerja, serta interaksi dengan pekerja lain."
+    text: "Pelatihan Operator Forklift Kelas II adalah program pembinaan untuk membekali calon operator mengemudikan forklift secara aman sesuai kapasitas dan kondisi kerja, termasuk pemeriksaan unit, pengendalian beban, stabilitas, perjalanan, penempatan material, serta interaksi dengan pejalan kaki."
   - type: note
     variant: warning
     title: "Batas kewenangan kelas"
