@@ -8,6 +8,7 @@ const contentBlockSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('list'), ordered: z.boolean(), items: z.array(z.string()) }),
   z.object({ type: z.literal('table'), headers: z.array(z.string()), rows: z.array(z.array(z.string())) }),
   z.object({ type: z.literal('code'), text: z.string() }),
+  z.object({ type: z.literal('cta'), eyebrow: z.string().optional(), title: z.string(), text: z.string(), buttonLabel: z.string(), href: z.string().default('#pendaftaran') }),
 ]);
 
 const editorialFields = {
