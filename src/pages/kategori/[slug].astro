@@ -14,7 +14,7 @@ const category = programs[0]?.category || 'Kategori';
 const title = `${category} | Kategori Program ${site.shortName}`;
 const description = `Daftar program pelatihan bidang ${category} berdasarkan jadwal Adyuta.`;
 const canonical = new URL(`/kategori/${slugify(category)}/`, site.domain).href;
-const graph = createPageGraph({ url: canonical, title, description, breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: new URL('/kategori/', site.domain).href }, { name: category, item: canonical }], primaryEntity: createItemList(programs.map((program) => ({ name: program.title, url: new URL('/pelatihan/' + program.slug + '/', site.domain).href })), canonical + '#programs') });
+const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: new URL('/kategori/', site.domain).href }, { name: category, item: canonical }], primaryEntity: createItemList(programs.map((program) => ({ name: program.title, url: new URL('/pelatihan/' + program.slug + '/', site.domain).href })), canonical + '#programs') });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="kategori" jsonLd={graph}>
   <section class="catalog-hero"><div class="catalog-container">
