@@ -6,6 +6,14 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator Penggerak Mula Kelas II membahas pengoperasian penggerak mula berkapasitas sama dengan atau lebih kecil dari 214,47 HP, jenis motor bakar dan turbin, pemeriksaan, perlengkapan keselamatan, pengendalian risiko, serta kewajiban operator menurut Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 bagi personel yang dipersiapkan mengoperasikan penggerak mula kelas II, memahami batas kewenangan, pemeriksaan awal, sistem pengaman, pemantauan operasi, dan pelaporan gangguan."
+definition: "Pelatihan Operator Penggerak Mula Kelas II adalah program pembinaan bagi personel yang akan mengoperasikan peralatan penggerak mula dalam ruang lingkup Kelas II, mencakup pengenalan sistem, prosedur pengoperasian, pemeriksaan, pemantauan kondisi, dan pengendalian risiko kerja."
+glossary:
+  - term: "Penggerak Mula"
+    definition: "Mesin yang menghasilkan tenaga mekanis untuk menggerakkan mesin atau peralatan lain."
+  - term: "Sistem Pelumasan"
+    definition: "Sistem yang memasok pelumas untuk mengurangi gesekan dan keausan komponen bergerak."
+  - term: "Penghentian Darurat"
+    definition: "Prosedur menghentikan operasi ketika muncul kondisi yang berpotensi membahayakan manusia atau peralatan."
 audience:
   - "Tenaga kerja yang dipersiapkan mengoperasikan motor bakar atau turbin sebagai penggerak mula dengan kapasitas sama dengan atau lebih kecil dari 214,47 HP."
   - "Operator genset industri, mesin penggerak, turbin uap, turbin air, dan turbin gas yang menjalankan tugas sesuai kualifikasi kelas II."
@@ -63,7 +71,7 @@ faq:
     answer: "Durasi kelas, jumlah jam pembinaan, jadwal, biaya, dan fasilitas mengikuti informasi angkatan yang diselenggarakan. Permenaker Nomor 38 Tahun 2016 mengatur persyaratan dan kewenangan operator, tetapi tidak menetapkan satu durasi hari atau harga komersial yang berlaku untuk semua penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Penggerak Mula Kelas II adalah program pembinaan K3 bagi personel yang dipersiapkan mengoperasikan penggerak mula dengan kapasitas sama dengan atau lebih kecil dari 214,47 Horse Power (HP), memahami karakteristik peralatan, mengenali bahaya, memeriksa perlengkapan keselamatan, dan menjalankan kewajiban operator sesuai Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi."
+    text: "Pelatihan Operator Penggerak Mula Kelas II adalah program pembinaan bagi personel yang akan mengoperasikan peralatan penggerak mula dalam ruang lingkup Kelas II, mencakup pengenalan sistem, prosedur pengoperasian, pemeriksaan, pemantauan kondisi, dan pengendalian risiko kerja."
   - type: paragraph
     text: "Penggerak mula adalah pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin. Jenis yang diatur dalam klasifikasi operator meliputi motor bakar, turbin uap, turbin air, dan turbin gas. Kincir angin disebut dalam ruang lingkup penggerak mula, tetapi tidak mengikuti pembagian kelas I dan kelas II."
   - type: note
