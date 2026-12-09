@@ -51,7 +51,7 @@ contentBlocks:
     level: 2
     text: "Gambaran umum program"
   - type: paragraph
-    text: "Calon Ahli K3 Umum merupakan program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan. Peserta mempelajari bagaimana mengenali kondisi berbahaya, menilai risiko, memeriksa penerapan persyaratan K3, mencatat ketidaksesuaian, dan menyampaikan rekomendasi perbaikan kepada pihak yang bertanggung jawab."
+    text: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan. Peserta mempelajari bagaimana mengenali kondisi berbahaya, menilai risiko, memeriksa penerapan persyaratan K3, mencatat ketidaksesuaian, dan menyampaikan rekomendasi perbaikan kepada pihak yang bertanggung jawab."
   - type: paragraph
     text: "Pendekatan umum diperlukan karena risiko di tempat kerja saling berkaitan. Aktivitas produksi dapat melibatkan mesin, instalasi listrik, pekerjaan konstruksi, bahan berbahaya, faktor lingkungan kerja, serta potensi kebakaran. Personel K3 perlu memahami prinsip pengawasan pada berbagai bidang tersebut dan mengetahui kapan suatu persoalan memerlukan pemeriksaan atau keahlian teknis khusus."
   - type: paragraph
