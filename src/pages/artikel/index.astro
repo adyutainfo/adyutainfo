@@ -5,7 +5,7 @@ import { site } from '../../config/site';
 import { createPageGraph, createItemList } from '../../lib/structured-data';
 
 const articles = (await getCollection('articles', ({ data }) => !data.draft))
-  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || (b.data.pubDate?.getTime() ?? 0) - (a.data.pubDate?.getTime() ?? 0));
+  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || (new Date(b.data.pubDate ?? 0).getTime()) - (new Date(a.data.pubDate ?? 0).getTime()));
 const title = `Artikel K3 dan HSE | Wawasan Keselamatan Kerja ${site.name}`;
 const description = 'Artikel dan wawasan praktis mengenai keselamatan dan kesehatan kerja, manajemen risiko, kompetensi, dan penerapan HSE.';
 const canonical = new URL('/artikel/', site.domain).href;
@@ -33,7 +33,7 @@ const graph = createPageGraph({
   <section class="catalog-section"><div class="catalog-container">
     <div class="editorial-card-grid">
       {articles.map((article) => <article class="editorial-card editorial-card-featured">
-        <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${article.data.pubDate.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
+        <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${new Date(article.data.pubDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
         <h2><a href={`/artikel/${article.id}/`}>{article.data.title}</a></h2>
         <p>{article.data.excerpt ?? article.data.description}</p>
         {article.data.tags.length > 0 && <div class="editorial-tags">{article.data.tags.map((tag) => <span>{tag}</span>)}</div>}
