@@ -7,6 +7,14 @@ categorySlug: "PAA"
 description: "Pelatihan Operator Crane Kelas I membahas pengoperasian keran angkat di atas 100 ton atau tower crane tanpa batasan ketinggian, termasuk evaluasi kapasitas, konfigurasi, kestabilan, perencanaan lifting, dan pengawasan operator."
 excerpt: "Pembinaan operator keran angkat Kelas I untuk memahami operasi berkapasitas besar, evaluasi load chart dan konfigurasi, pengendalian risiko kritis, serta pengawasan dan pembimbingan operator Kelas II dan III."
 contentStatus: "needs-review"
+definition: "Pelatihan Operator Crane Kelas I adalah program pembinaan untuk membekali personel mengoperasikan crane sesuai kelas, kapasitas, karakteristik alat, dan kondisi pengangkatan, dengan memperhatikan pemeriksaan, stabilitas, tabel beban, komunikasi, serta pengendalian bahaya selama operasi."
+glossary:
+  - term: "Crane"
+    definition: "Pesawat angkat yang dirancang untuk mengangkat dan memindahkan beban melalui mekanisme pengangkatan dan gerakan tertentu."
+  - term: "Load Chart"
+    definition: "Tabel kapasitas yang menunjukkan batas beban crane berdasarkan konfigurasi, jangkauan, radius, dan kondisi operasi."
+  - term: "Outrigger"
+    definition: "Kaki penyangga yang membantu menjaga kestabilan crane saat digunakan sesuai konfigurasi dan petunjuk pabrikan."
 audience:
   - "Operator berpengalaman yang dipersiapkan untuk lingkup kewenangan Operator Keran Angkat Kelas I."
   - "Personel yang telah bekerja dalam operasi crane dan memenuhi persyaratan pendidikan, pengalaman, serta peningkatan kelas sesuai ketentuan."
@@ -54,7 +62,7 @@ faq:
     answer: "Karena perubahan kecil pada radius, konfigurasi, daya dukung tanah, penempatan penumpu, cuaca, dan jalur beban dapat berdampak besar terhadap kestabilan dan kapasitas operasi. Rencana harus menggunakan data teknis aktual dan ditinjau personel kompeten."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Crane Kelas I adalah program pembelajaran bagi operator berpengalaman yang dipersiapkan untuk mengoperasikan keran angkat pada lingkup kewenangan tertinggi dalam klasifikasi operator crane. Pekerjaan pada kapasitas besar atau tower crane tanpa batasan ketinggian memerlukan pemahaman teknis yang kuat mengenai load chart, konfigurasi, daya dukung penumpu, perencanaan pengangkatan, pengendalian risiko kritis, serta pengawasan operator kelas di bawahnya."
+    text: "Pelatihan Operator Crane Kelas I adalah program pembinaan untuk membekali personel mengoperasikan crane sesuai kelas, kapasitas, karakteristik alat, dan kondisi pengangkatan, dengan memperhatikan pemeriksaan, stabilitas, tabel beban, komunikasi, serta pengendalian bahaya selama operasi."
   - type: note
     variant: warning
     title: "Batas kewenangan Kelas I"
