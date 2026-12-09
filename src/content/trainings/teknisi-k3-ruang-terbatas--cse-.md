@@ -1,6 +1,6 @@
 ---
 id: 40
-ulid: "01M9C1K4000000000000000017"
+ulid: "01M9C1K400000000000000001A"
 title: "Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 draft: false
 categorySlug: "Ruang Terbatas"
