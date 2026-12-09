@@ -40,8 +40,8 @@ export const GET: APIRoute = async ({ site }) => {
   for (const month of months) add(`/jadwal/${month}/`);
   for (const day of days) add(`/jadwal/${day}/`);
 
-  for (const article of articles) add(`/artikel/${article.id}/`, article.data.updatedDate?.toISOString() ?? article.data.pubDate?.toISOString());
-  for (const guide of guides) add(`/panduan/${guide.id}/`, guide.data.updatedDate?.toISOString() ?? guide.data.pubDate?.toISOString());
+  for (const article of articles) add(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate);
+  for (const guide of guides) add(`/panduan/${guide.id}/`, guide.data.updatedDate ?? guide.data.pubDate);
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls.entries()].map(([url, lastmod]) => `  <url><loc>${escapeXml(url)}</loc>${lastmod ? `<lastmod>${lastmod.slice(0,10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
