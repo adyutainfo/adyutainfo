@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKPK II membekali tenaga kerja akses tali untuk membuat angkur mandiri, mengawasi TKPK I, dan melakukan pertolongan darurat pada ketinggian untuk tim kerja sesuai Permenaker 9 Tahun 2016, dengan kurikulum 35 JP."
 excerpt: "Pembinaan Tenaga Kerja Pada Ketinggian Tingkat 2 selama 35 JP untuk sistem angkur tingkat lanjut, pengawasan TKPK I, teknik rescue korban pada tali, pemanjatan lanjutan, dan perlindungan pihak ketiga."
+definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat II adalah program pembinaan untuk meningkatkan kemampuan pekerja melakukan aktivitas pada ketinggian dengan memahami penilaian risiko, pemilihan sistem akses dan perlindungan jatuh, pemeriksaan perlengkapan, pengendalian area, komunikasi, serta prosedur penyelamatan."
+glossary:
+  - term: "Penilaian Risiko Ketinggian"
+    definition: "Proses menilai kemungkinan dan konsekuensi jatuh serta menentukan pengendalian sebelum pekerjaan dimulai."
+  - term: "Fall Arrest System"
+    definition: "Sistem yang menghentikan jatuh pekerja dan membatasi gaya yang diterima tubuh sesuai rancangan."
+  - term: "Suspension Trauma"
+    definition: "Kondisi gangguan fisiologis yang dapat terjadi ketika seseorang tergantung tidak bergerak pada harness dalam waktu tertentu."
 audience:
   - "TKPK I yang akan meningkatkan kompetensi ke tingkat TKPK II."
   - "Pekerja akses tali yang telah memiliki pengalaman kerja terdokumentasi dan lisensi TKPK I aktif."
@@ -62,7 +70,7 @@ faq:
     answer: "Pasal 33 menetapkan Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah pembinaan lanjutan bagi pekerja akses tali yang telah memenuhi pengalaman dan memiliki sertifikat serta Lisensi K3 TKPK I aktif. Pasal 38 Permenaker Nomor 9 Tahun 2016 memberi TKPK II kewenangan membuat angkur secara mandiri, mengawasi TKPK I, serta melakukan pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja."
+    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat II adalah program pembinaan untuk meningkatkan kemampuan pekerja melakukan aktivitas pada ketinggian dengan memahami penilaian risiko, pemilihan sistem akses dan perlindungan jatuh, pemeriksaan perlengkapan, pengendalian area, komunikasi, serta prosedur penyelamatan."
   - type: note
     variant: warning
     title: "TKPK II adalah jenjang lanjutan"
