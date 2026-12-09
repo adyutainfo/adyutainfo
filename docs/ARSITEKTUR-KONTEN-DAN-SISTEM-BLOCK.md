@@ -46,7 +46,7 @@ Pola arsitektur yang ditemukan:
 4. Komponen block dipisah ke direktori tersendiri; komponen bersama ditempatkan di `shared/`.
 5. Pustaka block mencakup section, card, FAQ, glossary, steps, process timeline, checklist, comparison table, document list, feature-card grid, stats grid, gallery, source links, dan CTA.
 6. Konten halaman disusun dari data block di frontmatter, termasuk block yang dapat memuat struktur konten bertingkat seperti paragraf dan daftar.
-7. Structured data/JSON-LD dikelola melalui utilitas dan komponen SEO terpusat.
+7. Structured data/JSON-LD dikelola melalui utilitas dan komponen SEO terpusat. Block glossary merupakan komponen untuk menjelaskan istilah di dalam konteks topik yang sedang dibahas; istilahnya menjadi bagian dari konten topikal, bukan alasan untuk membuat koleksi/halaman glossary yang berdiri sendiri.
 
 **Kekuatan yang diadopsi:**
 
@@ -55,6 +55,7 @@ Pola arsitektur yang ditemukan:
 - Schema konten sebagai kontrak bentuk data.
 - Block kecil dan reusable, bukan satu komponen halaman raksasa.
 - Pustaka block editorial yang dapat tumbuh sesuai kebutuhan.
+- Block glossary dipakai secara kontekstual di dalam konten topik terkait, bukan sebagai konten/entitas editorial mandiri.
 
 **Kelemahan yang tidak boleh diwarisi:**
 
@@ -232,14 +233,30 @@ Jadwal tidak boleh menjadi salinan master training. Jika nama atau ringkasan pro
 
 ### 5.4 Articles
 
-Berisi konten editorial seperti artikel edukasi, berita, atau pembahasan topik.
+Berisi konten editorial seperti artikel edukasi, berita, atau pembahasan topik. Penjelasan istilah/glossary yang diperlukan pembaca disimpan di dalam konten artikel atau topik yang relevan melalui block/field bertipe glossary, bukan dibuat sebagai entri koleksi glossary tersendiri.
 
 - Artikel boleh memiliki relasi opsional ke satu atau beberapa program sesuai kebutuhan schema.
 - Relasi harus menggunakan referensi yang tervalidasi, misalnya `trainingSlug` atau ID yang disepakati.
 - Artikel tidak boleh menjadi tempat menyimpan ulang silabus atau fakta jadwal.
 - Renderer artikel menggunakan sistem block editorial umum.
 
-### 5.5 Categories
+### 5.5 Glossary sebagai bagian konten topikal
+
+**Adyuta tidak menggunakan glossary sebagai koleksi konten atau jenis halaman mandiri.** Istilah dan definisinya harus melekat pada konten yang sedang membahas topik tersebut.
+
+Aturannya:
+
+1. Istilah terkait K3 umum dijelaskan pada konten pelatihan atau artikel K3 umum yang relevan.
+2. Istilah terkait pesawat angkat/angkut dijelaskan pada konten pelatihan atau artikel topik tersebut.
+3. Istilah yang hanya relevan pada satu halaman disimpan di frontmatter halaman itu.
+4. Jika satu istilah memang diperlukan pada beberapa topik, setiap topik harus tetap memiliki penjelasan kontekstual yang cukup; jangan membuat halaman glossary terpisah hanya demi menghindari pengulangan kecil.
+5. Block `glossary` adalah **block presentasi/struktur di dalam konten**, bukan collection, route, atau jenis halaman tersendiri.
+6. Jangan membuat menu, indeks, sitemap, atau URL publik glossary mandiri sebagai bagian dari arsitektur default.
+7. Saat memindahkan istilah dari sumber lama, tempatkan istilah pada konten topik yang tepat dan pastikan tidak ada informasi yang hilang sebelum koleksi glossary lama dihapus.
+
+Dengan aturan ini, pembaca menemukan definisi tepat ketika istilah tersebut dibutuhkan, dalam konteks materi yang sedang dibaca.
+
+### 5.6 Categories
 
 Berisi taksonomi kategori program.
 
@@ -358,7 +375,7 @@ Katalog ini adalah arah pengembangan, bukan instruksi untuk membuat seluruh komp
 - `table`: data tabular dengan header dan baris yang tervalidasi.
 - `comparison-table`: perbandingan beberapa opsi.
 - `document-list`: daftar dokumen/brosur dengan metadata.
-- `glossary`: istilah dan definisi.
+- `glossary`: istilah dan definisi yang ditanam di dalam konten topikal terkait; bukan halaman atau koleksi glossary mandiri.
 
 ### 7.2 Block pelatihan
 
@@ -481,6 +498,7 @@ Keputusan teknis ini harus mengikuti aturan dan keputusan produk Adyuta yang sud
 Pada saat keputusan ini ditulis, Adyuta telah memiliki fondasi awal:
 
 - File konten `.md` telah dimigrasikan menjadi YAML-only.
+- Koleksi glossary lama (8 entri) masih merupakan warisan struktur sebelumnya dan **bukan pola target**. Entri-entrinya perlu dipindahkan ke konten pelatihan/artikel/topik yang sesuai sebelum koleksi dan route glossary mandiri dihapus. Migrasi harus menjaga seluruh definisi dan memastikan penempatan kontekstualnya benar.
 - Pemeriksa `scripts/check-frontmatter-integrity.mjs` telah ditambahkan.
 - Schema `contentBlocks` dan komponen `StructuredContent.astro` telah digunakan untuk merender tipe block dasar.
 
@@ -499,7 +517,8 @@ Sebelum melakukan refactor, periksa implementasi aktual di branch `main`: schema
 7. Tambahkan block berdasarkan kebutuhan nyata, satu kelompok pada satu waktu.
 8. Pastikan JSON-LD diturunkan dari sumber data yang sama.
 9. Jalankan validator, typecheck, build, dan pemeriksaan tampilan pada semua rute terdampak.
-10. Commit langsung ke `main` dan verifikasi workflow GitHub Actions sebelum menyatakan pekerjaan selesai.
+10. Migrasikan glossary lama ke frontmatter konten topikal yang tepat; setelah seluruh istilah terakomodasi dan route/tautan terkait diperiksa, hapus koleksi serta route glossary mandiri.
+11. Commit langsung ke `main` dan verifikasi workflow GitHub Actions sebelum menyatakan pekerjaan selesai.
 
 **Jangan melakukan refactor besar sekaligus tanpa audit dan peta dependensi.** Perubahan harus bertahap, dapat diuji, dan tidak menghapus konten atau merusak CSS/route yang sudah berjalan.
 
