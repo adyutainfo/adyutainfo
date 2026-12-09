@@ -206,3 +206,13 @@
 .editorial-glossary-item dd{margin:0;color:#526174;font-size:14px;line-height:1.75}
 .editorial-glossary-link{display:inline-block;margin-left:4px;color:#a94f0d;font-size:12px;font-weight:750;text-decoration:none}
 .editorial-glossary-link:hover{text-decoration:underline}
+
+
+/* Visible enrollment steps represented by the HowTo node in training JSON-LD. */
+.editorial-howto-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:24px 0 0;padding:0;list-style:none;counter-reset:howto}
+.editorial-howto-steps li{position:relative;min-width:0;padding:22px 18px;border:1px solid #e3e8ed;border-radius:9px;background:#fff;counter-increment:howto}
+.editorial-howto-steps li:before{display:grid;place-items:center;width:30px;height:30px;margin-bottom:14px;border-radius:50%;background:#fff1e5;color:#b45b15;font-size:13px;font-weight:850;content:counter(howto)}
+.editorial-howto-steps h3{margin:0 0 8px;color:#17263a;font-size:15px;line-height:1.35}
+.editorial-howto-steps p{margin:0;color:#5c697a;font-size:13px;line-height:1.7}
+@media(max-width:850px){.editorial-howto-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.editorial-howto-steps{grid-template-columns:1fr}.editorial-howto-steps li{padding:18px}}
