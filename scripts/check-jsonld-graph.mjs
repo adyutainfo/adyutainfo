@@ -52,7 +52,7 @@ for (const file of await walk(root)) {
 
   const pageUrl = nodes.find((node) => hasType(node, 'WebPage'))?.url;
   const pageOrigin = typeof pageUrl === 'string' ? new URL(pageUrl).origin : null;
-  const isNoindexPage = /<meta\\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(html);
+  const isNoindexPage = /<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(html);
   for (const node of nodes) {
     for (const reference of collectIdReferences(node)) {
       if (isLocalFragment(reference, pageOrigin) && !ids.has(reference)) {
