@@ -8,7 +8,7 @@ import { createPageGraph } from '../lib/structured-data';
 
 const featuredPrograms = (await loadTrainingCatalog()).slice(0, 5);
 const upcomingSchedules = (await loadScheduleData()).slice(0, 3);
-const featuredArticles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) => (b.data.pubDate?.getTime() ?? 0) - (a.data.pubDate?.getTime() ?? 0)).slice(0, 2);
+const featuredArticles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) => new Date(b.data.pubDate ?? 0).getTime() - new Date(a.data.pubDate ?? 0).getTime()).slice(0, 2);
 const featuredTerms = (await getCollection('glossary', ({ data }) => !data.draft)).slice(0, 4);
 
 const pageTitle = `${site.name} | Pelatihan K3 & Konsultansi HSE`;
