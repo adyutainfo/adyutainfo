@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan Supervisi Perancah mengacu pada program Pengawas Scaffolding KKNI Jenjang 5 dari Kemnaker, dengan 40 JP berbasis SKKNI 46 Tahun 2022 untuk perencanaan, pemeriksaan gambar, pengawasan operasi, verifikasi pemasangan, pengendalian risiko, dan pelaporan."
 excerpt: "Pembinaan kompetensi Pengawas Scaffolding KKNI Jenjang 5 dengan 40 jam pelajaran, 9 unit kompetensi, serta fokus pada gambar kerja, jadwal, inspeksi, kelayakan struktur, dan komunikasi teknis."
+definition: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh."
+glossary:
+  - term: "Perancah"
+    definition: "Struktur sementara yang digunakan sebagai tempat kerja atau akses bagi pekerja selama pekerjaan konstruksi, pemeliharaan, atau kegiatan sejenis."
+  - term: "Supervisi Perancah"
+    definition: "Pengawasan terhadap perencanaan, pemasangan, perubahan, pemeriksaan, penggunaan, dan pembongkaran perancah."
+  - term: "Platform Kerja"
+    definition: "Permukaan pada perancah yang digunakan pekerja untuk berdiri atau menempatkan material sesuai kapasitas yang diizinkan."
 audience:
   - "Personel yang ditugaskan mengawasi perencanaan, pemasangan, penggunaan, perubahan, dan pembongkaran perancah."
   - "Supervisor konstruksi, HSE, site engineer, dan personel pengawas pekerjaan di ketinggian."
@@ -61,7 +69,7 @@ faq:
     answer: "Nominal biaya, lokasi praktik, jenis perancah, alat ukur, dan fasilitas asesmen mengikuti penawaran angkatan. Pastikan rincian 40 JP, porsi praktik, dan dokumen akhir dijelaskan tertulis."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Supervisi Perancah adalah program pembinaan kompetensi untuk fungsi Pengawas Scaffolding. Program Pelatihan Berbasis Kompetensi resmi Kemnaker menggunakan judul Pengawas Scaffolding (KKNI Jenjang 5), mengacu pada SKKNI Nomor 46 Tahun 2022, dan membekali peserta untuk mengawasi perencanaan, pemeriksaan, pengendalian risiko, serta kelayakan struktur perancah."
+    text: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh."
   - type: note
     variant: info
     title: "Acuan program resmi"
