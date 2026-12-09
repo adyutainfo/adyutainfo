@@ -1,8 +1,9 @@
 ---
+id: 39
+ulid: "01M9C1K4000000000000000017"
 title: "Pelatihan Teknisi K3 Listrik"
 draft: false
 categorySlug: "Listrik"
-ulid: ""
 description: "Pelatihan Teknisi K3 Listrik untuk memahami bahaya kelistrikan, persyaratan instalasi, prosedur pemasangan dan pemeliharaan yang aman, pengendalian energi, serta praktik kerja sesuai kewenangan."
 excerpt: "Bangun pemahaman teknis K3 listrik melalui materi regulasi, instalasi pembangkitan hingga pemanfaatan, sistem proteksi, pembumian, pengukuran, P3K, dan praktik."
 audience:
