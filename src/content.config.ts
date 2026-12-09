@@ -2,7 +2,16 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+const contentBlockSchema = z.discriminatedUnion('type', [
+  z.object({ type: z.literal('heading'), level: z.number().int().min(1).max(6), text: z.string() }),
+  z.object({ type: z.literal('paragraph'), text: z.string() }),
+  z.object({ type: z.literal('list'), ordered: z.boolean(), items: z.array(z.string()) }),
+  z.object({ type: z.literal('table'), headers: z.array(z.string()), rows: z.array(z.array(z.string())) }),
+  z.object({ type: z.literal('code'), text: z.string() }),
+]);
+
 const editorialFields = {
+  contentBlocks: z.array(contentBlockSchema).default([]),
   title: z.string().min(3),
   description: z.string().min(40).max(320),
   excerpt: z.string().max(500).optional(),
@@ -22,6 +31,7 @@ const trainings = defineCollection({
   loader: glob({ base: './src/content/trainings', pattern: '**/*.md' }),
   schema: z.object({
     title: z.string().min(3),
+    contentBlocks: z.array(contentBlockSchema).default([]),
     draft: z.boolean().default(false),
     categorySlug: z.string().optional(),
     ulid: z.string().optional(),
@@ -52,6 +62,7 @@ const guides = defineCollection({
 const glossary = defineCollection({
   loader: glob({ base: './src/content/glossary', pattern: '**/*.md' }),
   schema: z.object({
+    contentBlocks: z.array(contentBlockSchema).default([]),
     title: z.string().min(2),
     description: z.string().min(30).max(320),
     termCode: z.string().optional(),
