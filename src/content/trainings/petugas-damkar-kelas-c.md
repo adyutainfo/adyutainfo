@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Kebakaran"
 description: "Pelatihan Petugas Damkar Kelas C mengacu pada Paket C atau tingkat Dasar II dalam KEP.186/MEN/1999, untuk anggota Regu Penanggulangan Kebakaran dengan materi pencegahan, proteksi aktif, evakuasi, pemeliharaan peralatan, tanggap darurat, dan praktik 60 JP."
 excerpt: "Pembinaan tingkat Dasar II (Paket C) bagi anggota Regu Penanggulangan Kebakaran, dengan 60 jam pelajaran dan prasyarat kursus Dasar I (Paket D)."
-definition: "Pelatihan Petugas Pemadam Kebakaran Kelas C adalah program pembinaan untuk membangun kemampuan petugas menjalankan pencegahan dan penanggulangan kebakaran sesuai tingkat tugasnya, meliputi pengenalan bahaya, kesiapsiagaan, penggunaan sarana pemadam, komunikasi, dan evakuasi."
+definition: "Pelatihan Petugas Damkar Kelas C adalah program pembinaan untuk membangun kemampuan petugas menjalankan pencegahan dan penanggulangan kebakaran sesuai tingkat tugasnya, meliputi pengenalan bahaya, kesiapsiagaan, penggunaan sarana pemadam, komunikasi, dan evakuasi."
 glossary:
   - term: "Kesiapsiagaan Kebakaran"
     definition: "Kondisi kesiapan organisasi, personel, prosedur, dan peralatan untuk menghadapi keadaan darurat kebakaran."
@@ -70,7 +70,7 @@ faq:
     answer: "Nominal biaya, fasilitas, lokasi praktik, dan metode kelas mengikuti penawaran angkatan. Pastikan agenda 60 JP, praktik, dan dokumen akhir dijelaskan tertulis oleh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas Pemadam Kebakaran Kelas C adalah program pembinaan untuk membangun kemampuan petugas menjalankan pencegahan dan penanggulangan kebakaran sesuai tingkat tugasnya, meliputi pengenalan bahaya, kesiapsiagaan, penggunaan sarana pemadam, komunikasi, dan evakuasi."
+    text: "Pelatihan Petugas Damkar Kelas C adalah program pembinaan untuk membangun kemampuan petugas menjalankan pencegahan dan penanggulangan kebakaran sesuai tingkat tugasnya, meliputi pengenalan bahaya, kesiapsiagaan, penggunaan sarana pemadam, komunikasi, dan evakuasi."
   - type: note
     variant: warning
     title: "Paket C adalah Dasar II"
