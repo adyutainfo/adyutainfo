@@ -16,7 +16,7 @@ export async function getStaticPaths() {
     params: { slug: program.slug },
     props: {
       program,
-      programEntry: editorialEntries.find((entry) => !entry.data.draft && slugify(entry.data.title) === program.slug),
+      programEntry: editorialEntries.find((entry) => !entry.data.draft && entry.id === program.slug),
     },
   }));
 }
@@ -25,17 +25,18 @@ const { program, programEntry } = Astro.props;
 const contentResult = programEntry?.body?.trim() ? await render(programEntry) : undefined;
 const Content = contentResult?.Content;
 const headings = contentResult?.headings ?? [];
-const title = `${program.title} | Program Pelatihan ${site.shortName}`;
+const displayTitle = programEntry?.data.title ?? program.title;
+const title = `${displayTitle} | Program Pelatihan ${site.shortName}`;
 const hasEditorialContent = Boolean(programEntry?.body?.trim());
 const description = programEntry?.data.description ?? `Informasi program ${program.title}, ruang lingkup pelatihan, dan jadwal yang tercatat pada kalender Adyuta.`;
 const canonical = new URL(`/pelatihan/${program.slug}/`, site.domain).href;
 const categoryUrl = new URL(`/kategori/${program.categorySlug}/`, site.domain).href;
-const message = `Halo Adyuta, saya ingin informasi mengenai ${program.title}, termasuk persyaratan dan pendaftaran.`;
+const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, termasuk persyaratan dan pendaftaran.`;
 const breadcrumbs = [
   { name: 'Beranda', item: new URL('/', site.domain).href },
   { name: 'Program Pelatihan', item: new URL('/pelatihan/', site.domain).href },
   { name: program.category, item: categoryUrl },
-  { name: program.title, item: canonical },
+  { name: displayTitle, item: canonical },
 ];
 const relatedTermSlugs = programEntry?.data.relatedTerms ?? [];
 const relatedTerms = await getCollection('glossary', ({ data }) =>
@@ -57,7 +58,7 @@ const graph = createPageGraph({
     courseCode: program.slug,
     hasCourseInstance: program.schedules.map((schedule) => ({
       '@type': 'CourseInstance',
-      name: program.title + ' — ' + formatScheduleDate(schedule.startDate, schedule.endDate),
+      name: displayTitle + ' — ' + formatScheduleDate(schedule.startDate, schedule.endDate),
       startDate: schedule.startDate,
       endDate: schedule.endDate,
     })),
@@ -84,16 +85,16 @@ const relatedArticles = await getCollection('articles', ({ data }) => !data.draf
       <div class="training-hero-grid">
         <div class="training-hero-copy">
           <p class="catalog-overline">{program.sourceLabel} · {program.category}</p>
-          <h1>{program.title}</h1>
+          <h1>{displayTitle}</h1>
           <p class="catalog-lead">{programEntry?.data.excerpt ?? 'Kenali ruang lingkup program, kebutuhan kompetensi, dan jadwal pelaksanaan yang tercatat pada kalender Adyuta.'}</p>
           <div class="catalog-hero-stats"><span><strong>{program.schedules.length}</strong> jadwal tercatat</span><span><strong>{program.category}</strong> bidang program</span></div>
           <a class="catalog-button" href="#pendaftaran">Daftar / konsultasi <span aria-hidden="true">↓</span></a>
         </div>
         <aside class="hero-training__registration" id="pendaftaran" aria-labelledby="registration-title">
           <p class="catalog-overline">PENDAFTARAN PELATIHAN</p>
-          <h2 id="registration-title">Daftar {program.title}</h2>
+          <h2 id="registration-title">Daftar {displayTitle}</h2>
           <p class="registration-intro">Isi informasi berikut. Tim Adyuta akan menerima detail kebutuhan Anda melalui WhatsApp.</p>
-          <form class="training-registration-form" data-registration-form data-whatsapp={site.whatsapp} data-program={program.title}>
+          <form class="training-registration-form" data-registration-form data-whatsapp={site.whatsapp} data-program={displayTitle}>
             <label>Nama lengkap<input name="name" type="text" autocomplete="name" placeholder="Nama Anda" required /></label>
             <label>Nomor WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="08xxxxxxxxxx" required /></label>
             <label>Asal perusahaan <span>(opsional)</span><input name="company" type="text" autocomplete="organization" placeholder="Nama perusahaan" /></label>
