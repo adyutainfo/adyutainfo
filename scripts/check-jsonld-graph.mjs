@@ -52,7 +52,6 @@ for (const file of await walk(root)) {
 
   const pageUrl = nodes.find((node) => hasType(node, 'WebPage'))?.url;
   const pageOrigin = typeof pageUrl === 'string' ? new URL(pageUrl).origin : null;
-  const isNoindexPage = /<meta\b(?=[^>]*name=["']robots["'])(?=[^>]*content=["'][^"']*noindex)[^>]*>/i.test(html);
   for (const node of nodes) {
     for (const reference of collectIdReferences(node)) {
       if (isLocalFragment(reference, pageOrigin) && !ids.has(reference)) {
@@ -85,29 +84,26 @@ for (const file of await walk(root)) {
       failures.push(`${page}: every HowToStep must contain name and text`);
     }
 
-    if (!isNoindexPage) {
-      const termSets = types('DefinedTermSet');
-      const definedTerms = types('DefinedTerm');
-      if (termSets.length !== 1) {
-        failures.push(`${page}: indexable training detail must contain exactly one DefinedTermSet`);
+    const termSets = types('DefinedTermSet');
+    const definedTerms = types('DefinedTerm');
+    if (termSets.length !== 1) {
+      failures.push(`${page}: indexable training detail must contain exactly one DefinedTermSet`);
+    } else {
+      const termRefs = termSets[0].hasDefinedTerm ?? [];
+      if (!Array.isArray(termRefs) || termRefs.length < 4) {
+        failures.push(`${page}: DefinedTermSet must include the main definition and at least three contextual terms`);
       } else {
-        const termRefs = termSets[0].hasDefinedTerm ?? [];
-        if (!Array.isArray(termRefs) || termRefs.length < 4) {
-          failures.push(`${page}: DefinedTermSet must include the main definition and at least three contextual terms`);
-        } else {
-          for (const ref of termRefs) {
-            const termId = typeof ref === 'object' ? ref['@id'] : null;
-            if (!termId || !ids.has(termId) || !hasType(ids.get(termId), 'DefinedTerm')) {
-              failures.push(`${page}: DefinedTermSet.hasDefinedTerm must reference an existing DefinedTerm`);
-            }
+        for (const ref of termRefs) {
+          const termId = typeof ref === 'object' ? ref['@id'] : null;
+          if (!termId || !ids.has(termId) || !hasType(ids.get(termId), 'DefinedTerm')) {
+            failures.push(`${page}: DefinedTermSet.hasDefinedTerm must reference an existing DefinedTerm`);
           }
         }
       }
-      if (definedTerms.length < 4) {
-        failures.push(`${page}: indexable training detail must contain at least four DefinedTerm nodes`);
-      }
     }
-  }
+    if (definedTerms.length < 4) {
+      failures.push(`${page}: indexable training detail must contain at least four DefinedTerm nodes`);
+    }  }
 
   if (isSchedulePage && (instances.length !== 1 || courses.length !== 1)) {
     failures.push(`${page}: schedule detail must contain exactly one Course and one CourseInstance node`);
