@@ -7,6 +7,14 @@ categorySlug: "PAA"
 description: "Pelatihan Operator Crane Kelas III membahas pengoperasian keran angkat sesuai kapasitas sampai dengan 25 ton atau tower crane sampai dengan tinggi 40 meter, termasuk pemeriksaan, kestabilan, komunikasi, dan pengendalian risiko."
 excerpt: "Pembinaan operator keran angkat Kelas III untuk memahami pemeriksaan praoperasi, kapasitas dan konfigurasi crane, pengendalian area pengangkatan, serta komunikasi aman dengan rigger dan personel lapangan."
 contentStatus: "needs-review"
+definition: "Pelatihan Operator Crane Kelas III adalah program pembinaan untuk membangun kompetensi dasar pengoperasian crane sesuai klasifikasi, mencakup pengenalan komponen, pemeriksaan praoperasi, pengendalian gerakan, pemahaman kapasitas, komunikasi kerja, dan penerapan prosedur keselamatan pengangkatan."
+glossary:
+  - term: "Crane"
+    definition: "Pesawat angkat yang digunakan untuk mengangkat dan memindahkan beban."
+  - term: "Pemeriksaan Praoperasi"
+    definition: "Pemeriksaan visual dan fungsi dasar alat sebelum digunakan untuk memastikan kondisi layak operasi."
+  - term: "Kapasitas Angkat"
+    definition: "Beban maksimum yang diizinkan untuk konfigurasi dan kondisi operasi tertentu sesuai tabel kapasitas."
 audience:
   - "Pekerja yang dipersiapkan untuk mengoperasikan keran angkat pada lingkup kewenangan Operator Kelas III."
   - "Operator pemula atau personel yang telah membantu pekerjaan pengangkatan dan memenuhi persyaratan pengalaman sesuai ketentuan."
@@ -51,7 +59,7 @@ faq:
     answer: "Unit praktik, lokasi, durasi, instruktur, dan metode evaluasi kelas Adyuta perlu dikonfirmasi langsung. Halaman ini tidak mengasumsikan fasilitas yang belum diverifikasi."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Crane Kelas III adalah program pembelajaran bagi calon operator keran angkat yang dipersiapkan untuk bekerja dalam batas kualifikasi kelasnya. Operator crane bertanggung jawab mengendalikan gerakan alat dan beban, sehingga harus memahami kapasitas, konfigurasi, kondisi penumpu, perangkat keselamatan, komunikasi dengan rigger, serta bahaya di area pengangkatan."
+    text: "Pelatihan Operator Crane Kelas III adalah program pembinaan untuk membangun kompetensi dasar pengoperasian crane sesuai klasifikasi, mencakup pengenalan komponen, pemeriksaan praoperasi, pengendalian gerakan, pemahaman kapasitas, komunikasi kerja, dan penerapan prosedur keselamatan pengangkatan."
   - type: note
     variant: warning
     title: "Batas kewenangan Kelas III"
