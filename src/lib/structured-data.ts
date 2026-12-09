@@ -11,6 +11,7 @@ interface PageGraphOptions {
   description: string;
   breadcrumbs?: BreadcrumbItem[];
   primaryEntity?: Record<string, unknown>;
+  mentionedTerms?: Array<{ id: string; title: string; description: string; termCode?: string; alternateNames?: string[] }>;
 }
 
 const homeUrl = new URL('/', site.domain).href;
@@ -23,6 +24,7 @@ export function createPageGraph({
   description,
   breadcrumbs = [],
   primaryEntity,
+  mentionedTerms = [],
 }: PageGraphOptions): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [
     {
@@ -61,6 +63,7 @@ export function createPageGraph({
       about: { '@id': organizationId },
       ...(breadcrumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
       ...(primaryEntity ? { mainEntity: { '@id': (primaryEntity['@id'] as string) || url + '#primary' } } : {}),
+      ...(mentionedTerms.length ? { mentions: mentionedTerms.map((term) => ({ '@id': new URL(`/glosarium/${term.id}/#term`, site.domain).href })) } : {}),
     },
   ];
 
@@ -77,7 +80,25 @@ export function createPageGraph({
     });
   }
 
-  if (primaryEntity) graph.push(primaryEntity);
+  if (primaryEntity) {
+    if (mentionedTerms.length) {
+      primaryEntity.mentions = mentionedTerms.map((term) => ({ '@id': new URL(`/glosarium/${term.id}/#term`, site.domain).href }));
+    }
+    graph.push(primaryEntity);
+  }
+  for (const term of mentionedTerms) {
+    const termUrl = new URL(`/glosarium/${term.id}/`, site.domain).href;
+    graph.push({
+      '@type': 'DefinedTerm',
+      '@id': `${termUrl}#term`,
+      name: term.title,
+      description: term.description,
+      url: termUrl,
+      ...(term.termCode ? { termCode: term.termCode } : {}),
+      ...(term.alternateNames?.length ? { alternateName: term.alternateNames } : {}),
+      inDefinedTermSet: { '@id': new URL('/glosarium/#defined-term-set', site.domain).href },
+    });
+  }
   return { '@context': 'https://schema.org', '@graph': graph };
 }
 
