@@ -86,3 +86,10 @@ Follow this workflow whenever creating, importing, or substantially editing a co
 - Do not assume a collection exists because a template or old page references it. Confirm it is defined in `src/content.config.ts` before using `getCollection()`.
 - Do not fix a content issue by making unrelated CSS, layout, navigation, or route changes.
 
+## SEO metadata consistency
+
+- The rendered HTML `<title>` is the canonical document title for that page. Open Graph `og:title` and Twitter `twitter:title` must use the exact same final string, including any site/legal-name suffix.
+- Build the final document title once in the shared layout (or one shared SEO helper) and reuse that value for `<title>`, `og:title`, and `twitter:title`. Do not independently reconstruct or shorten social titles in page templates.
+- Keep page-specific title construction in the page data/template, but apply the site-wide suffix exactly once in the shared layout. Do not append a second brand suffix in individual metadata tags.
+- The SEO output validator must fail the build when either social title differs from the rendered HTML title. When changing title composition, run the production build and inspect representative article, listing, schedule-date, and schedule-detail pages.
+
