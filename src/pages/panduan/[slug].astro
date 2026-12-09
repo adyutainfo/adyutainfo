@@ -14,13 +14,13 @@ const { Content, headings } = await render(guide);
 const canonical = new URL(`/panduan/${guide.id}/`, site.domain).href;
 const title = `${guide.data.title} | Panduan K3 ${site.shortName}`;
 const description = guide.data.description;
+const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && guide.data.relatedTerms.some((slug) => slug === data.id || slug === (data.termCode?.toLowerCase() ?? '')));
 const graph = createPageGraph({
   url: canonical, title, description,
   breadcrumbs: [{ name: 'Beranda', item: new URL('/',site.domain).href },{ name: 'Panduan', item: new URL('/panduan/',site.domain).href },{ name: guide.data.title, item: canonical }],
   primaryEntity: { '@type': 'Article', '@id': `${canonical}#guide`, headline: guide.data.title, description, url: canonical, mainEntityOfPage: { '@id': `${canonical}#webpage` }, inLanguage: 'id-ID', author: { '@type': 'Organization', '@id': new URL('/#organization',site.domain).href, name: site.name }, ...(guide.data.pubDate ? { datePublished: guide.data.pubDate.toISOString() } : {}), ...(guide.data.updatedDate ? { dateModified: guide.data.updatedDate.toISOString() } : {}) },
   mentionedTerms: relatedTerms.map((term) => ({ id: term.id, title: term.data.title, description: term.data.description, termCode: term.data.termCode, alternateNames: term.data.alternateNames })),
 });
-const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && guide.data.relatedTerms.some((slug) => slug === data.id || slug === (data.termCode?.toLowerCase() ?? '')));
 const programs = await loadTrainingCatalog();
 const relatedPrograms = programs.filter((program) => guide.data.relatedPrograms.includes(program.slug));
 ---
