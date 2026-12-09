@@ -7,6 +7,14 @@ categorySlug: "PAA"
 description: "Pelatihan Operator Crane Kelas II membahas pengoperasian keran angkat dengan kapasitas lebih dari 25 sampai 100 ton atau tower crane sampai 60 meter, termasuk load chart, konfigurasi, kestabilan, inspeksi, dan pengawasan operasi."
 excerpt: "Pembinaan operator keran angkat Kelas II untuk memahami operasi pada kapasitas menengah, verifikasi konfigurasi crane, pengendalian area lifting, serta koordinasi dan pembimbingan operator Kelas III."
 contentStatus: "needs-review"
+definition: "Pelatihan Operator Crane Kelas II adalah program pembinaan bagi calon operator untuk memahami pengoperasian crane sesuai klasifikasi dan kewenangannya, termasuk pemeriksaan awal, pengendalian gerakan, pembacaan kapasitas angkat, komunikasi dengan rigger, dan pencegahan kecelakaan pengangkatan."
+glossary:
+  - term: "Crane"
+    definition: "Pesawat angkat untuk mengangkat dan memindahkan beban dengan mekanisme serta konfigurasi tertentu."
+  - term: "Radius Kerja"
+    definition: "Jarak horizontal antara pusat putar crane dan garis kerja beban yang memengaruhi kapasitas angkat."
+  - term: "Rigger"
+    definition: "Personel kompeten yang menyiapkan alat bantu angkat dan mendukung komunikasi pengangkatan."
 audience:
   - "Pekerja yang dipersiapkan untuk mengoperasikan keran angkat pada lingkup kewenangan Operator Kelas II."
   - "Operator yang telah memiliki pengalaman di bidang pengangkatan dan memenuhi persyaratan pendidikan serta pengalaman sesuai ketentuan."
@@ -53,7 +61,7 @@ faq:
     answer: "Fokusnya mencakup pemilihan konfigurasi, pembacaan load chart, radius kerja, kondisi penumpu, pengendalian zona beban, komunikasi dengan rigger, cuaca, jaringan listrik, serta pemeriksaan perangkat keselamatan."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Crane Kelas II adalah program pembelajaran bagi calon operator keran angkat yang dipersiapkan untuk mengoperasikan crane pada lingkup kapasitas dan kualifikasi Kelas II. Selain keterampilan pengoperasian, kelas ini menuntut pemahaman yang lebih kuat mengenai pembacaan load chart, konfigurasi unit, kestabilan, perencanaan pekerjaan, koordinasi personel, dan pembimbingan Operator Kelas III sesuai batas kewenangan."
+    text: "Pelatihan Operator Crane Kelas II adalah program pembinaan bagi calon operator untuk memahami pengoperasian crane sesuai klasifikasi dan kewenangannya, termasuk pemeriksaan awal, pengendalian gerakan, pembacaan kapasitas angkat, komunikasi dengan rigger, dan pencegahan kecelakaan pengangkatan."
   - type: note
     variant: warning
     title: "Batas kewenangan Kelas II"
