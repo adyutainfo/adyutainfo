@@ -8,7 +8,7 @@
 - **No Markdown formatting anywhere in the file**, including links/images, bold, italic, strikethrough, inline code, headings, blockquotes, Markdown lists, or code fences.
 - Use only valid YAML data structures: scalar values, mappings, and sequences. Lists must use YAML sequence syntax (`-`); never use Markdown list syntax.
 - Store all editorial copy as plain text in YAML fields and represent page composition with structured YAML data/blocks. Rendering components may format that data; content files must not contain presentation markup.
-- `npm run build` runs `scripts/check-frontmatter-integrity.mjs`. Any Markdown syntax, missing/extra delimiter, or content after the closing delimiter must fail validation.
+- `npm run build` runs `scripts/check-frontmatter-integrity.mjs`. Any Markdown syntax, missing/extra delimiter, or content after the closing delimiter must fail validation. The build also runs `scripts/check-heading-structure.mjs` after generating HTML; every generated page must contain exactly one H1.
 
 ## Global content identity
 
