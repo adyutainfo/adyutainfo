@@ -53,7 +53,9 @@ faq:
   - question: "Apakah peserta langsung memperoleh lisensi Teknisi K3 Listrik?"
     answer: "Tidak boleh diasumsikan otomatis. Keikutsertaan atau kelulusan pelatihan harus dibedakan dari proses penerbitan lisensi dan pemenuhan persyaratan oleh instansi berwenang. Minta penjelasan tertulis mengenai tahapan dan dokumen yang benar-benar termasuk dalam program."
   - question: "Apakah Teknisi K3 Listrik berwenang melakukan pemeriksaan dan pengujian instalasi?"
-    answer: "Jangan menyamakan pekerjaan pemasangan dan pemeliharaan dengan pemeriksaan serta pengujian formal. Permenaker Nomor 33 Tahun 2015 mengubah ketentuan pihak yang melakukan pemeriksaan dan pengujian, yaitu Pengawas Ketenagakerjaan Spesialis K3 Listrik dan/atau Ahli K3 bidang Listrik pada perusahaan atau PJK3."
+    answer: "Jangan menyamakan pekerjaan pemasangan dan pemeliharaan dengan pemeriksaan serta pengujian formal. Pasal 53 Permenaker Nomor 11 Tahun 2026 telah mencabut Pasal 10 ayat (1) Permenaker Nomor 33 Tahun 2015 yang sebelumnya mengatur pihak pemeriksa/penguji. Kewenangan formal saat ini harus diperiksa berdasarkan ketentuan yang berlaku dan arahan instansi berwenang."
+  - question: "Apa dampak Permenaker 11 Tahun 2026 terhadap aturan K3 listrik?"
+    answer: "Pasal 53 Permenaker 11/2026 mencabut secara khusus Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker 12/2015 serta Pasal 10 ayat (1) Permenaker 33/2015. Pencabutan ini bersifat terbatas pada ketentuan yang disebut, bukan pencabutan seluruh aturan K3 listrik. Permenaker 15/2026 mengubah beberapa ketentuan Permenaker 11/2026; periksa naskah terbaru sebelum menetapkan pihak yang berwenang melakukan pemeriksaan dan pengujian."
   - question: "Apakah biaya pelatihan sudah tercantum?"
     answer: "Kalender pelatihan yang menjadi sumber jadwal tidak memuat nominal biaya. Hubungi tim Adyuta untuk memperoleh penawaran, rincian fasilitas, dan ketentuan pembayaran untuk kelas yang dipilih."
 contentBlocks:
@@ -93,7 +95,7 @@ contentBlocks:
   - type: paragraph
     text: "Rujukan utama program ini adalah Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja. JDIH Kementerian Ketenagakerjaan mencatat peraturan tersebut berstatus berlaku. Ruang lingkupnya mencakup pelaksanaan K3 listrik pada kegiatan pembangkitan, transmisi, distribusi, dan pemanfaatan tenaga listrik, termasuk perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan, serta pengujian."
   - type: paragraph
-    text: "Ketentuan tersebut diubah melalui Permenaker Nomor 33 Tahun 2015, antara lain mengenai pihak yang melakukan pemeriksaan dan pengujian. Kedua peraturan perlu dibaca bersama ketika memahami pembagian tugas dan kewenangan personel K3 listrik."
+    text: "Ketentuan tersebut diubah melalui Permenaker Nomor 33 Tahun 2015. Namun, Pasal 53 Permenaker Nomor 11 Tahun 2026 kemudian mencabut secara khusus Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker Nomor 12 Tahun 2015 serta Pasal 10 ayat (1) Permenaker Nomor 33 Tahun 2015. Pencabutan ini tidak berarti seluruh Permenaker 12/2015 dan 33/2015 dicabut, tetapi ketentuan yang disebut dalam Pasal 53 tidak boleh lagi digunakan sebagai dasar hukum yang masih berlaku. Permenaker Nomor 15 Tahun 2026 mengubah beberapa ketentuan Permenaker 11/2026; daftar pencabutan dalam Pasal 53 tetap perlu dibaca sebagaimana tercantum pada naskah tersebut."
   - type: paragraph
     text: "Permenaker 12/2015 juga menjelaskan bahwa kegiatan pemasangan dan pemeliharaan dapat dilakukan oleh Teknisi K3 Listrik pada perusahaan atau PJK3 sesuai ketentuan. Ketentuan ini tidak berarti setiap peserta yang mengikuti pelatihan otomatis memperoleh lisensi atau kewenangan tersebut."
   - type: paragraph
@@ -262,7 +264,7 @@ contentBlocks:
       - "Teknisi K3 Listrik adalah tenaga teknis yang mempunyai keterampilan di bidang K3 listrik dan memiliki lisensi dari Menteri atau pejabat yang ditunjuk."
       - "Ahli K3 bidang Listrik adalah tenaga teknis dari luar instansi yang membidangi ketenagakerjaan, memiliki keahlian di bidang K3 listrik, dan ditunjuk oleh Menteri atau pejabat yang ditunjuk."
   - type: paragraph
-    text: "Peraturan tersebut menyebut pemasangan dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik dapat dilakukan oleh Teknisi K3 Listrik pada perusahaan atau PJK3 sesuai ketentuan. Sementara itu, Permenaker Nomor 33 Tahun 2015 mengatur pihak yang melakukan pemeriksaan dan pengujian, yaitu Pengawas Ketenagakerjaan Spesialis K3 Listrik dan/atau Ahli K3 bidang Listrik pada perusahaan atau PJK3."
+    text: "Permenaker 12/2015 membedakan Teknisi K3 Listrik dan Ahli K3 bidang Listrik serta mengatur pekerjaan pemasangan dan pemeliharaan instalasi, perlengkapan, dan peralatan listrik sesuai ketentuan. Akan tetapi, rumusan lama tentang Pengawas Ketenagakerjaan spesialis K3 dan pihak yang melakukan pemeriksaan/pengujian dalam Pasal 10 ayat (1) Permenaker 33/2015 telah termasuk ketentuan yang dicabut oleh Pasal 53 Permenaker 11/2026. Karena itu, kewenangan pemeriksaan dan pengujian formal harus diverifikasi berdasarkan ketentuan yang berlaku saat ini dan tidak boleh disimpulkan hanya dari pasal yang telah dicabut."
   - type: paragraph
     text: "Dengan demikian, pelatihan Teknisi K3 Listrik tidak boleh dipahami sebagai pelatihan Ahli K3 bidang Listrik. Keikutsertaan dalam kelas juga tidak otomatis memberikan lisensi, penunjukan, atau kewenangan pemeriksaan dan pengujian formal."
   - type: heading
@@ -342,4 +344,25 @@ contentBlocks:
       - "K3 Teknisi Listrik — Cigma Training."
   - type: paragraph
     text: "Situs penyelenggara lain digunakan untuk membandingkan struktur penyajian dan keluasan topik, bukan sebagai dasar untuk mengklaim bahwa Adyuta menyediakan durasi, fasilitas, biaya, lisensi, atau skema yang sama."
+
+  - type: heading
+    level: 2
+    text: "Pembaruan regulasi 2026"
+  - type: paragraph
+    text: "Pasal 53 Permenaker Nomor 11 Tahun 2026 mencabut ketentuan tertentu yang sebelumnya mengatur Pengawas Ketenagakerjaan spesialis bidang K3, termasuk Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker 12/2015 serta Pasal 10 ayat (1) Permenaker 33/2015. Pencabutan bersifat parsial. Permenaker Nomor 15 Tahun 2026 mengubah beberapa ketentuan tata cara pengawasan; pembagian kewenangan pemeriksaan dan pengujian K3 listrik harus merujuk pada ketentuan yang masih berlaku, bukan pada pasal yang sudah dicabut."
+  - type: note
+    variant: warning
+    title: "Jangan mengutip kewenangan dari pasal yang telah dicabut"
+    text: "Materi lama yang menyebut Pengawas Ketenagakerjaan Spesialis K3 Listrik sebagai jabatan khusus, atau mengutip Pasal 10 ayat (1) Permenaker 33/2015 sebagai dasar pemeriksaan/pengujian, harus diperbarui. Pencabutan pasal tersebut tidak menghapus seluruh aturan K3 listrik dan tidak otomatis menetapkan kewenangan baru bagi setiap peserta pelatihan."
+  - type: sourceLinks
+    items:
+      - label: "Permenaker Nomor 12 Tahun 2015 tentang K3 Listrik di Tempat Kerja — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-ketenagakerjaan-nomor-12-tahun-2015"
+      - label: "Permenaker Nomor 33 Tahun 2015 tentang Perubahan Permenaker 12/2015 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1156/"
+      - label: "Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3070"
+      - label: "Permenaker Nomor 15 Tahun 2026 tentang Perubahan Permenaker 11/2026 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3109"
+
 ---
