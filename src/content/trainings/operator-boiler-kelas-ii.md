@@ -60,7 +60,7 @@ contentBlocks:
     level: 2
     text: "Gambaran umum program"
   - type: paragraph
-    text: "Boiler atau ketel uap merupakan pesawat uap yang bekerja dengan menghasilkan uap melalui pemanasan air. Pengoperasiannya melibatkan tekanan, temperatur, kualitas air, sistem pembakaran, perlengkapan pengaman, dan prosedur kerja yang harus dipantau secara disiplin. Gangguan pada salah satu unsur tersebut dapat berkembang menjadi kondisi berbahaya bagi operator, instalasi, maupun lingkungan kerja."
+    text: "Pelatihan Operator Boiler Kelas II adalah program pembinaan keselamatan dan kesehatan kerja pesawat uap bagi personel yang dipersiapkan melayani serta mengoperasikan ketel uap sesuai batas kualifikasi kelas II, memahami perlengkapan keselamatan, memantau kondisi operasi, dan mengikuti prosedur kerja aman."
   - type: paragraph
     text: "Pelatihan Operator Boiler Kelas II membahas dasar keselamatan dan kesehatan kerja (K3) pesawat uap serta pengetahuan yang diperlukan untuk melayani dan mengoperasikan pesawat uap sesuai kualifikasi. Dalam peraturan terbaru, nomenklatur resminya adalah Operator Pesawat Uap kelas II. Istilah “Operator Boiler Kelas II” tetap digunakan pada judul program agar mudah dikenali oleh calon peserta yang mencari pelatihan operator ketel uap."
   - type: paragraph
