@@ -43,6 +43,8 @@ const trainings = defineCollection({
     categorySlug: z.string().optional(),
     description: z.string().min(40).max(320).optional(),
     excerpt: z.string().max(500).optional(),
+    definition: z.string().min(100).max(600),
+    glossary: z.array(z.object({ term: z.string().min(2), definition: z.string().min(40) })).min(3).max(10),
     audience: z.array(z.string()).default([]),
     learningOutcomes: z.array(z.string()).default([]),
     learningScope: z.array(z.string()).default([]),
