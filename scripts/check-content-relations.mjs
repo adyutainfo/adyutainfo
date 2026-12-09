@@ -17,14 +17,43 @@ function frontmatter(text, file) {
   if (!match) throw new Error(file + ': YAML frontmatter tidak valid.');
   return match[1];
 }
+async function validateRelations(files, collection, trainingIds) {
+  for (const file of files) {
+    const yaml = frontmatter(await readFile(file, 'utf8'), path.relative(root, file));
+    if (/^relatedPrograms\s*:/m.test(yaml)) {
+      throw new Error(file + ': relatedPrograms sudah tidak didukung; gunakan relatedTrainingIds berupa ID numerik.');
+    }
+    const match = yaml.match(/^relatedTrainingIds:\s*(\[[\s\S]*?\])/m);
+    if (!match) {
+      if (/^relatedTrainingIds\s*:/m.test(yaml)) {
+        throw new Error(file + ': relatedTrainingIds harus berupa array ID numerik.');
+      }
+      continue;
+    }
+    const raw = match[1].slice(1, -1).trim();
+    const ids = raw ? raw.split(',').map((value) => Number(value.trim())) : [];
+    for (const id of ids) {
+      if (!Number.isSafeInteger(id) || id <= 0) {
+        throw new Error(file + ': relatedTrainingIds harus berisi bilangan bulat positif.');
+      }
+      if (!trainingIds.has(id)) {
+        throw new Error(file + ': relatedTrainingIds berisi ID pelatihan yang tidak ditemukan: ' + id + '.');
+      }
+    }
+  }
+}
+
 const trainingFiles = await walk(path.join(root, 'src/content/trainings'));
 const trainingIds = new Set();
 for (const file of trainingFiles) {
   const yaml = frontmatter(await readFile(file, 'utf8'), path.relative(root, file));
   const id = Number(yaml.match(/^id:\s*(\d+)\s*$/m)?.[1]);
   if (!Number.isSafeInteger(id) || id <= 0) throw new Error(file + ': ID pelatihan tidak valid.');
+  if (trainingIds.has(id)) throw new Error(file + ': ID pelatihan duplikat: ' + id + '.');
   trainingIds.add(id);
 }
+await validateRelations(trainingFiles, 'trainings', trainingIds);
+
 const scheduleFiles = await walk(path.join(root, 'src/content/schedule-items'));
 for (const file of scheduleFiles) {
   const yaml = frontmatter(await readFile(file, 'utf8'), path.relative(root, file));
@@ -34,12 +63,6 @@ for (const file of scheduleFiles) {
 for (const collection of ['articles', 'guides']) {
   const directory = path.join(root, 'src/content', collection);
   const files = await walk(directory);
-  for (const file of files) {
-    const yaml = frontmatter(await readFile(file, 'utf8'), path.relative(root, file));
-    const match = yaml.match(/^relatedTrainingIds:\s*\[([^\]]*)\]/m);
-    if (!match) continue;
-    const ids = match[1].split(',').map((value) => Number(value.trim())).filter(Number.isFinite);
-    for (const id of ids) if (!trainingIds.has(id)) throw new Error(file + ': relatedTrainingIds berisi ID pelatihan yang tidak ditemukan: ' + id + '.');
-  }
+  await validateRelations(files, collection, trainingIds);
 }
 console.log('Content relations validation passed: ' + trainingIds.size + ' training masters and ' + scheduleFiles.length + ' schedule records checked.');
