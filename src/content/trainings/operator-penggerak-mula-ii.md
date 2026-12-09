@@ -117,7 +117,7 @@ contentBlocks:
     level: 2
     text: "Kewenangan kelas II"
   - type: paragraph
-    text: "Pasal 124 ayat (2) Permenaker Nomor 38 Tahun 2016 menetapkan bahwa Operator Penggerak Mula kelas II berwenang mengoperasikan penggerak mula sesuai dengan jenisnya dengan kapasitas sama dengan atau lebih kecil dari 214,47 HP. Kelas II tidak memiliki kewenangan pengawasan dan pembimbingan kelas I; kewenangan tambahan tersebut berada pada operator kelas I."
+    text: "Pasal 124 ayat (2) Permenaker Nomor 38 Tahun 2016 menetapkan bahwa Operator Penggerak Mula kelas II berwenang mengoperasikan penggerak mula sesuai dengan jenisnya dengan kapasitas sama dengan atau lebih kecil dari 214,47 HP. Kelas II tidak memiliki kewenangan untuk mengawasi dan membimbing operator kelas II; kewenangan pengawasan dan pembimbingan tersebut diberikan kepada operator kelas I."
   - type: table
     headers: ["Aspek", "Kelas II", "Kelas I"]
     rows:
