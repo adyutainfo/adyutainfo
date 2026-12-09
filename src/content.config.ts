@@ -11,6 +11,13 @@ const contentBlockSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('cta'), eyebrow: z.string().optional(), title: z.string(), text: z.string(), buttonLabel: z.string(), href: z.string().default('#pendaftaran') }),
 ]);
 
+const utcDateTime = z.string().datetime({ precision: 0 });
+
+const publicationDateFields = {
+  pubDate: utcDateTime.optional(),
+  updatedDate: utcDateTime.optional(),
+};
+
 const identityFields = {
   id: z.number().int().positive(),
   ulid: z.string().regex(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/, 'ULID harus valid dan terdiri dari 26 karakter.'),
