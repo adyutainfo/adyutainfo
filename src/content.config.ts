@@ -71,8 +71,8 @@ const schedules = defineCollection({
     duration: z.string().default(''),
     field: z.string().default(''),
     jp: z.string().default(''),
-    startDate: z.string().regex(/^\\d{4}-\\d{2}-\\d{2}$/),
-    endDate: z.string().regex(/^\\d{4}-\\d{2}-\\d{2}$/),
+    startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    endDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     note: z.string().default(''),
   }),
 });
