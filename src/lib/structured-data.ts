@@ -152,7 +152,6 @@ export function createPageGraph({
       description: term.description,
       ...(term.termCode ? { termCode: term.termCode } : {}),
       ...(term.alternateNames?.length ? { alternateName: term.alternateNames } : {}),
-      inLanguage: 'id-ID',
     });
   }
 
