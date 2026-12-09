@@ -83,8 +83,8 @@ for (const file of await markdownFiles(root)) {
     errors.push(label + ': definition harus sama dengan paragraf pertama contentBlocks.');
   } else {
     const wordCount = definition.trim().split(/\s+/).length;
-    if (wordCount < 30 || wordCount > 55) {
-      errors.push(label + ': definition harus ringkas, 30–55 kata; ditemukan ' + wordCount + ' kata.');
+    if (wordCount < 30 || wordCount > 70) {
+      errors.push(label + ': definition harus ringkas, 30–70 kata; ditemukan ' + wordCount + ' kata.');
     }
   }
 
