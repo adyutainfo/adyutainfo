@@ -44,6 +44,8 @@ export interface CourseGraphOptions {
     courseCode?: string;
   };
   instances?: CourseInstanceInput[];
+  definition?: string;
+  glossary?: Array<{ term: string; definition: string }>;
   faq?: Array<{ question: string; answer: string }>;
   howTo?: { name: string; description: string; steps: Array<{ name: string; text: string; url?: string }> };
 }
@@ -164,6 +166,8 @@ export function createCourseGraph({
   page,
   course,
   instances = [],
+  definition,
+  glossary = [],
   faq = [],
   howTo,
 }: CourseGraphOptions): Record<string, unknown> {
@@ -185,6 +189,34 @@ export function createCourseGraph({
     primaryEntity: courseNode,
   });
   const nodes = graph['@graph'] as Record<string, unknown>[];
+  if (definition) {
+    const terms = [
+      { id: 'definition', name: course.name, description: definition },
+      ...glossary.map((item) => ({
+        id: item.term,
+        name: item.term,
+        description: item.definition,
+      })),
+    ];
+    const termIds = terms.map((term) => termFragmentId(page.url, term.id));
+    nodes.push({
+      '@type': 'DefinedTermSet',
+      '@id': `${page.url}#glossary`,
+      name: `Glosarium ${course.name}`,
+      description: `Definisi utama dan istilah teknis yang berkaitan dengan ${course.name}.`,
+      inLanguage: 'id-ID',
+      hasDefinedTerm: termIds.map((id) => ({ '@id': id })),
+    });
+    for (const term of terms) {
+      nodes.push({
+        '@type': 'DefinedTerm',
+        '@id': termFragmentId(page.url, term.id),
+        name: term.name,
+        description: term.description,
+        inDefinedTermSet: { '@id': `${page.url}#glossary` },
+      });
+    }
+  }
   for (const instance of instances) {
     nodes.push({
       '@type': 'CourseInstance',
