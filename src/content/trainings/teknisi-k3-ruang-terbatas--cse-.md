@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ruang Terbatas"
 description: "Pelatihan Teknisi K3 Ruang Terbatas membahas identifikasi bahaya, pengamanan instalasi dan peralatan, izin masuk, isolasi energi, ventilasi, pemeriksaan, pemeliharaan, serta kewenangan teknisi menurut Permenaker 11 Tahun 2023."
 excerpt: "Pembinaan teknis bagi personel yang menangani pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan pemeriksaan instalasi serta peralatan ruang terbatas."
+definition: "Pelatihan Teknisi K3 Ruang Terbatas (Confined Space Entry) adalah program pembinaan untuk menyiapkan personel melaksanakan pekerjaan masuk ruang terbatas secara terkendali, dengan memahami identifikasi bahaya, izin masuk, pengujian atmosfer, isolasi energi, komunikasi, pemantauan, dan prosedur penyelamatan."
+glossary:
+  - term: "Confined Space Entry"
+    definition: "Kegiatan memasuki ruang terbatas untuk melakukan pekerjaan setelah bahaya dinilai dan persyaratan pengendalian dipenuhi."
+  - term: "Entry Permit"
+    definition: "Dokumen izin yang memastikan pemeriksaan, pengendalian bahaya, personel, dan kondisi masuk ruang terbatas telah ditetapkan."
+  - term: "Standby Person"
+    definition: "Petugas di luar ruang terbatas yang memantau pekerja masuk, menjaga komunikasi, dan mengaktifkan respons sesuai prosedur."
 audience:
   - "Pekerja teknis yang ditunjuk sebagai Teknisi K3 Ruang Terbatas."
   - "Personel maintenance, mechanical, electrical, utility, dan engineering yang bekerja pada instalasi atau peralatan di ruang terbatas."
@@ -65,7 +73,7 @@ faq:
     answer: "Permenaker Nomor 11 Tahun 2023 tidak menetapkan satu durasi hari atau harga komersial untuk semua penyelenggara. Jadwal, jumlah jam, praktik, asesmen, biaya, dan dokumen akhir mengikuti angkatan yang ditawarkan."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Teknisi K3 Ruang Terbatas (CSE) adalah program pembinaan teknis bagi pekerja yang menangani pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan pemeriksaan rangkaian, instalasi, perlengkapan, peralatan, atau komponen di ruang terbatas. Peran dan kewenangannya diatur dalam Pasal 26 Permenaker Nomor 11 Tahun 2023."
+    text: "Pelatihan Teknisi K3 Ruang Terbatas (Confined Space Entry) adalah program pembinaan untuk menyiapkan personel melaksanakan pekerjaan masuk ruang terbatas secara terkendali, dengan memahami identifikasi bahaya, izin masuk, pengujian atmosfer, isolasi energi, komunikasi, pemantauan, dan prosedur penyelamatan."
   - type: note
     variant: warning
     title: "Teknisi, deteksi gas, dan rescuer adalah peran berbeda"
