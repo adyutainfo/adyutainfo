@@ -12,6 +12,22 @@ const frontmatterKeyPattern = /^(?:id|slug|parent|ulid|title|description|pubDate
 const errors = [];
 let checked = 0;
 
+// Reject Markdown presentation syntax in metadata across every editorial collection.
+// The body remains Markdown-capable; only the YAML frontmatter is checked here.
+for (const collection of ['articles', 'guides', 'trainings', 'glossary']) {
+  for (const file of await markdownFiles(path.join(contentRoot, collection))) {
+    const source = await readFile(file, 'utf8');
+    const lines = source.split(/\r?\n/);
+    if (lines[0]?.trim() !== '---') continue;
+    const closing = lines.findIndex((line, index) => index > 0 && /^---\s*$/.test(line));
+    if (closing < 0) continue;
+    const frontmatter = lines.slice(1, closing).join('\n');
+    for (const violation of findMarkdownInFrontmatter(frontmatter)) {
+      errors.push(relative(process.cwd(), file) + ': sintaks Markdown tidak boleh berada di frontmatter (baris ' + (violation.line + 2) + '): ' + violation.reason);
+    }
+  }
+}
+
 for (const collection of collections) {
   for (const file of await markdownFiles(path.join(contentRoot, collection))) {
     checked++;
