@@ -3,7 +3,6 @@ import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import StructuredContent from '../../components/shared/StructuredContent.astro';
 import ScheduleCard from '../../components/shared/ScheduleCard.astro';
-import GlossaryContext from '../../components/shared/GlossaryContext.astro';
 import { loadTrainingCatalog, slugify, formatScheduleDate } from '../../lib/training-catalog';
 import { site, whatsappLink } from '../../config/site';
 import { createCourseGraph } from '../../lib/structured-data';
@@ -38,10 +37,6 @@ const breadcrumbs = [
   { name: program.category, item: categoryUrl },
   { name: displayTitle, item: canonical },
 ];
-const relatedTermSlugs = programEntry?.data.relatedTerms ?? [];
-const relatedTerms = await getCollection('glossary', ({ data }) =>
-  !data.draft && (relatedTermSlugs.includes(data.id) || relatedTermSlugs.includes(data.termCode?.toLowerCase() ?? '')),
-);
 const courseUrl = canonical;
 const courseId = `${canonical}#course`;
 const courseInstances = program.schedules.map((schedule) => {
@@ -60,13 +55,6 @@ const graph = createCourseGraph({
     title,
     description,
     breadcrumbs,
-    mentionedTerms: relatedTerms.map((term) => ({
-      id: term.id,
-      title: term.data.title,
-      description: term.data.description,
-      termCode: term.data.termCode,
-      alternateNames: term.data.alternateNames,
-    })),
   },
   course: {
     id: courseId,
@@ -136,7 +124,7 @@ const relatedArticles = await getCollection('articles', ({ data }) => !data.draf
 
   {hasEditorialContent && <section class="catalog-section editorial-section">
     <div class="catalog-container editorial-layout">
-      <article class="editorial-prose"><StructuredContent blocks={contentBlocks} />{relatedTerms.length > 0 && <GlossaryContext terms={relatedTerms} />}</article>
+      <article class="editorial-prose"><StructuredContent blocks={contentBlocks} /></article>
       {headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Di halaman ini</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li class:list={[heading.depth === 3 && 'is-subheading']}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}
     </div>
   </section>}
