@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Umum"
 description: "Pelajari pembinaan Calon Ahli K3 Umum: dasar hukum K3, pengawasan norma, identifikasi bahaya dan pengendalian risiko, SMK3, pemeriksaan tempat kerja, pelaporan, praktik lapangan, serta evaluasi."
 excerpt: "Pembinaan lintas bidang untuk menyiapkan personel memahami pengawasan K3, mengenali bahaya, menilai risiko, memeriksa kondisi kerja, dan menyusun rekomendasi perbaikan."
-definition: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan memahami pengawasan keselamatan dan kesehatan kerja lintas bidang, mulai dari identifikasi bahaya dan penilaian risiko hingga pemeriksaan tempat kerja, penerapan SMK3, pelaporan, dan rekomendasi perbaikan."
+definition: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan. Peserta mempelajari bagaimana mengenali kondisi berbahaya, menilai risiko, memeriksa penerapan persyaratan K3, mencatat ketidaksesuaian, dan menyampaikan rekomendasi perbaikan kepada pihak yang bertanggung jawab."
 glossary:
   - term: "Ahli K3 Umum"
     definition: "Tenaga ahli yang memiliki kompetensi K3 umum dan penunjukan sesuai persyaratan serta mekanisme peraturan ketenagakerjaan."
@@ -59,7 +59,7 @@ contentBlocks:
     level: 2
     text: "Gambaran umum program"
   - type: paragraph
-    text: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan memahami pengawasan keselamatan dan kesehatan kerja lintas bidang, mulai dari identifikasi bahaya dan penilaian risiko hingga pemeriksaan tempat kerja, penerapan SMK3, pelaporan, dan rekomendasi perbaikan."
+    text: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan. Peserta mempelajari bagaimana mengenali kondisi berbahaya, menilai risiko, memeriksa penerapan persyaratan K3, mencatat ketidaksesuaian, dan menyampaikan rekomendasi perbaikan kepada pihak yang bertanggung jawab."
   - type: paragraph
     text: "Pendekatan umum diperlukan karena risiko di tempat kerja saling berkaitan. Aktivitas produksi dapat melibatkan mesin, instalasi listrik, pekerjaan konstruksi, bahan berbahaya, faktor lingkungan kerja, serta potensi kebakaran. Personel K3 perlu memahami prinsip pengawasan pada berbagai bidang tersebut dan mengetahui kapan suatu persoalan memerlukan pemeriksaan atau keahlian teknis khusus."
   - type: paragraph
