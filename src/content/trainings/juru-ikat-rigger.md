@@ -7,6 +7,14 @@ categorySlug: "PAA"
 description: "Pelatihan Juru Ikat (Rigger) membahas identifikasi bahaya pengikatan, pemilihan sling dan aksesori berdasarkan kapasitas kerja aman, pemeriksaan perlengkapan, komunikasi isyarat, serta pengendalian risiko pengangkatan."
 excerpt: "Pembinaan personel rigging untuk menyiapkan muatan, memilih dan memeriksa alat bantu angkat, mengikat beban secara aman, serta berkoordinasi dengan operator pesawat angkat dan angkut."
 contentStatus: "needs-review"
+definition: "Pelatihan Juru Ikat (Rigger) adalah program pembinaan untuk membekali pekerja dengan pengetahuan dan keterampilan mengikat, memasang, serta memeriksa alat bantu angkat dan memberikan komunikasi isyarat yang tepat agar kegiatan pengangkatan beban berlangsung terkendali dan aman."
+glossary:
+  - term: "Rigger"
+    definition: "Personel yang menyiapkan dan memasang alat bantu angkat serta membantu komunikasi dan pengendalian pekerjaan pengangkatan sesuai kompetensinya."
+  - term: "Rigging"
+    definition: "Kegiatan pemilihan, pemeriksaan, pemasangan, dan penggunaan alat bantu untuk mengangkat atau memindahkan beban."
+  - term: "WLL"
+    definition: "Working Load Limit, yaitu batas beban kerja maksimum yang ditetapkan untuk alat angkat atau aksesori rigging dalam kondisi penggunaan tertentu."
 audience:
   - "Pekerja yang ditugaskan membantu pekerjaan pengangkatan dan pemindahan beban sebagai juru ikat."
   - "Personel logistik, pergudangan, manufaktur, konstruksi, pelabuhan, dan industri yang terlibat dalam kegiatan rigging."
@@ -53,7 +61,7 @@ faq:
     answer: "Tidak otomatis. Pelatihan, sertifikat kompetensi, dan Lisensi K3 merupakan hal yang berbeda. Konfirmasikan mekanisme pembinaan, asesmen, penerbit dokumen, dan proses pengajuan lisensi kepada penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Juru Ikat (Rigger) adalah program pembelajaran bagi personel yang membantu operasi pengangkatan dengan menyiapkan, memilih, memeriksa, dan mengikat muatan menggunakan alat bantu angkat yang sesuai. Peran rigger sangat penting karena kesalahan menentukan titik angkat, kapasitas sling, konfigurasi pengikatan, atau komunikasi dapat menyebabkan beban terlepas, bergeser, berayun, atau jatuh."
+    text: "Pelatihan Juru Ikat (Rigger) adalah program pembinaan untuk membekali pekerja dengan pengetahuan dan keterampilan mengikat, memasang, serta memeriksa alat bantu angkat dan memberikan komunikasi isyarat yang tepat agar kegiatan pengangkatan beban berlangsung terkendali dan aman."
   - type: note
     variant: info
     title: "Rigger bukan operator alat angkat"
