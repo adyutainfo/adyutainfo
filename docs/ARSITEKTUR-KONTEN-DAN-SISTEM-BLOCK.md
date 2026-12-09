@@ -83,7 +83,7 @@ Pola arsitektur yang ditemukan:
 3. Halaman detail pelatihan memiliki renderer khusus, bukan dipaksa menggunakan renderer halaman generik.
 4. Block detail pelatihan mencakup intro, summary, content section, FAQ, CTA, dan daftar jadwal.
 5. Renderer detail dapat membangun navigasi halaman dari block yang tersedia, mengambil jadwal terkait, dan menyediakan CTA yang sesuai.
-6. Master pelatihan dipisahkan dari jadwal/batch. Relasi jadwal menggunakan `trainingSlug`.
+6. Master pelatihan dipisahkan dari jadwal/batch. Relasi jadwal menggunakan `trainingId` numerik positif yang harus merujuk ke ID master yang ada.
 7. Artikel/brosur dapat berelasi ke pelatihan melalui identitas pelatihan.
 8. Validator memeriksa keunikan ID/ULID/slug, kategori, relasi training, relasi jadwal, struktur rute jadwal, dan duplikasi rute publik.
 
@@ -222,7 +222,7 @@ Berisi satu batch atau pelaksanaan konkret dari sebuah program.
 Data yang menjadi milik jadwal antara lain:
 
 - Identitas batch.
-- `trainingSlug` atau referensi stabil yang tervalidasi ke master training.
+- `trainingId` berupa bilangan bulat positif yang merujuk ke `id` master training.
 - Tanggal mulai dan selesai.
 - Metode.
 - Kota dan lokasi.
@@ -236,7 +236,7 @@ Jadwal tidak boleh menjadi salinan master training. Jika nama atau ringkasan pro
 Berisi konten editorial seperti artikel edukasi, berita, atau pembahasan topik. Penjelasan istilah/glossary yang diperlukan pembaca disimpan di dalam konten artikel atau topik yang relevan melalui block/field bertipe glossary, bukan dibuat sebagai entri koleksi glossary tersendiri.
 
 - Artikel boleh memiliki relasi opsional ke satu atau beberapa program sesuai kebutuhan schema.
-- Relasi harus menggunakan referensi yang tervalidasi, misalnya `trainingSlug` atau ID yang disepakati.
+- Relasi harus menggunakan `relatedTrainingIds`, array ID numerik positif yang tervalidasi terhadap master training.
 - Artikel tidak boleh menjadi tempat menyimpan ulang silabus atau fakta jadwal.
 - Renderer artikel menggunakan sistem block editorial umum.
 
@@ -713,11 +713,14 @@ Bagian ini mencatat implementasi yang sudah masuk ke branch `main`, bukan sekada
 - Jadwal mengacu ke master melalui `trainingId` numerik positif.
 - Artikel dan panduan mengacu ke pelatihan melalui `relatedTrainingIds`, bukan slug.
 - Halaman detail pelatihan, detail jadwal, artikel, panduan, dan footer mengambil relasi berdasarkan ID master yang sama.
-- `scripts/check-content-relations.mjs` memeriksa keberadaan master pelatihan untuk setiap jadwal dan relasi artikel/panduan.
+- `scripts/check-content-relations.mjs` memeriksa keberadaan master untuk setiap jadwal dan seluruh relasi numerik pada training, artikel, serta panduan.
+- Field slug-array lama `relatedPrograms` sudah dihentikan: schema tidak lagi memuat field tersebut dan validator menolak bila field itu muncul kembali.
+- Relasi antarmaster pelatihan juga menggunakan `relatedTrainingIds`; jangan menambahkan relasi slug atau nama program bebas.
 
 ### 10.4 Tampilan halaman pelatihan
 
 - Halaman detail pelatihan menggunakan ID master untuk menemukan konten editorial.
+- Renderer aktual berada di `src/components/shared/TrainingDetailRenderer.astro`; `src/pages/pelatihan/[slug].astro` bertugas mengambil data, relasi, metadata, dan meneruskan props ke renderer.
 - Bagian `learningScope` sekarang ditampilkan sebagai materi dan ruang lingkup pembelajaran; sebelumnya data ini sudah ada di frontmatter tetapi tidak ditampilkan pada halaman.
 - Status konten editorial mempertimbangkan blok, sasaran peserta, hasil pembelajaran, ruang lingkup, persyaratan, dan FAQ. Halaman tidak dianggap kosong hanya karena `contentBlocks` tidak menjadi satu-satunya sumber informasi.
 
