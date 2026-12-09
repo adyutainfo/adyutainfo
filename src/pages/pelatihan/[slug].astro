@@ -64,7 +64,7 @@ const graph = createCourseGraph({
     courseCode: program.slug,
   },
   instances: courseInstances,
-  faq: hasEditorialContent ? (programEntry?.data.faq ?? []) : [],
+  faq: programEntry?.data.faq ?? [],
 });
 const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedPrograms.includes(program.slug));
 ---
