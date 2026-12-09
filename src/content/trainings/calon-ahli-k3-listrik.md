@@ -20,6 +20,8 @@ learningOutcomes:
 learningScope:
   - "Kebijakan K3, peraturan perundang-undangan, pembinaan, dan pengawasan norma K3 bidang listrik."
   - "Persyaratan K3 pada instalasi pembangkitan, transmisi, distribusi, dan pemanfaatan tenaga listrik."
+  - "Penerapan persyaratan K3 pada tahap perencanaan, pemasangan, penggunaan, perubahan, dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik."
+  - "Prinsip pemeriksaan dan pengujian instalasi listrik, termasuk kebutuhan pemeriksaan sebelum penyerahan, setelah perubahan atau perbaikan, dan secara berkala sesuai ketentuan yang masih berlaku."
   - "Persyaratan keselamatan rancangan instalasi, perlengkapan, peralatan, dan sistem proteksi listrik."
   - "Instalasi penerangan, instalasi tenaga, perlengkapan hubung bagi dan kendali (PHB), serta ruang dan instalasi khusus."
   - "Sistem pembumian, proteksi terhadap arus lebih dan gangguan, serta proteksi petir."
@@ -55,7 +57,7 @@ contentBlocks:
     level: 2
     text: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
   - type: paragraph
-    text: "Instalasi dan peralatan listrik mendukung hampir seluruh kegiatan operasional perusahaan. Namun, kesalahan dalam perencanaan, pemasangan, penggunaan, perubahan, atau pemeliharaannya dapat menimbulkan sengatan listrik, luka bakar, kebakaran, kerusakan aset, hingga kecelakaan kerja yang berdampak pada banyak orang."
+    text: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI adalah program pembinaan bagi calon Ahli K3 bidang Listrik untuk memahami pengelolaan keselamatan pada instalasi, perlengkapan, peralatan, dan aktivitas kerja kelistrikan di tempat kerja. Program ini membahas kerangka regulasi, pengendalian risiko, persyaratan keselamatan pada siklus hidup instalasi, serta prinsip pembinaan dan pengawasan K3 listrik sesuai ketentuan yang berlaku."
   - type: paragraph
     text: "Karena itu, perusahaan perlu mengelola keselamatan kelistrikan secara sistematis. Pengelolaan tersebut tidak cukup hanya dengan menyediakan alat pelindung diri. Perusahaan perlu memastikan instalasi memenuhi persyaratan, personel memiliki kompetensi yang sesuai, pekerjaan mengikuti prosedur aman, serta pemeriksaan dan pengujian dilakukan oleh pihak yang berwenang."
   - type: paragraph
@@ -82,9 +84,9 @@ contentBlocks:
     level: 2
     text: "Dasar regulasi K3 listrik"
   - type: paragraph
-    text: "Salah satu rujukan utama program ini adalah Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja. JDIH Kementerian Ketenagakerjaan mencatat peraturan tersebut berstatus berlaku. Peraturan ini mengatur pelaksanaan K3 listrik, termasuk pembinaan, pengawasan, serta pemeriksaan dan pengujian instalasi, perlengkapan, dan peralatan listrik."
+    text: "Rujukan utama program ini adalah Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja. Ruang lingkupnya mencakup perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan, dan pengujian instalasi, perlengkapan, serta peralatan listrik pada kegiatan pembangkitan, transmisi, distribusi, dan pemanfaatan tenaga listrik. Status setiap ketentuan perlu dibaca bersama perubahan dan pencabutan parsial yang terbit kemudian."
   - type: paragraph
-    text: "Ketentuan tersebut diubah melalui Permenaker Nomor 33 Tahun 2015, khususnya ketentuan mengenai pihak yang melakukan pemeriksaan dan pengujian. Karena itu, pembahasan K3 listrik perlu membaca kedua peraturan tersebut secara bersamaan, bukan hanya mengandalkan ringkasan materi dari penyelenggara."
+    text: "Permenaker Nomor 12 Tahun 2015 diubah melalui Permenaker Nomor 33 Tahun 2015. Selanjutnya, Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan mencabut sebagian ketentuan Permenaker Nomor 12 Tahun 2015, yaitu ketentuan yang mengatur Pengawas Ketenagakerjaan spesialis bidang K3 pada Pasal 1 angka 13 dan Pasal 10 ayat (1). Pencabutan tersebut bersifat sebagian, bukan pencabutan seluruh aturan K3 listrik. Oleh sebab itu, uraian mengenai pihak yang berwenang melakukan pemeriksaan, pengujian, pembinaan, atau pengawasan harus merujuk pada naskah peraturan terkini dan tidak menyalin rumusan lama tanpa verifikasi."
   - type: paragraph
     text: "Rujukan lain yang dapat berkaitan dengan pembinaan dan penerapan K3 antara lain:"
   - type: list
@@ -94,12 +96,12 @@ contentBlocks:
       - "Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja."
       - "Ketentuan teknis dan standar bidang kelistrikan yang relevan dengan jenis instalasi serta kegiatan perusahaan."
   - type: paragraph
-    text: "Penerapan standar teknis harus memperhatikan jenis sistem, desain instalasi, ketentuan yang berlaku, dan penilaian pihak yang berwenang. Daftar ini merupakan orientasi regulasi, bukan pengganti pemeriksaan status dan naskah peraturan terbaru."
+    text: "Penerapan standar teknis harus memperhatikan jenis sistem, desain instalasi, karakteristik tempat kerja, ketentuan yang berlaku, dan kompetensi atau kewenangan personel yang melaksanakan pekerjaan. Daftar di atas merupakan orientasi regulasi, bukan daftar tertutup dan bukan pengganti pemeriksaan status serta naskah peraturan terbaru. Penyelenggara perlu memastikan kurikulum dan materi hukum yang digunakan telah memperhitungkan perubahan regulasi sampai dengan tahun pelaksanaan."
   - type: heading
     level: 2
     text: "Materi dan ruang lingkup pembelajaran"
   - type: paragraph
-    text: "Materi berikut merangkum tema yang lazim ditemukan dalam program pembinaan Ahli K3 bidang Listrik. Urutan, alokasi jam, praktik, dan kedalaman setiap modul dapat berbeda menurut kurikulum resmi penyelenggara."
+    text: "Materi berikut disusun sebagai peta pembelajaran tematik berdasarkan ruang lingkup regulasi K3 listrik dan silabus program sejenis yang dipublikasikan penyelenggara pelatihan. Pembagian modul ini bukan klaim sebagai silabus resmi Kemnaker. Urutan, alokasi jam pelajaran, metode, praktik, instruktur, dan bentuk evaluasi harus mengikuti kurikulum angkatan yang disetujui atau digunakan oleh penyelenggara berwenang."
   - type: heading
     level: 3
     text: "1. Kebijakan dan peraturan K3"
@@ -224,7 +226,7 @@ contentBlocks:
     level: 2
     text: "Durasi dan jadwal pelatihan"
   - type: paragraph
-    text: "Kalender pelatihan Adyuta mencatat program ini dengan durasi 12 hari kerja. Jadwal pelaksanaan ditampilkan pada halaman ini berdasarkan data kalender yang tersedia."
+    text: "Kalender pelatihan Adyuta mencatat durasi program ini selama 12 hari kerja. Angka tersebut merupakan informasi kalender Adyuta, bukan pernyataan tentang standar durasi nasional atau jumlah jam pelajaran. Jadwal, jumlah jam, dan pembagian sesi untuk angkatan yang dipilih perlu dikonfirmasi kepada tim penyelenggara."
   - type: paragraph
     text: "Tanggal, lokasi, metode pembelajaran, kuota, dan ketersediaan kelas dapat berubah. Konfirmasikan kembali jadwal kepada tim Adyuta sebelum melakukan pendaftaran atau mengatur perjalanan peserta."
   - type: heading
