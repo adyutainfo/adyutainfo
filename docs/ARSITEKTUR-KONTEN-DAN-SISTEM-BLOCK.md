@@ -564,3 +564,31 @@ Arsitektur ini baru dianggap terimplementasi apabila:
 ---
 
 **Keputusan akhir:** Pusattraining adalah fondasi domain pelatihan Adyuta; Konsultan Lingker adalah acuan sistem block generik. Adyuta menggabungkan keduanya dengan type safety yang lebih kuat dan aturan frontmatter YAML-only yang tidak dapat ditawar.
+
+
+## 16. Validator editorial untuk paragraf pembuka pelatihan
+
+Setiap berkas master pelatihan di \`src/content/trainings/*.md\` wajib memiliki paragraf pembuka yang konsisten dan langsung mendefinisikan program. Validator berjalan pada setiap \`npm run build\`; pelanggaran menggagalkan build.
+
+### Kontrak yang divalidasi
+
+1. Field frontmatter \`title\` wajib tersedia sebagai string dan menjadi judul resmi program.
+2. \`contentBlocks\` wajib memiliki setidaknya satu block \`type: paragraph\`. Validator mengambil block paragraf pertama, bukan paragraf setelah heading atau paragraf pilihan editor.
+3. Kalimat pembuka paragraf pertama wajib dimulai dengan judul yang sama persis dengan field \`title\`, kemudian kata \`adalah\`. Pola wajib: \`<title> adalah <definisi program>.\`
+4. Setelah frasa tersebut harus ada uraian substantif minimal 30 karakter. Pengulangan judul, frasa kosong, atau pembuka yang hanya menyebut nama program tidak memenuhi syarat.
+5. Judul tidak boleh digandakan atau diparafrasekan pada posisi pembuka. Contoh salah: \`Pelatihan Pelatihan Ahli K3 Kimia adalah ...\`; contoh benar: \`Pelatihan Ahli K3 Kimia adalah ...\`.
+6. Validasi berlaku untuk seluruh berkas master pelatihan, termasuk draft, agar kesalahan terdeteksi sebelum konten diterbitkan.
+7. Validator hanya memeriksa struktur dan pola pembuka. Ketepatan substansi definisi, dasar hukum, kurikulum, klaim sertifikasi, biaya, dan durasi tetap memerlukan verifikasi editorial/sumber; validator tidak boleh menganggap hal-hal tersebut benar hanya karena kalimat lolos pola.
+
+Contoh frontmatter:
+
+\`\`\`yaml
+---
+title: "Pelatihan Ahli K3 Listrik"
+contentBlocks:
+  - type: paragraph
+    text: "Pelatihan Ahli K3 Listrik adalah program pembinaan untuk membekali peserta dengan pemahaman dan kemampuan pengawasan keselamatan pada pekerjaan serta instalasi kelistrikan sesuai ruang lingkup program."
+---
+\`\`\`
+
+Implementasi: \`scripts/check-training-intros.mjs\`. Script dipanggil oleh perintah \`build\` setelah pemeriksaan YAML-only dan sebelum pemeriksaan tanggal, typecheck, serta proses build Astro.
