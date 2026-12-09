@@ -1,4 +1,6 @@
 ---
+id: 2
+ulid: "01M9C1K4000000000000000002"
 title: "Cara Memilih Pelatihan K3 yang Tepat untuk Kebutuhan Perusahaan"
 description: "Panduan praktis memetakan risiko pekerjaan, kebutuhan kompetensi, persyaratan program, dan kesiapan peserta sebelum memilih pelatihan K3."
 excerpt: "Pelatihan yang tepat dimulai dari analisis pekerjaan dan risiko, bukan sekadar memilih judul kelas yang paling dikenal."
