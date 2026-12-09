@@ -1,4 +1,6 @@
 ---
+id: 8
+ulid: "01M9C1K4000000000000000008"
 title: "Pesawat Angkat dan Angkut (PAA)"
 description: "Kelompok peralatan yang digunakan untuk mengangkat, memindahkan, atau mengangkut orang maupun material dalam kegiatan operasional."
 termCode: "PAA"
