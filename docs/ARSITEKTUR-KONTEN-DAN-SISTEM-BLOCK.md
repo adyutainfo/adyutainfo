@@ -682,3 +682,58 @@ Validator berjalan dalam perintah `npm run build`. Build harus gagal jika graph 
 - Google Search Central — Course structured data: https://developers.google.com/search/docs/appearance/structured-data/course
 - Google Search Central — Event structured data: https://developers.google.com/search/docs/appearance/structured-data/event
 
+---
+
+## 10. Status implementasi pada 9 Desember 2026
+
+Bagian ini mencatat implementasi yang sudah masuk ke branch `main`, bukan sekadar rancangan.
+
+### 10.1 Sistem block editorial
+
+- Kontrak schema block berada di `src/content/schemas/content-blocks.ts`.
+- Registry berada di `src/components/blocks.ts`.
+- Dispatcher Astro berada di `src/components/blocks/BlockRenderer.astro`.
+- `src/components/shared/StructuredContent.astro` menjadi renderer koleksi block.
+- Terdapat 15 jenis block yang telah memiliki schema, registry, dan renderer: `heading`, `paragraph`, `list`, `table`, `code`, `cta`, `note`, `quote`, `steps`, `checklist`, `glossary`, `timeline`, `sourceLinks`, `documentList`, dan `statistics`.
+- Validasi cakupan ketiganya dijalankan melalui `scripts/check-content-blocks.mjs`.
+- Jenis block baru harus ditambahkan serentak pada schema, registry, renderer, dan pengujian. Jangan menambahkan block hanya pada YAML.
+
+### 10.2 Master pelatihan dan jadwal
+
+- Koleksi master pelatihan berisi 28 program: 22 program K3 yang telah memiliki konten editorial dan 6 master PAA yang masih berstatus draft/review.
+- Enam master PAA tidak dipublikasikan sebagai halaman editorial sampai kontennya selesai diverifikasi.
+- Sebanyak 336 jadwal dari dua CSV sumber telah dikonversi menjadi file YAML individual di `src/content/schedule-items/`.
+- Koleksi `schedules` didefinisikan di `src/content.config.ts`.
+- Setiap jadwal mempunyai identitas sendiri dan relasi numerik `trainingId` ke master pelatihan.
+- `src/lib/training-catalog.ts` membaca Astro Content Collections. File CSV di `docs/` hanya dipertahankan sebagai arsip bahan mentah dan tidak lagi digunakan untuk membangun katalog atau halaman jadwal.
+- Field `scheduleSlug` digunakan untuk segmen URL detail jadwal. Slug entry Content Collection tetap berasal dari nama file sehingga tidak terjadi duplikasi slug antarbanyak jadwal.
+
+### 10.3 Relasi konten
+
+- Jadwal mengacu ke master melalui `trainingId` numerik positif.
+- Artikel dan panduan mengacu ke pelatihan melalui `relatedTrainingIds`, bukan slug.
+- Halaman detail pelatihan, detail jadwal, artikel, panduan, dan footer mengambil relasi berdasarkan ID master yang sama.
+- `scripts/check-content-relations.mjs` memeriksa keberadaan master pelatihan untuk setiap jadwal dan relasi artikel/panduan.
+
+### 10.4 Tampilan halaman pelatihan
+
+- Halaman detail pelatihan menggunakan ID master untuk menemukan konten editorial.
+- Bagian `learningScope` sekarang ditampilkan sebagai materi dan ruang lingkup pembelajaran; sebelumnya data ini sudah ada di frontmatter tetapi tidak ditampilkan pada halaman.
+- Status konten editorial mempertimbangkan blok, sasaran peserta, hasil pembelajaran, ruang lingkup, persyaratan, dan FAQ. Halaman tidak dianggap kosong hanya karena `contentBlocks` tidak menjadi satu-satunya sumber informasi.
+
+### 10.5 Pemeriksaan build
+
+Pada commit migrasi jadwal dan relasi, GitHub Actions menjalankan:
+
+- 34 pengujian lulus.
+- 379 file konten lolos pemeriksaan YAML-only.
+- 379 ID numerik dan 379 ULID dinyatakan unik.
+- 28 master pelatihan lolos pemeriksaan paragraf pembuka.
+- 15 jenis block lolos pemeriksaan schema, registry, dan renderer.
+- 28 master pelatihan dan 336 jadwal lolos pemeriksaan relasi.
+- 471 halaman HTML berhasil dibangun.
+- 17.864 referensi internal lolos pemeriksaan.
+- 471 halaman lolos pemeriksaan SEO, JSON-LD, dan satu H1 per halaman.
+- 942 gambar lolos pemeriksaan atribut alt.
+
+Perubahan berikutnya tetap harus menjalankan seluruh perintah validasi yang tercantum di `AGENTS.md`. Status lulus ini berlaku untuk commit yang diperiksa; setiap perubahan sesudahnya harus diuji ulang.
