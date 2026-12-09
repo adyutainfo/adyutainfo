@@ -19,3 +19,10 @@
 - Slugs remain URL/editorial identifiers; they are not substitutes for numeric relational IDs or ULIDs.
 - Assign new numeric IDs from the next unused positive integer; never recycle an ID after deletion.
 - This rule applies to all content collections and page data, including `home.md` when introduced.
+
+## Publication and update timestamps
+
+- When `pubDate` or `updatedDate` is present in content frontmatter, its value must be a quoted UTC timestamp with second precision: `YYYY-MM-DDTHH:mm:ssZ` (for example, `"2026-12-09T03:15:00Z"`).
+- Always use UTC (`Z`); do not use local offsets, date-only values, or fractional seconds.
+- Keep these values as YAML strings (quote them); do not let YAML parse them as date objects.
+- Content schemas validate the format with Zod `datetime({ precision: 0 })`.
