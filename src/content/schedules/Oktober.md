@@ -1,5 +1,6 @@
 ---
-
+id: 22
+ulid: "01M9C1K400000000000000000P"
 title: "Jadwal Pelatihan Oktober 2027"
 
 draft: false
