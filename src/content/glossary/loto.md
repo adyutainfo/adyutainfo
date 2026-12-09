@@ -1,4 +1,6 @@
 ---
+id: 7
+ulid: "01M9C1K4000000000000000007"
 title: "Lockout Tagout (LOTO)"
 description: "Pendekatan pengendalian energi berbahaya untuk mencegah peralatan aktif atau melepaskan energi secara tidak terduga saat pekerjaan dilakukan."
 termCode: "LOTO"
