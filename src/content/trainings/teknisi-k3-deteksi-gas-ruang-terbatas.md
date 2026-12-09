@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ruang Terbatas"
 description: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas membahas pengukuran dan pemantauan gas atmosfer berbahaya, interpretasi hasil, formulir bebas gas, pemantauan sebelum dan selama pekerjaan, serta lisensi sesuai Permenaker 11 Tahun 2023."
 excerpt: "Pembinaan bagi personel yang ditunjuk mengukur dan memantau atmosfer ruang terbatas, dengan fokus pada alat deteksi, parameter gas, validitas hasil, pelaporan, dan rekomendasi kondisi aman."
+definition: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan untuk membekali personel melakukan pengukuran atmosfer kerja di ruang terbatas, memahami karakteristik gas berbahaya, menggunakan dan memeriksa detektor, menafsirkan hasil pengukuran, serta mendukung keputusan pengendalian sebelum dan selama pekerjaan."
+glossary:
+  - term: "Deteksi Gas"
+    definition: "Proses mengukur atau memantau konsentrasi gas dan kondisi atmosfer untuk mengenali potensi bahaya."
+  - term: "Atmosfer Berbahaya"
+    definition: "Kondisi udara yang dapat menimbulkan kematian, cedera, gangguan kesehatan, atau menghambat kemampuan menyelamatkan diri."
+  - term: "Gas Detector"
+    definition: "Alat untuk mendeteksi atau mengukur keberadaan dan konsentrasi gas tertentu di udara."
 audience:
   - "Pekerja yang ditunjuk Pengurus untuk mengukur dan memantau gas atmosfer berbahaya di ruang terbatas."
   - "Personel HSE, higiene industri, dan pengawas area yang terlibat dalam pengendalian atmosfer ruang terbatas."
@@ -64,7 +72,7 @@ faq:
     answer: "Permenaker Nomor 11 Tahun 2023 tidak menetapkan satu durasi hari atau harga komersial untuk semua penyelenggara. Jadwal, jam pembinaan, fasilitas alat deteksi, praktik, biaya, dan dokumen akhir mengikuti angkatan yang ditawarkan."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan bagi pekerja yang ditunjuk Pengurus untuk melakukan pengukuran dan pemantauan Gas Atmosfer Berbahaya di ruang terbatas. Kompetensi ini penting untuk memastikan hasil pengujian atmosfer dibaca dan ditindaklanjuti sebelum izin masuk diterbitkan serta selama pekerjaan berlangsung, sesuai Permenaker Nomor 11 Tahun 2023."
+    text: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan untuk membekali personel melakukan pengukuran atmosfer kerja di ruang terbatas, memahami karakteristik gas berbahaya, menggunakan dan memeriksa detektor, menafsirkan hasil pengukuran, serta mendukung keputusan pengendalian sebelum dan selama pekerjaan."
   - type: note
     variant: warning
     title: "Pengujian gas adalah syarat pengendalian masuk"
