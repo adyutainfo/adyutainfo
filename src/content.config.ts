@@ -49,7 +49,6 @@ const trainings = defineCollection({
     prerequisites: z.array(z.string()).default([]),
     faq: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),
     relatedTerms: z.array(z.string()).default([]),
-    relatedPrograms: z.array(z.string()).default([]),
     relatedTrainingIds: z.array(z.number().int().positive()).default([]),
     reviewedAt: z.coerce.date().optional(),
     contentStatus: z.enum(['editorial', 'verified', 'needs-review']).default('needs-review'),

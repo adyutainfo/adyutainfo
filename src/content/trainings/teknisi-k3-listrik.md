@@ -37,7 +37,7 @@ prerequisites:
   - "Siapkan identitas, ijazah, pas foto, surat keterangan kerja atau penugasan, dan dokumen lain hanya sesuai daftar resmi penyelenggara."
   - "Pastikan nama program, penyelenggara/PJK3, mekanisme evaluasi, proses lisensi, dan dokumen akhir dijelaskan sebelum pendaftaran."
 relatedTerms: ["k3", "apd", "loto", "hiradc", "izin-kerja"]
-relatedPrograms: ["calon-ahli-k3-listrik"]
+relatedTrainingIds: [24]
 contentStatus: "editorial"
 faq:
   - question: "Apa itu Teknisi K3 Listrik?"
