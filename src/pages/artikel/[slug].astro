@@ -20,6 +20,7 @@ const breadcrumbs = [
   { name: 'Artikel', item: new URL('/artikel/', site.domain).href },
   { name: article.data.title, item: canonical },
 ];
+const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && article.data.relatedTerms.some((term) => term === data.id || term === (data.termCode?.toLowerCase() ?? '')));
 const graph = createPageGraph({
   url: canonical,
   title,
@@ -43,7 +44,6 @@ const graph = createPageGraph({
 });
 const catalogPrograms = await loadTrainingCatalog();
 const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedPrograms.includes(program.slug));
-const relatedTerms = await getCollection('glossary', ({ data }) => !data.draft && article.data.relatedTerms.some((term) => term === data.id || term === (data.termCode?.toLowerCase() ?? '')));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate?.toISOString()} modifiedAt={article.data.updatedDate?.toISOString() ?? article.data.pubDate?.toISOString()} articleSection={article.data.category} articleTags={article.data.tags}>
   <section class="catalog-hero catalog-detail-hero">
