@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKPK II membekali tenaga kerja akses tali untuk membuat angkur mandiri, mengawasi TKPK I, dan melakukan pertolongan darurat pada ketinggian untuk tim kerja sesuai Permenaker 9 Tahun 2016, dengan kurikulum 35 JP."
 excerpt: "Pembinaan Tenaga Kerja Pada Ketinggian Tingkat 2 selama 35 JP untuk sistem angkur tingkat lanjut, pengawasan TKPK I, teknik rescue korban pada tali, pemanjatan lanjutan, dan perlindungan pihak ketiga."
-definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat II adalah program pembinaan untuk meningkatkan kemampuan pekerja melakukan aktivitas pada ketinggian dengan memahami penilaian risiko, pemilihan sistem akses dan perlindungan jatuh, pemeriksaan perlengkapan, pengendalian area, komunikasi, serta prosedur penyelamatan."
+definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah program pembinaan untuk meningkatkan kemampuan pekerja melakukan aktivitas pada ketinggian melalui penilaian risiko, pemilihan sistem akses dan perlindungan jatuh, pemeriksaan perlengkapan, pengendalian area, komunikasi, serta prosedur penyelamatan yang sesuai."
 glossary:
   - term: "Penilaian Risiko Ketinggian"
     definition: "Proses menilai kemungkinan dan konsekuensi jatuh serta menentukan pengendalian sebelum pekerjaan dimulai."
@@ -70,7 +70,7 @@ faq:
     answer: "Pasal 33 menetapkan Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat II adalah program pembinaan untuk meningkatkan kemampuan pekerja melakukan aktivitas pada ketinggian dengan memahami penilaian risiko, pemilihan sistem akses dan perlindungan jatuh, pemeriksaan perlengkapan, pengendalian area, komunikasi, serta prosedur penyelamatan."
+    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah program pembinaan untuk meningkatkan kemampuan pekerja melakukan aktivitas pada ketinggian melalui penilaian risiko, pemilihan sistem akses dan perlindungan jatuh, pemeriksaan perlengkapan, pengendalian area, komunikasi, serta prosedur penyelamatan yang sesuai."
   - type: note
     variant: warning
     title: "TKPK II adalah jenjang lanjutan"
