@@ -87,7 +87,7 @@ for (const file of await walk(root)) {
     const termSets = types('DefinedTermSet');
     const definedTerms = types('DefinedTerm');
     if (termSets.length !== 1) {
-      failures.push(`${page}: indexable training detail must contain exactly one DefinedTermSet`);
+      failures.push(`${page}: training detail must contain exactly one DefinedTermSet`);
     } else {
       const termRefs = termSets[0].hasDefinedTerm ?? [];
       if (!Array.isArray(termRefs) || termRefs.length < 4) {
@@ -103,7 +103,8 @@ for (const file of await walk(root)) {
     }
     if (definedTerms.length < 4) {
       failures.push(`${page}: indexable training detail must contain at least four DefinedTerm nodes`);
-    }  }
+    }
+  }
 
   if (isSchedulePage && (instances.length !== 1 || courses.length !== 1)) {
     failures.push(`${page}: schedule detail must contain exactly one Course and one CourseInstance node`);
