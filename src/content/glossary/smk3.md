@@ -1,4 +1,6 @@
 ---
+id: 10
+ulid: "01M9C1K400000000000000000A"
 title: "Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3)"
 description: "Bagian dari sistem manajemen organisasi untuk mengelola risiko K3 secara terencana, terukur, dan terus ditingkatkan."
 termCode: "SMK3"
