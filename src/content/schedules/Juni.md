@@ -1,5 +1,6 @@
 ---
-
+id: 18
+ulid: "01M9C1K400000000000000000J"
 title: "Jadwal Pelatihan Juni 2027"
 
 draft: false
