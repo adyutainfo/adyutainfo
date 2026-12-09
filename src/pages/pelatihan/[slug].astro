@@ -47,11 +47,13 @@ const graph = createCourseGraph({
   course: {
     id: `${canonical}#course`,
     name: displayTitle,
-    description,
+    description: programEntry?.data.definition ?? description,
     url: canonical,
     courseCode: program.slug,
   },
   instances: courseInstances,
+  definition: programEntry?.data.definition,
+  glossary: programEntry?.data.glossary ?? [],
   faq: programEntry?.data.faq ?? [],
   howTo: {
     name: `Cara mengikuti ${displayTitle}`,
