@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import '../styles/global.css';
 import '../styles/catalog.css';
 import { loadTrainingCatalog, loadScheduleData, formatScheduleDate } from '../lib/training-catalog';
+import { createPageGraph } from '../lib/structured-data';
 
 const featuredPrograms = (await loadTrainingCatalog()).slice(0, 5);
 const upcomingSchedules = (await loadScheduleData()).slice(0, 3);
@@ -16,46 +17,11 @@ const canonicalUrl = new URL('/', site.domain).href;
 const socialImage = new URL('/images/og-default.webp', site.domain).href;
 const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address.full)}`;
 const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai layanan dan program pelatihan K3.';
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'Organization',
-      '@id': `${canonicalUrl}#organization`,
-      name: site.name,
-      url: canonicalUrl,
-      logo: new URL(site.logo.horizontalDark, site.domain).href,
-      email: site.email,
-      telephone: site.whatsappDisplay,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: site.address.street,
-        addressLocality: site.address.city,
-        addressRegion: site.address.province,
-        addressCountry: site.address.country,
-      },
-      sameAs: Object.values(site.socials),
-    },
-    {
-      '@type': 'WebPage',
-      '@id': `${canonicalUrl}#webpage`,
-      name: pageTitle,
-      url: canonicalUrl,
-      description: pageDescription,
-      inLanguage: 'id-ID',
-      isPartOf: { '@id': `${canonicalUrl}#website` },
-      about: { '@id': `${canonicalUrl}#organization` },
-    },
-    {
-      '@type': 'WebSite',
-      '@id': `${canonicalUrl}#website`,
-      name: site.name,
-      url: canonicalUrl,
-      inLanguage: 'id-ID',
-      publisher: { '@id': `${canonicalUrl}#organization` },
-    },
-  ],
-};
+const structuredData = createPageGraph({
+  url: canonicalUrl,
+  title: pageTitle,
+  description: pageDescription,
+});
 ---
 
 <!doctype html>
