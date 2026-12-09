@@ -12,7 +12,7 @@ export async function getStaticPaths() {
   return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
 }
 const { article } = Astro.props;
-const headings = article.data.contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: block.text.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }));
+const headings = article.data.contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: block.text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }));
 const canonical = new URL(`/artikel/${article.id}/`, site.domain).href;
 const title = `${article.data.title} | Artikel K3 ${site.shortName}`;
 const description = article.data.description;
