@@ -2,7 +2,7 @@
 id: 150
 ulid: "01M9C1K4000000000000000067"
 title: "Jadwal Supervisi Perancah — 24–31 Mei 2027"
-slug: "supervisi-perancah"
+scheduleSlug: "supervisi-perancah"
 draft: false
 trainingId: 37
 source: "training"

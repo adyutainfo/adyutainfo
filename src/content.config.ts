@@ -61,7 +61,7 @@ const schedules = defineCollection({
   schema: z.object({
     ...identityFields,
     title: z.string().min(3),
-    slug: z.string().min(1),
+    scheduleSlug: z.string().min(1),
     draft: z.boolean().default(false),
     trainingId: z.number().int().positive(),
     source: z.enum(['training', 'paa']),

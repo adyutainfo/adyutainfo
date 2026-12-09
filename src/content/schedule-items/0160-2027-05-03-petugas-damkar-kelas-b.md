@@ -2,7 +2,7 @@
 id: 160
 ulid: "01M9C1K400000000000000006H"
 title: "Jadwal Petugas Damkar Kelas B — 3–12 Mei 2027"
-slug: "petugas-damkar-kelas-b"
+scheduleSlug: "petugas-damkar-kelas-b"
 draft: false
 trainingId: 33
 source: "training"

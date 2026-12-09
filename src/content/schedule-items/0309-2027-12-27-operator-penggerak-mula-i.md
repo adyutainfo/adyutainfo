@@ -2,7 +2,7 @@
 id: 309
 ulid: "01M9C1K40000000000000000B6"
 title: "Jadwal Operator Penggerak Mula I — 27–31 Desember 2027"
-slug: "operator-penggerak-mula-i"
+scheduleSlug: "operator-penggerak-mula-i"
 draft: false
 trainingId: 28
 source: "training"

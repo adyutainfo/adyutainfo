@@ -2,7 +2,7 @@
 id: 94
 ulid: "01M9C1K400000000000000004F"
 title: "Jadwal Petugas Damkar Kelas B — 1–10 Februari 2027"
-slug: "petugas-damkar-kelas-b"
+scheduleSlug: "petugas-damkar-kelas-b"
 draft: false
 trainingId: 33
 source: "training"

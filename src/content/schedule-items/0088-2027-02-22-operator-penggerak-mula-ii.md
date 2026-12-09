@@ -2,7 +2,7 @@
 id: 88
 ulid: "01M9C1K4000000000000000049"
 title: "Jadwal Operator Penggerak Mula II — 22–25 Februari 2027"
-slug: "operator-penggerak-mula-ii"
+scheduleSlug: "operator-penggerak-mula-ii"
 draft: false
 trainingId: 29
 source: "training"

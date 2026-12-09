@@ -2,7 +2,7 @@
 id: 266
 ulid: "01M9C1K400000000000000009V"
 title: "Jadwal Operator PTP II — 11–14 Oktober 2027"
-slug: "operator-ptp-ii"
+scheduleSlug: "operator-ptp-ii"
 draft: false
 trainingId: 31
 source: "training"

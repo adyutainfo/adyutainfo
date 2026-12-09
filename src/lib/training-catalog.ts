@@ -61,7 +61,7 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
       id: String(data.id),
       trainingId: data.trainingId,
       trainingSlug: training.id,
-      slug: data.slug,
+      slug: data.scheduleSlug,
       source: data.source,
       sourceLabel,
       month: data.month,

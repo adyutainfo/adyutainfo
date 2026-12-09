@@ -2,7 +2,7 @@
 id: 386
 ulid: "01M9C1K40000000000000000DK"
 title: "Jadwal Operator Crane Kelas II — 28–31 Desember 2027"
-slug: "operator-crane-kelas-ii"
+scheduleSlug: "operator-crane-kelas-ii"
 draft: false
 trainingId: 50
 source: "paa"

@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { site, whatsappLink } from '../config/site';
-import { loadTrainingCatalog, loadScheduleData, formatScheduleDate, slugify } from '../lib/training-catalog';
+import { loadTrainingCatalog, loadScheduleData, formatScheduleDate } from '../lib/training-catalog';
 import { createPageGraph } from '../lib/structured-data';
 import '../styles/global.css';
 import '../styles/catalog.css';
@@ -60,10 +60,10 @@ if (schedulePath) {
 
 if (footerProgram) {
   const trainingEntries = await getCollection('trainings', ({ data }) => !data.draft);
-  const trainingEntry = trainingEntries.find((entry) => slugify(entry.data.title) === footerProgram!.slug);
+  const trainingEntry = trainingEntries.find((entry) => entry.data.id === footerProgram!.trainingId);
   footerProgramDescription = trainingEntry?.data.description ?? trainingEntry?.data.excerpt ?? '';
   if (footerProgramDescription) footerClaim = `${site.legalName} menyediakan jasa pelatihan ${footerProgram.title}. ${footerProgramDescription}`;
-  const editorial = await getCollection('articles', ({ data }) => !data.draft && data.relatedPrograms.includes(footerProgram!.slug));
+  const editorial = await getCollection('articles', ({ data }) => !data.draft && data.relatedTrainingIds.includes(footerProgram!.trainingId));
   footerRelatedArticles = editorial.slice(0, 3).map((entry) => ({ id: entry.id, data: { title: entry.data.title } }));
   footerProgramLinks = [{ label: `Informasi ${footerProgram.title}`, href: `/pelatihan/${footerProgram.slug}/` }];
   const upcoming = footerProgram.schedules.filter((item) => item.endDate >= footerToday).slice(0, 3);
@@ -78,12 +78,12 @@ if (footerProgram) {
   const entries = await getCollection(collection, ({ data }) => !data.draft);
   const entry = entries.find((item) => item.id === slug);
   if (entry) {
-    const related = footerCatalog.filter((item) => entry.data.relatedPrograms.includes(item.slug)).slice(0, 3);
+    const related = footerCatalog.filter((item) => entry.data.relatedTrainingIds.includes(item.trainingId)).slice(0, 3);
     footerProgramLinks = related.map((item) => ({ label: item.title, href: `/pelatihan/${item.slug}/` }));
     if (related[0]) {
       footerProgram = related[0];
       const trainingEntries = await getCollection('trainings', ({ data }) => !data.draft);
-      const trainingEntry = trainingEntries.find((entry) => slugify(entry.data.title) === related[0].slug);
+      const trainingEntry = trainingEntries.find((entry) => entry.data.id === related[0].trainingId);
       const detail = trainingEntry?.data.description ?? trainingEntry?.data.excerpt;
       footerClaim = detail
         ? `${site.legalName} menyediakan jasa pelatihan ${related[0].title}. ${detail}`

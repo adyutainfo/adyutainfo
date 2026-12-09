@@ -2,7 +2,7 @@
 id: 122
 ulid: "01M9C1K400000000000000005B"
 title: "Jadwal Operator Boiler Kelas I — 12–16 April 2027"
-slug: "operator-boiler-kelas-i"
+scheduleSlug: "operator-boiler-kelas-i"
 draft: false
 trainingId: 26
 source: "training"

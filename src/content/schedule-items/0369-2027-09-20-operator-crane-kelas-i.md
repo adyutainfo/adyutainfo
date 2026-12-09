@@ -2,7 +2,7 @@
 id: 369
 ulid: "01M9C1K40000000000000000D2"
 title: "Jadwal Operator Crane Kelas I — 20–24 September 2027"
-slug: "operator-crane-kelas-i"
+scheduleSlug: "operator-crane-kelas-i"
 draft: false
 trainingId: 51
 source: "paa"

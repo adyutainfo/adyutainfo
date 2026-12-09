@@ -2,7 +2,7 @@
 id: 241
 ulid: "01M9C1K4000000000000000092"
 title: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas — 28–30 September 2027"
-slug: "teknisi-k3-deteksi-gas-ruang-terbatas"
+scheduleSlug: "teknisi-k3-deteksi-gas-ruang-terbatas"
 draft: false
 trainingId: 38
 source: "training"

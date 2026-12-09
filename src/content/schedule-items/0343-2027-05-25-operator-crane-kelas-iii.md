@@ -2,7 +2,7 @@
 id: 343
 ulid: "01M9C1K40000000000000000C8"
 title: "Jadwal Operator Crane Kelas III — 25–27 Mei 2027"
-slug: "operator-crane-kelas-iii"
+scheduleSlug: "operator-crane-kelas-iii"
 draft: false
 trainingId: 49
 source: "paa"

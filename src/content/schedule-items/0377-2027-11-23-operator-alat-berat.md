@@ -2,7 +2,7 @@
 id: 377
 ulid: "01M9C1K40000000000000000DA"
 title: "Jadwal Operator Alat Berat — 23–26 November 2027"
-slug: "operator-alat-berat"
+scheduleSlug: "operator-alat-berat"
 draft: false
 trainingId: 47
 source: "paa"

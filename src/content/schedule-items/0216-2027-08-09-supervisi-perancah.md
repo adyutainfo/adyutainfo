@@ -2,7 +2,7 @@
 id: 216
 ulid: "01M9C1K4000000000000000089"
 title: "Jadwal Supervisi Perancah — 9–16 Agustus 2027"
-slug: "supervisi-perancah"
+scheduleSlug: "supervisi-perancah"
 draft: false
 trainingId: 37
 source: "training"

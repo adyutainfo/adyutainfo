@@ -2,7 +2,7 @@
 id: 215
 ulid: "01M9C1K4000000000000000088"
 title: "Jadwal Teknisi Perancah — 10–13 Agustus 2027"
-slug: "teknisi-perancah"
+scheduleSlug: "teknisi-perancah"
 draft: false
 trainingId: 41
 source: "training"

@@ -2,7 +2,7 @@
 id: 63
 ulid: "01M9C1K400000000000000003G"
 title: "Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) — 11–15 Januari 2027"
-slug: "petugas-k3-penyelamat-ruang-terbatas-rescuer"
+scheduleSlug: "petugas-k3-penyelamat-ruang-terbatas-rescuer"
 draft: false
 trainingId: 36
 source: "training"

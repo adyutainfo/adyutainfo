@@ -2,7 +2,7 @@
 id: 253
 ulid: "01M9C1K400000000000000009E"
 title: "Jadwal Operator Boiler Kelas II — 11–14 Oktober 2027"
-slug: "operator-boiler-kelas-ii"
+scheduleSlug: "operator-boiler-kelas-ii"
 draft: false
 trainingId: 27
 source: "training"

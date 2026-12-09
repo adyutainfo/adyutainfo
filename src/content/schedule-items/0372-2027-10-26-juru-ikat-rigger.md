@@ -2,7 +2,7 @@
 id: 372
 ulid: "01M9C1K40000000000000000D5"
 title: "Jadwal Juru Ikat (Rigger) — 26–28 Oktober 2027"
-slug: "juru-ikat-rigger"
+scheduleSlug: "juru-ikat-rigger"
 draft: false
 trainingId: 48
 source: "paa"

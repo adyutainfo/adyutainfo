@@ -2,7 +2,7 @@
 id: 222
 ulid: "01M9C1K400000000000000008F"
 title: "Jadwal Operator PTP II — 2–5 Agustus 2027"
-slug: "operator-ptp-ii"
+scheduleSlug: "operator-ptp-ii"
 draft: false
 trainingId: 31
 source: "training"

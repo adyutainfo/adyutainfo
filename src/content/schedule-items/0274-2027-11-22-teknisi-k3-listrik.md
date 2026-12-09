@@ -2,7 +2,7 @@
 id: 274
 ulid: "01M9C1K40000000000000000A3"
 title: "Jadwal Teknisi K3 Listrik — 22–30 November 2027"
-slug: "teknisi-k3-listrik"
+scheduleSlug: "teknisi-k3-listrik"
 draft: false
 trainingId: 39
 source: "training"

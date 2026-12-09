@@ -2,7 +2,7 @@
 id: 86
 ulid: "01M9C1K4000000000000000047"
 title: "Jadwal Teknisi K3 Ruang Terbatas (CSE) — 2–4 Februari 2027"
-slug: "teknisi-k3-ruang-terbatas-cse"
+scheduleSlug: "teknisi-k3-ruang-terbatas-cse"
 draft: false
 trainingId: 40
 source: "training"

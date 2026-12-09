@@ -2,7 +2,7 @@
 id: 90
 ulid: "01M9C1K400000000000000004B"
 title: "Jadwal Operator PTP II — 15–18 Februari 2027"
-slug: "operator-ptp-ii"
+scheduleSlug: "operator-ptp-ii"
 draft: false
 trainingId: 31
 source: "training"

@@ -2,7 +2,7 @@
 id: 334
 ulid: "01M9C1K40000000000000000BZ"
 title: "Jadwal Operator Forklift Kelas II — 27–29 April 2027"
-slug: "operator-forklift-kelas-ii"
+scheduleSlug: "operator-forklift-kelas-ii"
 draft: false
 trainingId: 46
 source: "paa"

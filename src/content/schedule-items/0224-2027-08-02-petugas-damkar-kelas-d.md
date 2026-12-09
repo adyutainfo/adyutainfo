@@ -2,7 +2,7 @@
 id: 224
 ulid: "01M9C1K400000000000000008H"
 title: "Jadwal Petugas Damkar Kelas D — 2–4 Agustus 2027"
-slug: "petugas-damkar-kelas-d"
+scheduleSlug: "petugas-damkar-kelas-d"
 draft: false
 trainingId: 35
 source: "training"

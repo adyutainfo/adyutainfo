@@ -2,7 +2,7 @@
 id: 315
 ulid: "01M9C1K40000000000000000BC"
 title: "Jadwal Petugas Damkar Kelas A — 6–15 Desember 2027"
-slug: "petugas-damkar-kelas-a"
+scheduleSlug: "petugas-damkar-kelas-a"
 draft: false
 trainingId: 32
 source: "training"

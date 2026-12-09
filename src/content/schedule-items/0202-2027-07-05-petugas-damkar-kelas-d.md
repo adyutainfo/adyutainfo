@@ -2,7 +2,7 @@
 id: 202
 ulid: "01M9C1K400000000000000007V"
 title: "Jadwal Petugas Damkar Kelas D — 5–7 Juli 2027"
-slug: "petugas-damkar-kelas-d"
+scheduleSlug: "petugas-damkar-kelas-d"
 draft: false
 trainingId: 35
 source: "training"

@@ -2,7 +2,7 @@
 id: 281
 ulid: "01M9C1K40000000000000000AA"
 title: "Jadwal Teknisi Perancah — 23–26 November 2027"
-slug: "teknisi-perancah"
+scheduleSlug: "teknisi-perancah"
 draft: false
 trainingId: 41
 source: "training"

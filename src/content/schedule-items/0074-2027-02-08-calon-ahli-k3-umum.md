@@ -2,7 +2,7 @@
 id: 74
 ulid: "01M9C1K400000000000000003V"
 title: "Jadwal Calon Ahli K3 Umum — 8–23 Februari 2027"
-slug: "calon-ahli-k3-umum"
+scheduleSlug: "calon-ahli-k3-umum"
 draft: false
 trainingId: 25
 source: "training"

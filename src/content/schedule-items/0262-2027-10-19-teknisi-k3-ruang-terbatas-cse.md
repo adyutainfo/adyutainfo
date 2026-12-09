@@ -2,7 +2,7 @@
 id: 262
 ulid: "01M9C1K400000000000000009Q"
 title: "Jadwal Teknisi K3 Ruang Terbatas (CSE) — 19–21 Oktober 2027"
-slug: "teknisi-k3-ruang-terbatas-cse"
+scheduleSlug: "teknisi-k3-ruang-terbatas-cse"
 draft: false
 trainingId: 40
 source: "training"

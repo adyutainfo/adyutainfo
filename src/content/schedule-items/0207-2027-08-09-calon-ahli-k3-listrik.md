@@ -2,7 +2,7 @@
 id: 207
 ulid: "01M9C1K4000000000000000080"
 title: "Jadwal Calon Ahli K3 Listrik — 9–25 Agustus 2027"
-slug: "calon-ahli-k3-listrik"
+scheduleSlug: "calon-ahli-k3-listrik"
 draft: false
 trainingId: 24
 source: "training"

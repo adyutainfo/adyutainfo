@@ -2,7 +2,7 @@
 id: 56
 ulid: "01M9C1K4000000000000000039"
 title: "Jadwal Operator Boiler Kelas I — 11–15 Januari 2027"
-slug: "operator-boiler-kelas-i"
+scheduleSlug: "operator-boiler-kelas-i"
 draft: false
 trainingId: 26
 source: "training"

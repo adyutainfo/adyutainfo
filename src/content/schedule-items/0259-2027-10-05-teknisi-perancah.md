@@ -2,7 +2,7 @@
 id: 259
 ulid: "01M9C1K400000000000000009M"
 title: "Jadwal Teknisi Perancah — 5–8 Oktober 2027"
-slug: "teknisi-perancah"
+scheduleSlug: "teknisi-perancah"
 draft: false
 trainingId: 41
 source: "training"

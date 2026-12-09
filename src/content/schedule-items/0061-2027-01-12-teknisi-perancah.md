@@ -2,7 +2,7 @@
 id: 61
 ulid: "01M9C1K400000000000000003E"
 title: "Jadwal Teknisi Perancah — 12–15 Januari 2027"
-slug: "teknisi-perancah"
+scheduleSlug: "teknisi-perancah"
 draft: false
 trainingId: 41
 source: "training"

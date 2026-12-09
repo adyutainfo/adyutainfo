@@ -2,7 +2,7 @@
 id: 329
 ulid: "01M9C1K40000000000000000BT"
 title: "Jadwal Operator Alat Berat — 16–19 Maret 2027"
-slug: "operator-alat-berat"
+scheduleSlug: "operator-alat-berat"
 draft: false
 trainingId: 47
 source: "paa"

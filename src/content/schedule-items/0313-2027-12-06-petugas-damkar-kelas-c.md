@@ -2,7 +2,7 @@
 id: 313
 ulid: "01M9C1K40000000000000000BA"
 title: "Jadwal Petugas Damkar Kelas C — 6–13 Desember 2027"
-slug: "petugas-damkar-kelas-c"
+scheduleSlug: "petugas-damkar-kelas-c"
 draft: false
 trainingId: 34
 source: "training"

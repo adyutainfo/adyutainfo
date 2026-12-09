@@ -2,7 +2,7 @@
 id: 360
 ulid: "01M9C1K40000000000000000CS"
 title: "Jadwal Juru Ikat (Rigger) — 24–26 Agustus 2027"
-slug: "juru-ikat-rigger"
+scheduleSlug: "juru-ikat-rigger"
 draft: false
 trainingId: 48
 source: "paa"

@@ -2,7 +2,7 @@
 id: 98
 ulid: "01M9C1K400000000000000004K"
 title: "Jadwal Teknisi K3 Listrik — 1–17 Maret 2027"
-slug: "teknisi-k3-listrik"
+scheduleSlug: "teknisi-k3-listrik"
 draft: false
 trainingId: 39
 source: "training"

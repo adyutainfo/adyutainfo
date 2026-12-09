@@ -2,7 +2,7 @@
 id: 110
 ulid: "01M9C1K400000000000000004Z"
 title: "Jadwal Operator Penggerak Mula II — 1–4 Maret 2027"
-slug: "operator-penggerak-mula-ii"
+scheduleSlug: "operator-penggerak-mula-ii"
 draft: false
 trainingId: 29
 source: "training"

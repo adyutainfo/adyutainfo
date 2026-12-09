@@ -2,7 +2,7 @@
 id: 271
 ulid: "01M9C1K40000000000000000A0"
 title: "Jadwal Petugas Damkar Kelas A — 4–13 Oktober 2027"
-slug: "petugas-damkar-kelas-a"
+scheduleSlug: "petugas-damkar-kelas-a"
 draft: false
 trainingId: 32
 source: "training"

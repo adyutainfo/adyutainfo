@@ -2,7 +2,7 @@
 id: 193
 ulid: "01M9C1K400000000000000007J"
 title: "Jadwal Teknisi Perancah — 6–9 Juli 2027"
-slug: "teknisi-perancah"
+scheduleSlug: "teknisi-perancah"
 draft: false
 trainingId: 41
 source: "training"

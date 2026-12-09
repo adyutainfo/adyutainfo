@@ -2,7 +2,7 @@
 id: 156
 ulid: "01M9C1K400000000000000006D"
 title: "Jadwal Operator PTP II — 24–27 Mei 2027"
-slug: "operator-ptp-ii"
+scheduleSlug: "operator-ptp-ii"
 draft: false
 trainingId: 31
 source: "training"
