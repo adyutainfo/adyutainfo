@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKBT II membekali tenaga kerja untuk bekerja pada lantai kerja tetap/sementara, bergerak horizontal dan vertikal pada struktur, bekerja pada posisi miring, menggunakan katrol, dan melakukan pertolongan darurat sesuai Permenaker 9 Tahun 2016, dengan kurikulum 20 JP."
 excerpt: "Pembinaan Tenaga Kerja Bangunan Tinggi Tingkat 2 selama 20 JP untuk pergerakan pada struktur, kerja miring, sistem katrol, perlindungan jatuh, dan pertolongan darurat."
-definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat II adalah program pembinaan untuk meningkatkan kompetensi pekerja dalam merencanakan dan melaksanakan pekerjaan pada ketinggian dengan pengendalian yang sesuai, termasuk pemilihan metode akses, sistem penahan jatuh, pemeriksaan peralatan, koordinasi, dan kesiapsiagaan penyelamatan."
+definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II) adalah program pembinaan untuk meningkatkan kompetensi pekerja merencanakan dan melaksanakan pekerjaan pada ketinggian dengan memahami metode akses, sistem penahan jatuh, pemeriksaan peralatan, koordinasi pekerjaan, dan kesiapsiagaan penyelamatan."
 glossary:
   - term: "Work at Height"
     definition: "Pekerjaan yang dilakukan pada tempat atau kondisi dengan risiko jatuh dari satu tingkat ke tingkat lain."
@@ -68,7 +68,7 @@ faq:
     answer: "Pasal 33 menetapkan Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat II adalah program pembinaan untuk meningkatkan kompetensi pekerja dalam merencanakan dan melaksanakan pekerjaan pada ketinggian dengan pengendalian yang sesuai, termasuk pemilihan metode akses, sistem penahan jatuh, pemeriksaan peralatan, koordinasi, dan kesiapsiagaan penyelamatan."
+    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II) adalah program pembinaan untuk meningkatkan kompetensi pekerja merencanakan dan melaksanakan pekerjaan pada ketinggian dengan memahami metode akses, sistem penahan jatuh, pemeriksaan peralatan, koordinasi pekerjaan, dan kesiapsiagaan penyelamatan."
   - type: note
     variant: info
     title: "TKBT II bukan rope access"
