@@ -1,21 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Adyuta Buana Mandiri">
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2170" height="725" viewBox="0 0 2170 725"
+     role="img" aria-label="Adyuta Buana Mandiri">
   <defs>
-    <!-- Select the dark, neutral wordmark; the saturated emblem remains unchanged. -->
-    <filter id="wordmark-mask" color-interpolation-filters="sRGB">
-      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.6378 -2.1471 -0.2158 0 1.2"/>
+    <!-- Select only the dark neutral lettering, not the cyan/orange emblem. -->
+    <filter id="letter-alpha" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 1
+        0 0 0 0 1
+        0 0 0 0 1
+        -0.8 -2.2 -0.2 0 1.15"/>
     </filter>
-    <filter id="wordmark-outline" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB">
-      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.6378 -2.1471 -0.2158 0 1.2" result="wordmark"/>
-      <feMorphology in="wordmark" operator="dilate" radius="2"/>
+    <filter id="letter-outline" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 1
+        0 0 0 0 1
+        0 0 0 0 1
+        -0.8 -2.2 -0.2 0 1.15" result="letters"/>
+      <feMorphology in="letters" operator="dilate" radius="3" />
     </filter>
-    <mask id="letters" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="300">
-      <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="none" filter="url(#wordmark-mask)"/>
+    <mask id="letters-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="2170" height="725">
+      <image xlink:href="/images/adyuta-buana-mandiri-logo.png"
+             x="0" y="0" width="2170" height="725"
+             filter="url(#letter-alpha)"/>
     </mask>
-    <mask id="letters-outline" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="300">
-      <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="none" filter="url(#wordmark-outline)"/>
+    <mask id="outline-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="2170" height="725">
+      <image xlink:href="/images/adyuta-buana-mandiri-logo.png"
+             x="0" y="0" width="2170" height="725"
+             filter="url(#letter-outline)"/>
     </mask>
   </defs>
-  <image href="/images/adyuta-buana-mandiri-logo.png" width="1200" height="300" preserveAspectRatio="xMidYMid meet"/>
-  <rect width="1200" height="300" fill="#14232b" mask="url(#letters-outline)"/>
-  <rect width="1200" height="300" fill="#ffffff" mask="url(#letters)"/>
+
+  <image xlink:href="/images/adyuta-buana-mandiri-logo.png"
+         x="0" y="0" width="2170" height="725"/>
+  <rect x="0" y="0" width="2170" height="725"
+        fill="#10232b" mask="url(#outline-mask)"/>
+  <rect x="0" y="0" width="2170" height="725"
+        fill="#ffffff" mask="url(#letters-mask)"/>
 </svg>
