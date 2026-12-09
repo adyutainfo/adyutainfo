@@ -107,7 +107,7 @@ export function createPageGraph({
     organizationNode(),
     websiteNode(),
     {
-      '@type': pageType,
+      '@type': pageType === 'CollectionPage' ? ['CollectionPage', 'WebPage'] : pageType,
       '@id': pageId,
       url,
       name: title,
