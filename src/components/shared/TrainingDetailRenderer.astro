@@ -73,10 +73,13 @@ const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, ter
   </div>
 </section>}
 
-{programEntry && programEntry.data.glossary.length > 0 && <section class="catalog-section editorial-glossary" aria-labelledby="training-glossary-title">
+{programEntry && programEntry.data.glossary.length > 0 && <section class="catalog-section" aria-labelledby="training-glossary-title">
   <div class="catalog-container">
-    <div class="catalog-section-heading"><div><p class="catalog-overline">ISTILAH PENTING</p><h2 id="training-glossary-title">Glosarium program</h2></div><p>Istilah teknis yang membantu memahami ruang lingkup pelatihan ini.</p></div>
-    <dl class="editorial-glossary-list">{programEntry.data.glossary.map((item) => <div><dt>{item.term}</dt><dd>{item.definition}</dd></div>)}</dl>
+    <div class="editorial-glossary">
+      <p class="catalog-overline">ISTILAH PENTING</p>
+      <h2 id="training-glossary-title">Glosarium program</h2>
+      <dl>{programEntry.data.glossary.map((item) => <div class="editorial-glossary-item"><dt>{item.term}</dt><dd>{item.definition}</dd></div>)}</dl>
+    </div>
   </div>
 </section>}
 
