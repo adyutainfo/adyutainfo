@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Listrik"
 description: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI untuk calon Ahli K3 bidang Listrik. Pelajari regulasi, pengawasan instalasi, sistem proteksi, pemeriksaan, pengujian, dan pengendalian risiko sesuai ketentuan."
 excerpt: "Program pembinaan calon Ahli K3 bidang Listrik dengan materi regulasi Kemnaker, pengawasan instalasi, sistem proteksi, pemeriksaan dan pengujian, praktik, serta evaluasi."
+definition: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI adalah program pembinaan calon Ahli K3 bidang listrik untuk membekali peserta memahami bahaya kelistrikan, pengawasan norma K3, keselamatan instalasi dan peralatan, serta pengendalian risiko pekerjaan listrik di tempat kerja sesuai ketentuan yang berlaku."
+glossary:
+  - term: "K3 Listrik"
+    definition: "Penerapan persyaratan keselamatan dan kesehatan kerja pada perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan, dan pengujian instalasi serta peralatan listrik di tempat kerja."
+  - term: "Instalasi Listrik"
+    definition: "Susunan perlengkapan listrik yang saling terhubung untuk pembangkitan, transmisi, distribusi, atau pemanfaatan tenaga listrik."
+  - term: "Sistem Proteksi Listrik"
+    definition: "Perangkat dan rancangan pengaman yang membatasi dampak gangguan listrik, seperti arus lebih dan hubung singkat, untuk melindungi instalasi serta manusia."
 audience:
   - "Praktisi K3 dan personel HSE yang menangani risiko kelistrikan di tempat kerja."
   - "Pengawas, penanggung jawab, dan personel teknis yang terlibat dalam pengelolaan keselamatan instalasi listrik."
@@ -58,7 +66,7 @@ contentBlocks:
     level: 2
     text: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
   - type: paragraph
-    text: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI adalah program pembinaan bagi calon Ahli K3 bidang Listrik untuk memahami pengelolaan keselamatan pada instalasi, perlengkapan, peralatan, dan aktivitas kerja kelistrikan di tempat kerja. Program ini membahas kerangka regulasi, pengendalian risiko, persyaratan keselamatan pada siklus hidup instalasi, serta prinsip pembinaan dan pengawasan K3 listrik sesuai ketentuan yang berlaku."
+    text: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI adalah program pembinaan calon Ahli K3 bidang listrik untuk membekali peserta memahami bahaya kelistrikan, pengawasan norma K3, keselamatan instalasi dan peralatan, serta pengendalian risiko pekerjaan listrik di tempat kerja sesuai ketentuan yang berlaku."
   - type: paragraph
     text: "Karena itu, perusahaan perlu mengelola keselamatan kelistrikan secara sistematis. Pengelolaan tersebut tidak cukup hanya dengan menyediakan alat pelindung diri. Perusahaan perlu memastikan instalasi memenuhi persyaratan, personel memiliki kompetensi yang sesuai, pekerjaan mengikuti prosedur aman, serta pemeriksaan dan pengujian dilakukan oleh pihak yang berwenang."
   - type: paragraph
