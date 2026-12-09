@@ -66,7 +66,7 @@ function findMarkdownInYaml(source) {
   const patterns = [
     { regex: /!?\[[^\]\n]+\]\([^\)\n]+\)/g, reason: 'tautan atau gambar Markdown' },
     { regex: /\*\*[^*\n]+\*\*|__[^_\n]+__/g, reason: 'teks tebal Markdown' },
-    { regex: /(?<!\*)\*[^*\n]+\*(?!\*)|(?<!_)_[^_\n]+_(?!_)/g, reason: 'teks miring Markdown' },
+    { regex: /(?<!\*)\*[^*\n]+\*(?!\*)|(?<![\\w/])_[^_\n]+_(?![\\w/])/g, reason: 'teks miring Markdown' },
     { regex: /~~[^~\n]+~~/g, reason: 'teks coret Markdown' },
     { regex: /`{1,3}[^\n`]+`{1,3}/g, reason: 'kode inline Markdown' },
     { regex: /^\s{0,3}#{1,6}\s+\S/gm, reason: 'heading Markdown' },
