@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Listrik"
 description: "Pelatihan Teknisi K3 Listrik untuk memahami bahaya kelistrikan, persyaratan instalasi, prosedur pemasangan dan pemeliharaan yang aman, pengendalian energi, serta praktik kerja sesuai kewenangan."
 excerpt: "Bangun pemahaman teknis K3 listrik melalui materi regulasi, instalasi pembangkitan hingga pemanfaatan, sistem proteksi, pembumian, pengukuran, P3K, dan praktik."
+definition: "Pelatihan Teknisi K3 Listrik adalah program pembinaan untuk membekali tenaga teknis dengan pengetahuan dan keterampilan menerapkan keselamatan pada pemasangan serta pemeliharaan instalasi, perlengkapan, dan peralatan listrik, termasuk pengenalan bahaya, prosedur kerja aman, pengendalian energi, dan penggunaan alat ukur sesuai kewenangan."
+glossary:
+  - term: "Teknisi K3 Listrik"
+    definition: "Tenaga teknis yang memiliki keterampilan di bidang K3 listrik dan memenuhi persyaratan lisensi atau ketentuan yang berlaku."
+  - term: "LOTO"
+    definition: "Lockout Tagout, prosedur penguncian dan pemberian tanda pada sumber energi untuk mencegah pengoperasian atau pelepasan energi yang tidak disengaja."
+  - term: "Bebas Tegangan"
+    definition: "Kondisi instalasi yang telah diisolasi dari sumber listrik dan diverifikasi sesuai prosedur sebelum pekerjaan dilakukan."
 audience:
   - "Teknisi listrik dan tenaga teknis yang terlibat dalam pemasangan atau pemeliharaan instalasi listrik di tempat kerja."
   - "Personel pemeliharaan (maintenance), engineering, utility, dan operasional yang menangani peralatan atau instalasi kelistrikan."
@@ -63,7 +71,7 @@ contentBlocks:
     level: 2
     text: "Mengenal program Teknisi K3 Listrik"
   - type: paragraph
-    text: "Pelatihan Teknisi K3 Listrik adalah program pembinaan bagi tenaga teknis yang perlu memahami penerapan keselamatan pada pemasangan dan pemeliharaan instalasi listrik, mengenali bahaya kelistrikan, menerapkan pengendalian energi, serta bekerja sesuai kompetensi dan kewenangan yang berlaku."
+    text: "Pelatihan Teknisi K3 Listrik adalah program pembinaan untuk membekali tenaga teknis dengan pengetahuan dan keterampilan menerapkan keselamatan pada pemasangan serta pemeliharaan instalasi, perlengkapan, dan peralatan listrik, termasuk pengenalan bahaya, prosedur kerja aman, pengendalian energi, dan penggunaan alat ukur sesuai kewenangan."
   - type: paragraph
     text: "Risiko tersebut tidak cukup dikendalikan dengan mengandalkan kehati-hatian pekerja. Perusahaan perlu memastikan pekerjaan direncanakan, personel memiliki kompetensi yang sesuai, sumber energi dikendalikan, peralatan dalam kondisi layak, dan prosedur kerja aman diterapkan secara konsisten."
   - type: paragraph
