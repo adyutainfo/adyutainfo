@@ -9,7 +9,7 @@ const categories = [...new Set(programs.map((program) => program.category))].sor
 const title = `Program Pelatihan K3 | ${site.name}`;
 const description = 'Jelajahi katalog program pelatihan K3 dan PAA berdasarkan data jadwal resmi yang tersedia di Adyuta.';
 const canonical = new URL('/pelatihan/', site.domain).href;
-const graph = createPageGraph({ url: canonical, title, description, breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Program Pelatihan', item: canonical }], primaryEntity: createItemList(programs.map((program) => ({ name: program.title, url: new URL('/pelatihan/' + program.slug + '/', site.domain).href })), canonical + '#programs') });
+const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Program Pelatihan', item: canonical }], primaryEntity: createItemList(programs.map((program) => ({ name: program.title, url: new URL('/pelatihan/' + program.slug + '/', site.domain).href })), canonical + '#programs') });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph}>
   <section class="catalog-hero">
