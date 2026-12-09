@@ -1,0 +1,191 @@
+import { readFile, readdir, stat } from 'node:fs/promises';
+import path from 'node:path';
+
+const root = path.resolve('dist');
+const failures = [];
+let pagesChecked = 0;
+let graphsChecked = 0;
+
+try {
+  await stat(root);
+} catch {
+  console.error('JSON-LD graph check failed: dist/ does not exist. Run the production build first.');
+  process.exit(1);
+}
+
+for (const file of await walk(root)) {
+  if (!file.endsWith('.html')) continue;
+  pagesChecked++;
+  const page = path.relative(root, file).split(path.sep).join('/');
+  const html = await readFile(file, 'utf8');
+  const scripts = [...html.matchAll(/<script\b(?=[^>]*\btype=["']application\/ld\+json["'])[^>]*>([\s\S]*?)<\/script>/gi)];
+  if (scripts.length !== 1) {
+    failures.push(`${page}: expected exactly one JSON-LD script, found ${scripts.length}`);
+    continue;
+  }
+
+  let payload;
+  try {
+    payload = JSON.parse(scripts[0][1]);
+  } catch (error) {
+    failures.push(`${page}: JSON-LD is not valid JSON (${error instanceof Error ? error.message : String(error)})`);
+    continue;
+  }
+  graphsChecked++;
+
+  if (payload['@context'] !== 'https://schema.org') {
+    failures.push(`${page}: JSON-LD @context must be https://schema.org`);
+  }
+
+  const nodes = [];
+  collectNodes(payload, nodes);
+  const ids = new Map();
+  for (const node of nodes) {
+    if (typeof node['@type'] !== 'string' && !Array.isArray(node['@type'])) {
+      failures.push(`${page}: graph node is missing @type`);
+    }
+    if (typeof node['@id'] === 'string') {
+      if (ids.has(node['@id'])) failures.push(`${page}: duplicate @id "${node['@id']}"`);
+      else ids.set(node['@id'], node);
+    }
+  }
+
+  for (const node of nodes) {
+    for (const reference of collectIdReferences(node)) {
+      if (isLocalFragment(reference) && !ids.has(reference)) {
+        failures.push(`${page}: unresolved local @id reference "${reference}"`);
+      }
+    }
+  }
+
+  const types = (type) => nodes.filter((node) => hasType(node, type));
+  for (const requiredType of ['Organization', 'WebSite', 'WebPage']) {
+    if (types(requiredType).length !== 1) {
+      failures.push(`${page}: expected exactly one ${requiredType} node, found ${types(requiredType).length}`);
+    }
+  }
+
+  const courses = types('Course');
+  const instances = types('CourseInstance');
+  const isTrainingPage = /^pelatihan\/[^/]+\/index\.html$/.test(page);
+  const isSchedulePage = /^jadwal\/\d{4}\/\d{2}\/\d{2}\/[^/]+\/index\.html$/.test(page);
+  const isArticlePage = /^artikel\/[^/]+\/index\.html$/.test(page);
+
+  if (isTrainingPage && courses.length !== 1) {
+    failures.push(`${page}: training detail must contain exactly one Course node`);
+  }
+  if (isSchedulePage && (instances.length !== 1 || courses.length !== 1)) {
+    failures.push(`${page}: schedule detail must contain exactly one Course and one CourseInstance node`);
+  }
+  if (isArticlePage && types('Article').length !== 1) {
+    failures.push(`${page}: article detail must contain exactly one Article node`);
+  }
+
+  for (const course of courses) {
+    if (!course.name || !course.description || !course.url || !course.provider) {
+      failures.push(`${page}: Course requires name, description, url, and provider`);
+    }
+    const providerId = course.provider && typeof course.provider === 'object' ? course.provider['@id'] : null;
+    if (providerId && !ids.has(providerId)) failures.push(`${page}: Course provider reference does not resolve: ${providerId}`);
+    for (const instanceRef of course.hasCourseInstance ?? []) {
+      const instanceId = typeof instanceRef === 'object' ? instanceRef['@id'] : null;
+      if (!instanceId || !ids.has(instanceId) || !hasType(ids.get(instanceId), 'CourseInstance')) {
+        failures.push(`${page}: Course.hasCourseInstance must reference an existing CourseInstance`);
+      }
+    }
+  }
+
+  for (const instance of instances) {
+    if (!instance.name || !instance.url || !isIsoDate(instance.startDate) || !isIsoDate(instance.endDate)) {
+      failures.push(`${page}: CourseInstance requires name, absolute url, and valid ISO startDate/endDate`);
+    }
+    if (instance.startDate && instance.endDate && instance.endDate < instance.startDate) {
+      failures.push(`${page}: CourseInstance endDate precedes startDate`);
+    }
+    if (typeof instance.url === 'string' && !isAbsoluteHttpUrl(instance.url)) {
+      failures.push(`${page}: CourseInstance url must be absolute HTTP(S)`);
+    }
+    const aboutId = instance.about && typeof instance.about === 'object' ? instance.about['@id'] : null;
+    if (aboutId && (!ids.has(aboutId) || !hasType(ids.get(aboutId), 'Course'))) {
+      failures.push(`${page}: CourseInstance.about must reference an existing Course`);
+    }
+  }
+
+  for (const faq of types('FAQPage')) {
+    if (!Array.isArray(faq.mainEntity) || faq.mainEntity.length === 0) {
+      failures.push(`${page}: FAQPage must contain at least one visible Question`);
+    }
+  }
+}
+
+if (failures.length) {
+  console.error(`JSON-LD graph check failed: ${failures.length} issue(s) across ${pagesChecked} HTML pages.\n`);
+  console.error(failures.map((failure) => `- ${failure}`).join('\n'));
+  process.exitCode = 1;
+} else {
+  console.log(`JSON-LD graph check passed: ${pagesChecked} HTML pages and ${graphsChecked} connected JSON-LD graphs.`);
+}
+
+function collectNodes(value, output) {
+  if (Array.isArray(value)) {
+    value.forEach((item) => collectNodes(item, output));
+    return;
+  }
+  if (!value || typeof value !== 'object') return;
+  if (value['@type']) output.push(value);
+  if (Array.isArray(value['@graph'])) value['@graph'].forEach((item) => collectNodes(item, output));
+}
+
+function collectIdReferences(value, output = [], insideNode = false) {
+  if (Array.isArray(value)) {
+    value.forEach((item) => collectIdReferences(item, output, false));
+    return output;
+  }
+  if (!value || typeof value !== 'object') return output;
+  const keys = Object.keys(value);
+  if (keys.length === 1 && typeof value['@id'] === 'string') output.push(value['@id']);
+  for (const [key, child] of Object.entries(value)) {
+    if (key === '@graph' || key === '@context') continue;
+    if (child && typeof child === 'object') collectIdReferences(child, output, false);
+  }
+  return output;
+}
+
+function hasType(node, type) {
+  if (!node) return false;
+  const value = node['@type'];
+  return Array.isArray(value) ? value.includes(type) : value === type;
+}
+
+function isLocalFragment(value) {
+  try {
+    const url = new URL(value);
+    return url.origin === new URL(process.env.SITE_URL ?? 'https://adyutabuanamandiri.com').origin && Boolean(url.hash);
+  } catch {
+    return false;
+  }
+}
+
+function isAbsoluteHttpUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'http:' || url.protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
+function isIsoDate(value) {
+  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(value) && Number.isFinite(Date.parse(value));
+}
+
+async function walk(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const found = [];
+  for (const entry of entries) {
+    const fullPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) found.push(...await walk(fullPath));
+    else if (entry.isFile()) found.push(fullPath);
+  }
+  return found;
+}
