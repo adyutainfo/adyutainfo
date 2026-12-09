@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKPK I membekali tenaga kerja akses tali untuk bekerja pada ketinggian, membuat angkur di bawah pengawasan TKPK II/III, melakukan manuver pada tali, dan pertolongan diri sendiri sesuai Permenaker 9 Tahun 2016, dengan kurikulum 30 JP."
 excerpt: "Pembinaan Tenaga Kerja Pada Ketinggian Tingkat 1 selama 30 JP untuk dasar akses tali, identifikasi bahaya, peralatan, simpul, angkur, manuver, pemanjatan, dan self-rescue."
+definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat I adalah program pembinaan dasar untuk membekali pekerja mengenali bahaya jatuh dan menerapkan metode kerja aman pada ketinggian, termasuk penggunaan akses kerja, alat pelindung, pemeriksaan peralatan, pembatasan area, dan kepatuhan terhadap prosedur."
+glossary:
+  - term: "Tenaga Kerja Pada Ketinggian"
+    definition: "Pekerja yang melakukan aktivitas pada lokasi dengan potensi jatuh dan memerlukan pengendalian khusus."
+  - term: "Fall Prevention"
+    definition: "Pengendalian yang dirancang untuk mencegah pekerja mencapai posisi atau kondisi yang memungkinkan terjadinya jatuh."
+  - term: "Lanyard"
+    definition: "Komponen penghubung dalam sistem perlindungan jatuh yang menghubungkan harness dengan titik atau sistem penambatan."
 audience:
   - "Pekerja yang melaksanakan pekerjaan pada ketinggian dengan metode akses tali (rope access)."
   - "Teknisi pemeliharaan gedung, industri, telekomunikasi, energi, dan konstruksi yang menggunakan sistem akses tali."
@@ -61,7 +69,7 @@ faq:
     answer: "Nominal biaya, lokasi, jenis tali dan perangkat, struktur latihan, instruktur, serta dokumen akhir mengikuti penawaran angkatan. Pastikan agenda 30 JP dan evaluasi praktik dijelaskan tertulis."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) adalah pembinaan K3 untuk pekerja yang menggunakan metode akses tali (rope access). Pasal 38 Permenaker Nomor 9 Tahun 2016 menetapkan TKPK I berwenang membuat angkur di bawah pengawasan TKPK II dan/atau TKPK III serta melakukan upaya pertolongan diri sendiri."
+    text: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat I adalah program pembinaan dasar untuk membekali pekerja mengenali bahaya jatuh dan menerapkan metode kerja aman pada ketinggian, termasuk penggunaan akses kerja, alat pelindung, pemeriksaan peralatan, pembatasan area, dan kepatuhan terhadap prosedur."
   - type: note
     variant: warning
     title: "TKPK I bekerja di bawah pengawasan"
