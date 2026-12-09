@@ -1,5 +1,5 @@
 ---
-title: "Supervisi Perancah"
+title: "Pelatihan Supervisi Perancah"
 draft: false
 categorySlug: "Ketinggian"
 ulid: ""

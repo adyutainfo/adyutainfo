@@ -1,5 +1,5 @@
 ---
-title: "Operator Penggerak Mula II"
+title: "Pelatihan Operator Penggerak Mula II"
 draft: false
 categorySlug: "PTP"
 ulid: ""

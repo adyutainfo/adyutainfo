@@ -1,5 +1,5 @@
 ---
-title: "Teknisi K3 Listrik"
+title: "Pelatihan Teknisi K3 Listrik"
 draft: false
 categorySlug: "Listrik"
 ulid: ""

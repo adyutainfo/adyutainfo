@@ -1,5 +1,5 @@
 ---
-title: "TKPK I"
+title: "Pelatihan TKPK I"
 draft: false
 categorySlug: "Ketinggian"
 ulid: ""

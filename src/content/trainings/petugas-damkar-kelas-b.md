@@ -1,5 +1,5 @@
 ---
-title: "Petugas Damkar Kelas B"
+title: "Pelatihan Petugas Damkar Kelas B"
 draft: false
 categorySlug: "Kebakaran"
 ulid: ""

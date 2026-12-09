@@ -1,5 +1,5 @@
 ---
-title: "Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+title: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
 draft: false
 categorySlug: "Ruang Terbatas"
 ulid: ""
