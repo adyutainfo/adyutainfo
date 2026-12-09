@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKBT I membekali tenaga kerja untuk bekerja pada lantai kerja tetap atau sementara dan menggunakan tangga dengan sistem pencegahan jatuh sesuai Permenaker 9 Tahun 2016, dengan kurikulum resmi 10 JP."
 excerpt: "Pembinaan Tenaga Kerja Bangunan Tinggi Tingkat 1 selama 10 JP untuk memahami bahaya jatuh, lantai kerja, perlindungan kolektif, work restraint, faktor jatuh, dan penggunaan tangga."
-definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat I adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian dengan memahami bahaya jatuh, pemilihan akses dan sistem perlindungan, pemeriksaan peralatan, prosedur kerja aman, serta tindakan darurat sesuai ruang lingkup kompetensinya."
+definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian untuk mengenali bahaya jatuh, memilih akses dan sistem perlindungan, memeriksa peralatan, serta mengikuti prosedur kerja aman dan tanggap darurat."
 glossary:
   - term: "Bekerja pada Ketinggian"
     definition: "Pekerjaan pada lokasi atau kondisi yang memiliki potensi seseorang jatuh dan mengalami cedera."
@@ -63,7 +63,7 @@ faq:
     answer: "Nominal biaya, lokasi praktik, jenis tangga, perlengkapan perlindungan jatuh, dan dokumen akhir mengikuti penawaran angkatan. Pastikan agenda 10 JP dan evaluasi praktik dijelaskan tertulis."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat I adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian dengan memahami bahaya jatuh, pemilihan akses dan sistem perlindungan, pemeriksaan peralatan, prosedur kerja aman, serta tindakan darurat sesuai ruang lingkup kompetensinya."
+    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian untuk mengenali bahaya jatuh, memilih akses dan sistem perlindungan, memeriksa peralatan, serta mengikuti prosedur kerja aman dan tanggap darurat."
   - type: note
     variant: info
     title: "TKBT menggunakan fall protection"
