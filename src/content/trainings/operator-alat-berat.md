@@ -6,7 +6,7 @@ draft: true
 categorySlug: "PAA"
 description: "Pelatihan Operator Alat Berat untuk memahami pengoperasian unit secara aman dan kompeten. Materi mencakup excavator, bulldozer, wheel loader, motor grader, roller, dump truck, pemeriksaan harian, teknik operasi, produktivitas, dan pengendalian risiko sesuai jenis unit serta standar kompetensi."
 excerpt: "Pembinaan operator alat berat yang menghubungkan kompetensi teknis pengoperasian dengan K3: mulai dari pemeriksaan unit, persiapan lokasi, pengendalian blind spot, teknik kerja sesuai fungsi alat, hingga parkir, perawatan harian, dan pelaporan."
-definition: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta dengan pengetahuan, keterampilan, dan sikap kerja dalam menyiapkan, memeriksa, mengoperasikan, serta mengakhiri pengoperasian alat berat sesuai fungsi unit, metode pekerjaan, manual pabrikan, kapasitas, kondisi lapangan, dan persyaratan keselamatan dan kesehatan kerja. Kompetensi operator tidak hanya diukur dari kemampuan menggerakkan mesin, tetapi juga dari kemampuan membaca kondisi kerja, mengenali bahaya, menjaga kestabilan alat, berkomunikasi, menghasilkan pekerjaan sesuai spesifikasi, dan menghentikan operasi ketika kondisi tidak aman."
+definition: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta menyiapkan, memeriksa, dan mengoperasikan unit sesuai fungsi, metode kerja, manual pabrikan, kapasitas, serta persyaratan K3. Kompetensi mencakup keterampilan teknis, pengenalan bahaya, pengendalian risiko, komunikasi kerja, dan penghentian operasi saat kondisi tidak aman."
 contentStatus: "needs-review"
 glossary:
   - term: "Alat Berat"
