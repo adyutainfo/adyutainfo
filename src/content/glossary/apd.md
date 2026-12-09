@@ -1,4 +1,6 @@
 ---
+id: 3
+ulid: "01M9C1K4000000000000000003"
 title: "Alat Pelindung Diri (APD)"
 description: "Perlengkapan yang dikenakan atau digunakan pekerja untuk mengurangi paparan terhadap bahaya yang belum dapat dihilangkan atau dikendalikan sepenuhnya."
 termCode: "APD"
