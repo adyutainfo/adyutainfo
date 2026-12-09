@@ -1,4 +1,6 @@
 ---
+id: 9
+ulid: "01M9C1K4000000000000000009"
 title: "Ruang Terbatas (Confined Space)"
 description: "Ruang dengan akses keluar-masuk terbatas dan karakteristik yang dapat menimbulkan bahaya khusus bagi orang yang masuk atau bekerja di dalamnya."
 termCode: "CONFINED-SPACE"
