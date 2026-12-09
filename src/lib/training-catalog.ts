@@ -1,8 +1,9 @@
-import { readFile } from 'node:fs/promises';
-import path from 'node:path';
+import { getCollection } from 'astro:content';
 
 export interface TrainingSchedule {
   id: string;
+  trainingId: number;
+  trainingSlug: string;
   slug: string;
   source: 'training' | 'paa';
   sourceLabel: string;
@@ -20,6 +21,7 @@ export interface TrainingSchedule {
 }
 
 export interface TrainingProgram {
+  trainingId: number;
   slug: string;
   title: string;
   category: string;
@@ -29,50 +31,9 @@ export interface TrainingProgram {
   schedules: TrainingSchedule[];
 }
 
-function parseLine(line: string): string[] {
-  const values: string[] = [];
-  let value = '';
-  let quoted = false;
-  for (let i = 0; i < line.length; i++) {
-    const char = line[i];
-    if (char === '"') {
-      if (quoted && line[i + 1] === '"') {
-        value += '"';
-        i++;
-      } else {
-        quoted = !quoted;
-      }
-    } else if (char === ';' && !quoted) {
-      values.push(value.trim());
-      value = '';
-    } else {
-      value += char;
-    }
-  }
-  values.push(value.trim());
-  return values;
-}
-
-function parseCsv(content: string): Record<string, string>[] {
-  const lines = content.replace(/^\uFEFF/, '').split(/\r?\n/).filter((line) => line.trim());
-  if (lines.length < 2) return [];
-  const headers = parseLine(lines[0]);
-  return lines.slice(1).map((line) => {
-    const values = parseLine(line);
-    return Object.fromEntries(headers.map((header, index) => [header, values[index] ?? '']));
-  });
-}
-
 export function slugify(value: string): string {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  return value.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase()
     .replace(/&/g, ' dan ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-}
-
-function isoDate(value: string): string {
-  const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(value.trim());
-  if (!match) return '';
-  const [, day, month, year] = match;
-  return `${year}-${month}-${day}`;
 }
 
 function displayDate(value: string): string {
@@ -81,62 +42,57 @@ function displayDate(value: string): string {
   return new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(date);
 }
 
-async function readScheduleFile(filename: string, source: 'training' | 'paa'): Promise<TrainingSchedule[]> {
-  const content = await readFile(path.join(process.cwd(), 'docs', filename), 'utf8');
-  return parseCsv(content).map((row, index) => {
-    const program = (row['Program Pelatihan'] || row.Program || '').replace(/\s+/g, ' ').trim();
-    const startDate = isoDate(row.Mulai || '');
-    const endDate = isoDate(row.Selesai || '');
-    const sourceLabel = source === 'paa' ? 'Pesawat Angkat dan Angkut (PAA)' : 'Pelatihan K3';
-    return {
-      id: `${source}-${index + 1}`,
-      slug: slugify(program),
-      source,
-      sourceLabel,
-      month: row.Bulan || '',
-      program,
-      programSlug: slugify(program),
-      dateLabel: row['Tanggal Pelaksanaan'] || '',
-      days: row.Hari || '',
-      duration: row['Durasi (Hari Kerja)'] || row['Durasi (Hari)'] || '',
-      field: row.Bidang || (source === 'paa' ? 'PAA' : ''),
-      jp: row.JP || '',
-      startDate,
-      endDate,
-      note: row.Keterangan || '',
-    };
-  }).filter((item) => item.program && item.startDate && item.endDate);
-}
-
 export async function loadScheduleData(): Promise<TrainingSchedule[]> {
-  const [training, paa] = await Promise.all([
-    readScheduleFile('jadwal-training.csv', 'training'),
-    readScheduleFile('jadwal-paa.csv', 'paa'),
+  const [scheduleEntries, trainingEntries] = await Promise.all([
+    getCollection('schedules', ({ data }) => !data.draft),
+    getCollection('trainings'),
   ]);
-  const combined = [...training, ...paa].sort((a, b) => a.startDate.localeCompare(b.startDate) || a.program.localeCompare(b.program));
-  const seen = new Map<string, number>();
-  for (const item of combined) {
-    const dateKey = item.startDate.replace(/-/g, '/');
-    const key = `${dateKey}/${item.slug}`;
-    const count = (seen.get(key) ?? 0) + 1;
-    seen.set(key, count);
-    if (count > 1) item.slug = `${item.slug}-${count}`;
-  }
-  return combined;
+  const trainingById = new Map(trainingEntries.map((entry) => [entry.data.id, entry]));
+  const missingRelations: string[] = [];
+  const schedules = scheduleEntries.map((entry) => {
+    const data = entry.data;
+    const training = trainingById.get(data.trainingId);
+    if (!training) {
+      missingRelations.push(`${entry.id} → training ID ${data.trainingId}`);
+      return null;
+    }
+    const sourceLabel = data.source === 'paa' ? 'Pesawat Angkat dan Angkut (PAA)' : 'Pelatihan K3';
+    return {
+      id: String(data.id),
+      trainingId: data.trainingId,
+      trainingSlug: training.id,
+      slug: data.slug,
+      source: data.source,
+      sourceLabel,
+      month: data.month,
+      program: data.program,
+      programSlug: training.id,
+      dateLabel: data.dateLabel,
+      days: data.days,
+      duration: data.duration,
+      field: data.field || (data.source === 'paa' ? 'PAA' : ''),
+      jp: data.jp,
+      startDate: data.startDate,
+      endDate: data.endDate,
+      note: data.note,
+    } satisfies TrainingSchedule;
+  }).filter((item): item is TrainingSchedule => item !== null);
+  if (missingRelations.length) throw new Error(`Jadwal memiliki relasi pelatihan yang tidak ditemukan: ${missingRelations.join(', ')}`);
+  return schedules.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.program.localeCompare(b.program, 'id'));
 }
 
 export async function loadTrainingCatalog(): Promise<TrainingProgram[]> {
   const schedules = await loadScheduleData();
-  const programs = new Map<string, TrainingProgram>();
+  const programs = new Map<number, TrainingProgram>();
   for (const schedule of schedules) {
     const category = schedule.field || schedule.sourceLabel;
-    const slug = schedule.programSlug;
-    const existing = programs.get(slug);
+    const existing = programs.get(schedule.trainingId);
     if (existing) {
       existing.schedules.push(schedule);
     } else {
-      programs.set(slug, {
-        slug,
+      programs.set(schedule.trainingId, {
+        trainingId: schedule.trainingId,
+        slug: schedule.trainingSlug,
         title: schedule.program,
         category,
         categorySlug: slugify(category),

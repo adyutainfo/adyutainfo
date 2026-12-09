@@ -1,0 +1,19 @@
+---
+id: 193
+ulid: "01M9C1K400000000000000007J"
+title: "Jadwal Teknisi Perancah — 6–9 Juli 2027"
+slug: "teknisi-perancah"
+draft: false
+trainingId: 41
+source: "training"
+month: "Juli"
+program: "Teknisi Perancah"
+dateLabel: "6–9 Juli 2027"
+days: "Selasa – Jumat"
+duration: "4"
+field: "Ketinggian"
+jp: ""
+startDate: "2027-07-06"
+endDate: "2027-07-09"
+note: ""
+---

@@ -16,7 +16,7 @@ export async function getStaticPaths() {
     params: { slug: program.slug },
     props: {
       program,
-      programEntry: editorialEntries.find((entry) => !entry.data.draft && entry.id === program.slug),
+      programEntry: editorialEntries.find((entry) => !entry.data.draft && entry.data.id === program.trainingId),
     },
   }));
 }
