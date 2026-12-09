@@ -76,7 +76,7 @@ const graph = createCourseGraph({
     ],
   },
 });
-const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedPrograms.includes(program.slug));
+const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph} noindex={!hasEditorialContent}>
   <section class="catalog-hero catalog-detail-hero">

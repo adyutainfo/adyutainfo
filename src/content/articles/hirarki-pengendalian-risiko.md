@@ -10,7 +10,7 @@ author: "Tim Editorial Adyuta"
 category: "Manajemen Risiko"
 tags: ["hierarki pengendalian", "K3", "APD", "HIRADC"]
 relatedTerms: ["k3", "hiradc", "apd"]
-relatedPrograms: ["calon-ahli-k3-umum", "teknisi-k3-listrik"]
+relatedTrainingIds: [25, 39]
 draft: false
 featured: true
 contentBlocks:

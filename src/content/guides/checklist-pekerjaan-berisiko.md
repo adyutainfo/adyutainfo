@@ -10,7 +10,7 @@ author: "Tim Editorial Adyuta"
 category: "Perencanaan Kerja Aman"
 tags: ["checklist K3", "HIRADC", "izin kerja", "pengendalian risiko"]
 relatedTerms: ["k3", "hiradc", "izin-kerja", "loto", "apd"]
-relatedPrograms: ["calon-ahli-k3-umum", "calon-ahli-k3-listrik"]
+relatedTrainingIds: [25, 24]
 draft: false
 featured: true
 contentBlocks:

@@ -10,7 +10,7 @@ author: "Tim Editorial Adyuta"
 category: "Perencanaan Pelatihan"
 tags: ["pelatihan K3", "kompetensi", "manajemen risiko", "HSE"]
 relatedTerms: ["k3", "smk3", "hiradc"]
-relatedPrograms: ["calon-ahli-k3-umum", "calon-ahli-k3-listrik"]
+relatedTrainingIds: [25, 24]
 draft: false
 featured: true
 contentBlocks:

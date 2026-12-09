@@ -41,7 +41,7 @@ const graph = createPageGraph({
   },
 });
 const catalogPrograms = await loadTrainingCatalog();
-const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedPrograms.includes(program.slug));
+const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate} modifiedAt={article.data.updatedDate ?? article.data.pubDate} articleSection={article.data.category} articleTags={article.data.tags}>
   <section class="catalog-hero catalog-detail-hero">
