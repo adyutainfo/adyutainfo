@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan TKBT II membekali tenaga kerja untuk bekerja pada lantai kerja tetap/sementara, bergerak horizontal dan vertikal pada struktur, bekerja pada posisi miring, menggunakan katrol, dan melakukan pertolongan darurat sesuai Permenaker 9 Tahun 2016, dengan kurikulum 20 JP."
 excerpt: "Pembinaan Tenaga Kerja Bangunan Tinggi Tingkat 2 selama 20 JP untuk pergerakan pada struktur, kerja miring, sistem katrol, perlindungan jatuh, dan pertolongan darurat."
+definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat II adalah program pembinaan untuk meningkatkan kompetensi pekerja dalam merencanakan dan melaksanakan pekerjaan pada ketinggian dengan pengendalian yang sesuai, termasuk pemilihan metode akses, sistem penahan jatuh, pemeriksaan peralatan, koordinasi, dan kesiapsiagaan penyelamatan."
+glossary:
+  - term: "Work at Height"
+    definition: "Pekerjaan yang dilakukan pada tempat atau kondisi dengan risiko jatuh dari satu tingkat ke tingkat lain."
+  - term: "Anchorage"
+    definition: "Titik atau sistem penambatan yang dirancang untuk menahan gaya dari sistem perlindungan jatuh."
+  - term: "Rescue Plan"
+    definition: "Rencana penyelamatan untuk merespons pekerja yang tergantung atau mengalami keadaan darurat setelah insiden jatuh."
 audience:
   - "Pekerja yang bergerak secara horizontal atau vertikal pada struktur bangunan."
   - "Tenaga kerja konstruksi, pemeliharaan gedung, instalasi, dan industri yang bekerja pada lantai kerja tetap atau sementara dengan risiko jatuh."
@@ -60,7 +68,7 @@ faq:
     answer: "Pasal 33 menetapkan Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II) adalah pembinaan K3 bagi pekerja yang melakukan pekerjaan pada lantai kerja tetap dan/atau sementara serta pergerakan horizontal atau vertikal pada struktur bangunan. Pasal 37 Permenaker Nomor 9 Tahun 2016 juga mencakup pekerjaan pada posisi miring, menaikkan dan menurunkan barang dengan sistem katrol, serta upaya pertolongan dalam keadaan darurat."
+    text: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat II adalah program pembinaan untuk meningkatkan kompetensi pekerja dalam merencanakan dan melaksanakan pekerjaan pada ketinggian dengan pengendalian yang sesuai, termasuk pemilihan metode akses, sistem penahan jatuh, pemeriksaan peralatan, koordinasi, dan kesiapsiagaan penyelamatan."
   - type: note
     variant: info
     title: "TKBT II bukan rope access"
