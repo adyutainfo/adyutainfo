@@ -1,4 +1,6 @@
 ---
+id: 5
+ulid: "01M9C1K4000000000000000005"
 title: "Izin Kerja (Permit to Work)"
 description: "Sistem otorisasi dan komunikasi untuk memastikan pekerjaan berisiko direncanakan, dikendalikan, dan disetujui oleh pihak yang berwenang."
 termCode: "PTW"
