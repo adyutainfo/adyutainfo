@@ -6,7 +6,7 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator PTP I membahas klasifikasi operator Pesawat Tenaga dan Produksi kelas I, batas kewenangan penggerak mula, mesin perkakas dan produksi CNC, serta tanur sesuai Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 bidang Pesawat Tenaga dan Produksi kelas I dengan penekanan pada perbedaan kategori operator, persyaratan lisensi, pengendalian bahaya, dan penentuan ruang lingkup peralatan."
-definition: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas I adalah program pembinaan untuk membekali calon operator mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi dan batas kerja mesin, melakukan pemeriksaan, serta menerapkan prosedur keselamatan selama pengoperasian."
+definition: "Pelatihan Operator PTP I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi mesin, batas operasi, pemeriksaan keselamatan, pengamanan bagian bergerak, serta prosedur pengoperasian dan pemeliharaan yang aman."
 glossary:
   - term: "Pesawat Tenaga dan Produksi"
     definition: "Peralatan atau mesin yang digunakan untuk membangkitkan tenaga atau menjalankan proses produksi di tempat kerja."
@@ -67,7 +67,7 @@ faq:
     answer: "Durasi, jumlah jam, biaya, dan fasilitas mengikuti program serta angkatan yang ditawarkan. Permenaker Nomor 38 Tahun 2016 menetapkan ketentuan operator dan kewenangannya, bukan satu harga atau durasi komersial untuk seluruh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Pesawat Tenaga dan Produksi Kelas I adalah program pembinaan untuk membekali calon operator mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi dan batas kerja mesin, melakukan pemeriksaan, serta menerapkan prosedur keselamatan selama pengoperasian."
+    text: "Pelatihan Operator PTP I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi mesin, batas operasi, pemeriksaan keselamatan, pengamanan bagian bergerak, serta prosedur pengoperasian dan pemeliharaan yang aman."
   - type: note
     variant: warning
     title: "Kelas I PTP bukan satu lisensi untuk semua mesin"
