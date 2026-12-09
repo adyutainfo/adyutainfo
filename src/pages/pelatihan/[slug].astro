@@ -55,7 +55,19 @@ const courseInstances = program.schedules.map((schedule) => {
   };
 });
 const graph = createCourseGraph({
-  page: { url: canonical, title, description, breadcrumbs },
+  page: {
+    url: canonical,
+    title,
+    description,
+    breadcrumbs,
+    mentionedTerms: relatedTerms.map((term) => ({
+      id: term.id,
+      title: term.data.title,
+      description: term.data.description,
+      termCode: term.data.termCode,
+      alternateNames: term.data.alternateNames,
+    })),
+  },
   course: {
     id: courseId,
     name: displayTitle,
