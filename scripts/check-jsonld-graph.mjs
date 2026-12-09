@@ -50,9 +50,11 @@ for (const file of await walk(root)) {
     }
   }
 
+  const pageUrl = nodes.find((node) => hasType(node, 'WebPage'))?.url;
+  const pageOrigin = typeof pageUrl === 'string' ? new URL(pageUrl).origin : null;
   for (const node of nodes) {
     for (const reference of collectIdReferences(node)) {
-      if (isLocalFragment(reference) && !ids.has(reference)) {
+      if (isLocalFragment(reference, pageOrigin) && !ids.has(reference)) {
         failures.push(`${page}: unresolved local @id reference "${reference}"`);
       }
     }
@@ -157,10 +159,10 @@ function hasType(node, type) {
   return Array.isArray(value) ? value.includes(type) : value === type;
 }
 
-function isLocalFragment(value) {
+function isLocalFragment(value, pageOrigin) {
   try {
     const url = new URL(value);
-    return url.origin === new URL(process.env.SITE_URL ?? 'https://adyutabuanamandiri.com').origin && Boolean(url.hash);
+    return Boolean(pageOrigin) && url.origin === pageOrigin && Boolean(url.hash);
   } catch {
     return false;
   }
