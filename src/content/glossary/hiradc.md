@@ -1,4 +1,6 @@
 ---
+id: 4
+ulid: "01M9C1K4000000000000000004"
 title: "HIRADC: Identifikasi Bahaya, Penilaian Risiko, dan Penentuan Pengendalian"
 description: "Metode sistematis untuk mengenali bahaya, menilai tingkat risiko, dan menentukan pengendalian sebelum maupun selama pekerjaan berlangsung."
 termCode: "HIRADC"
