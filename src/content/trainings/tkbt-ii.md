@@ -205,7 +205,7 @@ contentBlocks:
       - label: "Kepmenaker Nomor 393 Tahun 2020 — SKKNI Bidang K3 dalam Pekerjaan Ketinggian (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1993/keputusan-menteri-ketenagakerjaan-nomor-393-tahun-2020"
       - label: "Naskah SKKNI Nomor 393 Tahun 2020 (PDF JDIH Kemnaker)"
-        url: "https://jdih.kemnaker.go.id/asset/data_puu/2020SKKNI393.pdf.pdf"
+        url: "https://jdih.kemnaker.go.id/download.php?id=1993"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan metode kerja peserta sesuai TKBT II, agenda pembinaan 20 JP, praktik pergerakan pada struktur, sistem katrol, dan evaluasi penyelamatan telah dijelaskan secara tertulis."
 ---

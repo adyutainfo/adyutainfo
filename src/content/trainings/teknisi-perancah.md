@@ -205,7 +205,7 @@ contentBlocks:
       - label: "Kepmenaker Nomor 46 Tahun 2022 — SKKNI Bidang Operasi Scaffolding (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/2235/keputusan-menaker-nomor-46-tahun-2022"
       - label: "Naskah SKKNI Bidang Operasi Scaffolding Nomor 46 Tahun 2022 (PDF JDIH Kemnaker)"
-        url: "https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202022-046.pdf.pdf"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202022-046.pdf.pdf?target=blank"
       - label: "Permenaker Nomor 9 Tahun 2016 — K3 dalam Pekerjaan pada Ketinggian (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-nomor-9-tahun-2016"
       - label: "Permenaker PER.01/MEN/1980 — K3 pada Konstruksi Bangunan (JDIH Kemnaker)"
