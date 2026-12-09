@@ -14,19 +14,19 @@ function walk(dir) {
     else if (entry.isFile() && entry.name.endsWith('.md') && entry.name !== '.keep') {
       const relative = path.relative(process.cwd(), file);
       const content = fs.readFileSync(file, 'utf8');
-      const match = content.match(/^---\\r?\\n([\\s\\S]*?)\\r?\\n---(?:\\r?\\n|$)/);
+      const match = content.match(/^---\r?\n([\s\\S]*?)\r?\n---(?:\r?\n|$)/);
       if (!match) {
         errors.push(`${relative}: frontmatter tidak ditemukan.`);
         continue;
       }
       const yaml = match[1];
-      const idMatches = [...yaml.matchAll(/^id:\\s*(.*?)\\s*$/gm)];
-      const ulidMatches = [...yaml.matchAll(/^ulid:\\s*["']?(.*?)["']?\\s*$/gm)];
+      const idMatches = [...yaml.matchAll(/^id:\s*(.*?)\s*$/gm)];
+      const ulidMatches = [...yaml.matchAll(/^ulid:\s*["']?(.*?)["']?\s*$/gm)];
       if (idMatches.length !== 1) errors.push(`${relative}: harus memiliki tepat satu field id.`);
       if (ulidMatches.length !== 1) errors.push(`${relative}: harus memiliki tepat satu field ulid.`);
 
       const rawId = idMatches[0]?.[1];
-      const id = rawId && /^\\d+$/.test(rawId) ? Number(rawId) : NaN;
+      const id = rawId && /^\d+$/.test(rawId) ? Number(rawId) : NaN;
       if (!Number.isSafeInteger(id) || id <= 0) {
         errors.push(`${relative}: id harus bilangan bulat positif.`);
       } else if (seenIds.has(id)) {
