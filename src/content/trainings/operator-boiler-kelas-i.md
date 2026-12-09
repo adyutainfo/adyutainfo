@@ -6,6 +6,14 @@ draft: false
 categorySlug: "PUBT"
 description: "Pelatihan Operator Boiler Kelas I membahas kualifikasi Operator Pesawat Uap kelas I, pengoperasian ketel uap di atas 10 ton uap per jam, perlengkapan keselamatan, pengolahan air, pemeriksaan, troubleshooting, dan kewajiban operator sesuai Permenaker Nomor 4 Tahun 2025."
 excerpt: "Pembinaan Operator Pesawat Uap kelas I dengan 60 jam pelajaran sesuai Lampiran II Permenaker Nomor 4 Tahun 2025, termasuk materi dasar, inti, penunjang, serta evaluasi teori dan praktik."
+definition: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan ketel uap pada klasifikasi Kelas I, dengan memahami prinsip kerja, pengendalian tekanan dan temperatur, perangkat pengaman, pemeriksaan, pemeliharaan, serta prosedur operasi dan keadaan darurat."
+glossary:
+  - term: "Boiler"
+    definition: "Pesawat yang menghasilkan uap dengan pemanasan air dan bekerja pada tekanan tertentu untuk kebutuhan proses atau energi."
+  - term: "Tekanan Kerja Aman"
+    definition: "Batas tekanan operasi yang ditetapkan berdasarkan rancangan, kondisi, dan ketentuan teknis pesawat."
+  - term: "Safety Valve"
+    definition: "Katup pengaman yang melepaskan tekanan berlebih untuk mencegah tekanan boiler melampaui batas yang diizinkan."
 audience:
   - "Tenaga kerja yang dipersiapkan untuk melayani dan mengoperasikan ketel uap sesuai kualifikasi Operator Pesawat Uap kelas I."
   - "Operator boiler, personel utility, engineering, maintenance, dan produksi yang menangani instalasi pesawat uap berkapasitas besar."
@@ -65,7 +73,7 @@ faq:
     answer: "Nominal biaya tidak tercantum dalam data kalender yang menjadi sumber jadwal. Untuk penawaran, fasilitas, dan ketentuan pembayaran, calon peserta dapat menghubungi tim Adyuta."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Boiler Kelas I adalah program pembinaan keselamatan dan kesehatan kerja bagi personel yang dipersiapkan untuk melayani serta mengoperasikan pesawat uap sesuai kualifikasi kelas I. Pembelajaran mencakup dasar K3, karakteristik ketel uap, perlengkapan keselamatan, pengolahan air pengisi, prinsip pengoperasian, pemeriksaan, troubleshooting, dan kewajiban operator berdasarkan Permenaker Nomor 4 Tahun 2025."
+    text: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan ketel uap pada klasifikasi Kelas I, dengan memahami prinsip kerja, pengendalian tekanan dan temperatur, perangkat pengaman, pemeriksaan, pemeliharaan, serta prosedur operasi dan keadaan darurat."
   - type: paragraph
     text: "Dalam peraturan, istilah yang digunakan adalah Operator Pesawat Uap kelas I. Istilah boiler atau ketel uap merupakan salah satu jenis pesawat uap yang diatur. Cakupan peraturan juga meliputi sterilizer, pemanas minyak (oil heater), dan peralatan sejenis yang ditetapkan oleh Direktur Jenderal. Karena itu, pembahasan kelas operator tidak boleh dilepaskan dari jenis peralatan dan konfigurasi instalasinya."
   - type: note
