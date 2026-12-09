@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Ketinggian"
 description: "Pelatihan Teknisi Perancah membahas pemilihan material, persiapan lokasi, pemasangan simple dan complex scaffold, pembongkaran, inspeksi, serta K3 pekerjaan pada ketinggian berdasarkan SKKNI Operasi Scaffolding Nomor 46 Tahun 2022."
 excerpt: "Pembinaan teknis bagi pekerja yang memasang, mengubah, memeriksa, dan membongkar perancah dengan mengacu pada unit kompetensi SKKNI 46/2022 serta ketentuan K3 konstruksi dan pekerjaan pada ketinggian."
+definition: "Pelatihan Teknisi Perancah adalah program pembinaan untuk membekali personel dengan pengetahuan dan keterampilan teknis dalam pemasangan, perubahan, pemeriksaan, pemeliharaan, dan pembongkaran perancah sesuai rancangan, kapasitas, prosedur kerja, serta persyaratan keselamatan."
+glossary:
+  - term: "Teknisi Perancah"
+    definition: "Personel yang memiliki kompetensi teknis untuk melaksanakan pekerjaan perancah sesuai tingkat tugas dan ketentuan yang berlaku."
+  - term: "Base Plate"
+    definition: "Komponen dasar yang mendistribusikan beban tiang perancah ke landasan atau alas yang disiapkan."
+  - term: "Bracing"
+    definition: "Pengaku diagonal atau horizontal yang membantu menjaga kekakuan dan kestabilan struktur perancah."
 audience:
   - "Pekerja yang melakukan pemasangan, perubahan, pemeliharaan, dan pembongkaran perancah."
   - "Scaffolder, erector, teknisi konstruksi, dan pekerja pemeliharaan fasilitas."
@@ -62,7 +70,7 @@ faq:
     answer: "SKKNI 46/2022 memuat unit pemasangan simple scaffold, pemasangan complex scaffold, dan pembongkaran scaffolding. Jenis praktik yang dilakukan pada kelas Adyuta harus dikonfirmasi berdasarkan fasilitas dan unit kompetensi yang diselenggarakan."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Teknisi Perancah adalah program pembinaan kompetensi bagi pekerja yang melakukan pekerjaan teknis pada perancah, mulai dari pemilihan material dan persiapan lokasi hingga pemasangan, pemeriksaan, perubahan, serta pembongkaran. Materi mengacu pada unit kompetensi dalam SKKNI Operasi Scaffolding Nomor 46 Tahun 2022 dan ketentuan K3 konstruksi serta pekerjaan pada ketinggian."
+    text: "Pelatihan Teknisi Perancah adalah program pembinaan untuk membekali personel dengan pengetahuan dan keterampilan teknis dalam pemasangan, perubahan, pemeriksaan, pemeliharaan, dan pembongkaran perancah sesuai rancangan, kapasitas, prosedur kerja, serta persyaratan keselamatan."
   - type: note
     variant: warning
     title: "Teknisi berbeda dari Pengawas Scaffolding"
