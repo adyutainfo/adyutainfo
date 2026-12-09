@@ -87,7 +87,7 @@ contentBlocks:
   - type: paragraph
     text: "Rujukan utama program ini adalah Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja. Ruang lingkupnya mencakup perencanaan, pemasangan, penggunaan, perubahan, pemeliharaan, pemeriksaan, dan pengujian instalasi, perlengkapan, serta peralatan listrik pada kegiatan pembangkitan, transmisi, distribusi, dan pemanfaatan tenaga listrik. Status setiap ketentuan perlu dibaca bersama perubahan dan pencabutan parsial yang terbit kemudian."
   - type: paragraph
-    text: "Permenaker Nomor 12 Tahun 2015 diubah melalui Permenaker Nomor 33 Tahun 2015. Selanjutnya, Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan mencabut sebagian ketentuan Permenaker Nomor 12 Tahun 2015, yaitu ketentuan yang mengatur Pengawas Ketenagakerjaan spesialis bidang K3 pada Pasal 1 angka 13 dan Pasal 10 ayat (1). Pencabutan tersebut bersifat sebagian, bukan pencabutan seluruh aturan K3 listrik. Oleh sebab itu, uraian mengenai pihak yang berwenang melakukan pemeriksaan, pengujian, pembinaan, atau pengawasan harus merujuk pada naskah peraturan terkini dan tidak menyalin rumusan lama tanpa verifikasi."
+    text: "Permenaker Nomor 12 Tahun 2015 diubah melalui Permenaker Nomor 33 Tahun 2015. Selanjutnya, Pasal 53 Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan secara khusus mencabut dan menyatakan tidak berlaku ketentuan mengenai Pengawas Ketenagakerjaan spesialis bidang K3 yang disebut di dalamnya, termasuk Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker Nomor 12 Tahun 2015 serta Pasal 10 ayat (1) Permenaker Nomor 33 Tahun 2015. Pencabutan ini terbatas pada ketentuan yang disebut dalam Pasal 53; bukan pencabutan seluruh Permenaker Nomor 12 Tahun 2015 atau seluruh norma K3 listrik. Permenaker Nomor 15 Tahun 2026 kemudian mengubah beberapa ketentuan Permenaker Nomor 11 Tahun 2026 mengenai pemeriksaan dan pengujian norma kerja, penetapan, serta penerbitan surat keterangan. Perubahan tahun 2026 tersebut tidak mengubah daftar ketentuan K3 spesialis yang dicabut dalam Pasal 53. Karena itu, uraian mengenai pihak yang berwenang melakukan pemeriksaan, pengujian, pembinaan, atau pengawasan harus merujuk pada naskah peraturan terkini dan tidak menyalin rumusan lama tanpa verifikasi."
   - type: paragraph
     text: "Rujukan lain yang dapat berkaitan dengan pembinaan dan penerapan K3 antara lain:"
   - type: list
@@ -325,6 +325,21 @@ contentBlocks:
     text: "Apakah biaya pelatihan tercantum dalam jadwal?"
   - type: paragraph
     text: "CSV jadwal yang menjadi sumber kalender Adyuta tidak memuat nominal biaya. Hubungi tim Adyuta untuk meminta penawaran biaya, fasilitas, dan ketentuan pembayaran kelas yang tersedia."
+  - type: heading
+    level: 2
+    text: "Rujukan peraturan resmi"
+  - type: paragraph
+    text: "Gunakan naskah peraturan berikut untuk memeriksa ketentuan dan perubahan regulasi. Status berlaku pada halaman JDIH tidak berarti setiap pasal dalam peraturan tersebut tetap utuh; baca juga pasal perubahan dan pencabutan yang relevan."
+  - type: sourceLinks
+    items:
+      - label: "Permenaker Nomor 12 Tahun 2015 — K3 Listrik di Tempat Kerja (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-ketenagakerjaan-nomor-12-tahun-2015"
+      - label: "Permenaker Nomor 33 Tahun 2015 — Perubahan Permenaker 12/2015 (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1156/"
+      - label: "Permenaker Nomor 11 Tahun 2026 — Tata Cara Pengawasan Ketenagakerjaan (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3070"
+      - label: "Permenaker Nomor 15 Tahun 2026 — Perubahan Permenaker 11/2026 (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3109"
   - type: heading
     level: 2
     text: "Konsultasikan kebutuhan Pelatihan Ahli K3 Listrik"
