@@ -25,12 +25,11 @@ const identityFields = {
 
 const editorialFields = {
   ...identityFields,
+  ...publicationDateFields,
   contentBlocks: z.array(contentBlockSchema).default([]),
   title: z.string().min(3),
   description: z.string().min(40).max(320),
   excerpt: z.string().max(500).optional(),
-  pubDate: z.coerce.date().optional(),
-  updatedDate: z.coerce.date().optional(),
   author: z.string().default('Tim Editorial Adyuta'),
   category: z.string().optional(),
   tags: z.array(z.string()).default([]),
@@ -45,11 +44,11 @@ const trainings = defineCollection({
   loader: glob({ base: './src/content/trainings', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
+    ...publicationDateFields,
     title: z.string().min(3),
     contentBlocks: z.array(contentBlockSchema).default([]),
     draft: z.boolean().default(false),
     categorySlug: z.string().optional(),
-    ulid: z.string().optional(),
     description: z.string().min(40).max(320).optional(),
     excerpt: z.string().max(500).optional(),
     audience: z.array(z.string()).default([]),
@@ -78,6 +77,7 @@ const glossary = defineCollection({
   loader: glob({ base: './src/content/glossary', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
+    ...publicationDateFields,
     contentBlocks: z.array(contentBlockSchema).default([]),
     title: z.string().min(2),
     description: z.string().min(30).max(320),
