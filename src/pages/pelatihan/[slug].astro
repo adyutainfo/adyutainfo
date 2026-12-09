@@ -54,8 +54,6 @@ const graph = createCourseGraph({
   instances: courseInstances,
   definition: programEntry?.data.definition,
   glossary: programEntry?.data.glossary ?? [],
-  definition: programEntry?.data.definition,
-  glossary: programEntry?.data.glossary ?? [],
   faq: programEntry && !programEntry.data.draft ? programEntry.data.faq : [],
   howTo: {
     name: `Cara mengikuti ${displayTitle}`,
