@@ -56,6 +56,9 @@ Follow this workflow whenever creating, importing, or substantially editing a co
    - Relate records using the target record's positive numeric `id`, not its slug, title, array position, ULID, or a guessed number, wherever the schema defines numeric relations.
    - Before adding a relation, verify that the target record exists and that the referenced ID is correct. Do not leave dangling references.
    - Use the schema's actual relationship fields and expected value types. Keep related training/article/guide references semantically relevant; do not add relations merely to populate a field.
+- Schedule records in `src/content/schedule-items/` reference their master with `trainingId`, a positive numeric training ID. The Astro collection name is `schedules`; do not create or use a legacy `src/content/schedules/` directory.
+- Training records, articles, and guides reference related training masters through `relatedTrainingIds`, an array of positive numeric IDs. Verify every ID against an existing training master.
+- The legacy slug-array field `relatedPrograms` is retired and must not be reintroduced. `scripts/check-content-relations.mjs` rejects it and validates numeric relations across training, article, and guide records.
    - When changing or deleting a record, search for inbound references and update affected records/routes as needed.
 
 5. **Keep content separate from presentation**
