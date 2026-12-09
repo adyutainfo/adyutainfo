@@ -35,22 +35,22 @@ const graph = createPageGraph({
     author: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.name },
     publisher: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.name },
     inLanguage: 'id-ID',
-    ...(article.data.pubDate ? { datePublished: article.data.pubDate.toISOString() } : {}),
-    ...(article.data.updatedDate ? { dateModified: article.data.updatedDate.toISOString() } : article.data.pubDate ? { dateModified: article.data.pubDate.toISOString() } : {}),
+    ...(article.data.pubDate ? { datePublished: new Date(article.data.pubDate).toISOString() } : {}),
+    ...(article.data.updatedDate ? { dateModified: new Date(article.data.updatedDate).toISOString() } : article.data.pubDate ? { dateModified: new Date(article.data.pubDate).toISOString() } : {}),
     ...(article.data.tags.length ? { keywords: article.data.tags.join(', ') } : {}),
   },
 });
 const catalogPrograms = await loadTrainingCatalog();
 const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedPrograms.includes(program.slug));
 ---
-<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate?.toISOString()} modifiedAt={article.data.updatedDate?.toISOString() ?? article.data.pubDate?.toISOString()} articleSection={article.data.category} articleTags={article.data.tags}>
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate} modifiedAt={article.data.updatedDate ?? article.data.pubDate} articleSection={article.data.category} articleTags={article.data.tags}>
   <section class="catalog-hero catalog-detail-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/artikel/">Artikel</a><span>/</span>{article.data.title}</p>
-      <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${article.data.pubDate.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
+      <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${new Date(article.data.pubDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
       <h1>{article.data.title}</h1>
       <p class="catalog-lead">{article.data.description}</p>
-      <p class="editorial-byline">Ditulis oleh {article.data.author}{article.data.updatedDate ? ` · Diperbarui ${article.data.updatedDate.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
+      <p class="editorial-byline">Ditulis oleh {article.data.author}{article.data.updatedDate ? ` · Diperbarui ${new Date(article.data.updatedDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
     </div>
   </section>
   <section class="catalog-section editorial-section"><div class="catalog-container editorial-layout">
