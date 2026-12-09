@@ -592,3 +592,93 @@ contentBlocks:
 \`\`\`
 
 Implementasi: \`scripts/check-training-intros.mjs\`. Script dipanggil oleh perintah \`build\` setelah pemeriksaan YAML-only dan sebelum pemeriksaan tanggal, typecheck, serta proses build Astro.
+
+## 17. Arsitektur JSON-LD hasil penggabungan Lingker dan Pusattraining
+
+Adyuta menggabungkan dua kekuatan repositori referensi:
+
+- **Konsultan Lingker:** satu graph terhubung, generator reusable, identitas Organization/WebSite/WebPage yang konsisten, breadcrumb, entitas utama halaman, dan hubungan istilah.
+- **Pusattraining:** pemodelan domain pelatihan melalui Course dan CourseInstance, relasi master program dengan batch, serta FAQ yang diturunkan dari konten yang benar-benar ditampilkan.
+
+Implementasi Adyuta menggunakan kontrak TypeScript eksplisit dan tidak menyalin nilai contoh atau default rekaan dari repositori referensi.
+
+### 17.1 Identitas graph global
+
+Setiap halaman yang menggunakan SiteLayout harus memiliki node berikut:
+
+- Organization dengan `@id` stabil `/#organization`, `name` dan `legalName` menggunakan `PT Adyuta Buana Mandiri`.
+- WebSite dengan `@id` stabil `/#website`, terhubung ke Organization melalui `publisher`.
+- WebPage atau tipe turunannya, memiliki URL canonical, bahasa `id-ID`, hubungan `isPartOf` ke WebSite dan `about` ke Organization.
+- BreadcrumbList hanya ketika breadcrumb halaman tersedia.
+
+Semua referensi node memakai `@id`, bukan menyalin objek organisasi lengkap berulang kali.
+
+### 17.2 Pemetaan schema berdasarkan halaman
+
+| Jenis halaman | Entitas utama / schema |
+|---|---|
+| Beranda | Organization, WebSite, WebPage |
+| Katalog program | CollectionPage dan ItemList |
+| Kategori program | CollectionPage dan ItemList |
+| Detail program | Course |
+| Detail jadwal | CourseInstance dan Course |
+| Artikel | Article |
+| Panduan | Article atau tipe yang sesuai dengan konten |
+| FAQ | FAQPage hanya bila pertanyaan dan jawaban terlihat pada halaman |
+
+### 17.3 Hubungan Course dan CourseInstance
+
+Master pelatihan adalah satu Course. Setiap batch jadwal adalah CourseInstance yang memiliki identitas tersendiri dan URL halaman jadwal yang unik.
+
+- Course berasal dari data master pelatihan/frontmatter.
+- CourseInstance berasal dari data jadwal yang sudah lolos validasi relasi.
+- Course menghubungkan batch melalui `hasCourseInstance`.
+- Setiap CourseInstance menghubungkan kembali ke Course melalui `about`.
+- Tanggal mulai dan selesai harus berasal dari sumber jadwal, bukan dihitung atau ditebak.
+- `courseMode`, lokasi, instruktur, harga, kuota, dan properti opsional lainnya hanya boleh dimasukkan jika sumber datanya benar-benar tersedia.
+- Jangan mengisi properti dengan placeholder atau default hanya untuk menghilangkan peringatan validator.
+
+CourseInstance merupakan turunan Event dalam Schema.org. Namun, Adyuta **tidak otomatis menambahkan node Event terpisah** atau mengklaim kelayakan Google Event rich result. Data jadwal saat ini belum menyediakan nama venue dan alamat rinci yang diperlukan Google untuk pengalaman Event. Ketika data venue yang valid tersedia dan halaman jadwal memenuhi pedoman Google, dukungan Event dapat ditambahkan secara terukur.
+
+### 17.4 FAQ dan istilah kontekstual
+
+- FAQPage dibuat hanya dari FAQ yang ditampilkan pada halaman.
+- DefinedTerm yang dipakai di suatu halaman menggunakan fragment lokal halaman tersebut, misalnya `/pelatihan/nama-program/#term-istilah`.
+- Relasi `mentions` menunjuk ke node DefinedTerm pada graph halaman yang sama.
+- Generator tidak boleh membentuk URL glossary mandiri atau DefinedTermSet yang mengandaikan adanya route glossary.
+- Definisi istilah tetap harus berasal dari konten topikal yang relevan. Migrasi koleksi glossary lama tetap mengikuti rencana migrasi pada bagian 5.5 dan tidak dianggap selesai hanya karena JSON-LD sudah page-local.
+
+### 17.5 Implementasi
+
+- `src/lib/structured-data.ts`: generator Organization, WebSite, WebPage, BreadcrumbList, DefinedTerm, Course, CourseInstance, FAQPage, dan ItemList.
+- `src/pages/index.astro`: memakai graph bersama, bukan membentuk graph homepage secara terpisah.
+- `src/pages/pelatihan/[slug].astro`: Course dan seluruh CourseInstance terkait.
+- `src/pages/jadwal/[year]/[month]/[day]/[slug]/index.astro`: Course dan CourseInstance spesifik untuk halaman jadwal.
+- Halaman katalog dan kategori menggunakan CollectionPage dan ItemList.
+- Article dan guide tetap memasukkan entitas Article ke graph bersama.
+
+### 17.6 Validator hasil build
+
+`scripts/check-jsonld-graph.mjs` dijalankan setelah `astro build` dan pemeriksaan SEO output. Validator memeriksa:
+
+1. Setiap halaman HTML memiliki tepat satu script JSON-LD yang valid.
+2. Setiap graph memiliki tepat satu Organization, WebSite, dan WebPage.
+3. Tidak ada `@id` ganda dalam graph halaman.
+4. Referensi `@id` lokal harus memiliki node tujuan.
+5. Halaman detail pelatihan memiliki tepat satu Course.
+6. Halaman detail jadwal memiliki tepat satu Course dan satu CourseInstance.
+7. Relasi Course.hasCourseInstance dan CourseInstance.about harus saling menunjuk ke node yang benar.
+8. Course memiliki nama, deskripsi, URL, dan provider.
+9. CourseInstance memiliki nama, URL, tanggal ISO yang valid, dan rentang tanggal yang benar.
+10. Halaman artikel memiliki tepat satu Article.
+11. FAQPage, bila ada, harus memiliki setidaknya satu pertanyaan.
+
+Validator berjalan dalam perintah `npm run build`. Build harus gagal jika graph rusak; jangan melonggarkan pemeriksaan untuk membuat build tampak hijau.
+
+### 17.7 Referensi standar
+
+- Schema.org Course: https://schema.org/Course
+- Schema.org CourseInstance: https://schema.org/CourseInstance
+- Google Search Central — Course structured data: https://developers.google.com/search/docs/appearance/structured-data/course
+- Google Search Central — Event structured data: https://developers.google.com/search/docs/appearance/structured-data/event
+
