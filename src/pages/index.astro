@@ -9,7 +9,6 @@ import { createPageGraph } from '../lib/structured-data';
 const featuredPrograms = (await loadTrainingCatalog()).slice(0, 5);
 const upcomingSchedules = (await loadScheduleData()).slice(0, 3);
 const featuredArticles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) => new Date(b.data.pubDate ?? 0).getTime() - new Date(a.data.pubDate ?? 0).getTime()).slice(0, 2);
-const featuredTerms = (await getCollection('glossary', ({ data }) => !data.draft)).slice(0, 4);
 
 const pageTitle = `${site.name} | Pelatihan K3 & Konsultansi HSE`;
 const pageDescription = 'PT Adyuta Buana Mandiri menyediakan informasi dan layanan pelatihan K3 serta konsultansi HSE untuk mendukung kompetensi dan keselamatan kerja. Berbasis di Cilegon, Banten.';
@@ -195,15 +194,6 @@ const structuredData = createPageGraph({
                 <b aria-hidden="true">↗</b>
               </a>)}
               <a class="underlined-link" href="/artikel/">Jelajahi semua artikel <span aria-hidden="true">→</span></a>
-            </div>
-            <div class="knowledge-glossary">
-              <p class="eyebrow">GLOSARIUM K3</p>
-              <h3>Kenali istilah penting.</h3>
-              <p class="knowledge-intro">Definisi ringkas dan penjelasan konsep yang sering digunakan dalam pengelolaan K3.</p>
-              <div class="knowledge-term-list">
-                {featuredTerms.map((term) => <a href={`/glosarium/${term.id}/`}><span>{term.data.title}</span><b aria-hidden="true">↗</b></a>)}
-              </div>
-              <a class="underlined-link" href="/glosarium/">Buka glosarium lengkap <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
