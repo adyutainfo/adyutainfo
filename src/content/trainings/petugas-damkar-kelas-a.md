@@ -6,6 +6,14 @@ draft: false
 categorySlug: "Kebakaran"
 description: "Pelatihan Petugas Damkar Kelas A mengacu pada Paket A atau tingkat Ahli Madya dalam Kepmenaker KEP.186/MEN/1999, untuk menyiapkan Ahli K3 Spesialis Penanggulangan Kebakaran dengan kompetensi perencanaan, evaluasi, audit, dan pengendalian risiko kebakaran di tempat kerja."
 excerpt: "Pembinaan tingkat Ahli Madya (Paket A) untuk Ahli K3 Spesialis Penanggulangan Kebakaran, dengan 60 jam pelajaran dan prasyarat jenjang pembinaan D, C, dan B."
+definition: "Pelatihan Petugas Pemadam Kebakaran Kelas A adalah program pembinaan untuk membekali petugas dengan pengetahuan dan keterampilan pencegahan serta penanggulangan kebakaran di tempat kerja, termasuk pengenalan bahaya, penggunaan sarana pemadam, evakuasi, komunikasi, dan respons awal keadaan darurat."
+glossary:
+  - term: "Petugas Pemadam Kebakaran"
+    definition: "Personel yang diberi tugas dan pembinaan untuk melakukan upaya pencegahan serta penanggulangan kebakaran sesuai peran dan tingkat kompetensinya."
+  - term: "APAR"
+    definition: "Alat Pemadam Api Ringan yang digunakan untuk penanganan awal kebakaran sesuai jenis media dan kelas kebakaran."
+  - term: "Evakuasi"
+    definition: "Pemindahan orang dari area berbahaya menuju tempat aman melalui prosedur dan jalur yang ditetapkan."
 audience:
   - "Personel K3 yang dipersiapkan menjalankan fungsi Ahli K3 Spesialis Penanggulangan Kebakaran di tempat kerja."
   - "Koordinator unit penanggulangan kebakaran yang memenuhi persyaratan pendidikan, pengalaman, dan jenjang pembinaan sebelumnya."
@@ -67,7 +75,7 @@ faq:
     answer: "Nominal biaya, lokasi kunjungan laboratorium, fasilitas praktik, dan metode kelas mengikuti penawaran angkatan. Pastikan rincian Paket A, agenda 60 JP, dan dokumen akhir dijelaskan tertulis oleh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas Damkar Kelas A adalah pembinaan tingkat Ahli Madya (Paket A) dalam kursus teknis penanggulangan kebakaran di tempat kerja. Berdasarkan KEP.186/MEN/1999, jenjang ini berkaitan dengan fungsi Ahli K3 Spesialis Penanggulangan Kebakaran sebagai penanggung jawab teknis unit penanggulangan kebakaran. Kompetensinya berfokus pada analisis risiko, perencanaan, desain, evaluasi, audit, dan pengendalian sistem keselamatan kebakaran."
+    text: "Pelatihan Petugas Pemadam Kebakaran Kelas A adalah program pembinaan untuk membekali petugas dengan pengetahuan dan keterampilan pencegahan serta penanggulangan kebakaran di tempat kerja, termasuk pengenalan bahaya, penggunaan sarana pemadam, evakuasi, komunikasi, dan respons awal keadaan darurat."
   - type: note
     variant: warning
     title: "Paket A bukan petugas pemadam tingkat awal"
