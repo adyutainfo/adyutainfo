@@ -1,8 +1,9 @@
 ---
+id: 25
+ulid: "01M9C1K400000000000000000S"
 title: "Pelatihan Calon Ahli K3 Umum"
 draft: false
 categorySlug: "Umum"
-ulid: ""
 description: "Pelajari pembinaan Calon Ahli K3 Umum: dasar hukum K3, pengawasan norma, identifikasi bahaya dan pengendalian risiko, SMK3, pemeriksaan tempat kerja, pelaporan, praktik lapangan, serta evaluasi."
 excerpt: "Pembinaan lintas bidang untuk menyiapkan personel memahami pengawasan K3, mengenali bahaya, menilai risiko, memeriksa kondisi kerja, dan menyusun rekomendasi perbaikan."
 audience:
