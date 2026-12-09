@@ -45,6 +45,7 @@ export interface CourseGraphOptions {
   };
   instances?: CourseInstanceInput[];
   faq?: Array<{ question: string; answer: string }>;
+  howTo?: { name: string; description: string; steps: Array<{ name: string; text: string; url?: string }> };
 }
 
 const homeUrl = new URL('/', site.domain).href;
@@ -164,6 +165,7 @@ export function createCourseGraph({
   course,
   instances = [],
   faq = [],
+  howTo,
 }: CourseGraphOptions): Record<string, unknown> {
   const courseNode: Record<string, unknown> = {
     '@type': 'Course',
@@ -195,6 +197,23 @@ export function createCourseGraph({
       about: { '@id': course.id },
       ...(instance.courseMode ? { courseMode: instance.courseMode } : {}),
       ...(instance.location ? { location: instance.location } : {}),
+    });
+  }
+  if (howTo && howTo.steps.length >= 2) {
+    nodes.push({
+      '@type': 'HowTo',
+      '@id': `${page.url}#how-to-register`,
+      name: howTo.name,
+      description: howTo.description,
+      inLanguage: 'id-ID',
+      mainEntityOfPage: { '@id': `${page.url}#webpage` },
+      step: howTo.steps.map((step, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        name: step.name,
+        text: step.text,
+        ...(step.url ? { url: step.url } : {}),
+      })),
     });
   }
   if (faq.length) {
