@@ -11,7 +11,7 @@ export async function getStaticPaths() {
   return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
 }
 const { guide } = Astro.props;
-const headings = guide.data.contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: block.text.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }));
+const headings = guide.data.contentBlocks.filter((block) => block.type === 'heading').map((block) => ({ text: block.text, depth: block.level, slug: block.text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }));
 const canonical = new URL(`/panduan/${guide.id}/`, site.domain).href;
 const title = `${guide.data.title} | Panduan K3 ${site.shortName}`;
 const description = guide.data.description;
