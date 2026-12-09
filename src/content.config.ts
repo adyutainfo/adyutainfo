@@ -11,7 +11,13 @@ const contentBlockSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('cta'), eyebrow: z.string().optional(), title: z.string(), text: z.string(), buttonLabel: z.string(), href: z.string().default('#pendaftaran') }),
 ]);
 
+const identityFields = {
+  id: z.number().int().positive(),
+  ulid: z.string().regex(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/, 'ULID harus valid dan terdiri dari 26 karakter.'),
+};
+
 const editorialFields = {
+  ...identityFields,
   contentBlocks: z.array(contentBlockSchema).default([]),
   title: z.string().min(3),
   description: z.string().min(40).max(320),
@@ -31,6 +37,7 @@ const editorialFields = {
 const trainings = defineCollection({
   loader: glob({ base: './src/content/trainings', pattern: '**/*.md' }),
   schema: z.object({
+    ...identityFields,
     title: z.string().min(3),
     contentBlocks: z.array(contentBlockSchema).default([]),
     draft: z.boolean().default(false),
@@ -63,6 +70,7 @@ const guides = defineCollection({
 const glossary = defineCollection({
   loader: glob({ base: './src/content/glossary', pattern: '**/*.md' }),
   schema: z.object({
+    ...identityFields,
     contentBlocks: z.array(contentBlockSchema).default([]),
     title: z.string().min(2),
     description: z.string().min(30).max(320),
