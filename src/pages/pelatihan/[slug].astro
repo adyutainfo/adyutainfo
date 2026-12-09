@@ -77,6 +77,16 @@ const graph = createCourseGraph({
   },
   instances: courseInstances,
   faq: programEntry?.data.faq ?? [],
+  howTo: {
+    name: `Cara mengikuti ${displayTitle}`,
+    description: `Langkah konsultasi dan pendaftaran ${displayTitle} melalui PT Adyuta Buana Mandiri.`,
+    steps: [
+      { name: 'Sampaikan kebutuhan pelatihan', text: `Hubungi tim Adyuta dan jelaskan kebutuhan kompetensi, bidang pekerjaan, serta latar belakang calon peserta untuk program ${displayTitle}.` },
+      { name: 'Verifikasi persyaratan program', text: 'Konfirmasikan persyaratan peserta, dokumen, kurikulum, mekanisme evaluasi, dan dokumen akhir yang berlaku untuk angkatan yang akan diikuti.' },
+      { name: 'Konfirmasikan jadwal dan biaya', text: 'Pilih jadwal yang tersedia, lalu minta konfirmasi tanggal pelaksanaan, biaya, fasilitas, dan ketentuan kelas sebelum melakukan pendaftaran.' },
+      { name: 'Kirim data pendaftaran', text: 'Isi nama lengkap dan nomor WhatsApp pada formulir pendaftaran di halaman ini, tentukan jadwal jika sudah dipilih, lalu kirim melalui WhatsApp. Periksa kembali pesan sebelum mengirimkannya.' },
+    ],
+  },
 });
 const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedPrograms.includes(program.slug));
 ---
