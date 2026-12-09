@@ -107,7 +107,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
     {!noindex && <link rel="canonical" href={canonical} />}
     {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>{title}</title>
+    <title>{title} | {site.legalName}</title>
     <meta property="og:type" content={ogType} />
     {ogType === 'article' && publishedAt && <meta property="article:published_time" content={publishedAt} />}
     {ogType === 'article' && modifiedAt && <meta property="article:modified_time" content={modifiedAt} />}
