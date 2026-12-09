@@ -6,6 +6,14 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator Penggerak Mula Kelas I membahas kualifikasi operator motor bakar dan turbin berkapasitas di atas 214,47 HP, persyaratan K3, pemeriksaan, sistem pengaman, pengendalian operasi, serta kewajiban operator menurut Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 untuk personel yang dipersiapkan mengoperasikan penggerak mula kelas I, memahami batas kewenangan, pengendalian energi, perlengkapan keselamatan, dan koordinasi dengan operator kelas II."
+definition: "Pelatihan Operator Penggerak Mula Kelas I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat atau peralatan penggerak mula sesuai klasifikasi dan kewenangannya, dengan memahami prinsip kerja, pemeriksaan, pengendalian parameter, pemeliharaan, serta prosedur keselamatan operasi."
+glossary:
+  - term: "Penggerak Mula"
+    definition: "Mesin atau pesawat yang mengubah energi menjadi tenaga mekanis untuk menggerakkan peralatan atau sistem kerja."
+  - term: "Pemeriksaan Praoperasi"
+    definition: "Pemeriksaan kondisi dan fungsi peralatan sebelum dioperasikan untuk menemukan ketidaksesuaian."
+  - term: "Parameter Operasi"
+    definition: "Besaran kerja seperti tekanan, temperatur, putaran, atau indikator lain yang harus dipantau dalam batas aman."
 audience:
   - "Tenaga kerja yang dipersiapkan mengoperasikan motor bakar atau turbin sebagai penggerak mula dengan kapasitas di atas 214,47 HP."
   - "Operator genset industri, mesin penggerak, turbin uap, turbin air, dan turbin gas yang memerlukan pemahaman K3 sesuai ruang lingkup tugasnya."
@@ -63,7 +71,7 @@ faq:
     answer: "Durasi kelas, jumlah jam pembinaan, jadwal, biaya, dan fasilitas mengikuti informasi angkatan yang diselenggarakan. Peraturan Nomor 38 Tahun 2016 mengatur persyaratan dan kewenangan operator, tetapi tidak menetapkan satu durasi hari atau harga komersial yang berlaku untuk semua penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Penggerak Mula Kelas I adalah program pembinaan K3 bagi personel yang dipersiapkan untuk mengoperasikan penggerak mula berkapasitas lebih dari 214,47 Horse Power (HP), memahami karakteristik peralatan, mengenali bahaya, memeriksa perlengkapan keselamatan, dan menjalankan kewajiban operator sesuai Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi."
+    text: "Pelatihan Operator Penggerak Mula Kelas I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat atau peralatan penggerak mula sesuai klasifikasi dan kewenangannya, dengan memahami prinsip kerja, pemeriksaan, pengendalian parameter, pemeliharaan, serta prosedur keselamatan operasi."
   - type: paragraph
     text: "Penggerak mula adalah pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin. Dalam konteks klasifikasi operator, jenis yang diatur meliputi motor bakar, turbin uap, turbin air, dan turbin gas. Kincir angin disebut dalam ruang lingkup penggerak mula, tetapi tidak mengikuti pembagian kelas I dan kelas II."
   - type: note
