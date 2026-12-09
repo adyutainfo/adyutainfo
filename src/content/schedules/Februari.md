@@ -1,5 +1,6 @@
 ---
-
+id: 15
+ulid: "01M9C1K400000000000000000F"
 title: "Jadwal Pelatihan Februari 2027"
 
 draft: false
