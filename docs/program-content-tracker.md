@@ -1,0 +1,139 @@
+# Tracking Konten Program Pelatihan
+
+Dokumen kerja untuk melengkapi konten 28 program pelatihan pada `src/content/trainings/`. Dua record berikut dipakai sebagai referensi kedalaman editorial dan struktur halaman:
+
+- `calon-ahli-k3-listrik.md` — Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI, ID 24.
+- `calon-ahli-k3-umum.md` — Pelatihan Calon Ahli K3 Umum, ID 25.
+
+Status pada dokumen ini adalah status pekerjaan editorial, bukan klaim bahwa program telah diverifikasi atau disertifikasi oleh Adyuta.
+
+## Aturan kerja wajib
+
+Setiap program harus melalui riset web terlebih dahulu sebelum copy diterbitkan atau diperbarui. Riset harus dimulai dari sumber resmi dan sumber primer yang relevan, terutama JDIH Kemnaker, peraturan pemerintah, SKKNI/Kepmenaker, dokumen regulator, dan dokumen resmi penyelenggara jika tersedia.
+
+Untuk setiap program, simpan hasil riset dalam record kontennya melalui blok `sourceLinks` jika schema/content-blocks mendukungnya. Catat:
+
+- URL sumber.
+- Judul dan nomor/tahun peraturan atau dokumen.
+- Tanggal riset dan status berlaku yang ditemukan.
+- Klaim editorial yang didukung sumber.
+- Bagian yang masih harus dikonfirmasi kepada penyelenggara Adyuta.
+
+Jangan mengarang durasi, biaya, jadwal, kuota, lokasi, prasyarat, status sertifikasi, kewenangan, atau dokumen kelulusan. Jika belum ada bukti resmi, gunakan copy yang menyatakan perlu konfirmasi atau hilangkan klaim tersebut.
+
+## Standar kelengkapan dari dua record referensi
+
+Setiap record yang dinyatakan lengkap minimal memiliki hal berikut, dengan isi yang disesuaikan dengan bidang pelatihannya:
+
+1. Identitas valid: `id`, `ulid`, judul, slug/filename, kategori, dan status editorial.
+2. `description`, `excerpt`, dan `definition` yang menjelaskan program secara spesifik; definisi bukan slogan penjualan.
+3. `glossary` sekurang-kurangnya 3 istilah teknis dengan definisi yang cukup jelas.
+4. `audience` yang menyebut peran kerja atau kebutuhan perusahaan yang relevan.
+5. `learningOutcomes` yang dapat diamati dan tidak menjanjikan kewenangan di luar skema.
+6. `learningScope` atau peta materi yang mencakup regulasi, bahaya, pengendalian, praktik, pemeriksaan/evaluasi, dan batas kewenangan sesuai topik.
+7. `prerequisites` yang membedakan syarat mengikuti kelas, syarat kompetensi, syarat penunjukan/lisensi, dan dokumen yang harus dikonfirmasi.
+8. `faq` yang menjawab pertanyaan nyata: sasaran, materi, durasi, evaluasi, sertifikat/lisensi, biaya, jadwal, dan perbedaan dengan program yang mirip.
+9. `contentBlocks` yang menyusun halaman secara editorial:
+   - pembuka yang dimulai tepat dengan pola `Judul Program adalah ...`;
+   - konteks kebutuhan program;
+   - dasar regulasi dan statusnya;
+   - modul atau ruang lingkup materi yang spesifik;
+   - kompetensi/capaian pembelajaran;
+   - peserta, prasyarat, metode, praktik, dan evaluasi;
+   - durasi hanya jika bersumber dari data resmi;
+   - manfaat yang tidak berubah menjadi klaim jaminan kerja;
+   - FAQ dan CTA konsultasi yang tidak mengarang data bisnis;
+   - `sourceLinks` untuk sumber yang benar-benar diriset.
+10. Relasi numerik aman melalui `relatedTrainingIds`; tidak memakai slug sebagai ID dan tidak membuat relasi yang tidak relevan.
+11. `contentStatus` tetap `needs-review` sampai riset, pemeriksaan fakta, dan review editorial selesai. Gunakan `verified` hanya setelah semua klaim kritis memiliki bukti dan reviewer menyetujui record.
+
+## Checklist review per program
+
+- [ ] Riset web dilakukan sebelum menulis.
+- [ ] Sumber resmi dan status peraturan diperiksa pada tanggal riset.
+- [ ] Nama program dan bidangnya cocok dengan data jadwal.
+- [ ] Pembuka mengikuti pola `Judul Program adalah ...`.
+- [ ] Definisi, sasaran, capaian, materi, prasyarat, FAQ, dan glossary sudah spesifik.
+- [ ] Durasi, JP, jadwal, biaya, lokasi, kuota, dan dokumen tidak diisi dari asumsi.
+- [ ] Perbedaan pelatihan, pembinaan, sertifikasi, lisensi, dan penunjukan dijelaskan.
+- [ ] Sumber riset dicatat pada `sourceLinks` atau catatan kerja yang sesuai.
+- [ ] ID relasi sudah diverifikasi terhadap record yang ada.
+- [ ] `npm test` dan `npm run build` dijalankan setelah batch selesai.
+- [ ] Halaman desktop/mobile ditinjau jika renderer atau CSS berubah.
+
+## Peta riset berdasarkan bidang
+
+| Bidang | Fokus riset awal | Arah penyesuaian konten |
+| --- | --- | --- |
+| Umum | PER-02/MEN/1992 dan pedoman pembinaan yang masih relevan; verifikasi status dan mekanisme penunjukan | Peran Ahli K3, pengawasan lintas bidang, pemeriksaan, laporan, SMK3, dan batas penunjukan |
+| Listrik | Permenaker 12/2015 dan perubahan Permenaker 33/2015; periksa ketentuan terbaru | Instalasi, proteksi, pembumian, PHB, pemeriksaan/pengujian, bahaya listrik, dan kewenangan |
+| PAA | Permenaker 8/2020 dan Kepmenaker 46/2025; cocokkan peran dan jenjang | Operator, rigger, alat bantu angkat, pemeriksaan, kapasitas, komunikasi, dan logbook |
+| Ketinggian | Permenaker 9/2016 serta SKKNI/Kepmenaker yang relevan | Perencanaan, penilaian risiko, sistem pelindung jatuh, angkur, akses tali, penyelamatan, dan kompetensi |
+| Ruang Terbatas | Permenaker 11/2023 dan SKKNI/Kepmenaker terkait | Klasifikasi, izin masuk, atmosfer, isolasi energi, gas test, attendant, rescuer, dan darurat |
+| PUBT/PTP | Permenaker 37/2016 dan 38/2016 sesuai peralatan; verifikasi aturan pesawat uap/tekanan | Boiler, pesawat tenaga/produksi, operator, proteksi, pemeriksaan, pengujian, dan operasi aman |
+| Kebakaran | Kepmenaker KEP.186/MEN/1999 dan SE Menaker 13/2015; cek ketentuan teknis terkait | Peran petugas/regu, deteksi, pemadaman, evakuasi, inspeksi, latihan, dan rencana darurat |
+
+## Daftar 28 program
+
+Keterangan status:
+
+- `REFERENSI-LENGKAP`: dipakai sebagai baseline struktur dan kedalaman, tetapi tetap wajib review fakta sebelum dinyatakan `verified`.
+- `ANTRIAN-RISET`: belum boleh diperlakukan sebagai konten final; lakukan riset bidang terlebih dahulu.
+
+| No | ID | File | Program | Bidang | Status saat ini | Status tracking | Fokus konten yang harus ada |
+| ---: | ---: | --- | --- | --- | --- | --- | --- |
+| 1 | 24 | `calon-ahli-k3-listrik.md` | Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI | Listrik | needs-review | REFERENSI-LENGKAP | Regulasi K3 listrik, instalasi, proteksi, pembumian, pemeriksaan/pengujian, risiko, batas kewenangan |
+| 2 | 25 | `calon-ahli-k3-umum.md` | Pelatihan Calon Ahli K3 Umum | Umum | editorial | REFERENSI-LENGKAP | Peran Ahli K3, pengawasan lintas bidang, pemeriksaan, laporan, SMK3, penunjukan, evaluasi |
+| 3 | 48 | `juru-ikat-rigger.md` | Pelatihan Juru Ikat (Rigger) | PAA | needs-review | ANTRIAN-RISET | Pemilihan sling/alat bantu, WLL/SWL, inspeksi, aba-aba, lifting plan, logbook, Permenaker 8/2020 |
+| 4 | 47 | `operator-alat-berat.md` | Pelatihan Operator Alat Berat | PAA | needs-review | ANTRIAN-RISET | Klasifikasi alat, inspeksi, kapasitas, stabilitas, blind spot, operasi, pemeliharaan, kualifikasi operator |
+| 5 | 26 | `operator-boiler-kelas-i.md` | Pelatihan Operator Boiler Kelas I | PUBT | editorial | ANTRIAN-RISET | Pesawat uap/boiler, operasi, tekanan, air umpan, burner, proteksi, kondisi darurat, pemeriksaan, Permenaker 37/2016 dan aturan terkait |
+| 6 | 27 | `operator-boiler-kelas-ii.md` | Pelatihan Operator Boiler Kelas II | PUBT | editorial | ANTRIAN-RISET | Ruang lingkup kelas II, operasi aman, batas kapasitas/kewenangan, inspeksi, pemeliharaan, proteksi tekanan, dokumen operasi |
+| 7 | 51 | `operator-crane-kelas-i.md` | Pelatihan Operator Crane Kelas I | PAA | needs-review | ANTRIAN-RISET | Jenis crane, load chart, stabilitas, inspeksi, komunikasi, lifting plan, kondisi cuaca, pemeriksaan dan lisensi |
+| 8 | 50 | `operator-crane-kelas-ii.md` | Pelatihan Operator Crane Kelas II | PAA | needs-review | ANTRIAN-RISET | Perbedaan kelas, kapasitas dan ruang kerja, operasi, inspeksi, sinyal, bahaya listrik/struktur, Permenaker 8/2020 |
+| 9 | 49 | `operator-crane-kelas-iii.md` | Pelatihan Operator Crane Kelas III | PAA | needs-review | ANTRIAN-RISET | Lingkup kelas III, jenis alat, kontrol operasi, inspeksi, kapasitas, komunikasi, batas kompetensi |
+| 10 | 46 | `operator-forklift-kelas-ii.md` | Pelatihan Operator Forklift Kelas II | PAA | needs-review | ANTRIAN-RISET | Stabilitas forklift, kapasitas, attachment, inspeksi, pedestrian, loading/unloading, parkir, Permenaker 8/2020 |
+| 11 | 28 | `operator-penggerak-mula-i.md` | Pelatihan Operator Penggerak Mula Kelas I | PTP | editorial | ANTRIAN-RISET | Mesin penggerak mula, transmisi, operasi, proteksi, inspeksi, pemeliharaan, kondisi abnormal, Permenaker 38/2016 |
+| 12 | 29 | `operator-penggerak-mula-ii.md` | Pelatihan Operator Penggerak Mula Kelas II | PTP | editorial | ANTRIAN-RISET | Perbedaan kelas, tanggung jawab operator, operasi, inspeksi, pengendalian energi, laporan, Permenaker 38/2016 |
+| 13 | 30 | `operator-ptp-i.md` | Pelatihan Operator PTP I | PTP | needs-review | ANTRIAN-RISET | Klasifikasi pesawat tenaga/produksi, operasi kelas I, pengamanan mesin, inspeksi, pemeliharaan, Permenaker 38/2016 |
+| 14 | 31 | `operator-ptp-ii.md` | Pelatihan Operator PTP II | PTP | needs-review | ANTRIAN-RISET | Ruang lingkup kelas II, operasi, kapasitas, proteksi mesin, inspeksi, pelaporan, batas kewenangan |
+| 15 | 32 | `petugas-damkar-kelas-a.md` | Pelatihan Petugas Damkar Kelas A | Kebakaran | needs-review | ANTRIAN-RISET | Peran petugas, identifikasi bahaya, APAR, alarm, evakuasi, latihan, komunikasi, KEP.186/MEN/1999 |
+| 16 | 33 | `petugas-damkar-kelas-b.md` | Pelatihan Petugas Damkar Kelas B | Kebakaran | needs-review | ANTRIAN-RISET | Perbedaan kelas, peralatan, pemadaman awal, evakuasi, inspeksi, prosedur darurat, latihan |
+| 17 | 34 | `petugas-damkar-kelas-c.md` | Pelatihan Petugas Damkar Kelas C | Kebakaran | needs-review | ANTRIAN-RISET | Lingkup kelas C, sumber api, media pemadam, koordinasi, sarana proteksi, pelaporan, latihan |
+| 18 | 35 | `petugas-damkar-kelas-d.md` | Pelatihan Petugas Damkar Kelas D | Kebakaran | needs-review | ANTRIAN-RISET | Lingkup kelas D, risiko khusus, pemadaman, keselamatan petugas, evakuasi, batas tugas |
+| 19 | 36 | `petugas-k3-penyelamat-ruang-terbatas--rescuer-.md` | Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) | Ruang Terbatas | needs-review | ANTRIAN-RISET | Klasifikasi ruang, izin masuk, atmosfer, isolasi, rescue plan, komunikasi, alat penyelamatan, Permenaker 11/2023 |
+| 20 | 37 | `supervisi-perancah.md` | Pelatihan Supervisi Perancah | Ketinggian | needs-review | ANTRIAN-RISET | Perencanaan, inspeksi, stabilitas, akses, beban, perubahan, tag system, jatuh, Permenaker 9/2016 dan standar teknis |
+| 21 | 38 | `teknisi-k3-deteksi-gas-ruang-terbatas.md` | Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas | Ruang Terbatas | needs-review | ANTRIAN-RISET | Gas test, kalibrasi, bump test, atmosfer, alarm, izin masuk, interpretasi hasil, Permenaker 11/2023 |
+| 22 | 39 | `teknisi-k3-listrik.md` | Pelatihan Teknisi K3 Listrik | Listrik | editorial | ANTRIAN-RISET | Perbedaan teknisi vs ahli, instalasi, pengukuran, proteksi, pemeriksaan, lisensi, Permenaker 12/2015 dan 33/2015 |
+| 23 | 40 | `teknisi-k3-ruang-terbatas--cse-.md` | Pelatihan Teknisi K3 Ruang Terbatas (CSE) | Ruang Terbatas | needs-review | ANTRIAN-RISET | Entry system, permit, isolasi, ventilasi, gas test, komunikasi, rescue interface, Permenaker 11/2023 |
+| 24 | 41 | `teknisi-perancah.md` | Pelatihan Teknisi Perancah | Ketinggian | needs-review | ANTRIAN-RISET | Komponen, erection/dismantling, fondasi, bracing, inspeksi, beban, akses, proteksi jatuh |
+| 25 | 42 | `tkbt-i.md` | Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) | Ketinggian | needs-review | ANTRIAN-RISET | Dasar kerja pada ketinggian, pencegah/penahan jatuh, APD, angkur, prosedur, penyelamatan dasar |
+| 26 | 43 | `tkbt-ii.md` | Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II) | Ketinggian | needs-review | ANTRIAN-RISET | Kompetensi tingkat II, sistem proteksi, akses, perencanaan, rescue, inspeksi, Permenaker 9/2016 |
+| 27 | 44 | `tkpk-i.md` | Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) | Ketinggian | needs-review | ANTRIAN-RISET | Akses tali dasar, perangkat, anchor, teknik, komunikasi, rescue dasar, batas tingkat I |
+| 28 | 45 | `tkpk-ii.md` | Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) | Ketinggian | needs-review | ANTRIAN-RISET | Akses tali tingkat II, anchor mandiri, pengawasan, rescue, evaluasi risiko, Permenaker 9/2016 |
+
+## Sumber riset awal
+
+Sumber berikut adalah titik awal riset, bukan pengganti pemeriksaan naskah terkini untuk setiap record:
+
+- JDIH Kemnaker, Permenaker 12 Tahun 2015 tentang K3 Listrik di Tempat Kerja: https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-nomor-12-tahun-2015
+- JDIH Kemnaker, Permenaker 33 Tahun 2015 tentang perubahan Permenaker 12 Tahun 2015: https://jdih.kemnaker.go.id/peraturan/detail/1156/peraturan-menteri-nomor-33-tahun-2015
+- JDIH Kemnaker, PER-02/MEN/1992 tentang tata cara penunjukan, kewajiban, dan wewenang Ahli K3: https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-tenaga-kerja-nomor-per-02-men-1992
+- JDIH Kemnaker, Permenaker 8 Tahun 2020 tentang K3 Pesawat Angkat dan Angkut: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+- JDIH Kemnaker, Kepmenaker 46 Tahun 2025 tentang KKNI K3 Pesawat Angkat dan Angkut: https://jdih.kemnaker.go.id/peraturan/detail/2645
+- JDIH Kemnaker, Permenaker 9 Tahun 2016 tentang K3 dalam pekerjaan ketinggian: https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-nomor-9-tahun-2016
+- JDIH Kemnaker, Kepmenaker 393 Tahun 2020 bidang K3 pekerjaan ketinggian: https://jdih.kemnaker.go.id/peraturan/detail/1993/keputusan-menaker-nomor-393-tahun-2020
+- JDIH Kemnaker, Kepmenaker 325 Tahun 2011 bidang bekerja di ketinggian: https://jdih.kemnaker.go.id/peraturan/detail/871/keputusan-menakertrans-nomor-325-tahun-2011
+- JDIH Kemnaker, Permenaker 11 Tahun 2023 tentang K3 di ruang terbatas: https://jdih.kemnaker.go.id/peraturan/detail/2412/peraturan-menteri-nomor-11-tahun-2023
+- JDIH Kemnaker, Kepmenaker 326 Tahun 2011 bidang bekerja di ruang terbatas: https://jdih.kemnaker.go.id/peraturan/detail/872/keputusan-menakertrans-nomor-kep-326-men-xii-2011
+- JDIH Kemnaker, Permenaker 37 Tahun 2016 tentang K3 bejana tekanan dan tangki timbun: https://jdih.kemnaker.go.id/peraturan/detail/1429/peraturan-menteri-ketenagakerjaan-nomor-37-tahun-2016
+- JDIH Kemnaker, Permenaker 38 Tahun 2016 tentang K3 pesawat tenaga dan produksi: https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-nomor-38-tahun-2016
+- JDIH Kemnaker, Kepmenaker 186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja: https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-ketenagakerjaan-nomor-186-tahun-1999
+- JDIH Kemnaker, SE Menaker 13/MEN/XI/2015 tentang peningkatan pembinaan dan pengawasan K3 kebakaran: https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015
+
+## Urutan pengerjaan yang disarankan
+
+1. Selesaikan seluruh program berdasarkan kelompok regulasi agar riset dapat dipakai ulang dengan kontrol versi yang jelas.
+2. Mulai dari PAA, Ketinggian, Ruang Terbatas, Listrik, PUBT/PTP, lalu Kebakaran; urutan dapat berubah jika kebutuhan bisnis memprioritaskan program tertentu.
+3. Untuk setiap record, lakukan riset, tulis konten, cek klaim, tambahkan source links, lalu review struktur dan relasi.
+4. Kerjakan dalam batch kecil dan jalankan validator setelah setiap batch.
+5. Setelah semua record selesai, lakukan audit silang: tidak ada klaim sertifikasi/lisensi otomatis, tidak ada jadwal/biaya rekaan, dan seluruh hubungan numeric valid.
