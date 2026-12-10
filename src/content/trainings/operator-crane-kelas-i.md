@@ -157,6 +157,8 @@ contentBlocks:
       - ["Beban jatuh/berayun", "Kesalahan rigging, pusat gravitasi, angin, atau koordinasi yang buruk.", "Rencana lifting, pemeriksaan rigging, zona eksklusi, dan komunikasi yang teruji."]
       - ["Kontak listrik", "Boom, wire rope, atau beban berada dekat instalasi listrik.", "Identifikasi jaringan, pengamanan sumber, dan pemenuhan jarak aman sesuai ketentuan."]
       - ["Kegagalan koordinasi", "Pembagian tugas tidak jelas, beberapa pemberi isyarat, atau komunikasi terputus.", "Tetapkan struktur komando, satu pemberi aba-aba utama, dan prosedur stop-work."]
+  - type: paragraph
+    text: "Pasal 49 Permenaker Nomor 8 Tahun 2020 mengatur operator harus menggunakan isyarat yang seragam atau alat komunikasi ketika pandangan terhalang, bekerja berdasarkan isyarat rigger, menghentikan operasi dalam keadaan darurat, tidak mengangkat beban melintasi orang, dan menghentikan pengoperasian keran angkat apabila kecepatan angin melebihi 38 km/jam. Batas dari pabrikan atau prosedur lokasi dapat lebih ketat dan harus dipatuhi. Ketentuan ini merupakan aturan operasi keran angkat, bukan angka kapasitas atau pengganti penilaian kondisi aktual."
   - type: heading
     level: 2
     text: "Persyaratan calon Operator Kelas I"
