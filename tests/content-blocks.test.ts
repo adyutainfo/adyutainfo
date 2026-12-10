@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { contentBlockSchema } from '../src/content/schemas/content-blocks.ts';
+
+const blockRenderer = readFileSync('src/components/blocks/BlockRenderer.astro', 'utf8');
+const structuredContent = readFileSync('src/components/shared/StructuredContent.astro', 'utf8');
 
 test('schema menerima semua jenis block editorial yang didukung', () => {
   const samples = [
@@ -29,4 +33,10 @@ test('schema menolak tipe block yang tidak dikenal', () => {
 
 test('schema menolak block steps yang tidak memiliki isi', () => {
   assert.equal(contentBlockSchema.safeParse({ type: 'steps', items: [] }).success, false);
+});
+
+test('renderer dan structured content expose shared editorial block wrappers', () => {
+  assert.match(blockRenderer, /editorial-block--\$\{block\.type\}/);
+  assert.match(blockRenderer, /class:list=/);
+  assert.match(structuredContent, /class="editorial-blocks"/);
 });

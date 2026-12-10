@@ -8,4 +8,6 @@ interface Props {
 
 const { blocks = [] } = Astro.props;
 ---
-{blocks.map((block) => <BlockRenderer block={block} />)}
+<div class="editorial-blocks">
+  {blocks.map((block) => <BlockRenderer block={block} />)}
+</div>

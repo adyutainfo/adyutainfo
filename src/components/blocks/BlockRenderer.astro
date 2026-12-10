@@ -11,24 +11,26 @@ const registered = hasBlockRenderer(block.type);
 const slugify = (value: string) => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const headingId = block.type === 'heading' ? slugify(block.text) : '';
 ---
-{registered && block.type === 'heading' && block.level <= 2 && <h2 id={headingId}>{block.text}</h2>}
-{registered && block.type === 'heading' && block.level === 3 && <h3 id={headingId}>{block.text}</h3>}
-{registered && block.type === 'heading' && block.level === 4 && <h4 id={headingId}>{block.text}</h4>}
-{registered && block.type === 'heading' && block.level === 5 && <h5 id={headingId}>{block.text}</h5>}
-{registered && block.type === 'heading' && block.level >= 6 && <h6 id={headingId}>{block.text}</h6>}
-{registered && block.type === 'paragraph' && <p>{block.text}</p>}
-{registered && block.type === 'list' && (block.ordered
-  ? <ol>{block.items.map((item) => <li>{item}</li>)}</ol>
-  : <ul>{block.items.map((item) => <li>{item}</li>)}</ul>)}
-{registered && block.type === 'table' && <div class="editorial-table-wrap"><table><thead><tr>{block.headers.map((cell) => <th scope="col">{cell}</th>)}</tr></thead><tbody>{block.rows.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody></table></div>}
-{registered && block.type === 'code' && <pre><code>{block.text}</code></pre>}
-{registered && block.type === 'cta' && <aside class="editorial-inline-cta"><div>{block.eyebrow && <p class="catalog-overline">{block.eyebrow}</p>}<h3>{block.title}</h3><p>{block.text}</p></div><a href={block.href}>{block.buttonLabel} <span aria-hidden="true">↗</span></a></aside>}
-{registered && block.type === 'note' && <aside class:list={['editorial-note', `editorial-note--${block.variant}`]} role="note">{block.title && <strong>{block.title}</strong>}<p>{block.text}</p></aside>}
-{registered && block.type === 'quote' && <blockquote class="editorial-quote"><p>{block.text}</p>{block.attribution && <cite>{block.attribution}</cite>}</blockquote>}
-{registered && block.type === 'steps' && <section class="editorial-steps">{block.title && <h3>{block.title}</h3>}<ol>{block.items.map((item) => <li><h4>{item.title}</h4><p>{item.text}</p></li>)}</ol></section>}
-{registered && block.type === 'checklist' && <section class="editorial-checklist">{block.title && <h3>{block.title}</h3>}<ul>{block.items.map((item) => <li><span aria-hidden="true">✓</span> {item}</li>)}</ul></section>}
-{registered && block.type === 'glossary' && <dl class="editorial-glossary">{block.items.map((item) => <div><dt>{item.term}</dt><dd>{item.definition}</dd></div>)}</dl>}
-{registered && block.type === 'timeline' && <ol class="editorial-timeline">{block.items.map((item) => <li>{item.date && <p class="catalog-overline">{item.date}</p>}<h3>{item.title}</h3><p>{item.description}</p></li>)}</ol>}
-{registered && block.type === 'sourceLinks' && <ul class="editorial-source-links">{block.items.map((item) => <li><a href={item.url}>{item.label} <span aria-hidden="true">↗</span></a></li>)}</ul>}
-{registered && block.type === 'documentList' && <ul class="editorial-document-list">{block.items.map((item) => <li>{item.url ? <a href={item.url}>{item.title}</a> : <strong>{item.title}</strong>}{item.description && <p>{item.description}</p>}</li>)}</ul>}
-{registered && block.type === 'statistics' && <dl class="editorial-statistics">{block.items.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>}
+{registered && <div class:list={['editorial-block', `editorial-block--${block.type}`]}>
+  {block.type === 'heading' && block.level <= 2 && <h2 id={headingId}>{block.text}</h2>}
+  {block.type === 'heading' && block.level === 3 && <h3 id={headingId}>{block.text}</h3>}
+  {block.type === 'heading' && block.level === 4 && <h4 id={headingId}>{block.text}</h4>}
+  {block.type === 'heading' && block.level === 5 && <h5 id={headingId}>{block.text}</h5>}
+  {block.type === 'heading' && block.level >= 6 && <h6 id={headingId}>{block.text}</h6>}
+  {block.type === 'paragraph' && <p>{block.text}</p>}
+  {block.type === 'list' && (block.ordered
+    ? <ol>{block.items.map((item) => <li>{item}</li>)}</ol>
+    : <ul>{block.items.map((item) => <li>{item}</li>)}</ul>)}
+  {block.type === 'table' && <div class="editorial-table-wrap"><table><thead><tr>{block.headers.map((cell) => <th scope="col">{cell}</th>)}</tr></thead><tbody>{block.rows.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody></table></div>}
+  {block.type === 'code' && <pre><code>{block.text}</code></pre>}
+  {block.type === 'cta' && <aside class="editorial-inline-cta"><div>{block.eyebrow && <p class="catalog-overline">{block.eyebrow}</p>}<h3>{block.title}</h3><p>{block.text}</p></div><a href={block.href}>{block.buttonLabel} <span aria-hidden="true">↗</span></a></aside>}
+  {block.type === 'note' && <aside class:list={['editorial-note', `editorial-note--${block.variant}`]} role="note">{block.title && <strong>{block.title}</strong>}<p>{block.text}</p></aside>}
+  {block.type === 'quote' && <blockquote class="editorial-quote"><p>{block.text}</p>{block.attribution && <cite>{block.attribution}</cite>}</blockquote>}
+  {block.type === 'steps' && <section class="editorial-steps">{block.title && <h3>{block.title}</h3>}<ol>{block.items.map((item) => <li><h4>{item.title}</h4><p>{item.text}</p></li>)}</ol></section>}
+  {block.type === 'checklist' && <section class="editorial-checklist">{block.title && <h3>{block.title}</h3>}<ul>{block.items.map((item) => <li><span aria-hidden="true">✓</span> {item}</li>)}</ul></section>}
+  {block.type === 'glossary' && <dl class="editorial-glossary">{block.items.map((item) => <div><dt>{item.term}</dt><dd>{item.definition}</dd></div>)}</dl>}
+  {block.type === 'timeline' && <ol class="editorial-timeline">{block.items.map((item) => <li>{item.date && <p class="catalog-overline">{item.date}</p>}<h3>{item.title}</h3><p>{item.description}</p></li>)}</ol>}
+  {block.type === 'sourceLinks' && <ul class="editorial-source-links">{block.items.map((item) => <li><a href={item.url}>{item.label} <span aria-hidden="true">↗</span></a></li>)}</ul>}
+  {block.type === 'documentList' && <ul class="editorial-document-list">{block.items.map((item) => <li>{item.url ? <a href={item.url}>{item.title}</a> : <strong>{item.title}</strong>}{item.description && <p>{item.description}</p>}</li>)}</ul>}
+  {block.type === 'statistics' && <dl class="editorial-statistics">{block.items.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>}
+</div>}

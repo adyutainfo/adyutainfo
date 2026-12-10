@@ -113,11 +113,11 @@
 - Consumes YAML block data validated by the existing content schema.
 - Produces consistent block spacing and semantic markup for articles, guides, and training details.
 
-- [ ] **Step 1: Add failing assertions** that representative block types render shared spacing/typography classes and safely handle empty optional fields.
-- [ ] **Step 2: Run focused block tests** and confirm the intended failures.
-- [ ] **Step 3: Refactor block presentation** to use existing registry/renderer patterns, preserving all block types and content data. Do not add a new collection or presentation markup to content files.
-- [ ] **Step 4: Run `npm test` and the content validators** (`check-frontmatter-integrity`, `check-content-blocks`, `check-content-relations`).
-- [ ] **Step 5: Commit** with `style: align content blocks with visual system`.
+- [x] **Step 1: Add failing assertions** that representative block types render shared spacing/typography classes and safely handle empty optional fields.
+- [x] **Step 2: Run focused block tests** and confirm the intended failures.
+- [x] **Step 3: Refactor block presentation** to use existing registry/renderer patterns, preserving all block types and content data. Do not add a new collection or presentation markup to content files.
+- [x] **Step 4: Run `npm test` and the content validators** (`check-frontmatter-integrity`, `check-content-blocks`, `check-content-relations`).
+- [x] **Step 5: Commit** with `style: align content blocks with visual system`.
 
 ### Task 5: Migrate page-level visual compositions
 
@@ -157,6 +157,6 @@
 - [x] Stage 2 — Visual system contract.
 - [x] Stage 3 — Shared primitives and cards.
 - [x] Stage 4 — Shared layout shell.
-- [ ] Stage 5 — Block rendering.
+- [x] Stage 5 — Block rendering.
 - [ ] Stage 6 — Page-level migration.
 - [ ] Stage 7 — Final visual QA.
