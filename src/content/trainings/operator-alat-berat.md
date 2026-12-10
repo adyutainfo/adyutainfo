@@ -2,7 +2,7 @@
 id: 47
 ulid: "01M9C1K400000000000000001F"
 title: "Pelatihan Operator Alat Berat"
-draft: true
+draft: false
 categorySlug: "PAA"
 description: "Pelatihan Operator Alat Berat untuk memahami pengoperasian unit secara aman dan kompeten. Materi mencakup excavator, bulldozer, wheel loader, motor grader, roller, dump truck, pemeriksaan harian, teknik operasi, produktivitas, dan pengendalian risiko sesuai jenis unit serta standar kompetensi."
 excerpt: "Pembinaan operator alat berat yang menghubungkan kompetensi teknis pengoperasian dengan K3: mulai dari pemeriksaan unit, persiapan lokasi, pengendalian blind spot, teknik kerja sesuai fungsi alat, hingga parkir, perawatan harian, dan pelaporan."
