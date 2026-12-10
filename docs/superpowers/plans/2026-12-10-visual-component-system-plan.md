@@ -94,11 +94,11 @@
 - Consumes shared primitive classes from Tasks 1–2.
 - Preserves the existing `SiteLayout` props and SEO output.
 
-- [ ] **Step 1: Add failing structure assertions** for shell landmarks, skip-link visibility, navigation state classes, footer grouping, and CTA focus state.
-- [ ] **Step 2: Run the focused test** and confirm failure where the current shell lacks the desired contract.
-- [ ] **Step 3: Update header/footer markup and CSS** for consistent container rhythm, responsive navigation layout, accessible states, and editorial surface hierarchy. Do not move content fetching or alter SEO behavior in this task.
-- [ ] **Step 4: Run `npm test` and `npm run build`**; inspect representative homepage, program, schedule, article, and detail output for H1/SEO/link regressions.
-- [ ] **Step 5: Commit** with `style: refine shared site layout`.
+- [x] **Step 1: Add failing structure assertions** for shell landmarks, skip-link visibility, navigation state classes, footer grouping, and CTA focus state.
+- [x] **Step 2: Run the focused test** and confirm failure where the current shell lacks the desired contract.
+- [x] **Step 3: Update header/footer markup and CSS** for consistent container rhythm, responsive navigation layout, accessible states, and editorial surface hierarchy. Do not move content fetching or alter SEO behavior in this task.
+- [x] **Step 4: Run `npm test` and `npm run build`**; inspect representative homepage, program, schedule, article, and detail output for H1/SEO/link regressions.
+- [x] **Step 5: Commit** with `style: refine shared site layout`.
 
 ### Task 4: Align block rendering with the component system
 
@@ -156,7 +156,7 @@
 - [x] Stage 1 — Implementation plan created and approved.
 - [x] Stage 2 — Visual system contract.
 - [x] Stage 3 — Shared primitives and cards.
-- [ ] Stage 4 — Shared layout shell.
+- [x] Stage 4 — Shared layout shell.
 - [ ] Stage 5 — Block rendering.
 - [ ] Stage 6 — Page-level migration.
 - [ ] Stage 7 — Final visual QA.

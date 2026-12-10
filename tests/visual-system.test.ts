@@ -7,6 +7,7 @@ const globalStyles = readFileSync('src/styles/global.css', 'utf8');
 const catalogStyles = readFileSync('src/styles/catalog.css', 'utf8');
 const programCard = readFileSync('src/components/shared/ProgramCard.astro', 'utf8');
 const scheduleCard = readFileSync('src/components/shared/ScheduleCard.astro', 'utf8');
+const siteLayout = readFileSync('src/layouts/SiteLayout.astro', 'utf8');
 
 test('visual tokens expose the shared safety editorial contract', () => {
   for (const token of [
@@ -48,4 +49,20 @@ test('shared cards expose stable interactive and state contracts', () => {
   assert.match(scheduleCard, /class="schedule-card group"/);
   assert.match(scheduleCard, /class="schedule-status schedule-status-\$\{status\}"/);
   assert.match(scheduleCard, /class="schedule-card-link"/);
+});
+
+test('site layout exposes the shared shell landmarks', () => {
+  assert.match(siteLayout, /<a class="catalog-skip" href="#konten">/);
+  assert.match(siteLayout, /<header class="catalog-header">/);
+  assert.match(siteLayout, /<nav class="catalog-nav"[^>]*data-navigation/);
+  assert.match(siteLayout, /class="catalog-header-cta"/);
+  assert.match(siteLayout, /class="[^"]*catalog-footer-main[^"]*"/);
+  assert.match(siteLayout, /class="catalog-footer-column"/);
+});
+
+test('site shell interactions expose focused and motion-safe states', () => {
+  assert.match(catalogStyles, /\.catalog-skip:focus\{/);
+  assert.match(catalogStyles, /\.catalog-header-cta:focus-visible/);
+  assert.match(catalogStyles, /\.catalog-nav a:focus-visible/);
+  assert.match(catalogStyles, /\.catalog-header\{[^}]*box-shadow:/);
 });
