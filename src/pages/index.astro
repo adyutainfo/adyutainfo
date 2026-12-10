@@ -85,14 +85,11 @@ const structuredData = createPageGraph({
             </div>
             <div class="hero-note"><span class="note-mark" aria-hidden="true">✓</span><span>Informasi program dan layanan langsung dari tim Adyuta.</span></div>
           </div>
-          <div class="hero-visual" aria-label="Informasi perusahaan">
+          <div class="hero-visual">
+            <img src="/images/hero-pelatihan-k3.webp" alt="Instruktur memandu safety briefing pelatihan K3 bersama peserta yang mengenakan alat pelindung diri" width="1536" height="1024" />
+            <div class="visual-overlay" aria-hidden="true"></div>
             <div class="visual-topline"><span>ADYUTA / HSE</span><span>CILEGON · BANTEN</span></div>
-            <div class="visual-mark"><span>ABM</span><i></i></div>
-            <p class="visual-kicker">SAFETY. COMPETENCE. PROGRESS.</p>
-            <div class="visual-bottom">
-              <span>Pelatihan<br />& Konsultansi</span>
-              <span class="visual-arrow" aria-hidden="true">↗</span>
-            </div>
+            <div class="visual-caption"><span>Safety briefing</span><span class="visual-arrow" aria-hidden="true">↗</span></div>
           </div>
         </div>
         <div class="hero-band"><div class="container band-inner"><span>BERORIENTASI PADA KOMPETENSI</span><span>KESELAMATAN KERJA</span><span>MITRA PENGEMBANGAN SDM</span></div></div>
@@ -268,17 +265,15 @@ const structuredData = createPageGraph({
   .text-link span, .underlined-link span { margin-left: 8px; color: #d96c12; }
   .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 32px; color: #647184; font-size: 16px; }
   .note-mark { display: grid; width: 19px; height: 19px; place-items: center; border-radius: 50%; background: #e4efe9; color: #23664c; font-weight: 800; }
-  .hero-visual { position: relative; min-height: 420px; overflow: hidden; padding: 28px; border-radius: 12px; background: radial-gradient(circle at 80% 18%, #34455b 0, transparent 35%), linear-gradient(145deg, #17263a, #0d1727 72%); color: #fff; box-shadow: 0 28px 65px #18243824; }
-  .hero-visual::before, .hero-visual::after { position: absolute; content: ""; border: 1px solid #ffffff17; border-radius: 50%; }
+  .hero-visual { position: relative; min-height: 420px; overflow: hidden; border-radius: 12px; background: #17263a; color: #fff; box-shadow: 0 28px 65px #18243824; isolation: isolate; }
+  .hero-visual img { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% center; }
+  .visual-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #101d2dcc 0%, #101d2d80 27%, #101d2d12 70%), linear-gradient(145deg, #17263a52, #f0781c1c); }
+  .hero-visual::before, .hero-visual::after { position: absolute; content: ""; border: 1px solid #ffffff35; border-radius: 50%; pointer-events: none; }
   .hero-visual::before { width: 360px; height: 360px; right: -95px; top: 54px; }
   .hero-visual::after { width: 250px; height: 250px; right: -40px; top: 110px; }
-  .visual-topline, .visual-bottom { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 20px; }
+  .visual-topline, .visual-caption { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 20px; }
   .visual-topline { color: #b9c4d1; font: 700 9px var(--font-body); letter-spacing: .14em; }
-  .visual-mark { position: relative; z-index: 1; display: flex; align-items: center; gap: 16px; margin-top: 100px; }
-  .visual-mark span { color: #fff; font: 800 clamp(70px, 9vw, 112px)/.9 var(--font-display); letter-spacing: -.09em; }
-  .visual-mark i { width: 9px; height: 88px; background: #f78828; transform: skew(-20deg); }
-  .visual-kicker { position: relative; z-index: 1; margin-top: 22px; color: #f5a15a; font: 700 9px var(--font-body); letter-spacing: .2em; }
-  .visual-bottom { align-items: end; margin-top: 58px; color: #d7dee7; font: 650 13px/1.5 var(--font-body); }
+  .visual-caption { position: absolute; right: 28px; bottom: 27px; left: 28px; align-items: center; border-top: 1px solid #ffffff55; padding-top: 18px; color: #fff; font: 800 13px var(--font-body); letter-spacing: .12em; text-transform: uppercase; }
   .visual-arrow { color: #f78828; font-size: 30px; }
   .hero-band { border-top: 1px solid #e5e9ee; background: #fff; }
   .band-inner { display: flex; justify-content: space-between; gap: 24px; padding-block: 20px; color: #788496; font-size: 9px; font-weight: 800; letter-spacing: .14em; }
@@ -377,8 +372,7 @@ const structuredData = createPageGraph({
     h1 { font-size: clamp(42px, 11vw, 58px); }
     .hero-description { font-size: 16px; }
     .hero-visual { min-height: 340px; }
-    .visual-mark { margin-top: 76px; }
-    .visual-bottom { margin-top: 42px; }
+    .hero-visual img { object-position: 72% center; }
     .band-inner { flex-wrap: wrap; justify-content: center; text-align: center; gap: 10px 22px; font-size: 8px; }
     .section { padding-block: 70px; }
     .section-heading { display: block; }
