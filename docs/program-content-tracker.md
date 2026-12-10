@@ -7,6 +7,17 @@ Dokumen kerja untuk melengkapi konten 28 program pelatihan pada `src/content/tra
 
 Status pada dokumen ini adalah status pekerjaan editorial, bukan klaim bahwa program telah diverifikasi atau disertifikasi oleh Adyuta.
 
+## Snapshot status terbaru
+
+Snapshot ini diperbarui setelah validasi build pada 10 Desember 2026:
+
+- **2 program menjadi referensi lengkap:** Calon Ahli K3 Listrik dan Calon Ahli K3 Umum.
+- **3 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, dan Operator Boiler Kelas I. Ketiganya masih memiliki `contentStatus: needs-review`.
+- **23 program belum memenuhi baseline lengkap** dalam dokumen ini, walaupun sebagian record sudah `draft: false` dan dapat tampil di situs.
+- **24 record sudah terbit secara teknis** (`draft: false`) dan **4 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
+
+Dengan definisi tracking ini, konten disebut **selesai** hanya jika struktur baseline terpenuhi, riset dan review fakta selesai, klaim kritis memiliki sumber, dan `contentStatus` dapat dinaikkan setelah pemeriksaan editorial. `draft: false` hanya berarti record boleh dirender sebagai halaman publik.
+
 ## Aturan kerja wajib
 
 Setiap program harus melalui riset web terlebih dahulu sebelum copy diterbitkan atau diperbarui. Riset harus dimulai dari sumber resmi dan sumber primer yang relevan, terutama JDIH Kemnaker, peraturan pemerintah, SKKNI/Kepmenaker, dokumen regulator, dan dokumen resmi penyelenggara jika tersedia.
@@ -78,15 +89,16 @@ Setiap record yang dinyatakan lengkap minimal memiliki hal berikut, dengan isi y
 Keterangan status:
 
 - `REFERENSI-LENGKAP`: dipakai sebagai baseline struktur dan kedalaman, tetapi tetap wajib review fakta sebelum dinyatakan `verified`.
+- `TERBIT-REVIEW-LANJUT`: halaman sudah terbit dan materi sudah diperkaya, tetapi masih menunggu review fakta/editorial sebelum dianggap selesai.
 - `ANTRIAN-RISET`: belum boleh diperlakukan sebagai konten final; lakukan riset bidang terlebih dahulu.
 
 | No | ID | File | Program | Bidang | Status saat ini | Status tracking | Fokus konten yang harus ada |
 | ---: | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | 24 | `calon-ahli-k3-listrik.md` | Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI | Listrik | needs-review | REFERENSI-LENGKAP | Regulasi K3 listrik, instalasi, proteksi, pembumian, pemeriksaan/pengujian, risiko, batas kewenangan |
 | 2 | 25 | `calon-ahli-k3-umum.md` | Pelatihan Calon Ahli K3 Umum | Umum | editorial | REFERENSI-LENGKAP | Peran Ahli K3, pengawasan lintas bidang, pemeriksaan, laporan, SMK3, penunjukan, evaluasi |
-| 3 | 48 | `juru-ikat-rigger.md` | Pelatihan Juru Ikat (Rigger) | PAA | needs-review | ANTRIAN-RISET | Pemilihan sling/alat bantu, WLL/SWL, inspeksi, aba-aba, lifting plan, logbook, Permenaker 8/2020 |
-| 4 | 47 | `operator-alat-berat.md` | Pelatihan Operator Alat Berat | PAA | needs-review | ANTRIAN-RISET | Klasifikasi alat, inspeksi, kapasitas, stabilitas, blind spot, operasi, pemeliharaan, kualifikasi operator |
-| 5 | 26 | `operator-boiler-kelas-i.md` | Pelatihan Operator Boiler Kelas I | PUBT | needs-review | RISET-DAN-REVISI | Permenaker 4/2025, kelas operator, kapasitas uap, persyaratan dan lisensi, 60 JP atau penyesuaian kebutuhan, materi pembinaan, SKKNI dan mekanisme transisi Pasal 11, jumlah operator, bahaya operasi boiler, tugas dan logbook |
+| 3 | 48 | `juru-ikat-rigger.md` | Pelatihan Juru Ikat (Rigger) | PAA | needs-review | TERBIT-REVIEW-LANJUT | Pemilihan sling/alat bantu, WLL, inspeksi, aba-aba, lifting plan, logbook, Permenaker 8/2020, SKKNI 2024, KKNI 2025 |
+| 4 | 47 | `operator-alat-berat.md` | Pelatihan Operator Alat Berat | PAA | needs-review | TERBIT-REVIEW-LANJUT | Klasifikasi alat, inspeksi, kapasitas, stabilitas, blind spot, operasi, pemeliharaan, dump truck, standar sektor |
+| 5 | 26 | `operator-boiler-kelas-i.md` | Pelatihan Operator Boiler Kelas I | PUBT | needs-review | TERBIT-REVIEW-LANJUT | Permenaker 4/2025, kelas operator, kapasitas uap, persyaratan dan lisensi, alokasi 60 JP atau penyesuaian kebutuhan, materi pembinaan, transisi Pasal 11, jumlah operator, bahaya operasi boiler, tugas dan logbook |
 | 6 | 27 | `operator-boiler-kelas-ii.md` | Pelatihan Operator Boiler Kelas II | PUBT | editorial | ANTRIAN-RISET | Ruang lingkup kelas II, operasi aman, batas kapasitas/kewenangan, inspeksi, pemeliharaan, proteksi tekanan, dokumen operasi |
 | 7 | 51 | `operator-crane-kelas-i.md` | Pelatihan Operator Crane Kelas I | PAA | needs-review | ANTRIAN-RISET | Jenis crane, load chart, stabilitas, inspeksi, komunikasi, lifting plan, kondisi cuaca, pemeriksaan dan lisensi |
 | 8 | 50 | `operator-crane-kelas-ii.md` | Pelatihan Operator Crane Kelas II | PAA | needs-review | ANTRIAN-RISET | Perbedaan kelas, kapasitas dan ruang kerja, operasi, inspeksi, sinyal, bahaya listrik/struktur, Permenaker 8/2020 |
