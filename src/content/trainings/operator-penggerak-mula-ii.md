@@ -69,7 +69,7 @@ faq:
   - question: "Apa yang dimaksud Operator Penggerak Mula kelas II?"
     answer: "Operator Penggerak Mula kelas II adalah operator K3 bidang Pesawat Tenaga dan Produksi yang berwenang mengoperasikan penggerak mula sesuai jenisnya dengan kapasitas sama dengan atau lebih kecil dari 214,47 HP."
   - question: "Apa saja peralatan yang termasuk penggerak mula?"
-    answer: "Permenaker Nomor 38 Tahun 2016 menyebut motor bakar, turbin, kincir angin, dan motor penggerak lainnya. Untuk operator penggerak mula yang diklasifikasikan kelas I dan II, cakupan jenisnya meliputi motor bakar, turbin uap, turbin air, dan turbin gas. Operator kincir angin memiliki ketentuan tersendiri dan tidak dibagi kelas I atau II."
+    answer: "Pasal 113 ayat (1) Permenaker Nomor 38 Tahun 2016 menyebut operator motor bakar, turbin uap, turbin air, turbin gas, dan kincir angin. Ayat (2) membagi operator menjadi Kelas II dan Kelas I, sedangkan ayat (3) mengecualikan operator kincir angin dari pembagian kelas tersebut. Jadi, operator Kelas II berlaku untuk jenis penggerak mula yang masuk klasifikasi kelas, bukan untuk kincir angin."
   - question: "Berapa batas kapasitas Operator Penggerak Mula kelas II?"
     answer: "Kelas II berwenang pada kapasitas sama dengan atau lebih kecil dari 214,47 HP. Kelas I berwenang pada kapasitas lebih dari 214,47 HP. Penentuan harus memperhatikan jenis dan kapasitas peralatan, bukan sekadar nama unit seperti genset."
   - question: "Apa persyaratan Operator Penggerak Mula kelas II?"
