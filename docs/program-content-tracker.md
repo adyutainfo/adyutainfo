@@ -9,10 +9,10 @@ Status pada dokumen ini adalah status pekerjaan editorial, bukan klaim bahwa pro
 
 ## Snapshot status terbaru
 
-Snapshot ini diperbarui setelah validasi build pada 10 Desember 2026.
+Snapshot riset dan pekerjaan editorial diperbarui pada 10 Desember 2026; perubahan konten belum dinyatakan lolos validasi build.
 
 - **2 program menjadi referensi lengkap:** Calon Ahli K3 Listrik dan Calon Ahli K3 Umum.
-- **18 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, Operator Crane Kelas II, Operator Crane Kelas III, Operator Forklift Kelas II, Operator Penggerak Mula Kelas I, Operator Penggerak Mula Kelas II, Operator PTP I, Operator PTP II, Petugas Damkar Kelas A, Petugas Damkar Kelas B, Petugas Damkar Kelas C, Petugas Damkar Kelas D, dan Petugas K3 Penyelamat Ruang Terbatas (Rescuer), dan Supervisi Perancah. Kedelapan belasnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
+- **18 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, Operator Crane Kelas II, Operator Crane Kelas III, Operator Forklift Kelas II, Operator Penggerak Mula Kelas I, Operator Penggerak Mula Kelas II, Operator PTP I, Operator PTP II, Petugas Damkar Kelas A, Petugas Damkar Kelas B, Petugas Damkar Kelas C, Petugas Damkar Kelas D, dan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) dan Supervisi Perancah. Kedelapan belasnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
 - **8 program belum memenuhi baseline lengkap** dalam dokumen ini, walaupun sebagian record sudah `draft: false` dan dapat tampil di situs.
 - **28 record sudah terbit secara teknis** (`draft: false`) dan **0 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
 
