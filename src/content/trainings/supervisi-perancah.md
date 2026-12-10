@@ -47,7 +47,7 @@ learningScope:
   - "Memberikan kontribusi kualitas hasil kerja."
   - "Identifikasi bahaya, penilaian risiko, inspeksi, dan pelaporan."
 prerequisites:
-  - "Dokumen PDF Program PBK Pengawas Scaffolding (KKNI Jenjang 5) yang diterbitkan Kemnaker pada Maret 2026 mencantumkan pendidikan minimal SMA/SMK sederajat, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani. Metadata halaman Proglat yang ditinjau pada 10 Desember 2026 menampilkan rentang usia 20–50 tahun dan tidak menampilkan persyaratan kesehatan; karena terdapat perbedaan antar-sumber resmi, persyaratan angkatan harus dikonfirmasi tertulis kepada penyelenggara."
+  - "Dokumen PDF Program PBK Pengawas Scaffolding (KKNI Jenjang 5) mencantumkan pendidikan minimal SMA/SMK sederajat, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani. Metadata halaman Proglat yang ditinjau pada 10 Desember 2026 menampilkan rentang usia 20–50 tahun dan tidak menampilkan persyaratan kesehatan; karena terdapat perbedaan antar-sumber resmi, persyaratan angkatan harus dikonfirmasi tertulis kepada penyelenggara."
   - "Program PBK Pengawas Scaffolding menggunakan SKKNI Nomor 46 Tahun 2022 dan tercatat sebagai KKNI Jenjang 5. Persyaratan peserta dalam dokumen program PBK merupakan acuan program tersebut, bukan otomatis persyaratan administratif setiap kelas yang ditawarkan Adyuta."
   - "Siapkan identitas, ijazah, bukti pengalaman kerja, dan dokumen kesehatan sesuai ketentuan penyelenggara. Persyaratan tambahan untuk asesmen atau sertifikasi harus dikonfirmasi secara tertulis."
 relatedTerms: ["perancah", "scaffolding", "pengawas-scaffolding", "supervisi-perancah", "k3-ketinggian", "inspeksi-perancah"]
@@ -60,7 +60,7 @@ faq:
   - question: "Berapa lama program Pengawas Scaffolding?"
     answer: "Program resmi PBK Kemnaker menetapkan 40 jam pelajaran, terdiri dari 15 JP teori dan 25 JP praktik. Jumlah hari pelaksanaan dapat berbeda sesuai pembagian jadwal penyelenggara."
   - question: "Apa persyaratan peserta Pengawas Scaffolding?"
-    answer: "Dokumen PDF Program PBK Kemnaker edisi Maret 2026 mencantumkan pendidikan minimal SMA/SMK sederajat, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani. Namun metadata halaman Proglat yang ditinjau pada 10 Desember 2026 menampilkan rentang usia 20–50 tahun dan tidak mencantumkan syarat kesehatan. Karena ada perbedaan antar-sumber resmi, persyaratan yang berlaku untuk angkatan tertentu perlu dikonfirmasi tertulis kepada penyelenggara sebelum pendaftaran."
+    answer: "Dokumen PDF Program PBK Kemnaker mencantumkan pendidikan minimal SMA/SMK sederajat, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani. Namun metadata halaman Proglat yang ditinjau pada 10 Desember 2026 menampilkan rentang usia 20–50 tahun dan tidak mencantumkan syarat kesehatan. Karena ada perbedaan antar-sumber resmi, persyaratan yang berlaku untuk angkatan tertentu perlu dikonfirmasi tertulis kepada penyelenggara sebelum pendaftaran."
   - question: "Apa saja materi utama Supervisi Perancah?"
     answer: "Materi terdiri dari sembilan unit kompetensi: membaca gambar kerja, memeriksa gambar kerja, mengidentifikasi jadwal, melaksanakan K3 scaffolding, komunikasi kerja, K3 bekerja di ketinggian, mengawasi operasi, memeriksa hasil pemasangan, dan kontribusi kualitas hasil kerja."
   - question: "Apakah Pengawas Scaffolding sama dengan Teknisi Perancah?"
