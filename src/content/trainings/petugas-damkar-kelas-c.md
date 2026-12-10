@@ -79,6 +79,8 @@ faq:
     answer: "Lampiran II Paket C mencantumkan 16 JP praktik pemadaman menggunakan APAR, hidran, dan penyelamatan. Jenis peralatan, lokasi, skenario, APD, dan pengawasan praktik perlu dikonfirmasi kepada penyelenggara."
   - question: "Apakah kursus Paket C otomatis menjadikan peserta anggota regu?"
     answer: "Tidak. Kursus dan sertifikat merupakan bagian dari persyaratan pembinaan, tetapi penunjukan sebagai anggota Regu Penanggulangan Kebakaran tetap dilakukan sesuai kebutuhan organisasi tempat kerja dan persyaratan Pasal 8 KEP.186/MEN/1999."
+  - question: "Siapa yang menerbitkan sertifikat kursus?"
+    answer: "Pasal 13 KEP.186/MEN/1999 menyebut sertifikat kursus ditandatangani Menteri atau pejabat yang ditunjuk. Konfirmasikan dokumen yang diterbitkan dan mekanisme penerbitannya kepada penyelenggara untuk angkatan yang diikuti."
   - question: "Apakah anggota regu boleh menangani semua kebakaran?"
     answer: "Tidak. Tindakan harus dibatasi pada kompetensi, prosedur, peralatan, dan kondisi yang aman. Jika api berkembang, jalur evakuasi terancam, terdapat potensi ledakan atau atmosfer berbahaya, atau sumber daya tidak memadai, regu harus mengutamakan evakuasi dan aktivasi bantuan sesuai rencana darurat."
   - question: "Apakah biaya dan fasilitas praktik sudah ditetapkan?"
@@ -147,7 +149,7 @@ contentBlocks:
     level: 2
     text: "Kurikulum Paket C — 60 JP"
   - type: paragraph
-    text: "Lampiran II KEP.186/MEN/1999 menetapkan Paket C sebanyak 60 jam pelajaran. Kurikulum menggabungkan regulasi, pencegahan, sistem proteksi, sarana evakuasi, pemeriksaan dan pemeliharaan, rencana tanggap darurat, praktik, serta evaluasi."
+    text: "Lampiran II KEP.186/MEN/1999 menetapkan Paket C sebanyak 60 jam pelajaran (JP), dengan satu JP berdurasi 45 menit atau setara 45 jam waktu pelajaran. Kurikulum menggabungkan regulasi, pencegahan, sistem proteksi, sarana evakuasi, pemeriksaan dan pemeliharaan, rencana tanggap darurat, praktik, serta evaluasi."
   - type: table
     headers: ["Materi Paket C", "Alokasi"]
     rows:
@@ -224,7 +226,9 @@ contentBlocks:
   - type: paragraph
     text: "Pasal 14 menyatakan kursus teknis penanggulangan kebakaran diselenggarakan oleh Perusahaan Jasa Pembinaan K3 yang telah ditunjuk Menteri atau pejabat yang ditunjuk. Penunjukan penyelenggara didasarkan pada kualifikasi tenaga ahli, instruktur, dan fasilitas penunjang."
   - type: paragraph
-    text: "Sebelum mendaftar, pastikan bukti Paket D, pemenuhan usia dan pendidikan, agenda 60 JP Paket C, praktik APAR/hidran dan penyelamatan, APD, instruktur, serta dokumen akhir dijelaskan secara tertulis."
+    text: "Pasal 13 menyatakan tenaga kerja yang telah mengikuti kursus teknis sesuai ketentuan berhak memperoleh sertifikat yang ditandatangani Menteri atau pejabat yang ditunjuk. Sertifikat kursus tersebut merupakan bukti mengikuti pembinaan, bukan surat penunjukan otomatis sebagai anggota Regu Penanggulangan Kebakaran; penunjukan personel tetap menjadi bagian dari pengorganisasian unit di tempat kerja."
+  - type: paragraph
+    text: "Sebelum mendaftar, pastikan bukti Paket D, pemenuhan usia dan pendidikan, agenda 60 JP Paket C, praktik APAR/hidran dan penyelamatan, APD, instruktur, status penunjukan penyelenggara, serta dokumen akhir dijelaskan secara tertulis."
   - type: heading
     level: 2
     text: "Pertanyaan yang sering diajukan"
