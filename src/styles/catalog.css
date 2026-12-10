@@ -161,7 +161,9 @@
 .editorial-faq details{padding:18px 20px;border:1px solid #e4e9ee;border-radius:8px;background:#fff}
 .editorial-faq summary{color:#17263a;font-size:14px;font-weight:800;cursor:pointer}
 .editorial-faq details p{margin:12px 0 0;color:#5c697a;font-size:13px;line-height:1.8}
+.editorial-fact-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .editorial-fact-grid .program-card{min-height:0}
+@media(max-width:700px){.editorial-fact-grid{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}.editorial-fact-grid .program-card{flex:0 0 min(82vw,300px);scroll-snap-align:start}}
 
 /* Contextual, program-specific footer */
 .catalog-footer-main{grid-template-columns:1fr 1.5fr 1.15fr 1.2fr 1.35fr}
