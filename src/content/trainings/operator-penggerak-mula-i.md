@@ -4,48 +4,67 @@ ulid: "01M9C1K400000000000000000W"
 title: "Pelatihan Operator Penggerak Mula Kelas I"
 draft: false
 categorySlug: "PTP"
-description: "Pelatihan Operator Penggerak Mula Kelas I membahas kualifikasi operator motor bakar dan turbin berkapasitas di atas 214,47 HP, persyaratan K3, pemeriksaan, sistem pengaman, pengendalian operasi, serta kewajiban operator menurut Permenaker 38 Tahun 2016."
-excerpt: "Pembinaan K3 untuk personel yang dipersiapkan mengoperasikan penggerak mula kelas I, memahami batas kewenangan, pengendalian energi, perlengkapan keselamatan, dan koordinasi dengan operator kelas II."
-definition: "Pelatihan Operator Penggerak Mula Kelas I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat atau peralatan penggerak mula sesuai klasifikasi dan kewenangannya, dengan memahami prinsip kerja, pemeriksaan, pengendalian parameter, pemeliharaan, serta prosedur keselamatan operasi."
+description: "Pelatihan Operator Penggerak Mula Kelas I membahas persyaratan operator, kewenangan mengoperasikan motor bakar dan turbin di atas 214,47 HP, pengawasan operator Kelas II, pemeriksaan, sistem pengaman, dan operasi aman berdasarkan Permenaker 38 Tahun 2016."
+excerpt: "Pembinaan K3 bagi personel yang dipersiapkan mengoperasikan penggerak mula berkapasitas lebih dari 214,47 HP sekaligus memahami pengawasan operator Kelas II, sistem proteksi, pemeriksaan, dan pengendalian kondisi abnormal."
+definition: "Pelatihan Operator Penggerak Mula Kelas I adalah pembinaan K3 bagi personel yang dipersiapkan mengoperasikan motor bakar atau turbin berkapasitas lebih dari 214,47 HP, mengendalikan risiko operasi, memeriksa perlengkapan pengaman, serta mengawasi dan membimbing operator Kelas II sesuai Permenaker 38 Tahun 2016."
 glossary:
   - term: "Penggerak Mula"
-    definition: "Mesin atau pesawat yang mengubah energi menjadi tenaga mekanis untuk menggerakkan peralatan atau sistem kerja."
+    definition: "Pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin, misalnya motor bakar dan turbin."
+  - term: "Motor Bakar"
+    definition: "Mesin yang mengubah energi hasil pembakaran bahan bakar menjadi tenaga mekanik, antara lain melalui gerak bolak-balik piston atau putaran."
+  - term: "Turbin"
+    definition: "Mesin berputar yang mengubah energi fluida, seperti uap, air, atau gas, menjadi energi mekanik pada poros."
+  - term: "Kapasitas Daya"
+    definition: "Besaran daya penggerak mula yang menjadi dasar penentuan kewenangan operator Kelas I atau Kelas II menurut ketentuan yang berlaku."
+  - term: "Regulator"
+    definition: "Perangkat pengatur kerja penggerak mula, termasuk pengendalian putaran agar mesin bekerja dalam batas yang ditetapkan."
+  - term: "Overspeed"
+    definition: "Kondisi putaran mesin melampaui batas aman atau batas yang ditetapkan pabrikan sehingga dapat merusak peralatan dan membahayakan pekerja."
   - term: "Pemeriksaan Praoperasi"
-    definition: "Pemeriksaan kondisi dan fungsi peralatan sebelum dioperasikan untuk menemukan ketidaksesuaian."
-  - term: "Parameter Operasi"
-    definition: "Besaran kerja seperti tekanan, temperatur, putaran, atau indikator lain yang harus dipantau dalam batas aman."
+    definition: "Pengecekan kondisi dan kemampuan kerja pesawat, alat pengaman, serta perlengkapan sebelum mesin dijalankan."
+  - term: "Penghenti Darurat"
+    definition: "Perangkat untuk menghentikan operasi ketika terjadi keadaan darurat, yang harus dapat dijangkau dan digunakan sesuai rancangan serta prosedur."
+  - term: "Energi Tersimpan"
+    definition: "Energi yang masih tersisa pada sistem setelah mesin dihentikan, misalnya tekanan, panas, putaran, listrik, atau energi fluida."
+  - term: "Lisensi K3"
+    definition: "Lisensi yang diterbitkan melalui mekanisme instansi berwenang sebagai persyaratan kewenangan operator sesuai peraturan, bukan bukti yang otomatis diperoleh hanya dengan mengikuti pelatihan."
 audience:
-  - "Tenaga kerja yang dipersiapkan mengoperasikan motor bakar atau turbin sebagai penggerak mula dengan kapasitas di atas 214,47 HP."
-  - "Operator genset industri, mesin penggerak, turbin uap, turbin air, dan turbin gas yang memerlukan pemahaman K3 sesuai ruang lingkup tugasnya."
-  - "Personel utility, engineering, maintenance, dan operasional yang bertanggung jawab atas pengoperasian penggerak mula."
-  - "Perusahaan yang perlu memastikan kualifikasi operator sesuai jenis dan kapasitas penggerak mula serta kebutuhan pengoperasian."
+  - "Tenaga kerja yang dipersiapkan menjadi operator motor bakar, turbin uap, turbin air, atau turbin gas dengan kapasitas lebih dari 214,47 HP."
+  - "Operator berpengalaman yang perlu memahami persyaratan, kewenangan, dan tanggung jawab Operator Penggerak Mula Kelas I."
+  - "Operator Kelas II yang sedang dipersiapkan mengikuti proses peningkatan kelas sesuai persyaratan pengalaman dan uji operator."
+  - "Personel utility, power house, engineering, dan operasi fasilitas industri yang berkoordinasi dengan pengoperasian penggerak mula."
+  - "Pengawas atau penanggung jawab operasional yang perlu memahami pengawasan dan pembimbingan operator Kelas II."
+  - "Perusahaan yang perlu memetakan kebutuhan operator berdasarkan jenis, kapasitas, dan konfigurasi instalasi penggerak mula."
 learningOutcomes:
-  - "Menjelaskan ruang lingkup Pesawat Tenaga dan Produksi serta ketentuan K3 yang berlaku."
-  - "Membedakan jenis penggerak mula, prinsip konversi energi menjadi tenaga mekanik, dan karakteristik operasi motor bakar serta turbin."
-  - "Menentukan batas kewenangan kelas I dan kelas II berdasarkan kapasitas 214,47 HP sesuai Permenaker Nomor 38 Tahun 2016."
-  - "Mengidentifikasi bahaya mekanis, termal, kebakaran, gas buang, kebisingan, getaran, listrik, dan energi tersimpan sesuai jenis peralatan."
-  - "Memahami fungsi fondasi, pelindung bagian bergerak, regulator, pembatas kecepatan, penghenti darurat, dan sistem kendali."
-  - "Melaksanakan pemeriksaan kondisi peralatan dan perlengkapan keselamatan sebelum operasi sesuai prosedur kerja."
-  - "Memahami kewajiban menghentikan peralatan dan melaporkan kerusakan atau kegagalan perlengkapan pengaman."
-  - "Memahami tanggung jawab operator kelas I untuk mengawasi, membimbing, dan berkoordinasi dengan operator kelas II."
+  - "Menjelaskan definisi, jenis, dan ruang lingkup penggerak mula dalam kelompok Pesawat Tenaga dan Produksi."
+  - "Menguraikan perbedaan prinsip kerja motor bakar, turbin uap, turbin air, dan turbin gas serta sistem bantu utamanya."
+  - "Menentukan batas kewenangan Kelas I, Kelas II, dan pengecualian operator kincir angin berdasarkan Pasal 113 dan Pasal 124 Permenaker 38 Tahun 2016."
+  - "Menafsirkan data kapasitas penggerak mula dari dokumen teknis yang relevan dan mengenali perlunya verifikasi jika data daya tidak jelas."
+  - "Mengidentifikasi bahaya mekanis, termal, kebakaran, gas buang, kebisingan, getaran, listrik, tekanan, dan energi tersimpan."
+  - "Menjelaskan fungsi fondasi, pelindung bagian bergerak, regulator, penghenti otomatis, pembatas kecepatan, penghenti darurat, dan sistem kendali."
+  - "Melakukan pemeriksaan praoperasi sesuai daftar periksa dan prosedur unit yang digunakan."
+  - "Menjelaskan pemantauan parameter operasi, respons awal terhadap kondisi abnormal, penghentian aman, dan pelaporan gangguan."
+  - "Menjelaskan batas peran operator dibanding teknisi yang melakukan pemasangan, perbaikan, pemeliharaan, dan modifikasi."
+  - "Melaksanakan tanggung jawab koordinasi, pengawasan, dan pembimbingan operator Kelas II sesuai kewenangan Kelas I."
 learningScope:
-  - "Dasar-dasar K3 dan peraturan perundang-undangan Pesawat Tenaga dan Produksi."
-  - "Definisi, ruang lingkup, dan jenis penggerak mula."
-  - "Motor bakar, turbin uap, turbin air, dan turbin gas."
-  - "Prinsip konversi energi menjadi tenaga mekanik dan karakteristik kapasitas penggerak mula."
-  - "Persyaratan fondasi, batas kapasitas, pelindung roda gaya, dan bagian yang bergerak."
-  - "Regulator, penghenti otomatis, pembatas kecepatan, penghenti darurat, dan sistem kendali."
-  - "Bahaya bahan bakar, gas buang, panas, kebisingan, getaran, listrik, serta energi tersimpan."
-  - "Pemeriksaan sebelum operasi, pemantauan selama operasi, dan pencatatan kondisi peralatan."
-  - "Pengendalian keadaan tidak aman, penghentian operasi, pelaporan gangguan, dan koordinasi kerja."
-  - "Kewenangan dan kewajiban Operator Penggerak Mula kelas I serta hubungan kerja dengan kelas II."
+  - "Dasar K3, ruang lingkup Permenaker 38 Tahun 2016, dan kedudukan penggerak mula dalam Pesawat Tenaga dan Produksi."
+  - "Definisi dan klasifikasi motor bakar, turbin uap, turbin air, turbin gas, serta kincir angin yang memiliki ketentuan operator tersendiri."
+  - "Prinsip konversi energi, aliran tenaga ke poros penggerak, karakteristik daya, putaran, dan beban."
+  - "Komponen utama dan sistem bantu: bahan bakar, udara masuk, pelumasan, pendinginan, gas buang, governor/regulator, kopling, dan sistem kendali sesuai tipe mesin."
+  - "Persyaratan teknis penggerak mula: fondasi, kapasitas daya, perlindungan roda gaya dan bagian bergerak, regulator, penghenti otomatis, pembatas kecepatan, serta penghenti darurat."
+  - "Identifikasi bahaya mekanis, panas, kebakaran, ledakan, gas buang, kebisingan, getaran, listrik, tekanan, dan energi tersimpan."
+  - "Pemeriksaan praoperasi, pembacaan indikator, pemantauan parameter, pencatatan kondisi, dan pemeriksaan setelah operasi sesuai instruksi pabrikan serta prosedur tempat kerja."
+  - "Urutan persiapan, start, operasi normal, penghentian normal, dan penghentian darurat sesuai prosedur khusus tiap jenis penggerak mula."
+  - "Penanganan indikasi abnormal seperti getaran atau temperatur tidak normal, kebocoran, tekanan/putaran di luar batas, kegagalan sistem pelumasan atau pendinginan, dan gangguan alat pengaman."
+  - "Isolasi sumber energi dan pengamanan mesin untuk pekerjaan perbaikan; pembagian tanggung jawab operator dan teknisi K3 bidang Pesawat Tenaga dan Produksi."
+  - "Kewenangan Kelas I, peningkatan dari Kelas II, pengawasan dan pembimbingan operator Kelas II, serta kebutuhan jumlah operator menurut Lampiran Permenaker 38 Tahun 2016."
 prerequisites:
   - "Pasal 114 ayat (2) Permenaker Nomor 38 Tahun 2016 menetapkan persyaratan Operator Penggerak Mula kelas I: pendidikan minimal SLTA/sederajat dan/atau pengalaman paling sedikit 5 tahun membantu pengoperasian di bidangnya; sehat menurut keterangan dokter; berumur paling rendah 23 tahun; dan memiliki Lisensi K3."
   - "Kualifikasi kelas I ditujukan untuk penggerak mula dengan kapasitas lebih dari 214,47 HP. Pastikan jenis peralatan dan kapasitas aktualnya sebelum menentukan kelas operator."
   - "Persyaratan formal operator dan lisensi perlu dibedakan dari persyaratan pendaftaran pembinaan. Konfirmasikan dokumen administrasi yang berlaku untuk angkatan dan jalur penerbitan lisensi."
   - "Siapkan identitas, ijazah dan/atau bukti pengalaman kerja, surat keterangan sehat, serta dokumen lain sesuai ketentuan yang diminta penyelenggara dan instansi berwenang."
 relatedTerms: ["pesawat-tenaga-produksi", "penggerak-mula", "motor-bakar", "turbin", "genset", "operator-penggerak-mula", "k3"]
-contentStatus: "editorial"
+contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud Operator Penggerak Mula kelas I?"
     answer: "Operator Penggerak Mula kelas I adalah operator K3 bidang Pesawat Tenaga dan Produksi yang berwenang mengoperasikan penggerak mula sesuai jenisnya dengan kapasitas lebih dari 214,47 HP serta mengawasi dan membimbing operator kelas II."
@@ -210,6 +229,41 @@ contentBlocks:
     text: "Permenaker Nomor 38 Tahun 2016 menetapkan persyaratan, kewenangan, dan kewajiban operator, tetapi tidak menetapkan satu durasi hari atau satu harga komersial yang berlaku untuk semua penyelenggara. Karena itu, jadwal, jumlah jam, metode, fasilitas, unit praktik, instruktur, dan biaya kelas Adyuta perlu dikonfirmasi berdasarkan kalender dan penawaran angkatan."
   - type: heading
     level: 2
+    text: "Membaca kapasitas dan menentukan kelas operator"
+  - type: paragraph
+    text: "Penentuan kelas tidak cukup hanya melihat nama peralatan atau fungsi akhirnya. Periksa identitas penggerak mula, jenis mesin, pelat nama, manual pabrikan, dan dokumen teknis yang menunjukkan kapasitas dayanya. Untuk unit generator set, jangan langsung menyamakan kapasitas keluaran generator dalam kVA dengan kapasitas daya motor penggerak dalam HP; keduanya merupakan besaran dan komponen yang berbeda. Jika data daya tidak tersedia, berbeda antar dokumen, atau satuannya tidak jelas, minta verifikasi teknis sebelum menetapkan kelas operator."
+  - type: table
+    headers: ["Kondisi penggerak mula", "Kebutuhan operator menurut Lampiran Permenaker 38/2016"]
+    rows:
+      - ["Sampai dengan 214,47 HP", "1 operator Kelas II"]
+      - ["Lebih dari 214,47 HP", "1 operator Kelas II dan 1 operator Kelas I"]
+      - ["Kincir angin", "1 operator nonkelas"]
+  - type: paragraph
+    text: "Tabel tersebut merujuk pada Tabel E Lampiran Permenaker 38 Tahun 2016 tentang jumlah dan kualifikasi operator Pesawat Tenaga dan Produksi. Kebutuhan personel di tempat kerja tetap perlu dicocokkan dengan konfigurasi instalasi, pola operasi, dan ketentuan pengawasan yang berlaku; jangan mengasumsikan satu operator Kelas I menggantikan kebutuhan operator Kelas II."
+  - type: heading
+    level: 2
+    text: "Pengendalian operasi dan kondisi abnormal"
+  - type: paragraph
+    text: "Pemeriksaan dan pengoperasian harus mengikuti manual pabrikan, instruksi kerja, serta prosedur perusahaan. Daftar pemeriksaan tidak dapat disamaratakan untuk seluruh motor bakar dan turbin, tetapi dapat mencakup kondisi fondasi dan baut, pelindung bagian bergerak, kebocoran, sistem bahan bakar, pelumasan dan pendinginan, jalur gas buang, indikator, alarm, regulator, pembatas kecepatan, dan fungsi penghenti darurat sesuai jenis unit."
+  - type: list
+    ordered: false
+    items:
+      - "Pastikan area kerja aman, akses dan ventilasi memadai, serta tidak ada orang atau benda pada area berbahaya sebelum mesin dijalankan."
+      - "Periksa indikator, level fluida, kebocoran, sambungan, pelindung, dan perangkat pengaman sesuai daftar periksa unit."
+      - "Pantau tekanan, temperatur, putaran, getaran, suara, dan indikator lain yang ditentukan pabrikan selama operasi."
+      - "Hentikan operasi sesuai prosedur jika muncul alarm kritis, kebocoran, getaran atau temperatur tidak normal, putaran berlebih, atau kegagalan alat pengaman."
+      - "Catat kondisi, tindakan awal, dan laporkan gangguan kepada atasan atau personel teknis yang berwenang."
+  - type: note
+    variant: warning
+    title: "Operator bukan teknisi perbaikan"
+    text: "Permenaker 38 Tahun 2016 membedakan fungsi operator dan teknisi K3 bidang Pesawat Tenaga dan Produksi. Operator bertanggung jawab atas pengoperasian aman dan pemeriksaan praoperasi; pemasangan, pemeliharaan, perbaikan, serta modifikasi merupakan pekerjaan teknisi yang memiliki kompetensi dan kewenangan sesuai ketentuan. Saat perbaikan, tenaga penggerak harus dimatikan, alat pengontrol dikunci, dan tanda larangan pengoperasian dipasang sampai pekerjaan selesai serta peralatan dinyatakan aman."
+  - type: heading
+    level: 2
+    text: "Peran pengawasan Kelas I"
+  - type: paragraph
+    text: "Kewenangan Kelas I bukan hanya batas daya di atas 214,47 HP. Pasal 124 ayat (1) juga memberi tanggung jawab mengawasi dan membimbing kegiatan operator Kelas II. Dalam praktik organisasi kerja, tanggung jawab ini perlu diterjemahkan menjadi pembagian tugas yang jelas, komunikasi kondisi unit, kepatuhan pada prosedur, serah terima operasi, pelaporan ketidaksesuaian, dan eskalasi gangguan. Pengawasan tersebut tidak menghapus kewajiban setiap operator untuk bekerja sesuai lisensi dan batas kewenangannya."
+  - type: heading
+    level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: heading
     level: 3
@@ -246,6 +300,8 @@ contentBlocks:
       - label: "Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016"
       - label: "Naskah resmi Permenaker Nomor 38 Tahun 2016 (PDF JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf"
+      - label: "Lampiran Permenaker 38 Tahun 2016 — Tabel E jumlah dan kualifikasi operator (PDF resmi JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf"
       - label: "Permenaker PER.04/MEN/1985 — status tidak berlaku dan riwayat pencabutan (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1433/peraturan-menaker-nomor-4-tahun-1985"
