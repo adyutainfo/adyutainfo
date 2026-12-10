@@ -12,19 +12,20 @@ const canonical = new URL('/pelatihan/', site.domain).href;
 const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Program Pelatihan', item: canonical }], primaryEntity: createItemList(programs.map((program) => ({ name: program.title, url: new URL('/pelatihan/' + program.slug + '/', site.domain).href })), canonical + '#programs') });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph}>
-  <section class="catalog-hero">
+  <div class="program-catalog-page">
+  <section class="catalog-hero program-catalog-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Program Pelatihan</p>
       <p class="catalog-overline">KATALOG PROGRAM / ADYUTA</p>
       <h1>Temukan program yang sesuai dengan kebutuhan kompetensi Anda.</h1>
       <p class="catalog-lead">Daftar program dihimpun dari jadwal pelatihan 2027 yang tersedia. Pilih program untuk melihat tanggal pelaksanaan dan informasi yang tercatat.</p>
-      <div class="catalog-hero-stats"><span><strong>{programs.length}</strong> program tercatat</span><span><strong>{categories.length}</strong> bidang program</span></div>
+      <div class="catalog-hero-stats"><span><strong>{programs.length}</strong> program tercatat</span><span><strong>{categories.length}</strong> bidang program</span><span><strong>2027</strong> kalender aktif</span></div>
     </div>
   </section>
   <section class="catalog-section">
     <div class="catalog-container">
       <div class="catalog-section-heading"><div><p class="catalog-overline">DAFTAR PROGRAM</p><h2>Program pelatihan</h2></div><p>Gunakan pencarian untuk menemukan program berdasarkan nama atau bidang.</p></div>
-      <div class="catalog-toolbar">
+      <div class="catalog-toolbar program-catalog-toolbar">
         <label class="catalog-search-label" for="program-search">Cari program</label>
         <input id="program-search" class="catalog-search" type="search"  autocomplete="off" />
         <span class="catalog-result-count" id="program-count">{programs.length} program</span>
@@ -53,4 +54,48 @@ const graph = createPageGraph({ url: canonical, title, description, pageType: 'C
       if (empty) empty.hidden = visible > 0;
     });
   </script>
+  </div>
 </SiteLayout>
+
+<style>
+  .program-catalog-page { overflow: clip; }
+  .program-catalog-page .program-catalog-hero { position: relative; border-bottom: 1px solid #d9e1e5; background: #eef2f3; }
+  .program-catalog-page .program-catalog-hero::after { position: absolute; right: max(24px, calc((100% - 1160px) / 2)); bottom: 30px; color: #d8e1e5; font: 800 clamp(90px, 14vw, 190px)/.75 var(--font-display); letter-spacing: -.1em; content: "03"; pointer-events: none; }
+  .program-catalog-page .program-catalog-hero .catalog-container { position: relative; z-index: 1; }
+  .program-catalog-page .catalog-breadcrumb { color: #647184; }
+  .program-catalog-page .catalog-hero h1 { max-width: 760px; }
+  .program-catalog-page .catalog-lead { max-width: 650px; }
+  .program-catalog-page .catalog-hero-stats { gap: 38px; }
+  .program-catalog-page .catalog-hero-stats span { min-width: 130px; padding-top: 12px; border-top: 1px solid #cbd5da; }
+  .program-catalog-page .catalog-hero-stats strong { font-size: 28px; }
+  .program-catalog-page .catalog-section { background: #fff; }
+  .program-catalog-page .catalog-section-heading { position: relative; padding-bottom: 12px; border-bottom: 1px solid #dfe5e9; }
+  .program-catalog-page .catalog-section-heading::after { position: absolute; bottom: -2px; left: 0; width: 72px; height: 3px; background: #e9781c; content: ""; }
+  .program-catalog-page .program-catalog-toolbar { position: sticky; top: 84px; z-index: 10; border: 0; border-top: 2px solid #17263a; border-radius: 0; background: rgb(250 251 252 / .94); box-shadow: 0 10px 24px #17263a0d; backdrop-filter: blur(12px); }
+  .program-catalog-page .program-catalog-toolbar:focus-within { background: #fff; box-shadow: 0 12px 28px #17263a14; }
+  .program-catalog-page .program-catalog-toolbar .catalog-search-label { color: #17263a; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+  .program-catalog-page .program-catalog-toolbar .catalog-search { min-height: 48px; border-color: #cbd5da; border-radius: 2px; font-size: 15px; }
+  .program-catalog-page .program-catalog-toolbar .catalog-search:focus { outline: 2px solid #f5a15a; outline-offset: 2px; border-color: #c45d0d; }
+  .program-catalog-page .program-grid { gap: 0; border-top: 1px solid #dfe5e9; border-left: 1px solid #dfe5e9; }
+  .program-catalog-page .program-card { min-height: 270px; border: 0; border-right: 1px solid #dfe5e9; border-bottom: 1px solid #dfe5e9; border-radius: 0; background: #fff; }
+  .program-catalog-page .program-card:nth-child(3n + 1) { background: #f7f9f9; }
+  .program-catalog-page .program-card:hover { transform: translateY(-4px); box-shadow: 0 18px 32px #17263a14; }
+  .program-catalog-page .program-card h2 { max-width: 280px; }
+  .program-catalog-page .program-card-top { padding-bottom: 18px; border-bottom: 1px solid #e5eaed; }
+  .program-catalog-page .program-card-count { color: #526174; }
+  .program-catalog-page .catalog-empty { margin-top: 18px; border-style: solid; border-color: #e5c4a8; border-radius: 0; background: #fff8f1; }
+  .program-catalog-page .catalog-cta-band { position: relative; overflow: hidden; border-top: 4px solid #f78828; }
+  .program-catalog-page .catalog-cta-band::after { position: absolute; top: -150px; right: -60px; width: 360px; height: 360px; border: 1px solid #ffffff22; border-radius: 50%; content: ""; }
+  .program-catalog-page .catalog-cta-band > .catalog-container { position: relative; z-index: 1; }
+  @media (max-width: 700px) {
+    .program-catalog-page .program-catalog-hero::after { right: 14px; bottom: 18px; font-size: 72px; }
+    .program-catalog-page .catalog-hero-stats { gap: 18px; }
+    .program-catalog-page .catalog-hero-stats span { min-width: 95px; }
+    .program-catalog-page .program-catalog-toolbar { position: static; display: grid; grid-template-columns: 1fr auto; }
+    .program-catalog-page .program-catalog-toolbar .catalog-search { grid-column: 1 / -1; grid-row: 2; }
+    .program-catalog-page .program-card { min-height: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .program-catalog-page .program-card { transition: none; }
+  }
+</style>
