@@ -13,7 +13,13 @@ glossary:
   - term: "Supervisi Perancah"
     definition: "Pengawasan terhadap perencanaan, pemasangan, perubahan, pemeriksaan, penggunaan, dan pembongkaran perancah."
   - term: "Platform Kerja"
-    definition: "Permukaan pada perancah yang digunakan pekerja untuk berdiri atau menempatkan material sesuai kapasitas yang diizinkan."
+    definition: "Permukaan kerja pada perancah yang menopang pekerja, perkakas, dan material. Kondisi, lebar, penguncian, akses, serta kapasitasnya harus sesuai desain dan ketentuan sistem perancah."
+  - term: "Base Plate"
+    definition: "Pelat dasar pada kaki standar perancah yang meneruskan beban ke alas atau fondasi. Penggunaannya harus memperhatikan daya dukung tanah, kerataan, dan kebutuhan sole board atau elemen distribusi beban."
+  - term: "Bracing"
+    definition: "Pengaku diagonal atau elemen penguat yang membantu menjaga kekakuan dan kestabilan rangka perancah terhadap pergeseran atau deformasi."
+  - term: "Tie"
+    definition: "Pengikat yang menghubungkan perancah dengan struktur permanen atau elemen penahan sesuai desain untuk membantu mengendalikan gerakan dan menjaga kestabilan."
 audience:
   - "Personel yang ditugaskan mengawasi perencanaan, pemasangan, penggunaan, perubahan, dan pembongkaran perancah."
   - "Supervisor konstruksi, HSE, site engineer, dan personel pengawas pekerjaan di ketinggian."
@@ -41,8 +47,8 @@ learningScope:
   - "Memberikan kontribusi kualitas hasil kerja."
   - "Identifikasi bahaya, penilaian risiko, inspeksi, dan pelaporan."
 prerequisites:
-  - "Program resmi Pengawas Scaffolding (KKNI Jenjang 5) pada Proglat Kemnaker menetapkan persyaratan peserta: pendidikan minimal SMA/SMK sederajat semua jurusan; pengalaman kerja minimal 3 tahun; usia minimal 21 tahun; dan sehat jasmani serta rohani."
-  - "Program resmi tersebut menggunakan SKKNI Nomor 46 Tahun 2022 tentang Operasi Scaffolding dan disusun sebagai pelatihan berbasis kompetensi KKNI Jenjang 5."
+  - "Dokumen PDF Program PBK Pengawas Scaffolding (KKNI Jenjang 5) yang diterbitkan Kemnaker pada Maret 2026 mencantumkan pendidikan minimal SMA/SMK sederajat, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani. Metadata halaman Proglat yang ditinjau pada 10 Desember 2026 menampilkan rentang usia 20–50 tahun dan tidak menampilkan persyaratan kesehatan; karena terdapat perbedaan antar-sumber resmi, persyaratan angkatan harus dikonfirmasi tertulis kepada penyelenggara."
+  - "Program PBK Pengawas Scaffolding menggunakan SKKNI Nomor 46 Tahun 2022 dan tercatat sebagai KKNI Jenjang 5. Persyaratan peserta dalam dokumen program PBK merupakan acuan program tersebut, bukan otomatis persyaratan administratif setiap kelas yang ditawarkan Adyuta."
   - "Siapkan identitas, ijazah, bukti pengalaman kerja, dan dokumen kesehatan sesuai ketentuan penyelenggara. Persyaratan tambahan untuk asesmen atau sertifikasi harus dikonfirmasi secara tertulis."
 relatedTerms: ["perancah", "scaffolding", "pengawas-scaffolding", "supervisi-perancah", "k3-ketinggian", "inspeksi-perancah"]
 contentStatus: "needs-review"
@@ -54,13 +60,15 @@ faq:
   - question: "Berapa lama program Pengawas Scaffolding?"
     answer: "Program resmi PBK Kemnaker menetapkan 40 jam pelajaran, terdiri dari 15 JP teori dan 25 JP praktik. Jumlah hari pelaksanaan dapat berbeda sesuai pembagian jadwal penyelenggara."
   - question: "Apa persyaratan peserta Pengawas Scaffolding?"
-    answer: "Program resmi Kemnaker menetapkan pendidikan minimal SMA/SMK sederajat semua jurusan, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani."
+    answer: "Dokumen PDF Program PBK Kemnaker edisi Maret 2026 mencantumkan pendidikan minimal SMA/SMK sederajat, pengalaman kerja minimal 3 tahun, usia minimal 21 tahun, serta sehat jasmani dan rohani. Namun metadata halaman Proglat yang ditinjau pada 10 Desember 2026 menampilkan rentang usia 20–50 tahun dan tidak mencantumkan syarat kesehatan. Karena ada perbedaan antar-sumber resmi, persyaratan yang berlaku untuk angkatan tertentu perlu dikonfirmasi tertulis kepada penyelenggara sebelum pendaftaran."
   - question: "Apa saja materi utama Supervisi Perancah?"
     answer: "Materi terdiri dari sembilan unit kompetensi: membaca gambar kerja, memeriksa gambar kerja, mengidentifikasi jadwal, melaksanakan K3 scaffolding, komunikasi kerja, K3 bekerja di ketinggian, mengawasi operasi, memeriksa hasil pemasangan, dan kontribusi kualitas hasil kerja."
   - question: "Apakah Pengawas Scaffolding sama dengan Teknisi Perancah?"
     answer: "Tidak sama. Pengawas Scaffolding berfokus pada perencanaan, pemeriksaan, verifikasi, pengawasan operasi, dan pelaporan. Teknisi Perancah lebih berfokus pada pekerjaan teknis pemasangan, perubahan, pemeliharaan, dan pembongkaran sesuai kompetensi."
   - question: "Apa yang diperiksa pada struktur perancah?"
-    answer: "Pemeriksaan meliputi kesesuaian gambar dan konfigurasi, kondisi komponen, fondasi dan daya dukung, bracing dan ties, platform, akses, guardrail, toe board, kapasitas beban, kestabilan, serta kelengkapan perlindungan sesuai desain dan standar."
+    answer: "Pemeriksaan meliputi kesesuaian gambar dan konfigurasi, kondisi serta kompatibilitas komponen, fondasi dan daya dukung, base plate, bracing dan ties, platform, akses, guardrail, toe board, kapasitas dan distribusi beban, kestabilan, serta kelengkapan perlindungan sesuai desain dan standar."
+  - question: "Apakah Pengawas Scaffolding berwenang merancang atau mengubah semua konfigurasi perancah?"
+    answer: "Tidak otomatis. Unit kompetensi Pengawas Scaffolding dalam program PBK berfokus pada membaca dan memeriksa gambar, mengidentifikasi jadwal, menerapkan K3, mengawasi operasi, memeriksa hasil pemasangan, dan kontribusi kualitas. Perhitungan desain, persetujuan perubahan teknis, atau keputusan rekayasa harus dilakukan oleh personel yang memiliki kompetensi dan kewenangan yang sesuai."
   - question: "Apakah peserta otomatis memperoleh lisensi Kemnaker?"
     answer: "Program PBK Kemnaker menetapkan kurikulum berbasis SKKNI dan KKNI. Sertifikat pelatihan, hasil asesmen kompetensi, dan lisensi atau penunjukan lain merupakan hal berbeda. Dokumen akhir harus dikonfirmasi sesuai skema sertifikasi yang benar-benar diselenggarakan."
   - question: "Apakah Permenaker 9 Tahun 2016 mengatur pekerjaan perancah?"
@@ -72,15 +80,15 @@ contentBlocks:
     text: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh secara terencana."
   - type: note
     variant: info
-    title: "Acuan program resmi"
-    text: "Program PBK Pengawas Scaffolding Kemnaker menetapkan 40 JP dan 9 unit kompetensi. Rujukan ini lebih spesifik daripada silabus umum dari penyelenggara lain. Pastikan kelas Adyuta yang ditawarkan benar-benar mengikuti program, unit kompetensi, dan skema asesmen yang sama sebelum menyatakan kesetaraan."
+    title: "Acuan program resmi dan verifikasi persyaratan"
+    text: "Program PBK Kemnaker berjudul Pengawas Scaffolding (KKNI Jenjang 5) mencantumkan 40 JP, 9 unit kompetensi, dan metode luring. Dokumen PDF program edisi Maret 2026 dan metadata halaman Proglat yang ditinjau 10 Desember 2026 berbeda pada informasi rentang usia serta persyaratan kesehatan peserta. Karena itu, rincian persyaratan harus dikonfirmasi untuk angkatan yang ditawarkan; jangan menyalin satu versi tanpa pemeriksaan."
   - type: heading
     level: 2
     text: "Dasar hukum dan standar kompetensi"
   - type: paragraph
     text: "Standar kompetensi utama adalah Kepmenaker Nomor 46 Tahun 2022 tentang Penetapan SKKNI Kategori Konstruksi Golongan Pokok Konstruksi Khusus Bidang Operasi Scaffolding. JDIH Kemnaker mencatat keputusan ini berstatus berlaku dan mencabut Kepmenaker Nomor 214 Tahun 2017."
   - type: paragraph
-    text: "Kerangka keselamatan kerja juga mengacu pada Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian dan Permenaker PER.01/MEN/1980 tentang K3 pada Konstruksi Bangunan. Permenaker 1/1980 mendefinisikan perancah sebagai platform atau peralatan sementara yang digunakan untuk menyangga tenaga kerja, bahan, dan alat dalam pekerjaan konstruksi, termasuk pemeliharaan dan pembongkaran."
+    text: "Kerangka keselamatan kerja juga mengacu pada Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian dan Permenaker PER.01/MEN/1980 tentang K3 pada Konstruksi Bangunan. JDIH Kemnaker mencatat kedua peraturan tersebut berstatus berlaku pada tanggal riset 10 Desember 2026. Permenaker 1/1980 mendefinisikan perancah sebagai bangunan peralatan atau platform sementara untuk menyangga tenaga kerja, bahan, dan alat dalam pekerjaan konstruksi, termasuk pemeliharaan dan pembongkaran. Permenaker 9/2016 menjadi kerangka pengendalian risiko pekerjaan pada ketinggian, termasuk prosedur kerja, pengawasan, perlindungan jatuh, pengamanan area, dan kesiapsiagaan darurat; standar teknis perancah tetap perlu dibaca bersama SKKNI dan dokumen desain yang relevan."
   - type: heading
     level: 2
     text: "Profil kompetensi Pengawas Scaffolding"
@@ -214,7 +222,7 @@ contentBlocks:
     text: "Dokumen program PBK dan SKKNI berikut menjadi acuan untuk memeriksa kurikulum, unit kompetensi, persyaratan peserta, dan ketentuan K3 pekerjaan pada ketinggian serta konstruksi bangunan."
   - type: sourceLinks
     items:
-      - label: "Program PBK Kemnaker: Pengawas Scaffolding (KKNI Jenjang 5), 40 JP"
+      - label: "Program PBK Kemnaker: Pengawas Scaffolding (KKNI Jenjang 5), 40 JP dan 9 unit kompetensi (metadata Proglat; ditinjau 10 Desember 2026)"
         url: "https://proglat.kemnaker.go.id/programs/fcfb5af3-9246-4853-b832-70897f079f86/versions/1"
       - label: "Dokumen program resmi Pengawas Scaffolding (PDF Kemnaker)"
         url: "https://proglat-assets.kemnaker.go.id/programs/fcfb5af3-9246-4853-b832-70897f079f86/69feababb6dc7.pdf"
