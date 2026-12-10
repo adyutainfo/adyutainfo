@@ -6,7 +6,7 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator PTP I membahas klasifikasi operator Pesawat Tenaga dan Produksi kelas I, batas kewenangan penggerak mula, mesin perkakas dan produksi CNC, serta tanur sesuai Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 bidang Pesawat Tenaga dan Produksi kelas I dengan penekanan pada perbedaan kategori operator, persyaratan lisensi, pengendalian bahaya, dan penentuan ruang lingkup peralatan."
-definition: "Pelatihan Operator PTP I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi mesin, batas operasi, pemeriksaan keselamatan, pengamanan bagian bergerak, serta prosedur pengoperasian dan pemeliharaan yang aman."
+definition: "Pelatihan Operator PTP I adalah program pembinaan untuk memahami klasifikasi operator Pesawat Tenaga dan Produksi, batas kewenangan tiap kategori kelas I, bahaya dan pengamanan mesin, pemeriksaan sebelum operasi, serta tanggung jawab operator dalam menjalankan peralatan secara aman sesuai ketentuan K3."
 glossary:
   - term: "Pesawat Tenaga dan Produksi"
     definition: "Peralatan atau mesin yang digunakan untuk membangkitkan tenaga atau menjalankan proses produksi di tempat kerja."
@@ -14,6 +14,20 @@ glossary:
     definition: "Komponen mesin yang bergerak saat operasi dan dapat menimbulkan bahaya terjepit, tertarik, atau tersayat."
   - term: "Pelindung Mesin"
     definition: "Perangkat pengaman yang mencegah pekerja bersentuhan dengan bagian mesin yang berbahaya."
+  - term: "Penggerak Mula"
+    definition: "Pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin, antara lain motor bakar serta turbin uap, air, dan gas."
+  - term: "Mesin CNC"
+    definition: "Mesin perkakas atau produksi yang gerak dan proses kerjanya dikendalikan melalui sistem komputerisasi atau computer numerical control."
+  - term: "Tanur (Furnace)"
+    definition: "Peralatan pemanas atau pengolahan material pada temperatur tinggi, termasuk jenis tanur yang disebut dalam Permenaker 38 Tahun 2016."
+  - term: "Kapasitas Daya"
+    definition: "Besaran kemampuan daya penggerak mula yang dinyatakan dalam satuan seperti horsepower (HP); digunakan untuk menentukan kewenangan operator penggerak mula."
+  - term: "Lisensi K3"
+    definition: "Dokumen kewenangan K3 yang diterbitkan melalui prosedur dan persyaratan instansi berwenang; bukan dokumen yang otomatis diperoleh hanya dengan mengikuti pembinaan."
+  - term: "Penghenti Darurat"
+    definition: "Perangkat untuk menghentikan operasi peralatan dalam kondisi darurat dan harus dapat diakses dari tempat yang aman sesuai rancangan serta ketentuan teknis."
+  - term: "Energi Tersimpan"
+    definition: "Energi yang masih berada pada sistem setelah sumber tenaga dihentikan, misalnya energi listrik, mekanis, tekanan, panas, atau energi fluida."
 audience:
   - "Personel perusahaan yang dipersiapkan menjalankan fungsi operator K3 Pesawat Tenaga dan Produksi kelas I."
   - "Operator dan personel utility, engineering, maintenance, serta produksi yang menangani penggerak mula, mesin perkakas dan produksi, atau tanur."
@@ -48,7 +62,7 @@ faq:
   - question: "Apa yang dimaksud Operator PTP kelas I?"
     answer: "Operator PTP adalah istilah ringkas untuk operator K3 bidang Pesawat Tenaga dan Produksi. Permenaker Nomor 38 Tahun 2016 membagi operator ke dalam kategori penggerak mula, mesin perkakas dan produksi, serta tanur. Kelas I memiliki kewenangan berbeda pada tiap kategori; karena itu istilah Operator PTP I tidak boleh dianggap sebagai satu lisensi generik untuk seluruh peralatan."
   - question: "Apa dasar hukum Operator PTP kelas I?"
-    answer: "Acuan utamanya adalah Permenaker Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi, yang berstatus berlaku pada JDIH Kemnaker."
+    answer: "Acuan teknis utamanya adalah Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi. Peraturan ini masih berlaku dengan pencabutan sebagian: Permenaker Nomor 11 Tahun 2026 mencabut Pasal 1 angka 2, Pasal 137, Pasal 138, dan Pasal 143. Ketentuan operator pada Pasal 110 sampai Pasal 127 yang menjadi rujukan materi ini tidak termasuk pasal yang dicabut tersebut."
   - question: "Apa saja kategori operator PTP?"
     answer: "Pasal 111 menyebut operator penggerak mula, operator mesin perkakas dan produksi, serta operator tanur (furnace). Masing-masing memiliki ketentuan klasifikasi dan kewenangan tersendiri."
   - question: "Apakah batas kelas I sama untuk semua kategori?"
@@ -63,11 +77,11 @@ faq:
     answer: "Tidak. Pasal 118 ayat (3) mengecualikan reheating furnace, kiln, dan oven dari pembagian kelas I dan II. Kewenangannya diatur tersendiri."
   - question: "Apakah peserta langsung memperoleh Lisensi K3 setelah pembinaan?"
     answer: "Tidak otomatis. Pasal 120 mengatur permohonan Lisensi K3 oleh Pengusaha atau Pengurus. Pasal 123 memungkinkan penggunaan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal apabila sertifikat kompetensi belum dapat dilaksanakan."
-  - question: "Berapa lama pelatihan dan berapa biayanya?"
+  - question: "Apakah Permenaker 38 Tahun 2016 sudah dicabut?"\n    answer: "Tidak seluruhnya. Permenaker 11 Tahun 2026 mencabut sebagian ketentuannya, yaitu Pasal 1 angka 2, Pasal 137, Pasal 138, dan Pasal 143. Ketentuan teknis operator pada Pasal 110 sampai Pasal 127 yang menjadi dasar klasifikasi, persyaratan, kewenangan, dan kewajiban operator tetap menjadi rujukan dalam ruang lingkup pembahasan ini."\n  - question: "Berapa lama pelatihan dan berapa biayanya?"
     answer: "Durasi, jumlah jam, biaya, dan fasilitas mengikuti program serta angkatan yang ditawarkan. Permenaker Nomor 38 Tahun 2016 menetapkan ketentuan operator dan kewenangannya, bukan satu harga atau durasi komersial untuk seluruh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator PTP I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat tenaga dan produksi sesuai klasifikasi, memahami fungsi mesin, batas operasi, pemeriksaan keselamatan, pengamanan bagian bergerak, serta prosedur pengoperasian dan pemeliharaan yang aman."
+    text: "Pelatihan Operator PTP I adalah program pembinaan untuk memahami klasifikasi operator Pesawat Tenaga dan Produksi, batas kewenangan tiap kategori kelas I, bahaya dan pengamanan mesin, pemeriksaan sebelum operasi, serta tanggung jawab operator dalam menjalankan peralatan secara aman sesuai ketentuan K3."
   - type: note
     variant: warning
     title: "Kelas I PTP bukan satu lisensi untuk semua mesin"
@@ -76,12 +90,12 @@ contentBlocks:
     level: 2
     text: "Dasar hukum dan ruang lingkup"
   - type: paragraph
-    text: "Acuan utama adalah Permenaker Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi. JDIH Kemnaker mencatat peraturan ini berstatus berlaku dan mencabut Permenaker PER.04/MEN/1985. Peraturan ini mengatur syarat K3 sejak perencanaan, pembuatan, pemasangan atau perakitan, pengoperasian, pemeliharaan, perbaikan, modifikasi, hingga pemeriksaan dan pengujian."
+    text: "Acuan teknis utama adalah Permenaker Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi. Peraturan ini masih berlaku dengan pencabutan sebagian berdasarkan Permenaker Nomor 11 Tahun 2026. Pencabutan tersebut meliputi Pasal 1 angka 2, Pasal 137, Pasal 138, dan Pasal 143; ketentuan teknis operator pada Pasal 110 sampai Pasal 127 yang dibahas di sini tidak termasuk bagian yang dicabut. Permenaker 38/2016 mencabut Permenaker PER.04/MEN/1985 dan mengatur persyaratan K3 pada perencanaan, pembuatan, pemasangan atau perakitan, pengoperasian, pemeliharaan, perbaikan, modifikasi, pemeriksaan, dan pengujian."
   - type: list
     ordered: false
     items:
-      - "Pasal 4: ruang lingkup peralatan meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur."
-      - "Pasal 110 sampai Pasal 111: membedakan fungsi teknisi dan operator serta kategori operator PTP."
+      - "Pasal 4: ruang lingkup PTP meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur. Namun, Pasal 111 menyebut tiga kategori operator: penggerak mula, mesin perkakas dan produksi, serta tanur; transmisi tenaga mekanik bukan kategori operator kelas I tersendiri dalam daftar tersebut."
+      - "Pasal 110 sampai Pasal 111: membedakan fungsi teknisi dan operator serta menetapkan tiga kategori operator PTP; transmisi tenaga mekanik termasuk ruang lingkup PTP, tetapi bukan kategori operator tersendiri dalam daftar Pasal 111."
       - "Pasal 113 sampai Pasal 115: mengatur operator penggerak mula."
       - "Pasal 116 sampai Pasal 117: mengatur operator mesin perkakas dan produksi."
       - "Pasal 118 sampai Pasal 119: mengatur operator tanur."
