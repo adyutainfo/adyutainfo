@@ -31,7 +31,7 @@ Meningkatkan kualitas visual website Adyuta agar terasa lebih konsisten, editori
 ## Constraints
 
 - Aturan `AGENTS.md` berlaku untuk seluruh perubahan, terutama YAML-only content, identitas konten, relasi numerik, dan validasi build.
-- `CLAUDE.md` mengarahkan komponen Astro agar dumb/presentation-only, defensive saat menerima props, responsif, dan accessible.
+- `FRONTEND.md`, yang dirujuk oleh `CLAUDE.md`, mengarahkan komponen Astro agar dumb/presentation-only, defensive saat menerima props, responsif, dan accessible.
 - Perubahan harus dimulai dari komponen/layout yang dipakai bersama, kemudian diterapkan ke halaman secara bertahap.
 - Interaksi yang sudah ada, seperti menu mobile dan pencarian katalog, harus tetap berfungsi. Refactor interaksi hanya dilakukan bila implementasinya dapat dipastikan tidak mengurangi usability atau aksesibilitas.
 - Tidak ada perubahan content schema yang direncanakan pada fase pertama.
@@ -97,4 +97,4 @@ Komponen akan memiliki:
 
 - Fase pertama akan mempertahankan CSS yang sudah ada dan mengonsolidasikannya secara bertahap; Tailwind utility baru tidak akan dipaksakan jika sistem CSS saat ini lebih aman untuk dipakai ulang.
 - Migrasi akan dimulai dari shell dan komponen yang paling banyak dipakai, bukan dari halaman yang paling kompleks.
-- Jika ditemukan konflik nyata antara aturan `CLAUDE.md` dan perilaku produk yang sudah berjalan, saya akan mempertahankan usability terlebih dahulu dan melaporkan keputusan tersebut sebelum memperluas scope.
+- Jika ditemukan konflik nyata antara aturan `FRONTEND.md` dan perilaku produk yang sudah berjalan, saya akan mempertahankan usability terlebih dahulu dan melaporkan keputusan tersebut sebelum memperluas scope.
