@@ -64,7 +64,7 @@ prerequisites:
   - "Untuk mengikuti jenjang Paket A, calon peserta perlu menyiapkan bukti jenjang sebelumnya, terutama Paket D, C, dan B. Persyaratan formal penunjukan sebagai Ahli K3 Spesialis mencakup keseluruhan ketentuan Pasal 10 ayat (2), bukan hanya keikutsertaan Paket A."
   - "Persyaratan mengikuti kursus, persyaratan memperoleh sertifikat kursus, dan persyaratan penunjukan Ahli K3 merupakan hal yang berbeda. Dokumen administrasi dan mekanisme pendaftaran angkatan perlu dikonfirmasi kepada penyelenggara yang ditunjuk."
 relatedTerms: ["k3-kebakaran", "penanggulangan-kebakaran", "ahli-k3-spesialis-kebakaran", "paket-a", "ahli-madya", "fire-safety"]
-relatedTrainingIds: [32, 33, 34]
+relatedTrainingIds: [33, 34, 35]
 contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud Petugas Damkar Kelas A?"
