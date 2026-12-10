@@ -58,6 +58,12 @@
     scroll-padding-top: 6rem;
   }
 
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
   body {
     background-color: var(--surface-page);
     color: var(--text-primary);
@@ -100,8 +106,8 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--focus-ring);
-    outline-offset: 2px;
+    outline: var(--focus-ring-width) solid var(--focus-ring);
+    outline-offset: var(--focus-ring-offset);
     border-radius: 2px;
   }
 

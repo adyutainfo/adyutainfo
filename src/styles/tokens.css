@@ -51,6 +51,8 @@
   --border-default: var(--neutral-200);
   --border-strong: var(--neutral-300);
   --focus-ring: var(--brand-600);
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 3px;
 
   /* tipografi */
   --font-display: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
@@ -71,18 +73,24 @@
   --container: 1240px;
   --gutter: 1.25rem;
   --section-gap: clamp(3rem, 6vw, 6rem);
+  --space-section: var(--section-gap);
+  --space-container: var(--gutter);
   --radius-control: 12px;
   --radius-card: 16px;
   --radius-panel: 24px;
   --shadow-card: 0 8px 24px rgb(15 23 42 / 0.06);
   --shadow-card-hover: 0 16px 36px rgb(15 23 42 / 0.12);
   --shadow-panel: 0 24px 60px rgb(15 23 42 / 0.16);
+  --shadow-soft: 0 10px 30px rgb(15 23 42 / 0.08);
+  --surface-elevated: var(--surface-raised);
+  --border-subtle: var(--border-default);
   --reading-width: 68ch;
 
   /* gerak */
   --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
   --duration-fast: 150ms;
   --duration-base: 180ms;
+  --motion-standard: var(--duration-base) var(--ease-out);
 }
 
 @media (min-width: 640px) {

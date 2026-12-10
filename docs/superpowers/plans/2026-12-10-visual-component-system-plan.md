@@ -54,11 +54,11 @@
 - Produces semantic tokens and CSS contracts consumed by every later task.
 - Keeps existing token names backward-compatible while adding aliases only where needed.
 
-- [ ] **Step 1: Write failing tests** for the semantic token groups, visible `:focus-visible` state, and `prefers-reduced-motion` handling. Assert the source CSS contains the required token names and selectors.
-- [ ] **Step 2: Run `node --test tests/visual-system.test.ts`** and confirm it fails because the new contract is not yet present.
-- [ ] **Step 3: Implement the minimum token/base-style changes** in the three CSS files. Keep existing color values and contrast rules intact; add only semantic aliases and reusable state rules required by the spec.
-- [ ] **Step 4: Run the focused test and then `npm test`**; both must pass.
-- [ ] **Step 5: Commit** with `style: establish shared visual system tokens`.
+- [x] **Step 1: Write failing tests** for the semantic token groups, visible `:focus-visible` state, and `prefers-reduced-motion` handling. Assert the source CSS contains the required token names and selectors.
+- [x] **Step 2: Run `node --test tests/visual-system.test.ts`** and confirm it fails because the new contract is not yet present.
+- [x] **Step 3: Implement the minimum token/base-style changes** in the three CSS files. Keep existing color values and contrast rules intact; add only semantic aliases and reusable state rules required by the spec.
+- [x] **Step 4: Run the focused test and then `npm test`**; both must pass.
+- [x] **Step 5: Commit** with `style: establish shared visual system tokens`.
 
 ### Task 2: Standardize shared primitives and cards
 
@@ -153,8 +153,8 @@
 ## Stage Tracking
 
 - [x] Stage 0 — Design doc approved and committed.
-- [ ] Stage 1 — Implementation plan created and approved.
-- [ ] Stage 2 — Visual system contract.
+- [x] Stage 1 — Implementation plan created and approved.
+- [x] Stage 2 — Visual system contract.
 - [ ] Stage 3 — Shared primitives and cards.
 - [ ] Stage 4 — Shared layout shell.
 - [ ] Stage 5 — Block rendering.
