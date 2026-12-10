@@ -13,7 +13,11 @@ glossary:
   - term: "LOTO"
     definition: "Lockout Tagout, prosedur penguncian dan pemberian tanda pada sumber energi untuk mencegah pengoperasian atau pelepasan energi yang tidak disengaja."
   - term: "Bebas Tegangan"
-    definition: "Kondisi instalasi yang telah diisolasi dari sumber listrik dan diverifikasi sesuai prosedur sebelum pekerjaan dilakukan."
+    definition: "Kondisi instalasi yang telah dipisahkan dari seluruh sumber energi listrik terkait dan diverifikasi sesuai prosedur sebelum pekerjaan dimulai."
+  - term: "Perlengkapan Hubung Bagi dan Kendali (PHB)"
+    definition: "Perlengkapan untuk membagi, mengendalikan, dan melindungi sirkit listrik, termasuk panel beserta perangkat pemutus dan pengamannya."
+  - term: "Busur Listrik (Arc Flash)"
+    definition: "Pelepasan energi listrik melalui udara akibat gangguan atau kondisi tertentu yang dapat menimbulkan panas, cahaya intens, tekanan, dan cedera."
 audience:
   - "Teknisi listrik dan tenaga teknis yang terlibat dalam pemasangan atau pemeliharaan instalasi listrik di tempat kerja."
   - "Personel pemeliharaan (maintenance), engineering, utility, dan operasional yang menangani peralatan atau instalasi kelistrikan."
@@ -61,7 +65,7 @@ faq:
   - question: "Apakah peserta langsung memperoleh lisensi Teknisi K3 Listrik?"
     answer: "Tidak boleh diasumsikan otomatis. Keikutsertaan atau kelulusan pelatihan harus dibedakan dari proses penerbitan lisensi dan pemenuhan persyaratan oleh instansi berwenang. Minta penjelasan tertulis mengenai tahapan dan dokumen yang benar-benar termasuk dalam program."
   - question: "Apakah Teknisi K3 Listrik berwenang melakukan pemeriksaan dan pengujian instalasi?"
-    answer: "Jangan menyamakan pekerjaan pemasangan dan pemeliharaan dengan pemeriksaan serta pengujian formal. Pasal 53 Permenaker Nomor 11 Tahun 2026 telah mencabut Pasal 10 ayat (1) Permenaker Nomor 33 Tahun 2015 yang sebelumnya mengatur pihak pemeriksa/penguji. Kewenangan formal saat ini harus diperiksa berdasarkan ketentuan yang berlaku dan arahan instansi berwenang."
+    answer: "Pemasangan dan pemeliharaan instalasi harus dibedakan dari pemeriksaan serta pengujian formal. Pasal 53 Permenaker 11/2026 mencabut Pasal 10 ayat (1) Permenaker 33/2015 yang sebelumnya memuat pengaturan pihak pemeriksa/penguji, sehingga ketentuan lama itu tidak boleh lagi dikutip sebagai dasar kewenangan yang masih berlaku. Rujuk ketentuan pengawasan dan pengujian yang berlaku saat pekerjaan dilakukan, serta konfirmasikan penugasan dan kewenangan kepada instansi berwenang. Pelatihan ini sendiri tidak otomatis memberi kewenangan pemeriksaan atau pengujian formal."
   - question: "Apa dampak Permenaker 11 Tahun 2026 terhadap aturan K3 listrik?"
     answer: "Pasal 53 Permenaker 11/2026 mencabut secara khusus Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker 12/2015 serta Pasal 10 ayat (1) Permenaker 33/2015. Pencabutan ini bersifat terbatas pada ketentuan yang disebut, bukan pencabutan seluruh aturan K3 listrik. Permenaker 15/2026 mengubah beberapa ketentuan Permenaker 11/2026; periksa naskah terbaru sebelum menetapkan pihak yang berwenang melakukan pemeriksaan dan pengujian."
   - question: "Apakah biaya pelatihan sudah tercantum?"
@@ -117,6 +121,10 @@ contentBlocks:
       - "Keputusan Direktur Jenderal Pembinaan Pengawasan Ketenagakerjaan dan K3 Nomor KEP.48/PPK&K3/VIII/2015 tentang Pembinaan Calon Teknisi K3 Listrik, yang dirujuk dalam dokumen standar kompetensi bidang terkait."
   - type: paragraph
     text: "Daftar ini merupakan orientasi awal. Penerapan teknis harus mengacu pada naskah peraturan, standar yang berlaku, spesifikasi peralatan, dan prosedur perusahaan. Status serta keberlakuan dokumen teknis perlu diperiksa kembali sebelum dijadikan dasar pekerjaan."
+  - type: paragraph
+    text: "Keputusan Menteri Ketenagakerjaan Nomor 131 Tahun 2018 menetapkan SKKNI bidang Keselamatan dan Kesehatan Kerja Ketenagalistrikan sebagai acuan penyusunan kualifikasi, pendidikan dan pelatihan profesi, uji kompetensi, serta sertifikasi profesi. Dokumen SKKNI tersebut juga merujuk KEP.48/PPK&K3/VIII/2015 tentang Pembinaan Calon Teknisi K3 Listrik. Rujukan ini membantu menjelaskan dasar kompetensi pembinaan, tetapi tidak berarti pelatihan tertentu otomatis menerbitkan lisensi."
+  - type: paragraph
+    text: "Perlu dibedakan pula antara kompetensi K3 listrik dalam pembinaan ketenagakerjaan dan standardisasi kompetensi tenaga teknik ketenagalistrikan pada sektor energi. Permen ESDM Nomor 6 Tahun 2021 mengatur standardisasi kompetensi tenaga teknik ketenagalistrikan, sedangkan Permen ESDM Nomor 10 Tahun 2021 mengatur keselamatan ketenagalistrikan. Sertifikat kompetensi tenaga teknik, lisensi Teknisi K3 Listrik, dan penunjukan Ahli K3 bidang Listrik merupakan dokumen atau mekanisme berbeda; persyaratan masing-masing harus diperiksa menurut lingkup pekerjaan dan instansi berwenang."
   - type: heading
     level: 2
     text: "Materi dan ruang lingkup pembelajaran"
@@ -315,7 +323,7 @@ contentBlocks:
     level: 3
     text: "Apakah Teknisi K3 Listrik boleh melakukan pemeriksaan dan pengujian instalasi?"
   - type: paragraph
-    text: "Pemasangan dan pemeliharaan perlu dibedakan dari pemeriksaan serta pengujian formal. Permenaker 33/2015 mengatur pihak yang melakukan pemeriksaan dan pengujian, termasuk Pengawas Ketenagakerjaan Spesialis K3 Listrik dan Ahli K3 bidang Listrik pada perusahaan atau PJK3. Jangan mengambil kewenangan tersebut hanya berdasarkan keikutsertaan pelatihan Teknisi K3 Listrik."
+    text: "Pemasangan dan pemeliharaan instalasi harus dibedakan dari pemeriksaan serta pengujian formal. Pasal 53 Permenaker 11/2026 mencabut Pasal 10 ayat (1) Permenaker 33/2015 yang sebelumnya memuat pengaturan pihak pemeriksa/penguji, sehingga ketentuan lama itu tidak boleh lagi dikutip sebagai dasar kewenangan yang masih berlaku. Rujuk ketentuan pengawasan dan pengujian yang berlaku saat pekerjaan dilakukan, serta konfirmasikan penugasan dan kewenangan kepada instansi berwenang. Pelatihan ini sendiri tidak otomatis memberi kewenangan pemeriksaan atau pengujian formal."
   - type: heading
     level: 3
     text: "Berapa lama pelatihan Teknisi K3 Listrik Adyuta?"
@@ -372,5 +380,11 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3070"
       - label: "Permenaker Nomor 15 Tahun 2026 tentang Perubahan Permenaker 11/2026 — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3109"
+      - label: "Kepmenaker Nomor 131 Tahun 2018 tentang SKKNI Bidang K3 Ketenagalistrikan — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/SKKNI2018131.pdf"
+      - label: "Permen ESDM Nomor 6 Tahun 2021 tentang Standardisasi Kompetensi Tenaga Teknik Ketenagalistrikan — JDIH ESDM"
+        url: "https://jdih.esdm.go.id/dokumen/view?id=2179"
+      - label: "Permen ESDM Nomor 10 Tahun 2021 tentang Keselamatan Ketenagalistrikan — JDIH ESDM"
+        url: "https://jdih.esdm.go.id/dokumen/view?id=2153"
 
 ---
