@@ -4,9 +4,9 @@ ulid: "01M9C1K4000000000000000012"
 title: "Pelatihan Petugas Damkar Kelas C"
 draft: false
 categorySlug: "Kebakaran"
-description: "Pelatihan Petugas Damkar Kelas C mengacu pada Paket C atau tingkat Dasar II dalam KEP.186/MEN/1999, untuk anggota Regu Penanggulangan Kebakaran dengan materi pencegahan, proteksi aktif, evakuasi, pemeliharaan peralatan, tanggap darurat, dan praktik 60 JP."
-excerpt: "Pembinaan tingkat Dasar II (Paket C) bagi anggota Regu Penanggulangan Kebakaran, dengan 60 jam pelajaran dan prasyarat kursus Dasar I (Paket D)."
-definition: "Pelatihan Petugas Damkar Kelas C adalah program pembinaan untuk membangun kemampuan petugas menjalankan pencegahan dan penanggulangan kebakaran sesuai tingkat tugasnya, meliputi pengenalan bahaya, kesiapsiagaan, penggunaan sarana pemadam, komunikasi, dan evakuasi."
+description: "Pelatihan Petugas Damkar Kelas C mengacu pada Paket C atau tingkat Dasar II dalam KEP.186/MEN/1999 bagi anggota Regu Penanggulangan Kebakaran. Materinya meliputi pencegahan, sistem proteksi, evakuasi, pemeliharaan peralatan, tanggap darurat, pertolongan pertama, serta praktik pemadaman dan penyelamatan."
+excerpt: "Pembinaan Paket C (Dasar II) untuk anggota Regu Penanggulangan Kebakaran, dengan kurikulum resmi 60 JP dan prasyarat kursus Dasar I (Paket D)."
+definition: "Pelatihan Petugas Damkar Kelas C adalah pembinaan teknis Paket C tingkat Dasar II untuk anggota Regu Penanggulangan Kebakaran, dengan materi pencegahan, sistem proteksi, evakuasi, pemeliharaan peralatan, tanggap darurat, pertolongan pertama, serta praktik pemadaman dan penyelamatan."
 glossary:
   - term: "Kesiapsiagaan Kebakaran"
     definition: "Kondisi kesiapan organisasi, personel, prosedur, dan peralatan untuk menghadapi keadaan darurat kebakaran."
@@ -14,6 +14,12 @@ glossary:
     definition: "Lokasi aman yang ditentukan sebagai tempat berkumpul setelah evakuasi."
   - term: "Jalur Evakuasi"
     definition: "Rute yang dirancang dan ditandai untuk membawa orang keluar dari area berbahaya menuju tempat aman."
+  - term: "Regu Penanggulangan Kebakaran"
+    definition: "Satuan tugas yang memiliki tugas khusus fungsional di bidang penanggulangan kebakaran di tempat kerja."
+  - term: "Fire Emergency Response Plan"
+    definition: "Rencana tanggap darurat yang mengatur organisasi, prosedur respons, komunikasi, evakuasi, dan pertolongan saat terjadi keadaan darurat kebakaran."
+  - term: "Fire Safety Equipment"
+    definition: "Perlengkapan keselamatan kebakaran yang mendukung respons, perlindungan petugas, dan pengoperasian sarana proteksi sesuai peruntukannya."
 audience:
   - "Tenaga kerja yang dipersiapkan menjadi anggota Regu Penanggulangan Kebakaran di tempat kerja."
   - "Petugas peran kebakaran yang akan meningkatkan pembinaan ke tingkat Dasar II."
@@ -28,6 +34,8 @@ learningOutcomes:
   - "Memahami pemeriksaan dan pemeliharaan sarana proteksi kebakaran."
   - "Melaksanakan latihan pemadaman dan penyelamatan sesuai arahan instruktur, batas kemampuan, dan prosedur keselamatan."
   - "Memahami koordinasi regu, petugas peran kebakaran, instansi terkait, dan pertolongan pertama."
+  - "Menjelaskan batas kemampuan dan kondisi penghentian tindakan pemadaman serta kebutuhan eskalasi kepada petugas atau instansi yang berwenang."
+  - "Mencatat temuan inspeksi, pemeliharaan, latihan, dan evaluasi sesuai prosedur organisasi."
 learningScope:
   - "Kebijakan K3, Undang-Undang Nomor 1 Tahun 1970, SMK3, dan norma K3 penanggulangan kebakaran."
   - "Teori api dan anatomi kebakaran."
@@ -41,11 +49,14 @@ learningScope:
   - "Pertolongan pertama pada keadaan darurat."
   - "Praktik pemadaman APAR/hidran dan penyelamatan."
   - "Evaluasi teori dan praktik."
+  - "Komunikasi regu, pembagian peran, dan koordinasi dengan petugas peran kebakaran."
+  - "Penggunaan APD dan pengendalian risiko selama latihan."
 prerequisites:
   - "KEP.186/MEN/1999 Pasal 8 ayat (2) menetapkan persyaratan anggota Regu Penanggulangan Kebakaran: sehat jasmani dan rohani; usia minimal 25 tahun dan maksimal 45 tahun; pendidikan minimal SLTA; serta telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I dan Dasar II."
   - "Paket C adalah tingkat Dasar II. Peserta perlu telah mengikuti Paket D atau tingkat Dasar I sebagai jenjang sebelumnya."
   - "Pastikan kondisi kesehatan, bukti pendidikan, bukti kursus Dasar I, dan dokumen administrasi sesuai ketentuan serta arahan penyelenggara."
 relatedTerms: ["k3-kebakaran", "penanggulangan-kebakaran", "regu-penanggulangan-kebakaran", "paket-c", "dasar-ii", "fire-fighting"]
+relatedTrainingIds: [32, 33, 35]
 contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud Petugas Damkar Kelas C?"
@@ -65,12 +76,16 @@ faq:
   - question: "Apakah pelatihan ini sama dengan pendidikan aparatur pemadam kebakaran pemerintah daerah?"
     answer: "Tidak. Halaman ini membahas kursus teknis penanggulangan kebakaran untuk unit K3 di tempat kerja berdasarkan KEP.186/MEN/1999. Pendidikan aparatur pemadam kebakaran pemerintah daerah memiliki kerangka penyelenggaraan tersendiri."
   - question: "Apakah praktik menggunakan APAR dan hidran?"
-    answer: "Lampiran II Paket C mencantumkan praktik pemadaman menggunakan APAR, hidran, dan penyelamatan. Jenis peralatan, lokasi, skenario, APD, dan pengawasan praktik perlu dikonfirmasi kepada penyelenggara."
+    answer: "Lampiran II Paket C mencantumkan 16 JP praktik pemadaman menggunakan APAR, hidran, dan penyelamatan. Jenis peralatan, lokasi, skenario, APD, dan pengawasan praktik perlu dikonfirmasi kepada penyelenggara."
+  - question: "Apakah kursus Paket C otomatis menjadikan peserta anggota regu?"
+    answer: "Tidak. Kursus dan sertifikat merupakan bagian dari persyaratan pembinaan, tetapi penunjukan sebagai anggota Regu Penanggulangan Kebakaran tetap dilakukan sesuai kebutuhan organisasi tempat kerja dan persyaratan Pasal 8 KEP.186/MEN/1999."
+  - question: "Apakah anggota regu boleh menangani semua kebakaran?"
+    answer: "Tidak. Tindakan harus dibatasi pada kompetensi, prosedur, peralatan, dan kondisi yang aman. Jika api berkembang, jalur evakuasi terancam, terdapat potensi ledakan atau atmosfer berbahaya, atau sumber daya tidak memadai, regu harus mengutamakan evakuasi dan aktivasi bantuan sesuai rencana darurat."
   - question: "Apakah biaya dan fasilitas praktik sudah ditetapkan?"
     answer: "Nominal biaya, fasilitas, lokasi praktik, dan metode kelas mengikuti penawaran angkatan. Pastikan agenda 60 JP, praktik, dan dokumen akhir dijelaskan tertulis oleh penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas Damkar Kelas C adalah program pembinaan untuk membangun kemampuan petugas menjalankan pencegahan dan penanggulangan kebakaran sesuai tingkat tugasnya, meliputi pengenalan bahaya, kesiapsiagaan, penggunaan sarana pemadam, komunikasi, dan evakuasi."
+    text: "Pelatihan Petugas Damkar Kelas C adalah pembinaan teknis Paket C tingkat Dasar II untuk anggota Regu Penanggulangan Kebakaran, dengan materi pencegahan, sistem proteksi, evakuasi, pemeliharaan peralatan, tanggap darurat, pertolongan pertama, serta praktik pemadaman dan penyelamatan."
   - type: note
     variant: warning
     title: "Paket C adalah Dasar II"
@@ -100,7 +115,7 @@ contentBlocks:
       - "Pendidikan minimal SLTA."
       - "Telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I (Paket D) dan Dasar II (Paket C)."
   - type: paragraph
-    text: "Persyaratan tersebut merupakan ketentuan untuk penunjukan anggota regu. Persyaratan administrasi pendaftaran kelas dan bukti kursus yang diminta penyelenggara perlu diperiksa sebelum pendaftaran."
+    text: "Persyaratan tersebut merupakan ketentuan untuk dapat ditunjuk sebagai anggota regu, bukan sekadar kriteria pemasaran kelas. Pasal 8 mensyaratkan kursus Dasar I dan Dasar II; karena Paket C adalah Dasar II, peserta perlu telah mengikuti Paket D. Persyaratan administrasi pendaftaran dan bukti kursus yang diminta penyelenggara tetap perlu diperiksa sebelum mendaftar."
   - type: heading
     level: 2
     text: "Tugas anggota Regu Penanggulangan Kebakaran"
@@ -119,6 +134,15 @@ contentBlocks:
       - "Memberikan pertolongan pertama pada kecelakaan."
       - "Mengamankan seluruh lokasi tempat kerja."
       - "Mengkoordinasikan petugas peran kebakaran."
+  - type: heading
+    level: 2
+    text: "Kedudukan dan tanggung jawab anggota regu"
+  - type: paragraph
+    text: "Regu Penanggulangan Kebakaran adalah satuan tugas dengan fungsi khusus, berbeda dari Petugas Peran Kebakaran yang menjalankan tugas tambahan di unit kerjanya. Pasal 8 memberi anggota regu cakupan tanggung jawab yang lebih luas, termasuk pemeliharaan sarana proteksi, membantu rencana tanggap darurat, pemadaman, evakuasi, pertolongan pertama, pengamanan lokasi, dan koordinasi petugas peran kebakaran."
+  - type: paragraph
+    text: "Pasal 6 ayat (2) mengatur penetapan regu untuk tempat kerja dengan tingkat risiko kebakaran ringan dan sedang I yang mempekerjakan 300 tenaga kerja atau lebih, atau setiap tempat kerja dengan risiko sedang II, sedang III, dan berat. Ketentuan ini terkait pembentukan unit berdasarkan risiko dan jumlah tenaga kerja; bukan berarti setiap lulusan kursus otomatis ditunjuk atau ditempatkan pada regu."
+  - type: paragraph
+    text: "Dalam pelaksanaan, anggota regu bekerja menurut pembagian tugas, prosedur tanggap darurat, perintah koordinator, dan batas kemampuan personel serta peralatan. Prioritasnya adalah keselamatan jiwa, pemberitahuan dan aktivasi sistem darurat, pengendalian awal yang aman, evakuasi, pertolongan pertama sesuai kompetensi, dan koordinasi bantuan eksternal."
   - type: heading
     level: 2
     text: "Kurikulum Paket C — 60 JP"
@@ -177,7 +201,7 @@ contentBlocks:
     level: 2
     text: "Tanggap darurat dan praktik"
   - type: paragraph
-    text: "Materi Fire Emergency Response Plan mencakup pengorganisasian sistem tanggap darurat, prosedur menghadapi kebakaran, dan pertolongan penderita gawat darurat. Praktik Paket C mencakup pemadaman menggunakan APAR dan hidran serta penyelamatan di bawah pengawasan instruktur."
+    text: "Materi Fire Emergency Response Plan mencakup pengorganisasian sistem tanggap darurat, prosedur menghadapi kebakaran, dan pertolongan penderita gawat darurat. Kurikulum menyediakan 16 JP untuk praktik pemadaman menggunakan APAR dan hidran serta penyelamatan. Rincian skenario dan peralatan yang digunakan perlu mengikuti fasilitas latihan, instruksi pengajar, dan prosedur keselamatan penyelenggara."
   - type: note
     variant: warning
     title: "Keselamatan selama latihan"
@@ -223,13 +247,15 @@ contentBlocks:
     level: 2
     text: "Rujukan peraturan resmi"
   - type: paragraph
-    text: "Gunakan naskah resmi untuk memeriksa persyaratan, tugas regu, dan kurikulum. Informasi jadwal, fasilitas, dan biaya tetap harus dikonfirmasi untuk angkatan Adyuta."
+    text: "KEP.186/MEN/1999 menjadi dasar jenjang, persyaratan, tugas, penyelenggara, dan kurikulum Paket C. Surat Edaran Menteri Ketenagakerjaan Nomor 13/MEN/XI/2015 memberi konteks penguatan pembinaan dan pengawasan, termasuk penyediaan sarana proteksi, pembentukan unit, latihan berkala, dan pelaporan peristiwa kebakaran. Jadwal, fasilitas, dan biaya angkatan Adyuta tetap harus dikonfirmasi."
   - type: sourceLinks
     items:
       - label: "KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-ketenagakerjaan-nomor-186-tahun-1999"
       - label: "Naskah resmi KEP.186/MEN/1999 beserta Lampiran II kurikulum Paket A–D (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/1999kmnaker186.pdf"
+      - label: "SE Menteri Ketenagakerjaan Nomor 13/MEN/XI/2015 tentang peningkatan pembinaan dan pengawasan K3 penanggulangan kebakaran — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan prasyarat Paket D, kesesuaian peserta, agenda 60 JP, fasilitas praktik, dan tugas anggota Regu Penanggulangan Kebakaran telah dikonfirmasi secara tertulis."
 ---
