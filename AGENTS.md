@@ -96,6 +96,15 @@ Follow this workflow whenever creating, importing, or substantially editing a co
 - Keep page-specific title construction in the page data/template, but apply the site-wide suffix exactly once in the shared layout. Do not append a second brand suffix in individual metadata tags.
 - The SEO output validator must fail the build when either social title differs from the rendered HTML title. When changing title composition, run the production build and inspect representative article, listing, schedule-date, and schedule-detail pages.
 
+## Image asset policy
+
+- Use the repository's existing `sharp` dependency as the standard tool for converting source images to WebP.
+- The conversion workflow must support SVG, JPG, JPEG, PNG, GIF, TIFF, AVIF, and other formats supported by Sharp where applicable.
+- Keep source image files outside the repository when the site only needs the generated WebP output. Commit only optimized WebP assets under the appropriate `public/images/` path.
+- Preserve stable output names and paths so content records and Astro components reference the generated WebP directly.
+- Do not add a second image-conversion dependency without a concrete format or quality requirement that Sharp cannot satisfy.
+- Follow the operational details in `docs/IMAGE-ASSET-PIPELINE.md` when adding or updating image assets.
+
 <!-- antislop:start -->
 ## antislop
 For UI, copy, people, mobile layout, code comments, or a pixel clone from a reference, read these installed skill files directly (use these paths even if a same-named global skill exists):
