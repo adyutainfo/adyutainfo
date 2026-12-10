@@ -66,3 +66,8 @@ test('site shell interactions expose focused and motion-safe states', () => {
   assert.match(catalogStyles, /\.catalog-nav a:focus-visible/);
   assert.match(catalogStyles, /\.catalog-header\{[^}]*box-shadow:/);
 });
+
+test('editorial table of contents uses the enlarged reading size', () => {
+  assert.match(catalogStyles, /\.editorial-toc>strong\{[^}]*font-size:calc\(12px \* 1\.3\)/);
+  assert.match(catalogStyles, /\.editorial-toc li\{[^}]*font-size:calc\(11px \* 1\.3\)/);
+});
