@@ -43,7 +43,7 @@ export const site = {
   domain,
   logo: {
     horizontalLight: '/images/adyuta-buana-mandiri-logo-white-text.png',
-    horizontalDark: '/images/adyuta-buana-mandiri-logo-transparent-text-black-outline.png',
+    horizontalDark: '/images/adyuta-buana-mandiri-logo-transparent-text-black-outline-thick.png',
     mark: '/images/logo-adyuta-mark.svg',
     stackedLight: '/images/logo-adyuta-stacked-light.png',
     stackedDark: '/images/logo-adyuta-stacked-dark.png',
