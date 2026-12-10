@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Kebakaran"
 description: "Pelatihan Petugas Damkar Kelas A mengacu pada Paket A atau tingkat Ahli Madya dalam KEP.186/MEN/1999. Materinya menyiapkan pemahaman teknis untuk fungsi Ahli K3 Spesialis Penanggulangan Kebakaran, meliputi penilaian risiko, desain proteksi, pengendalian asap, pemodelan, audit, dan evaluasi."
 excerpt: "Kursus teknis Paket A (Ahli Madya) untuk bidang penanggulangan kebakaran di tempat kerja, dengan kurikulum 60 JP dan prasyarat jenjang Paket D, C, serta B."
-definition: "Pelatihan Petugas Damkar Kelas A adalah nama program katalog untuk kursus teknis penanggulangan kebakaran Paket A (tingkat Ahli Madya) berdasarkan KEP.186/MEN/1999. Peserta mempelajari penilaian risiko, desain keselamatan kebakaran, pengendalian asap, pemodelan, audit, dan evaluasi sistem proteksi sebagai bekal fungsi Ahli K3 Spesialis."
+definition: "Pelatihan Petugas Damkar Kelas A adalah nama program katalog untuk kursus teknis penanggulangan kebakaran Paket A (tingkat Ahli Madya) berdasarkan KEP.186/MEN/1999. Peserta mempelajari penilaian risiko, desain keselamatan kebakaran, pengendalian asap, pemodelan, audit, dan evaluasi sistem proteksi sebagai bekal fungsi Ahli K3 Spesialis Penanggulangan Kebakaran."
 glossary:
   - term: "Unit Penanggulangan Kebakaran"
     definition: "Unit kerja di tempat kerja yang menangani administrasi, identifikasi sumber bahaya, pemeriksaan, pemeliharaan, dan perbaikan sistem proteksi kebakaran."
