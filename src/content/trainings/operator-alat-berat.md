@@ -9,20 +9,22 @@ excerpt: "Pembinaan operator alat berat yang menghubungkan kompetensi teknis pen
 definition: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta menyiapkan, memeriksa, dan mengoperasikan unit sesuai fungsi, metode kerja, manual pabrikan, kapasitas, kondisi lapangan, serta persyaratan keselamatan dan kesehatan kerja. Kompetensi mencakup keterampilan teknis, pengenalan bahaya, pengendalian risiko, komunikasi kerja, dan penghentian operasi saat kondisi tidak aman."
 contentStatus: "needs-review"
 glossary:
-  - term: "Alat Berat"
-    definition: "Mesin atau peralatan bergerak bertenaga yang digunakan untuk pekerjaan tanah, pemindahan material, pemadatan, pengaspalan, pengangkutan, atau pekerjaan konstruksi dan industri lainnya."
-  - term: "Operator"
-    definition: "Tenaga kerja yang mempunyai kemampuan dan keterampilan khusus untuk mengoperasikan pesawat angkat atau pesawat angkut. Pengertian dan persyaratan operator mengikuti jenis peralatan dan ketentuan yang berlaku."
+  - term: "Operator Alat Berat"
+    definition: "Operator yang menjalankan unit alat berat sesuai jenis, fungsi, kapasitas, dan kualifikasi yang dipersyaratkan. Istilah ini merupakan nama payung; ketentuan K3 membedakan kelompok alat berat, truk, pesawat angkat, serta jenis pesawat angkut lainnya."
   - term: "Pemeriksaan Praoperasi"
-    definition: "Pemeriksaan visual dan fungsional sebelum unit digunakan untuk memastikan kondisi mesin, perangkat keselamatan, sistem kendali, dan area kerja layak untuk operasi."
+    definition: "Pemeriksaan visual dan fungsional sebelum unit digunakan untuk memastikan kondisi mesin, struktur, attachment, perangkat keselamatan, sistem kendali, dan area kerja memenuhi persyaratan operasi aman."
   - term: "Blind Spot"
-    definition: "Area di sekitar unit yang tidak dapat dilihat langsung oleh operator dari posisi kerja normal, termasuk area yang tertutup struktur mesin, attachment, muatan, atau kondisi lingkungan."
-  - term: "Working Load Limit"
-    definition: "Batas beban kerja yang diizinkan untuk komponen atau aksesori tertentu; istilah ini tidak boleh disamakan dengan kapasitas produksi atau kemampuan angkat semua jenis alat berat."
-  - term: "Pre-start Inspection"
-    definition: "Pemeriksaan sebelum mesin dihidupkan, termasuk pemeriksaan keliling, kebocoran, kondisi ban atau track, attachment, dan potensi bahaya di sekitar unit."
+    definition: "Area di sekitar unit yang tidak terlihat langsung oleh operator dari posisi kerja normal karena tertutup kabin, struktur mesin, attachment, muatan, atau kondisi lingkungan. Pengendaliannya memerlukan pengaturan area dan komunikasi."
+  - term: "Attachment"
+    definition: "Perangkat kerja yang dipasang pada unit untuk menjalankan fungsi tertentu, misalnya bucket, blade, ripper, garpu, atau screed. Jenis attachment memengaruhi metode kerja, kapasitas, stabilitas, dan pemeriksaan sebelum digunakan."
+  - term: "Stabilitas Unit"
+    definition: "Kemampuan unit mempertahankan posisi dan keseimbangannya saat bergerak atau bekerja. Stabilitas dipengaruhi konfigurasi, posisi attachment dan muatan, kemiringan, kecepatan, radius gerak, serta daya dukung dan kondisi permukaan tanah."
+  - term: "Spotter"
+    definition: "Petugas yang membantu memandu pergerakan unit dari posisi yang aman dan terlihat oleh operator, terutama ketika pandangan terbatas atau terdapat interaksi dengan pekerja dan kendaraan lain. Spotter tidak menggantikan tanggung jawab operator."
+  - term: "Zona Eksklusi"
+    definition: "Area kerja yang dibatasi dari akses orang yang tidak berkepentingan selama operasi untuk mengurangi risiko tertabrak, terlindas, terjepit, atau terkena gerakan dan material dari unit."
   - term: "Machine Control"
-    definition: "Teknologi bantuan pengoperasian yang menggunakan sensor, posisi, model desain, atau sistem kendali untuk membantu operator mencapai elevasi, kemiringan, atau geometri pekerjaan sesuai rancangan."
+    definition: "Teknologi bantuan pengoperasian yang menggunakan sensor, posisi, model desain, atau sistem kendali untuk membantu operator mencapai elevasi, kemiringan, atau geometri pekerjaan sesuai rancangan. Hasil sistem tetap perlu diperiksa terhadap kondisi lapangan."
 audience:
   - "Calon operator yang akan mengikuti pembelajaran dasar pengoperasian alat berat sesuai unit yang ditetapkan dalam program."
   - "Operator aktif yang perlu memperbarui pemahaman K3, teknik operasi, pemeriksaan harian, dan pengendalian risiko."
@@ -42,7 +44,7 @@ learningOutcomes:
   - "Menjelaskan perbedaan pelatihan, sertifikat pelatihan, sertifikat kompetensi, dan Lisensi K3 serta memastikan ruang lingkup sertifikasi sesuai jenis pekerjaan."
 learningScope:
   - "Dasar alat berat dan pesawat angkut: fungsi, klasifikasi, komponen, prinsip kerja, sistem penggerak, hidraulik, transmisi, roda atau crawler, kabin, dan perangkat keselamatan."
-  - "Pengenalan unit dan batas ruang lingkup: hydraulic excavator, wheel excavator, bulldozer, wheel loader, backhoe loader, motor grader, compactor/roller, mesin penggelar aspal, cold milling machine, dan dump truck sesuai cakupan program."
+  - "Pengenalan unit dan batas ruang lingkup: hydraulic excavator, wheel excavator, bulldozer, wheel loader, backhoe loader, motor grader, compactor/roller, mesin penggelar aspal, dan cold milling machine sesuai cakupan program. Dump truck perlu dibahas terpisah sebagai kelompok Operator truk dalam Pasal 151 huruf d Permenaker 8/2020, bukan disatukan dengan kelompok alat berat pada huruf a."
   - "Peraturan K3 pesawat angkat dan pesawat angkut, kewajiban pengusaha, tugas operator, persyaratan operator, Lisensi K3, dan hubungan dengan standar kompetensi."
   - "Pemeriksaan praoperasi dan pemeliharaan harian: pemeriksaan keliling, cairan, kebocoran, struktur, pin dan pengunci, attachment, ban atau track, rem, kemudi, alarm, lampu, kamera, sabuk pengaman, dan indikator."
   - "Persiapan pekerjaan: instruksi kerja, metode pelaksanaan, identifikasi bahaya, penilaian risiko, izin kerja bila dipersyaratkan, identifikasi utilitas, jalur unit, zona eksklusi, dan koordinasi personel."
@@ -84,6 +86,12 @@ faq:
     answer: "Ketersediaan unit, jenis unit, lokasi praktik, durasi, rasio peserta, instruktur, dan metode evaluasi untuk kelas Adyuta harus dikonfirmasi kepada penyelenggara. Halaman ini menjelaskan kompetensi yang seharusnya dipastikan, bukan mengklaim fasilitas praktik tertentu telah tersedia."
   - question: "Apakah operator alat berat sama dengan operator crane?"
     answer: "Tidak. Excavator, bulldozer, loader, grader, dan roller pada umumnya digunakan untuk pekerjaan tanah, pemuatan, perataan, atau pemadatan. Crane termasuk pesawat angkat dengan fungsi dan standar kompetensi berbeda. Kepmenaker 277 Tahun 2026 mengatur standar pengoperasian alat berat untuk pesawat angkat sektor konstruksi, bukan pengganti standar earthworks dan roadworks."
+  - question: "Berapa lama durasi Pelatihan Operator Alat Berat?"
+    answer: "Durasi tidak dapat ditetapkan hanya dari nama program karena kebutuhan praktik dan unit kompetensi berbeda menurut jenis mesin, sektor, serta skema. Periksa kurikulum dan penawaran resmi angkatan yang dipilih; jangan menganggap satu durasi berlaku untuk excavator, bulldozer, grader, roller, dan unit lainnya."
+  - question: "Berapa biaya pelatihan dan apakah sudah termasuk sertifikasi serta Lisensi K3?"
+    answer: "Biaya dan komponen layanan harus dikonfirmasi pada penawaran resmi Adyuta. Pastikan apakah biaya mencakup pembelajaran, unit dan area praktik, asesmen sertifikasi kompetensi, penerbitan sertifikat, serta pengurusan Lisensi K3. Ketiganya tidak boleh dianggap satu paket otomatis."
+  - question: "Apakah jadwal pelatihan mencakup praktik dengan unit yang sama dengan pekerjaan peserta?"
+    answer: "Hal ini perlu dipastikan sebelum pendaftaran. Tanyakan merek atau tipe unit bila relevan, attachment, pekerjaan yang dilatih, waktu praktik tiap peserta, rasio peserta terhadap unit, kompetensi instruktur, dan bentuk evaluasi. Praktik pada satu jenis unit tidak otomatis membuktikan kompetensi untuk semua jenis alat berat."
 contentBlocks:
   - type: heading
     level: 2
@@ -115,6 +123,8 @@ contentBlocks:
   - type: paragraph
     text: "Kepmenaker Nomor 277 Tahun 2026, ditetapkan 8 Oktober 2026 dan berstatus berlaku, menetapkan SKKNI untuk pengoperasian alat berat untuk pesawat angkat sektor konstruksi, termasuk tower crane, truck mounted crane, dan gondola. Ruang lingkupnya berbeda dari Kepmenaker 157 Tahun 2026. Keduanya tidak boleh digabung menjadi satu standar generik hanya karena sama-sama menggunakan istilah alat berat."
   - type: paragraph
+    text: "Daftar unit dalam ringkasan Kepmenaker 157/2026 tidak mencakup semua mesin yang lazim disebut alat berat. Wheel loader dan backhoe loader, misalnya, tidak boleh diklaim otomatis tercakup dalam standar tersebut hanya karena digunakan pada pekerjaan konstruksi. Demikian pula dump truck harus dibedakan: Permenaker 8/2020 Pasal 151 huruf d menempatkannya dalam kelompok Operator truk, sedangkan kelompok alat berat berada pada Pasal 151 huruf a. Kepmenaker 151/2026 menetapkan SKKNI bidang mengemudi angkutan bermotor; penerapannya pada tugas dump truck tertentu tetap harus dicocokkan dengan jenis pekerjaan dan skemanya."
+  - type: paragraph
     text: "Standar untuk sektor konstruksi juga tidak otomatis menggantikan standar atau skema di sektor pertambangan, perkebunan, logistik, dan industri. Perusahaan dan penyelenggara perlu memastikan standar yang dipakai sesuai sektor, jabatan, jenis unit, pekerjaan, serta status keberlakuannya. Standar lama yang telah dicabut tidak boleh tetap dijadikan acuan utama tanpa verifikasi."
   - type: heading
     level: 2
@@ -135,6 +145,10 @@ contentBlocks:
     variant: info
     title: "Pilih satuan kompetensi berdasarkan tugas"
     text: "Tabel ini merupakan peta pengenalan fungsi, bukan daftar unit kompetensi resmi yang otomatis berlaku untuk semua skema. Nama unit kompetensi, kode, jenjang, dan bukti asesmen harus diambil dari standar atau skema yang benar-benar digunakan."
+  - type: note
+    variant: warning
+    title: "Dump truck memiliki pengelompokan regulasi tersendiri"
+    text: "Dump truck tercantum pada kelompok Operator truk dalam Pasal 151 huruf d Permenaker 8/2020, bukan kelompok alat berat pada huruf a. Bila kelas juga melatih pengemudian dump truck, pastikan standar kompetensi mengemudi, persyaratan pengemudi, dan ruang lingkup pelatihannya dijelaskan terpisah."
   - type: heading
     level: 2
     text: "4. Persiapan pekerjaan dan pemeriksaan praoperasi"
@@ -345,6 +359,8 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3059/keputusan-menteri-ketenagakerjaan-nomor-157-tahun-2026"
       - label: "Kepmenaker Nomor 277 Tahun 2026 — SKKNI Pengoperasian Alat Berat untuk Pesawat Angkat Sektor Konstruksi"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3102/keputusan-menteri-ketenagakerjaan-nomor-277-tahun-2026"
+      - label: "Kepmenaker Nomor 151 Tahun 2026 — SKKNI Mengemudi Angkutan Bermotor"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/3054"
       - label: "Jadwal Sertifikasi BNSP — Pengoperasian Alat Berat Excavator Memuat Material"
         url: "https://bnsp.go.id/jadwal-sertifikasi/a31a4118-2fab-4363-a4e5-cdedd1e20701"
       - label: "Direktorat Jenderal Bina Konstruksi — Daftar Jabatan Kerja dan Acuan Standar Kompetensi"
