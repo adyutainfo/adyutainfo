@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001B"
 title: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II)"
 draft: false
 categorySlug: "Ketinggian"
-description: "Pelatihan TKBT II membekali pekerja untuk menerapkan perlindungan jatuh, bergerak horizontal dan vertikal pada struktur, bekerja pada posisi miring, menaikkan atau menurunkan barang dengan sistem katrol, serta melakukan upaya pertolongan darurat sesuai Permenaker 9 Tahun 2016. Kurikulum pembinaan resminya berjumlah 20 JP."
+description: "Pelatihan TKBT II membekali pekerja untuk menerapkan perlindungan jatuh, bergerak horizontal dan vertikal pada struktur, bekerja pada posisi miring, menaikkan atau menurunkan barang dengan sistem katrol, serta menolong dalam keadaan darurat sesuai Permenaker 9 Tahun 2016. Kurikulum pembinaan resminya berjumlah 20 JP."
 excerpt: "Pembinaan TKBT II selama 20 JP: perlindungan jatuh, pergerakan horizontal/vertikal pada struktur, pekerjaan miring, sistem katrol, dan upaya pertolongan darurat."
 definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II) adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian dengan metode pencegahan jatuh, termasuk pergerakan horizontal dan vertikal pada struktur, pekerjaan pada posisi miring, penggunaan sistem katrol untuk barang, serta upaya pertolongan dalam keadaan darurat."
 glossary:
