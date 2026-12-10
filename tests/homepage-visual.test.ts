@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 const homepage = readFileSync('src/pages/index.astro', 'utf8');
 
 test('homepage exposes the Industrial Editorial visual structure', () => {
-  assert.match(homepage, /<main id="konten" class="editorial-home">/);
+  assert.match(homepage, /<main id="konten" class="editorial-home page-composition page-composition-home">/);
   assert.match(homepage, /class="[^"]*hero-stage[^"]*"/);
   assert.match(homepage, /class="[^"]*service-layout[^"]*"/);
   assert.match(homepage, /class="[^"]*program-rail[^"]*"/);

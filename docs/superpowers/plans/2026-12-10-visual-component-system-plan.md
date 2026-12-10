@@ -132,10 +132,10 @@
 - Consumes the shared shell, primitives, cards, and block contracts from Tasks 1–4.
 - Preserves each page's existing data loading, routes, and page-specific content.
 
-- [ ] **Step 1: Add or update failing visual structure assertions** for consistent hero, section heading, toolbar, card grid, CTA, and detail-page composition.
-- [ ] **Step 2: Run focused visual tests** and confirm failures reflect the intended migration.
-- [ ] **Step 3: Migrate page markup and local CSS** to the shared classes, removing only duplicated rules made obsolete by the shared system. Keep page-specific styling scoped and content-driven.
-- [ ] **Step 4: Run `npm test`, `npm run build`, and `git diff --check`**. Inspect generated HTML for exactly one H1, valid social titles, JSON-LD, internal links, alt text, and no horizontal overflow indicators in representative mobile markup.
+- [x] **Step 1: Add or update failing visual structure assertions** for consistent hero, section heading, toolbar, card grid, CTA, and detail-page composition.
+- [x] **Step 2: Run focused visual tests** and confirm failures reflect the intended migration.
+- [x] **Step 3: Migrate page markup and local CSS** to the shared classes, removing only duplicated rules made obsolete by the shared system. Keep page-specific styling scoped and content-driven.
+- [x] **Step 4: Run `npm test`, `npm run build`, and `git diff --check`**. Inspect generated HTML for exactly one H1, valid social titles, JSON-LD, internal links, alt text, and no horizontal overflow indicators in representative mobile markup.
 - [ ] **Step 5: Commit** with `style: apply visual system across primary pages`.
 
 ### Task 6: Final visual QA and handoff
@@ -158,5 +158,5 @@
 - [x] Stage 3 — Shared primitives and cards.
 - [x] Stage 4 — Shared layout shell.
 - [x] Stage 5 — Block rendering.
-- [ ] Stage 6 — Page-level migration.
+- [x] Stage 6 — Page-level migration.
 - [ ] Stage 7 — Final visual QA.

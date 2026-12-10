@@ -17,7 +17,7 @@ const upcomingCount = schedules.filter((item) => item.endDate >= today).length;
 const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ketersediaan program pelatihan.';
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: canonical }]}>
-  <div class="schedule-calendar-page">
+  <div class="schedule-calendar-page page-composition page-composition-schedule">
   <section class="catalog-hero schedule-calendar-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Jadwal Pelatihan</p>
