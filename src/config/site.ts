@@ -18,8 +18,8 @@ export const site = {
   tagline: 'Professional HSE Training & Consulting',
   description:
     'Pusat pelatihan dan konsultansi K3 di Cilegon, Banten. Program sertifikasi Kemnaker dan BNSP untuk operator, teknisi, dan ahli K3.',
-  whatsapp: '628138201173',
-  whatsappDisplay: '+62 813-8201-173',
+  whatsapp: '6287774223835',
+  whatsappDisplay: '+62 877-7422-3835',
   email: 'adyutainfo@gmail.com',
   address: {
     street: 'Griya Sambirata Permai 2 No. 3',
