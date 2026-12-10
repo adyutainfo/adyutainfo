@@ -219,7 +219,8 @@ contentBlocks:
     text: "Rujukan peraturan resmi"
   - type: paragraph
     text: "Gunakan naskah resmi untuk memeriksa klasifikasi, persyaratan, kewenangan, dan kewajiban operator. Materi dari penyelenggara lain hanya menjadi pembanding pola penyajian dan bukan bukti bahwa fasilitas atau ruang lingkup yang sama tersedia di Adyuta."
-  - type: sourceLinks
+  - type: paragraph
+    text: "Pemeriksaan status regulasi dilakukan pada 10 Desember 2026. Permenaker Nomor 38 Tahun 2016 masih menjadi rujukan teknis untuk klasifikasi dan kewenangan operator PTP, dengan pencabutan sebagian terbatas pada Pasal 1 angka 2, Pasal 137, Pasal 138, dan Pasal 143 melalui Permenaker Nomor 11 Tahun 2026. Perubahan Permenaker Nomor 15 Tahun 2026 atas Permenaker 11/2026 juga diperiksa; perubahan tersebut tidak mengubah daftar pasal Permenaker 38/2016 yang dicabut."\n  - type: sourceLinks
     items:
       - label: "Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016"
