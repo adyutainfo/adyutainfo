@@ -5,15 +5,25 @@ title: "Pelatihan Operator Boiler Kelas I"
 draft: false
 categorySlug: "PUBT"
 description: "Pelatihan Operator Boiler Kelas I membahas kualifikasi Operator Pesawat Uap kelas I, pengoperasian ketel uap di atas 10 ton uap per jam, perlengkapan keselamatan, pengolahan air, pemeriksaan, troubleshooting, dan kewajiban operator sesuai Permenaker Nomor 4 Tahun 2025."
-excerpt: "Pembinaan Operator Pesawat Uap kelas I dengan 60 jam pelajaran sesuai Lampiran II Permenaker Nomor 4 Tahun 2025, termasuk materi dasar, inti, penunjang, serta evaluasi teori dan praktik."
-definition: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan ketel uap pada klasifikasi Kelas I, dengan memahami prinsip kerja, pengendalian tekanan dan temperatur, perangkat pengaman, pemeriksaan, pemeliharaan, serta prosedur operasi dan keadaan darurat."
+excerpt: "Pembinaan Operator Pesawat Uap kelas I dengan alokasi materi 60 JP atau penyesuaian sesuai kebutuhan menurut Lampiran II Permenaker Nomor 4 Tahun 2025, mencakup dasar K3, pengoperasian, pemeriksaan, dan evaluasi."
+definition: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan melayani dan mengoperasikan ketel uap sesuai kualifikasi kelas I. Peserta mempelajari prinsip kerja, pengendalian tekanan, air umpan, pembakaran, perlengkapan keselamatan, pemeriksaan, pencatatan parameter, serta respons terhadap gangguan dan keadaan darurat."
 glossary:
-  - term: "Boiler"
-    definition: "Pesawat yang menghasilkan uap dengan pemanasan air dan bekerja pada tekanan tertentu untuk kebutuhan proses atau energi."
-  - term: "Tekanan Kerja Aman"
-    definition: "Batas tekanan operasi yang ditetapkan berdasarkan rancangan, kondisi, dan ketentuan teknis pesawat."
+  - term: "Ketel Uap (Boiler)"
+    definition: "Pesawat yang menghasilkan uap dengan memanaskan air dan bekerja pada tekanan di atas tekanan udara biasa untuk memasok energi panas atau kebutuhan proses industri."
+  - term: "Tekanan Kerja"
+    definition: "Tekanan di dalam ketel uap selama pengoperasian yang harus dipantau terhadap batas rancangan, tekanan yang diizinkan, dan ketentuan operasi instalasi."
   - term: "Safety Valve"
-    definition: "Katup pengaman yang melepaskan tekanan berlebih untuk mencegah tekanan boiler melampaui batas yang diizinkan."
+    definition: "Katup pengaman yang dirancang untuk melepaskan uap ketika tekanan mencapai batas setelan agar tekanan tidak terus meningkat melampaui batas yang diizinkan."
+  - term: "Air Umpan (Feedwater)"
+    definition: "Air yang dipasok ke ketel uap untuk menggantikan air yang berubah menjadi uap; kualitas dan kontinuitas pasokannya memengaruhi pembentukan kerak, korosi, dan kestabilan operasi."
+  - term: "Appendages"
+    definition: "Perlengkapan utama dan pengaman pada pesawat uap, seperti penunjuk tekanan, penunjuk tinggi air, katup pengaman, serta perangkat kontrol dan alarm sesuai desain ketel."
+  - term: "Blowdown"
+    definition: "Pengeluaran sebagian air ketel untuk mengendalikan konsentrasi zat terlarut dan endapan sesuai prosedur, batas teknis, serta instruksi pabrikan."
+  - term: "Water Level Gauge"
+    definition: "Alat penunjuk tinggi permukaan air di dalam ketel yang membantu operator memantau kecukupan air dan mengenali kondisi yang menyimpang dari rentang operasi aman."
+  - term: "Carryover"
+    definition: "Terbawanya tetesan air atau kontaminan dari ketel bersama aliran uap, yang dapat mengganggu mutu uap dan merusak pipa, katup, atau peralatan proses."
 audience:
   - "Tenaga kerja yang dipersiapkan untuk melayani dan mengoperasikan ketel uap sesuai kualifikasi Operator Pesawat Uap kelas I."
   - "Operator boiler, personel utility, engineering, maintenance, dan produksi yang menangani instalasi pesawat uap berkapasitas besar."
@@ -47,14 +57,14 @@ prerequisites:
   - "Siapkan identitas, ijazah atau bukti pengalaman kerja, surat keterangan sehat, dan dokumen lain sesuai daftar resmi yang berlaku untuk angkatan."
   - "Perusahaan perlu memeriksa jenis, kapasitas uap, konfigurasi pemasangan, jumlah ketel, dan kebutuhan operator per sif untuk menentukan kualifikasi serta jumlah operator yang diperlukan."
 relatedTerms: ["pesawat-uap", "boiler", "ketel-uap", "k3", "operator-pesawat-uap", "pubt", "appendages"]
-contentStatus: "editorial"
+contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud Operator Boiler Kelas I?"
     answer: "Nomenklatur dalam Permenaker Nomor 4 Tahun 2025 adalah Operator Pesawat Uap kelas I. Untuk ketel uap, kelas I berwenang melayani dan mengoperasikan ketel dengan kapasitas uap lebih besar dari 10 ton per jam. Kewenangannya juga mencakup sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran sesuai ketentuan."
   - question: "Apa dasar hukum Operator Boiler Kelas I?"
     answer: "Acuan utamanya adalah Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap, yang berlaku sejak 21 Mei 2025 dan mencabut Permenaker PER.01/MEN/1988 tentang Kualifikasi dan Syarat-Syarat Operator Pesawat Uap."
   - question: "Berapa jam pembinaan Operator Pesawat Uap kelas I?"
-    answer: "Lampiran II Permenaker Nomor 4 Tahun 2025 menetapkan 60 jam pelajaran untuk pembinaan kelas I: 8 JP kelompok dasar, 30 JP kelompok inti, 12 JP kelompok penunjang, dan 10 JP evaluasi teori serta praktik."
+    answer: "Lampiran II Permenaker Nomor 4 Tahun 2025 mengalokasikan 60 JP untuk kelas I: 8 JP kelompok dasar, 30 JP kelompok inti, 12 JP kelompok penunjang, dan 10 JP evaluasi teori serta praktik. Keterangan lampiran menyebut durasi pelaksanaan 60 JP atau disesuaikan dengan kebutuhan; karena itu, 60 JP adalah alokasi acuan, bukan klaim jumlah hari atau jadwal pasti suatu angkatan."
   - question: "Apa persyaratan menjadi Operator Pesawat Uap kelas I?"
     answer: "Pasal 8 ayat (1) menetapkan usia paling rendah 20 tahun, sehat untuk bekerja menurut keterangan dokter, serta pengalaman paling singkat 2 tahun membantu pengoperasian pesawat uap atau pendidikan paling rendah SLTA/sederajat. Persyaratan juga mencakup Sertifikat Kompetensi Kerja sesuai bidang dan Lisensi K3 kelas I."
   - question: "Apakah kelas I hanya ditentukan dari tekanan boiler?"
@@ -62,7 +72,7 @@ faq:
   - question: "Apakah peserta langsung memperoleh Lisensi K3 setelah mengikuti pembinaan?"
     answer: "Tidak otomatis. Peraturan membedakan pembinaan K3, bukti kompetensi, dan Lisensi K3 sebagai bukti kewenangan. Jika SKKNI Operator Pesawat Uap belum ditetapkan, Pasal 11 menyediakan mekanisme penggunaan surat keterangan pembinaan K3 yang diterbitkan Direktur Jenderal. Jalur dokumen yang berlaku harus dikonfirmasi pada saat pengajuan."
   - question: "Apa kewenangan khusus Operator Pesawat Uap kelas I?"
-    answer: "Selain mengoperasikan ketel uap dengan kapasitas uap lebih dari 10 ton per jam, operator kelas I dapat menghentikan pengoperasian jika perlengkapan keselamatan tidak berfungsi atau rusak. Dalam kondisi yang memerlukan beberapa operator, kelas I juga mengawasi kegiatan operator kelas II."
+    answer: "Operator kelas I berwenang mengoperasikan ketel uap dengan kapasitas uap lebih dari 10 ton per jam, melayani sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran, menghentikan operasi ketika perlengkapan keselamatan tidak berfungsi atau rusak, serta mengawasi operator kelas II bila instalasi membutuhkan beberapa operator."
   - question: "Apa kewajiban Operator Pesawat Uap kelas I?"
     answer: "Operator wajib mematuhi ketentuan K3 dan prosedur kerja aman, tidak meninggalkan tempat pelayanan dan pengoperasian, mengisi buku laporan harian pengoperasian, serta melaporkan kerusakan atau gangguan. Operator kelas I juga berkewajiban membimbing dan berkoordinasi dengan operator kelas II."
   - question: "Apakah pembinaan mencakup praktik?"
@@ -73,7 +83,7 @@ faq:
     answer: "Nominal biaya tidak tercantum dalam data kalender yang menjadi sumber jadwal. Untuk penawaran, fasilitas, dan ketentuan pembayaran, calon peserta dapat menghubungi tim Adyuta."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan ketel uap pada klasifikasi Kelas I, dengan memahami prinsip kerja, pengendalian tekanan dan temperatur, perangkat pengaman, pemeriksaan, pemeliharaan, serta prosedur operasi dan keadaan darurat."
+    text: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan melayani dan mengoperasikan ketel uap sesuai kualifikasi kelas I. Peserta mempelajari prinsip kerja, pengendalian tekanan, air umpan, pembakaran, perlengkapan keselamatan, pemeriksaan, pencatatan parameter, serta respons terhadap gangguan dan keadaan darurat."
   - type: paragraph
     text: "Dalam peraturan, istilah yang digunakan adalah Operator Pesawat Uap kelas I. Istilah boiler atau ketel uap merupakan salah satu jenis pesawat uap yang diatur. Cakupan peraturan juga meliputi sterilizer, pemanas minyak (oil heater), dan peralatan sejenis yang ditetapkan oleh Direktur Jenderal. Karena itu, pembahasan kelas operator tidak boleh dilepaskan dari jenis peralatan dan konfigurasi instalasinya."
   - type: note
@@ -95,13 +105,16 @@ contentBlocks:
       - ["Kapasitas ketel uap", "Lebih dari 10 ton uap per jam", "Paling tinggi 10 ton uap per jam"]
       - ["Usia minimum", "20 tahun", "19 tahun"]
       - ["Pendidikan atau pengalaman", "Pengalaman membantu pengoperasian paling singkat 2 tahun atau pendidikan minimal SLTA/sederajat", "Pengalaman membantu pengoperasian paling singkat 1 tahun atau pendidikan minimal SLTP/sederajat"]
+      - ["Perlengkapan selain ketel", "Sterilizer, oil heater, dan peralatan sejenis untuk semua ukuran", "Sterilizer, oil heater, dan peralatan sejenis untuk semua ukuran"]
       - ["Lisensi", "Lisensi K3 Operator Pesawat Uap kelas I", "Lisensi K3 Operator Pesawat Uap kelas II"]
-      - ["Materi pembinaan", "60 JP", "40 JP"]
+      - ["Alokasi pembinaan", "60 JP atau disesuaikan dengan kebutuhan", "40 JP atau disesuaikan dengan kebutuhan"]
   - type: heading
     level: 2
     text: "Dasar hukum dan ketentuan utama"
   - type: paragraph
     text: "Rujukan utama adalah Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2025 tentang Operator Pesawat Uap. Peraturan ini berlaku sejak diundangkan pada 21 Mei 2025 dan mencabut Permenaker Nomor PER.01/MEN/1988. Dengan demikian, materi dan persyaratan operator perlu menggunakan ketentuan 2025, bukan menyalin ketentuan lama."
+  - type: paragraph
+    text: "Pasal 5 ayat (3) memberi tenggat paling lama dua tahun sejak pengundangan untuk penetapan SKKNI Operator Pesawat Uap. Dalam penelusuran JDIH Kemnaker pada 10 Desember 2026, saya belum menemukan keputusan penetapan SKKNI khusus Operator Pesawat Uap. Tenggat tersebut belum berakhir pada tanggal riset. Karena itu, Pasal 11 tetap penting: selama SKKNI belum ditetapkan, persyaratan bukti kompetensi dapat menggunakan surat keterangan pembinaan K3 yang diterbitkan Direktur Jenderal setelah pembinaan sesuai Lampiran II. Status ini wajib diperiksa kembali ketika peserta mengajukan lisensi."
   - type: list
     ordered: false
     items:
@@ -137,7 +150,7 @@ contentBlocks:
     level: 2
     text: "Materi pembinaan Operator Pesawat Uap kelas I"
   - type: paragraph
-    text: "Lampiran II Permenaker Nomor 4 Tahun 2025 menetapkan pembinaan kelas I sebanyak 60 jam pelajaran. Materi dikelompokkan menjadi kelompok dasar, kelompok inti, kelompok penunjang, serta evaluasi. Rincian berikut mengikuti pembagian dan alokasi JP dalam lampiran peraturan."
+    text: "Lampiran II Permenaker Nomor 4 Tahun 2025 mengalokasikan 60 JP untuk materi pembinaan kelas I, dengan keterangan bahwa durasi pelaksanaan 60 JP atau disesuaikan dengan kebutuhan. Materi dikelompokkan menjadi kelompok dasar, kelompok inti, kelompok penunjang, serta evaluasi. Rincian JP berikut mengikuti tabel lampiran; jadwal nyata tetap perlu dicocokkan dengan kebutuhan dan ketentuan pelaksanaan."
   - type: heading
     level: 3
     text: "Kelompok dasar — 8 JP"
@@ -181,7 +194,7 @@ contentBlocks:
       - "Evaluasi teori — 5 JP."
       - "Evaluasi praktik — 5 JP."
   - type: paragraph
-    text: "Total 60 JP tersebut merupakan alokasi pembinaan dalam Lampiran II. Jumlah hari pelaksanaan dapat berbeda karena pembagian jam belajar, jeda, praktik, dan pengaturan penyelenggara. Pastikan agenda kelas yang diikuti benar-benar memenuhi alokasi pembelajaran dan evaluasi."
+    text: "Jumlah 60 JP adalah alokasi materi dalam Lampiran II, sementara keterangan lampiran memperbolehkan durasi pelaksanaan disesuaikan dengan kebutuhan. Jumlah hari pelaksanaan tidak dapat disimpulkan dari JP saja. Minta agenda tertulis yang menunjukkan pembagian materi, evaluasi teori, praktik, dan alasan penyesuaian bila total durasi berbeda."
   - type: heading
     level: 2
     text: "Pengetahuan teknis yang perlu dikuasai"
@@ -201,7 +214,7 @@ contentBlocks:
     level: 3
     text: "Air pengisi dan pengolahan air"
   - type: paragraph
-    text: "Kualitas air berpengaruh terhadap pembentukan kerak, korosi, carryover, foaming, dan perpindahan panas. Peserta mempelajari tujuan pengolahan air, pemantauan parameter seperti pH dan parameter lain sesuai sistem, serta pentingnya pencatatan dan tindak lanjut ketika hasil pemantauan menyimpang."
+    text: "Kualitas air berpengaruh terhadap pembentukan kerak, korosi, carryover, foaming, dan perpindahan panas. Peserta mempelajari tujuan pengolahan air, pemantauan pH serta parameter lain sesuai desain dan instruksi pengelola instalasi, dan pentingnya pencatatan hasil. Penggunaan bahan kimia pengolahan air memerlukan prosedur penanganan, lembar data keselamatan, dan APD yang sesuai."
   - type: heading
     level: 3
     text: "Bahan bakar dan pembakaran"
@@ -217,6 +230,25 @@ contentBlocks:
     text: "Konstruksi, pemeriksaan tidak merusak, dan reparasi"
   - type: paragraph
     text: "Materi penunjang memperkenalkan konstruksi pesawat uap, prinsip pemeriksaan tidak merusak, serta inspeksi dan reparasi. Kegiatan pemeriksaan atau reparasi aktual harus dilakukan oleh personel dan pihak yang memenuhi persyaratan kompetensi serta kewenangan."
+  - type: heading
+    level: 2
+    text: "Bahaya operasi boiler dan pemantauan parameter"
+  - type: paragraph
+    text: "Pengoperasian ketel uap menggabungkan bahaya tekanan dan temperatur tinggi, energi pembakaran, air panas, uap, bahan bakar, serta bahan kimia pengolahan air. Operator perlu mengenali penyimpangan parameter dan memahami batas tindakan yang boleh dilakukan menurut prosedur instalasi. Materi pembinaan bukan instruksi untuk mengubah setelan proteksi, mengakali interlock, atau melakukan perbaikan tanpa kewenangan."
+  - type: table
+    headers: ["Kondisi atau bahaya", "Dampak yang perlu dipahami", "Fokus pengendalian dan pembelajaran"]
+    rows:
+      - ["Ketinggian air terlalu rendah", "Permukaan pemanas dapat kehilangan pendinginan, mengalami panas berlebih, dan berujung pada kerusakan berat.", "Memahami pembacaan indikator level, alarm dan low-water cut-off, pemantauan air umpan, serta prosedur penghentian dan pelaporan sesuai manual dan SOP."]
+      - ["Tekanan berlebih", "Tekanan melampaui batas operasi dapat membebani badan ketel, sambungan, dan sistem perpipaan.", "Memahami batas tekanan, indikator, alarm, safety valve, serta larangan mengisolasi atau mengubah setelan perangkat pengaman tanpa kewenangan."]
+      - ["Level air terlalu tinggi dan carryover", "Tetesan air dapat terbawa bersama uap, mengganggu proses, dan menimbulkan water hammer atau kerusakan peralatan hilir.", "Memantau level dan kualitas air, memahami separator dan kontrol level sesuai desain, serta melaporkan kondisi abnormal."]
+      - ["Kerak dan korosi", "Endapan menghambat perpindahan panas, sedangkan korosi dapat menurunkan ketebalan dan kekuatan komponen.", "Memahami pengolahan air, pencatatan parameter, blowdown sesuai prosedur, dan tindak lanjut hasil pemeriksaan."]
+      - ["Kegagalan nyala atau gangguan burner", "Campuran bahan bakar dan udara yang tidak terbakar sempurna dapat menimbulkan kondisi berbahaya saat penyalaan ulang.", "Mengenali flame failure, alarm dan interlock; mengikuti urutan purge, shutdown, dan restart yang ditetapkan pabrikan tanpa percobaan penyalaan berulang."]
+      - ["Kebocoran bahan bakar, uap, atau air panas", "Dapat menyebabkan kebakaran, luka bakar, paparan gas, atau kerusakan instalasi.", "Pemeriksaan visual dari posisi aman, pengendalian sumber energi, pembatasan area, pelaporan, dan respons darurat sesuai prosedur."]
+      - ["Paparan bahan kimia dan pekerjaan pemeliharaan", "Bahan kimia pengolahan air, permukaan panas, ruang terbatas, dan energi tersimpan dapat membahayakan pekerja.", "Memahami SDS, APD, izin kerja, isolasi energi, komunikasi, dan batas tugas operator dibanding teknisi atau pemeriksa."]
+  - type: note
+    variant: warning
+    title: "Jangan mengoperasikan boiler dengan proteksi gagal"
+    text: "Alarm, interlock, low-water cut-off, pengendali burner, dan safety valve tidak boleh dibypass atau disetel sembarangan. Jika perangkat keselamatan gagal atau parameter keluar dari batas aman, operator harus menjalankan prosedur penghentian, mengamankan area, dan melaporkan kepada atasan atau personel berwenang."
   - type: heading
     level: 2
     text: "Tugas, kewenangan, dan kewajiban operator"
@@ -241,6 +273,8 @@ contentBlocks:
   - type: heading
     level: 2
     text: "Penentuan jumlah operator di tempat kerja"
+  - type: paragraph
+    text: "Untuk satu ketel uap yang ditempatkan pada ruangan terpisah, Lampiran I menetapkan kebutuhan operator menurut kapasitas uap: sampai dengan 10 ton/jam memerlukan satu Operator kelas II; lebih dari 10 sampai kurang dari 20 ton/jam satu Operator kelas I; 20 sampai kurang dari 40 ton/jam satu kelas I dan satu kelas II; 40 sampai kurang dari 60 ton/jam satu kelas I dan dua kelas II; 60 sampai kurang dari 80 ton/jam satu kelas I dan tiga kelas II; sedangkan 80 ton/jam atau lebih memerlukan dua kelas I dan tiga kelas II. Tabel ini tidak boleh diterapkan mentah pada beberapa ketel dalam satu ruangan atau instalasi dengan kontrol otomatis."
   - type: paragraph
     text: "Perusahaan tidak cukup menentukan jumlah operator hanya dari satu angka kapasitas boiler. Lampiran I Permenaker Nomor 4 Tahun 2025 membedakan konfigurasi satu ketel, beberapa ketel yang dipasang paralel dalam satu ruangan, serta sistem kontrol otomatis yang saling terhubung. Kapasitas uap tiap ketel dan kapasitas gabungan memengaruhi kebutuhan kelas dan jumlah operator."
   - type: paragraph
@@ -299,7 +333,17 @@ contentBlocks:
       - label: "Naskah resmi Permenaker Nomor 4 Tahun 2025 beserta Lampiran I dan II (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf"
       - label: "Permenaker PER.01/MEN/1988 — status tidak berlaku dan riwayat pencabutan (JDIH Kemnaker)"
-        url: "https://jdih.kemnaker.go.id/peraturan/detail/2677/peraturan-menteri-ketenagakerjaan-nomor-1-tahun-1988"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/2677"
+      - label: "Permenaker Nomor 37 Tahun 2016 — K3 Bejana Tekanan dan Tangki Timbun (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1429/peraturan-menteri-ketenagakerjaan-nomor-37-tahun-2016"
+      - label: "Permenaker Nomor 38 Tahun 2016 — K3 Pesawat Tenaga dan Produksi (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016"
+      - label: "Undang-Undang Uap Tahun 1930 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan?nomor=peraturan+uap+1930&sort=terlama"
+      - label: "Peraturan Uap Tahun 1930 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan?nomor=peraturan+uap+1930&sort=terlama"
+      - label: "HSE/OSHA Technical Manual — supplementary boiler safety guidance"
+        url: "https://www.osha.gov/otm/section-4-safety-hazards/chapter-2"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan kualifikasi peserta, kesesuaian kelas operator dengan instalasi perusahaan, jumlah jam pembelajaran, agenda praktik, serta proses dokumen kompetensi dan Lisensi K3 telah dijelaskan secara tertulis."
 ---
