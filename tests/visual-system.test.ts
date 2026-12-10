@@ -71,3 +71,9 @@ test('editorial table of contents uses the enlarged reading size', () => {
   assert.match(catalogStyles, /\.editorial-toc>strong\{[^}]*font-size:calc\(12px \* 1\.3\)/);
   assert.match(catalogStyles, /\.editorial-toc li\{[^}]*font-size:calc\(11px \* 1\.3\)/);
 });
+
+test('content lists expose visible markers in cards and list blocks', () => {
+  assert.match(catalogStyles, /\.program-card ul\{[^}]*list-style:disc/);
+  assert.match(catalogStyles, /\.editorial-prose \.editorial-block--list ul\{[^}]*list-style:disc/);
+  assert.match(catalogStyles, /\.editorial-prose \.editorial-block--list ol\{[^}]*list-style:decimal/);
+});

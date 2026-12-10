@@ -165,6 +165,9 @@
 .editorial-note{margin-top:24px;padding:22px 24px;border:1px solid #f1d9c4;border-radius:9px;background:#fff8f1;color:#526174;font-size:12px;line-height:1.8}
 .editorial-note>strong{display:block;margin-bottom:8px;color:#17263a;font-size:13px}
 .editorial-note ul,.program-card ul{margin:10px 0 0;padding-left:18px}
+.program-card ul{list-style:disc}
+.program-card ol{margin:10px 0 0;padding-left:18px;list-style:decimal}
+.program-card li::marker,.editorial-prose .editorial-block--list li::marker{color:var(--brand-700);font-weight:800}
 .editorial-note li,.program-card li{margin:6px 0}
 .editorial-faq{display:grid;gap:10px}
 .editorial-faq details{padding:18px 20px;border:1px solid #e4e9ee;border-radius:8px;background:#fff}
@@ -276,6 +279,8 @@
 .editorial-prose .editorial-timeline h3{margin:0 0 5px;font-size:16px}
 .editorial-prose .editorial-timeline li>p:last-child{margin:0;color:#5c697a;font-size:13px;line-height:1.75}
 .editorial-prose .editorial-source-links,.editorial-prose .editorial-document-list{display:grid;gap:9px;margin:1.5em 0;padding:0;list-style:none}
+.editorial-prose .editorial-block--list ul{margin:0 0 1.5em;padding-left:1.4em;list-style:disc}
+.editorial-prose .editorial-block--list ol{margin:0 0 1.5em;padding-left:1.4em;list-style:decimal}
 .editorial-prose .editorial-source-links li,.editorial-prose .editorial-document-list li{margin:0;padding:14px 16px;border:1px solid #e3e9ef;border-radius:8px;background:#fff}
 .editorial-prose .editorial-source-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;color:#a94e08;font-size:13px;font-weight:800;text-decoration:none}
 .editorial-prose .editorial-source-links a:hover,.editorial-prose .editorial-document-list a:hover{text-decoration:underline;text-underline-offset:3px}
