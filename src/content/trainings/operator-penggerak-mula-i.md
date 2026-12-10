@@ -90,7 +90,7 @@ faq:
     answer: "Durasi kelas, jumlah jam pembinaan, jadwal, biaya, dan fasilitas mengikuti informasi angkatan yang diselenggarakan. Peraturan Nomor 38 Tahun 2016 mengatur persyaratan dan kewenangan operator, tetapi tidak menetapkan satu durasi hari atau harga komersial yang berlaku untuk semua penyelenggara."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Operator Penggerak Mula Kelas I adalah program pembinaan untuk menyiapkan personel mengoperasikan pesawat atau peralatan penggerak mula sesuai klasifikasi dan kewenangannya, dengan memahami prinsip kerja, pemeriksaan, pengendalian parameter, pemeliharaan, serta prosedur keselamatan operasi."
+    text: "Pelatihan Operator Penggerak Mula Kelas I adalah pembinaan K3 bagi personel yang dipersiapkan mengoperasikan motor bakar atau turbin berkapasitas lebih dari 214,47 HP, mengendalikan risiko operasi, memeriksa perlengkapan pengaman, serta mengawasi dan membimbing operator Kelas II sesuai Permenaker 38 Tahun 2016."
   - type: paragraph
     text: "Penggerak mula adalah pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin. Dalam konteks klasifikasi operator, jenis yang diatur meliputi motor bakar, turbin uap, turbin air, dan turbin gas. Kincir angin disebut dalam ruang lingkup penggerak mula, tetapi tidak mengikuti pembagian kelas I dan kelas II."
   - type: note
