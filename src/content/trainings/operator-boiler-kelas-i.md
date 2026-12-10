@@ -212,6 +212,16 @@ contentBlocks:
     text: "Appendages dan perlengkapan keselamatan"
   - type: paragraph
     text: "Pembahasan mencakup fungsi perlengkapan pengendali dan pengaman seperti indikator tekanan, indikator ketinggian air, katup pengaman, sistem pengisian air, alarm, kontrol pembakaran, dan perangkat proteksi lain sesuai desain. Operator perlu mengenali kondisi normal, tanda gangguan, status inspeksi, dan prosedur pelaporan."
+  - type: table
+    headers: ["Bagian sistem", "Fungsi yang dipelajari", "Aspek keselamatan yang diperhatikan"]
+    rows:
+      - ["Badan ketel, drum, dan pipa pemanas", "Menampung air/uap dan menjadi bagian dari batas tekanan serta permukaan perpindahan panas.", "Kondisi korosi, kebocoran, deformasi, endapan, dan tanda panas berlebih harus dikenali serta dilaporkan."]
+      - ["Furnace dan burner", "Menghasilkan panas melalui pembakaran bahan bakar dan mengalirkannya ke permukaan pemanas.", "Kestabilan nyala, suplai udara dan bahan bakar, flame failure, purge, interlock, dan pencegahan akumulasi campuran mudah terbakar."]
+      - ["Sistem air umpan", "Memasok air sesuai kebutuhan pembentukan uap dan menjaga level operasi.", "Ketersediaan pompa, kualitas air, indikator level, alarm, dan tindakan ketika pasokan atau level menyimpang."]
+      - ["Sistem uap dan perpipaan", "Menyalurkan uap ke proses atau peralatan pengguna.", "Tekanan, temperatur, kondensat, kebocoran, penyangga pipa, drainase, dan risiko water hammer."]
+      - ["Perangkat kontrol dan proteksi", "Memantau parameter serta memberi alarm atau menghentikan proses pada kondisi tertentu.", "Indikator, alarm, interlock, low-water cut-off, dan safety valve harus sesuai desain serta tidak boleh dibypass."]
+      - ["Sistem blowdown", "Mengeluarkan sebagian air untuk mengendalikan konsentrasi zat terlarut dan endapan.", "Tekanan, temperatur, arah pembuangan, risiko semburan air panas, dan kepatuhan pada prosedur instalasi."]
+    caption: "Komponen dan perlengkapan berbeda menurut tipe, kapasitas, serta rancangan ketel. Daftar ini adalah peta pembelajaran, bukan spesifikasi minimum universal."
   - type: heading
     level: 3
     text: "Air pengisi dan pengolahan air"
@@ -265,7 +275,7 @@ contentBlocks:
       - "Melayani dan mengoperasikan pesawat uap dalam keadaan aman."
       - "Mematuhi ketentuan K3 dan standar prosedur kerja aman."
       - "Tidak meninggalkan tempat pelayanan dan pengoperasian pesawat uap."
-      - "Mengisi buku laporan harian, termasuk parameter operasi dan tindakan operator."
+      - "Mengisi buku laporan harian dengan data tekanan kerja, produksi uap, debit air pengisi ketel, pH air, jumlah bahan bakar, parameter lain sesuai jenis pesawat uap, serta tindakan operator."
       - "Melaporkan kerusakan atau gangguan pada pesawat uap, pipa penyalur, dan perlengkapan keselamatan."
       - "Membimbing dan berkoordinasi dengan Operator Pesawat Uap kelas II."
   - type: note
