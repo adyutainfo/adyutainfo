@@ -2,7 +2,7 @@
 id: 50
 ulid: "01M9C1K400000000000000001J"
 title: "Pelatihan Operator Crane Kelas II"
-draft: true
+draft: false
 categorySlug: "PAA"
 description: "Pelatihan Operator Crane Kelas II membahas keselamatan pengoperasian keran angkat dalam batas kewenangan Kelas II, termasuk kapasitas, tinggi tower crane, pemeriksaan unit, perhitungan beban, komunikasi rigger, dan pengendalian risiko."
 excerpt: "Pembinaan operator keran angkat Kelas II untuk memahami batas kewenangan, membaca kapasitas sesuai jenis dan konfigurasi crane, memeriksa perangkat keselamatan, serta mengoordinasikan pengangkatan dan membimbing Operator Kelas III."

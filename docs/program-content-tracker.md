@@ -14,7 +14,7 @@ Snapshot ini diperbarui setelah validasi build pada 10 Desember 2026:
 - **2 program menjadi referensi lengkap:** Calon Ahli K3 Listrik dan Calon Ahli K3 Umum.
 - **6 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, dan Operator Crane Kelas II. Keenamnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
 - **20 program belum memenuhi baseline lengkap** dalam dokumen ini, walaupun sebagian record sudah `draft: false` dan dapat tampil di situs.
-- **25 record sudah terbit secara teknis** (`draft: false`) dan **3 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
+- **26 record sudah terbit secara teknis** (`draft: false`) dan **2 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
 
 Dengan definisi tracking ini, konten disebut **selesai** hanya jika struktur baseline terpenuhi, riset dan review fakta selesai, klaim kritis memiliki sumber, dan `contentStatus` dapat dinaikkan setelah pemeriksaan editorial. `draft: false` hanya berarti record boleh dirender sebagai halaman publik.
 
