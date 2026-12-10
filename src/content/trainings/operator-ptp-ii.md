@@ -6,7 +6,7 @@ draft: false
 categorySlug: "PTP"
 description: "Pelatihan Operator PTP II membahas kewenangan operator kelas II pada penggerak mula hingga 214,47 HP, mesin perkakas dan produksi konvensional, serta tanur di bawah 50 ton berdasarkan Permenaker 38 Tahun 2016."
 excerpt: "Pembinaan K3 operator Pesawat Tenaga dan Produksi dengan penekanan pada perbedaan kategori, batas kewenangan kelas II, pengecualian operator nonkelas, persyaratan Lisensi K3, dan pengoperasian aman."
-definition: "Pelatihan Operator PTP II adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan Pesawat Tenaga dan Produksi dalam batas kewenangan kelas II sesuai kategori peralatannya. Materi mencakup penggerak mula, mesin perkakas dan produksi konvensional, tanur, pemeriksaan praoperasi, pengamanan mesin, pengendalian bahaya, serta kewajiban operator menurut ketentuan K3."
+definition: "Pelatihan Operator PTP II adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan Pesawat Tenaga dan Produksi dalam batas kewenangan kelas II sesuai kategori peralatannya. Peserta mempelajari penggerak mula, mesin perkakas dan produksi konvensional, tanur, pemeriksaan praoperasi, pengamanan mesin, pengendalian bahaya, serta kewajiban operator menurut ketentuan K3."
 glossary:
   - term: "Pesawat Tenaga dan Produksi"
     definition: "Pesawat atau mesin yang digunakan untuk membangkitkan tenaga, mengubah energi menjadi tenaga mekanik, atau menjalankan proses produksi di tempat kerja."
@@ -28,8 +28,6 @@ glossary:
     definition: "Pemeriksaan kondisi pesawat, alat pengaman, dan perlengkapan sebelum mesin atau peralatan dioperasikan."
   - term: "Energi Tersimpan"
     definition: "Energi yang masih berada dalam sistem setelah sumber tenaga dihentikan, misalnya energi listrik, mekanis, tekanan, panas, atau energi fluida."
-  - term: "Penghenti Darurat"
-    definition: "Perangkat untuk menghentikan operasi peralatan dalam kondisi darurat sesuai rancangan dan ketentuan teknis."
 audience:
   - "Personel perusahaan yang dipersiapkan menjalankan fungsi operator K3 Pesawat Tenaga dan Produksi kelas II sesuai kategori peralatan."
   - "Operator dan personel utility, engineering, maintenance, serta produksi yang menangani penggerak mula, mesin perkakas dan produksi konvensional, atau tanur yang termasuk klasifikasi kelas."
