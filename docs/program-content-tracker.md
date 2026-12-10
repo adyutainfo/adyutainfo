@@ -12,9 +12,9 @@ Status pada dokumen ini adalah status pekerjaan editorial, bukan klaim bahwa pro
 Snapshot ini diperbarui setelah validasi build pada 10 Desember 2026:
 
 - **2 program menjadi referensi lengkap:** Calon Ahli K3 Listrik dan Calon Ahli K3 Umum.
-- **6 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, dan Operator Crane Kelas II. Keenamnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
-- **20 program belum memenuhi baseline lengkap** dalam dokumen ini, walaupun sebagian record sudah `draft: false` dan dapat tampil di situs.
-- **26 record sudah terbit secara teknis** (`draft: false`) dan **2 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
+- **7 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, Operator Crane Kelas II, dan Operator Crane Kelas III. Ketujuhnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
+- **19 program belum memenuhi baseline lengkap** dalam dokumen ini, walaupun sebagian record sudah `draft: false` dan dapat tampil di situs.
+- **27 record sudah terbit secara teknis** (`draft: false`) dan **1 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
 
 Dengan definisi tracking ini, konten disebut **selesai** hanya jika struktur baseline terpenuhi, riset dan review fakta selesai, klaim kritis memiliki sumber, dan `contentStatus` dapat dinaikkan setelah pemeriksaan editorial. `draft: false` hanya berarti record boleh dirender sebagai halaman publik.
 
@@ -102,7 +102,7 @@ Keterangan status:
 | 6 | 27 | `operator-boiler-kelas-ii.md` | Pelatihan Operator Boiler Kelas II | PUBT | editorial | TERBIT-REVIEW-LANJUT | Permenaker 4/2025, kurikulum 40 JP (dapat disesuaikan), batas 10 ton/jam, jumlah operator Lampiran I, syarat operator, lisensi dan transisi Pasal 11, operasi aman, air umpan, appendages, logbook, evaluasi teori/praktik |
 | 7 | 51 | `operator-crane-kelas-i.md` | Pelatihan Operator Crane Kelas I | PAA | needs-review | TERBIT-REVIEW-LANJUT | Permenaker 8/2020 Pasal 147–149 dan 165, Lampiran I kualifikasi jenis crane, Lampiran II pembinaan 50 JP, KKNI Kepmenaker 46/2025, SKKNI konstruksi Kepmenaker 277/2026, load chart, stabilitas, lifting plan, cuaca, komunikasi, pemeriksaan dan lisensi |
 | 8 | 50 | `operator-crane-kelas-ii.md` | Pelatihan Operator Crane Kelas II | PAA | needs-review | TERBIT-REVIEW-LANJUT | Permenaker 8/2020 Pasal 147–149 dan 165, persyaratan calon dan peningkatan kelas, kewenangan kapasitas/tinggi tower crane, matriks 40 JP untuk tower dan overhead crane, KKNI Kepmenaker 46/2025, SKKNI Kepmenaker 319/2024, load chart, inspeksi, kestabilan, rigger, komunikasi, cuaca dan pembimbingan Kelas III |
-| 9 | 49 | `operator-crane-kelas-iii.md` | Pelatihan Operator Crane Kelas III | PAA | needs-review | ANTRIAN-RISET | Lingkup kelas III, jenis alat, kontrol operasi, inspeksi, kapasitas, komunikasi, batas kompetensi |
+| 9 | 49 | `operator-crane-kelas-iii.md` | Pelatihan Operator Crane Kelas III | PAA | needs-review | TERBIT-REVIEW-LANJUT | Permenaker 8/2020 Pasal 147–149 dan 165, Lampiran I kualifikasi jenis crane, Lampiran II materi dan 30 JP untuk kelompok crane terkait, persyaratan Kelas III, jalur peningkatan kelas, KKNI Kepmenaker 46/2025, SKKNI Kepmenaker 319/2024, pemeriksaan, kapasitas, komunikasi rigger, bahaya, dan Lisensi K3 |
 | 10 | 46 | `operator-forklift-kelas-ii.md` | Pelatihan Operator Forklift Kelas II | PAA | needs-review | ANTRIAN-RISET | Stabilitas forklift, kapasitas, attachment, inspeksi, pedestrian, loading/unloading, parkir, Permenaker 8/2020 |
 | 11 | 28 | `operator-penggerak-mula-i.md` | Pelatihan Operator Penggerak Mula Kelas I | PTP | editorial | ANTRIAN-RISET | Mesin penggerak mula, transmisi, operasi, proteksi, inspeksi, pemeliharaan, kondisi abnormal, Permenaker 38/2016 |
 | 12 | 29 | `operator-penggerak-mula-ii.md` | Pelatihan Operator Penggerak Mula Kelas II | PTP | editorial | ANTRIAN-RISET | Perbedaan kelas, tanggung jawab operator, operasi, inspeksi, pengendalian energi, laporan, Permenaker 38/2016 |
