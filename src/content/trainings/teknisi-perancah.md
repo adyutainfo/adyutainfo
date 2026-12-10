@@ -14,6 +14,12 @@ glossary:
     definition: "Komponen dasar yang mendistribusikan beban tiang perancah ke landasan atau alas yang disiapkan."
   - term: "Bracing"
     definition: "Pengaku diagonal atau horizontal yang membantu menjaga kekakuan dan kestabilan struktur perancah."
+  - term: "Sole Board"
+    definition: "Alas distribusi beban di bawah base plate atau tumpuan perancah untuk menyebarkan beban ke permukaan dasar sesuai kondisi dan desain."
+  - term: "Tie"
+    definition: "Pengikat perancah ke struktur atau titik penahan yang dirancang untuk mengendalikan gerakan dan menjaga kestabilan."
+  - term: "Scaffold Tag"
+    definition: "Penanda status pemeriksaan dan penggunaan perancah menurut sistem pengendalian di tempat kerja; warna dan maknanya mengikuti prosedur proyek, bukan kode universal yang boleh diasumsikan."
 audience:
   - "Pekerja yang melakukan pemasangan, perubahan, pemeliharaan, dan pembongkaran perancah."
   - "Scaffolder, erector, teknisi konstruksi, dan pekerja pemeliharaan fasilitas."
@@ -25,7 +31,8 @@ learningOutcomes:
   - "Membaca instruksi kerja dan gambar yang relevan dengan pekerjaan perancah."
   - "Memilih material dan komponen sesuai gambar kerja serta memisahkan komponen rusak atau tidak sesuai."
   - "Menilai kesiapan lokasi, kondisi landasan, titik tumpu, dan area kerja sebelum pemasangan."
-  - "Memasang simple scaffold dan memahami batas kompetensi untuk pekerjaan complex scaffold."
+  - "Memasang simple scaffold dan complex scaffold sesuai unit kompetensi, gambar kerja, dan batas penugasan."
+  - "Mengenali kondisi yang mengharuskan pekerjaan dihentikan dan desain atau instruksi teknis ditinjau ulang."
   - "Memahami urutan pembongkaran, pengamanan area, penanganan material, dan penyimpanan komponen."
   - "Memeriksa hasil pemasangan terhadap gambar, spesifikasi, kestabilan, akses, platform, dan perlindungan."
   - "Menerapkan pengendalian bahaya jatuh, benda jatuh, kegagalan struktur, dan konflik pekerjaan."
@@ -33,16 +40,18 @@ learningScope:
   - "UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja."
   - "Permenaker PER.01/MEN/1980 tentang K3 pada Konstruksi Bangunan."
   - "Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian."
-  - "Kepmenaker Nomor 46 Tahun 2022 tentang SKKNI Bidang Operasi Scaffolding."
+  - "Kepmenaker Nomor 46 Tahun 2022 tentang SKKNI Bidang Operasi Scaffolding, termasuk pemetaan unit dan karakteristik sistem pipa-klem."
+  - "Pemetaan jabatan Teknisi Scaffolding dan jenjang kualifikasi pada daftar acuan standar kompetensi Ditjen Bina Konstruksi."
   - "Jenis, komponen, material, perkakas, dan perlengkapan perancah."
   - "Pemilihan material sesuai gambar kerja."
   - "Persiapan lokasi dan landasan penempatan perancah."
   - "Pemasangan simple scaffold dan pengenalan complex scaffold."
   - "Pengawasan operasi, pemeriksaan hasil pemasangan, dan kontribusi kualitas."
   - "Pembongkaran, penanganan, pemilahan, dan penyimpanan material."
-  - "K3 scaffolding, komunikasi kerja, dan K3 bekerja di ketinggian."
+  - "K3 scaffolding, komunikasi kerja, K3 bekerja di ketinggian, inspeksi, penandaan status, dan pengendalian perubahan."
 prerequisites:
   - "SKKNI Operasi Scaffolding Nomor 46 Tahun 2022 menetapkan unit kompetensi, kriteria unjuk kerja, dan panduan asesmen, tetapi tidak menetapkan satu persyaratan usia atau pendidikan minimum yang berlaku untuk seluruh kelas Teknisi Perancah."
+  - "Daftar acuan standar kompetensi Ditjen Bina Konstruksi memetakan jabatan Teknisi Scaffolding pada jenjang 4 dengan acuan SKKNI 46/2022. Pemetaan jabatan dan jenjang ini bukan otomatis bukti bahwa setiap kelas menggunakan skema sertifikasi jenjang 4."
   - "Persyaratan peserta, pengalaman, dan unit kompetensi yang diuji mengikuti skema sertifikasi serta ketentuan lembaga penyelenggara atau LSP. Beberapa penyelenggara menetapkan persyaratan tambahan; pastikan persyaratan kelas Adyuta secara tertulis."
   - "Peserta sebaiknya memiliki pengalaman kerja atau paparan pekerjaan perancah agar dapat menghubungkan materi dengan kondisi lapangan. Kesesuaian pengalaman formal harus diperiksa terhadap skema asesmen."
 relatedTerms: ["perancah", "scaffolding", "teknisi-perancah", "scaffolder", "erector", "k3-ketinggian", "simple-scaffold", "complex-scaffold"]
@@ -50,8 +59,8 @@ contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud Teknisi Perancah?"
     answer: "Teknisi Perancah adalah pekerja yang melaksanakan pekerjaan teknis terkait persiapan lokasi, pemilihan material, pemasangan, perubahan, pemeriksaan, pemeliharaan, dan pembongkaran perancah sesuai kompetensi dan instruksi kerja."
-  - question: "Apa standar kompetensi Teknisi Perancah?"
-    answer: "Acuan kompetensi nasional yang relevan adalah Kepmenaker Nomor 46 Tahun 2022 tentang SKKNI Bidang Operasi Scaffolding. Standar ini memuat 18 unit kompetensi mulai dari gambar kerja dan perhitungan hingga pemasangan, pembongkaran, pengawasan operasi, dan pemeriksaan hasil."
+  - question: "Apa standar kompetensi dan jenjang Teknisi Perancah?"
+    answer: "Acuan nasionalnya adalah Kepmenaker Nomor 46 Tahun 2022 tentang SKKNI Bidang Operasi Scaffolding yang memuat 18 unit kompetensi. Daftar acuan standar kompetensi Ditjen Bina Konstruksi memetakan jabatan Teknisi Scaffolding pada jenjang 4 dengan SKKNI 46/2022. Pemetaan tersebut perlu dibedakan dari skema dan unit yang benar-benar digunakan oleh LSP atau penyelenggara kelas."
   - question: "Apakah pelatihan Teknisi Perancah sama dengan Supervisi Perancah?"
     answer: "Tidak. Teknisi Perancah berfokus pada pekerjaan teknis pemasangan, perubahan, dan pembongkaran. Supervisi Perancah mengacu pada program Pengawas Scaffolding KKNI Jenjang 5 yang berfokus pada perencanaan, pemeriksaan gambar, verifikasi struktur, pengawasan, dan pelaporan."
   - question: "Apa perbedaan simple scaffold dan complex scaffold?"
@@ -65,7 +74,9 @@ faq:
   - question: "Apa persyaratan peserta?"
     answer: "Persyaratan pendidikan, usia, dan pengalaman mengikuti skema sertifikasi serta ketentuan penyelenggara. Jangan menyamakan persyaratan Pengawas Scaffolding KKNI Jenjang 5 dengan Teknisi Perancah karena keduanya program yang berbeda."
   - question: "Apa yang harus diperiksa sebelum perancah digunakan?"
-    answer: "Pemeriksaan mencakup kesesuaian dengan gambar, kondisi komponen, landasan dan tumpuan, kelurusan, bracing, ties, pengunci, platform, akses, guardrail, toe board, kapasitas beban, dan status inspeksi sesuai desain serta standar."
+    answer: "Pemeriksaan mencakup kesesuaian dengan gambar dan konfigurasi, kondisi komponen dan sambungan, daya dukung landasan, base plate dan sole board bila diperlukan, kelurusan, bracing dan tie sesuai desain, pengunci, platform, akses, pagar pengaman, toe board bila dipersyaratkan, kapasitas dan distribusi beban, serta status inspeksi menurut prosedur lokasi." 
+  - question: "Apakah semua perancah harus menggunakan scafftag hijau?"
+    answer: "Tidak ada dasar untuk menganggap satu kode warna scafftag berlaku universal untuk semua proyek. Penandaan harus mengikuti sistem pengendalian lokasi kerja. Perancah yang belum diperiksa, tidak lengkap, atau tidak layak harus dicegah dari penggunaan dengan pembatasan dan penandaan yang jelas."
   - question: "Apakah praktik pemasangan dan pembongkaran termasuk materi?"
     answer: "SKKNI 46/2022 memuat unit pemasangan simple scaffold, pemasangan complex scaffold, dan pembongkaran scaffolding. Jenis praktik yang dilakukan pada kelas Adyuta harus dikonfirmasi berdasarkan fasilitas dan unit kompetensi yang diselenggarakan."
 contentBlocks:
@@ -81,7 +92,7 @@ contentBlocks:
   - type: paragraph
     text: "Acuan kompetensi utama adalah Kepmenaker Nomor 46 Tahun 2022 tentang Penetapan SKKNI Bidang Operasi Scaffolding. JDIH Kemnaker mencatat keputusan ini berstatus berlaku dan mencabut Kepmenaker Nomor 214 Tahun 2017."
   - type: paragraph
-    text: "Penerapan K3 juga mengacu pada Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian dan Permenaker PER.01/MEN/1980 tentang K3 pada Konstruksi Bangunan. Perancah merupakan platform atau peralatan sementara yang digunakan untuk menyangga tenaga kerja, bahan, dan alat dalam pekerjaan konstruksi, termasuk pemeliharaan dan pembongkaran."
+    text: "Penerapan K3 juga mengacu pada Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian dan Permenaker PER.01/MEN/1980 tentang K3 pada Konstruksi Bangunan. JDIH Kemnaker mencatat kedua peraturan tersebut berstatus berlaku. Namun, Permenaker 11 Tahun 2026 mencabut secara parsial Pasal 1 angka 14 dan Pasal 29 ayat (3) Permenaker 9/2016 yang berkaitan dengan Pengawas Ketenagakerjaan spesialis K3; pencabutan itu tidak menghapus keseluruhan persyaratan K3 bekerja pada ketinggian. Perancah merupakan struktur sementara untuk menopang pekerja, peralatan, dan bahan selama pekerjaan."
   - type: heading
     level: 2
     text: "Ruang lingkup pekerjaan teknisi"
@@ -100,7 +111,7 @@ contentBlocks:
     level: 2
     text: "Unit kompetensi SKKNI 46 Tahun 2022"
   - type: paragraph
-    text: "SKKNI Bidang Operasi Scaffolding memuat 18 unit kompetensi. Unit yang berkaitan langsung dengan pelaksanaan teknisi mencakup pemilihan bahan, persiapan lokasi, pemasangan simple dan complex scaffold, pembongkaran, pemeriksaan hasil pemasangan, serta unit pendukung K3 dan komunikasi."
+    text: "SKKNI Bidang Operasi Scaffolding memuat 18 unit kompetensi yang mencakup perencanaan, persiapan operasi, pemasangan, pengawasan operasi, pembongkaran, dan pemeriksaan hasil. Daftar acuan standar kompetensi Ditjen Bina Konstruksi memetakan jabatan Teknisi Scaffolding pada jenjang 4 dan Pengawas Scaffolding pada jenjang 4 dengan acuan SKKNI yang sama. Karena kedua jabatan dapat memiliki pemetaan unit yang berbeda, jangan menyimpulkan bahwa seluruh 18 unit wajib diujikan dalam setiap kelas teknisi. Unit yang berlaku harus dicocokkan dengan skema sertifikasi yang digunakan."
   - type: table
     headers: ["Kode unit", "Judul unit kompetensi"]
     rows:
@@ -120,7 +131,7 @@ contentBlocks:
     level: 2
     text: "Simple scaffold dan complex scaffold"
   - type: paragraph
-    text: "SKKNI membedakan pemasangan simple scaffold dan complex scaffold sebagai unit kompetensi tersendiri. Simple scaffold dijelaskan sebagai konstruksi dasar dengan tingkat risiko dan kesulitan operasi rendah, dibangun di atas landasan normal dan rata. Complex scaffold memerlukan penilaian kondisi tumpuan, struktur pendukung, rancangan, urutan kerja, dan kompetensi teknis yang lebih tinggi."
+    text: "SKKNI membedakan pemasangan simple scaffold dan complex scaffold sebagai unit kompetensi tersendiri. Dokumen SKKNI menyatakan lingkup scaffolding yang diacu adalah scaffolding pipa dan klem, yang diposisikan sebagai sistem dengan tingkat kesulitan tinggi; kompetensi tersebut menjadi dasar kemampuan menangani sistem frame dan modular. Simple scaffold merupakan konfigurasi dasar pada kondisi landasan normal dan rata. Complex scaffold memerlukan perhatian lebih pada geometri, kondisi tumpuan, struktur pendukung, rancangan, urutan pemasangan, dan kompetensi teknis. Penentuan simple atau complex tidak boleh dilakukan hanya berdasarkan nama produk atau perkiraan pekerja."
   - type: note
     variant: warning
     title: "Jangan memperlakukan semua perancah sebagai simple scaffold"
@@ -129,7 +140,7 @@ contentBlocks:
     level: 2
     text: "Persiapan lokasi dan material"
   - type: paragraph
-    text: "Sebelum pemasangan, teknisi memahami gambar kerja, instruksi, spesifikasi material, kondisi lokasi, dan rencana pengendalian risiko. Lokasi harus dinilai dari kondisi tanah atau lantai, daya dukung, kemiringan, drainase, hambatan, akses, lalu lintas, dan potensi gangguan dari pekerjaan lain."
+    text: "Sebelum pemasangan, teknisi memahami gambar kerja yang disetujui, revisi terakhir, instruksi, spesifikasi material, kondisi lokasi, dan rencana pengendalian risiko. Lokasi dinilai dari kondisi tanah atau lantai, daya dukung, kemiringan, drainase, rongga atau utilitas bawah tanah, hambatan, akses, lalu lintas, dan potensi gangguan pekerjaan lain. Jika daya dukung atau konfigurasi tumpuan tidak dapat dipastikan, pekerjaan harus dirujuk untuk penilaian teknis sebelum beban diberikan."
   - type: list
     ordered: false
     items:
@@ -142,7 +153,7 @@ contentBlocks:
     level: 2
     text: "Pemasangan dan pembongkaran"
   - type: paragraph
-    text: "Pemasangan dilakukan sesuai gambar kerja, prosedur, sistem perancah, dan kompetensi pekerja. Pemeriksaan mencakup posisi vertikal dan horizontal, kestabilan, kelengkapan pengaman, platform, akses, dan penandaan status inspeksi. Pembongkaran mengikuti urutan kerja yang ditetapkan, pengendalian area, dan pengamanan material yang dilepas."
+    text: "Pemasangan dilakukan sesuai gambar kerja yang disetujui, prosedur, sistem perancah, dan kompetensi pekerja. Komponen dipasang dan dikunci sesuai sistem pabrikan serta rancangan; pencampuran komponen dari sistem berbeda tidak boleh dilakukan tanpa verifikasi kompatibilitas. Pemeriksaan mencakup posisi vertikal dan horizontal, kestabilan, kelengkapan pengaman, platform, akses, dan penandaan status inspeksi. Pembongkaran mengikuti urutan kerja yang ditetapkan agar struktur tidak kehilangan kestabilan sebelum waktunya; area di bawah dikendalikan dan material yang dilepas diturunkan dengan aman, bukan dilempar."
   - type: paragraph
     text: "Pemasangan complex scaffold harus mengikuti rancangan, perhitungan, dan instruksi teknis yang disetujui. Teknisi tidak boleh mengubah elemen struktur, sambungan, bracing, atau kapasitas beban berdasarkan perkiraan sendiri."
   - type: heading
@@ -159,16 +170,23 @@ contentBlocks:
       - "Beban berlebih atau penempatan material yang tidak merata."
       - "Bahaya saat pengangkatan, pemindahan, dan pembongkaran material."
   - type: paragraph
-    text: "Pengendalian mencakup penerapan prosedur kerja aman, penggunaan APD dan sistem perlindungan jatuh sesuai risiko, pembatasan area, pemeriksaan komponen, pengamanan sumber energi, komunikasi, dan pengawasan pekerjaan. Perancah harus diperiksa sebelum digunakan dan setelah perubahan atau kejadian yang dapat memengaruhi kestabilan."
+    text: "Pengendalian mencakup prosedur kerja aman, APD dan sistem perlindungan jatuh sesuai penilaian risiko, pembatasan area, pemeriksaan komponen, pengamanan sumber energi, komunikasi, dan pengawasan. Permenaker 9/2016 mensyaratkan perencanaan, prosedur kerja, teknik bekerja aman, APD, perangkat pelindung jatuh, angkur, dan tenaga kerja yang memenuhi ketentuan. Perancah diperiksa sebelum digunakan serta setelah perubahan atau kejadian yang dapat memengaruhi kestabilan; frekuensi pemeriksaan berkala juga mengikuti standar teknis, prosedur perusahaan, dan persyaratan proyek yang berlaku."
   - type: heading
     level: 2
     text: "Pemeriksaan hasil pemasangan"
   - type: paragraph
-    text: "Unit F.43SCF00.017.2 mengatur pemeriksaan hasil pemasangan scaffolding di tempat kerja. Pemeriksaan memastikan hasil sesuai gambar dan prosedur, komponen lengkap, landasan dan struktur stabil, akses aman, platform dan perlindungan terpasang, serta status kelayakan dapat diketahui pengguna."
+    text: "Unit F.43SCF00.017.2 mengatur pemeriksaan hasil pemasangan scaffolding di tempat kerja. Pemeriksaan memastikan hasil sesuai gambar dan prosedur, komponen lengkap dan kompatibel, landasan serta struktur stabil, sambungan dan pengunci terpasang, bracing dan tie sesuai rancangan, akses aman, platform dan perlindungan tepi memadai, serta kapasitas dan distribusi beban tidak dilampaui. Hasil pemeriksaan dan tindak lanjut temuan harus dicatat agar status perancah dapat diketahui pengguna."
   - type: note
     variant: warning
     title: "Jangan gunakan perancah sebelum dinyatakan layak"
     text: "Jika pemeriksaan menemukan komponen tidak sesuai, struktur tidak lengkap, landasan tidak stabil, atau pengaman tidak memadai, area harus diamankan dan perancah tidak digunakan sampai temuan ditangani serta pemeriksaan ulang dilakukan."
+  - type: heading
+    level: 2
+    text: "Ketentuan dasar perancah pada konstruksi"
+  - type: paragraph
+    text: "PER.01/MEN/1980 Pasal 12 mewajibkan penyediaan perancah yang sesuai dan aman untuk pekerjaan yang tidak dapat dilakukan dengan aman dari konstruksi permanen yang kuat, kecuali pekerjaan dapat dilakukan dengan aman menggunakan tangga. Pasal 13 mengatur lantai papan yang kuat dan rapat untuk menahan pekerja, peralatan, dan bahan; pagar pengaman diwajibkan apabila tinggi lantai perancah lebih dari 2 meter. Ketentuan ini merupakan persyaratan regulasi dasar dan tidak menggantikan kebutuhan desain, standar sistem, atau pengendalian tambahan berdasarkan risiko pekerjaan."
+  - type: paragraph
+    text: "Pasal 7 PER.01/MEN/1980 juga melarang peralatan perancah, alat kerja, bahan, dan benda lain dilemparkan, diluncurkan, atau dijatuhkan dari tempat tinggi sehingga dapat menimbulkan kecelakaan. Karena itu, metode penurunan material saat pembongkaran dan pengamanan area bawah harus menjadi bagian prosedur kerja."
   - type: heading
     level: 2
     text: "Persyaratan peserta dan sertifikasi"
@@ -218,6 +236,10 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-nomor-9-tahun-2016"
       - label: "Permenaker PER.01/MEN/1980 — K3 pada Konstruksi Bangunan (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3121/peraturan-menteri-tenaga-kerja-dan-transmigrasi-nomor-1-tahun-1980"
+      - label: "Permenaker Nomor 11 Tahun 2026 — Tata Cara Pengawasan Ketenagakerjaan (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/3070/peraturan-menteri-ketenagakerjaan-nomor-11-tahun-2026"
+      - label: "Daftar Jabatan Kerja, Jenjang, Kualifikasi, dan Acuan Standar Kompetensi Bidang Konstruksi — Ditjen Bina Konstruksi"
+        url: "https://binakonstruksi.pu.go.id/dokumen-skkni/"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan unit kompetensi yang diajarkan, jenis perancah untuk praktik, porsi pemasangan dan pembongkaran, skema asesmen, serta sertifikat yang akan diterbitkan telah dikonfirmasi secara tertulis."
 ---
