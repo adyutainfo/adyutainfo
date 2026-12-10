@@ -138,6 +138,71 @@ Implementasi secara umum mengikuti rencana. Token semantic, focus-visible, reduc
 
 ---
 
+### Review 003 — Perbaikan visual, image pipeline, dan persiapan Schema.org
+
+- **Tanggal review:** 11 Desember 2026
+- **Rentang commit:** 7 commit baru setelah Review 002, dari `b9aa393` sampai `d11f9bd`
+- **HEAD yang diperiksa:** [d11f9bdb21654c1130249644fa04bbcd1d6153bd](https://github.com/adyutainfo/adyutainfo/commit/d11f9bdb21654c1130249644fa04bbcd1d6153bd)
+- **Status:** **Disetujui dengan catatan**
+- **Tahap:** Perbaikan visual lanjutan, utilitas image derivative, pembaruan instruksi repository, dan perencanaan adopsi structured data.
+
+**Commit yang ditinjau**
+
+1. [b9aa393](https://github.com/adyutainfo/adyutainfo/commit/b9aa3939a691faf2cf6a3351369c633d4fe46fa7) — `style: enlarge editorial table of contents`
+2. [505de54](https://github.com/adyutainfo/adyutainfo/commit/505de54d9baf21dd9e24ccf0535936e685a439a8) — `fix: show markers on content lists`
+3. [29e45af](https://github.com/adyutainfo/adyutainfo/commit/29e45af71f01b0da069e4c3b06a19b09c385cd7c) — `docs: split frontend role instructions`
+4. [ba044c2](https://github.com/adyutainfo/adyutainfo/commit/ba044c26619529ba2ec190ff0fc2e4d581138822) — `chore: install antislop coding skills`
+5. [331e433](https://github.com/adyutainfo/adyutainfo/commit/331e4334dd2a019bd6b6e1c154c3d254f2334ee2) — `docs: define generic WebP asset pipeline`
+6. [7b88be7](https://github.com/adyutainfo/adyutainfo/commit/7b88be70cc74f12b1c129068e91a7d0d07a7267e) — `feat: add Sharp image style derivatives`
+7. [d11f9bd](https://github.com/adyutainfo/adyutainfo/commit/d11f9bdb21654c1130249644fa04bbcd1d6153bd) — `docs: track Schema.org adoption stages`
+
+**Ruang lingkup yang ditinjau**
+
+Diff ketujuh commit, CSS katalog, test visual, instruksi `CLAUDE.md`/ `FRONTEND.md`/ `AGENTS.md`, konfigurasi package, script `scripts/image-styles.mjs`, test image style, dokumentasi image pipeline, rencana Schema.org, dan implementasi target `src/lib/structured-data.ts`.
+
+**Hasil review**
+
+- Perubahan daftar isi dan marker list terfokus pada CSS; tidak mengubah konten, rute, atau struktur data.
+- Pemisahan `CLAUDE.md` dan `FRONTEND.md` menjaga instruksi role lebih modular. Skill antislop ditambahkan sebagai file repository dan dependency pengembangan.
+- Image pipeline memakai Sharp yang sudah menjadi dependency proyek; tidak menambahkan library konversi kedua atau source-image assets. Lima preset WebP disediakan: `card-icon`, `card-thumb`, `hero`, `social`, dan `avatar`.
+- Commit Schema.org hanya menambahkan dokumen tracking; belum mengubah graph JSON-LD atau konten situs.
+- Tidak terlihat perubahan YAML konten pelatihan pada tujuh commit ini.
+
+**Temuan**
+
+- **Kritis:** Tidak ditemukan dalam ruang lingkup yang diperiksa.
+- **Penting:**
+  1. **Kontrak dokumentasi image pipeline belum sesuai implementasi.** `docs/IMAGE-ASSET-PIPELINE.md` menyatakan converter mendukung batas lebar/tinggi opsional, tetapi `scripts/image-styles.mjs` belum menerima opsi tersebut. Dokumentasi juga menyebut format lain yang didukung Sharp, sedangkan allowlist ekstensi hanya menerima daftar terbatas (dan test secara eksplisit menolak BMP). Perjelas daftar format yang benar-benar didukung atau perluas implementasinya.
+  2. **Overwrite protection belum memiliki regression test.** Implementation plan menandai test overwrite protection selesai, tetapi `tests/image-styles.test.ts` hanya menguji preset, pemetaan path, ekstensi, dan dimensi hasil konversi. Belum ada test yang menjalankan `run()` untuk membuktikan file yang sudah ada dilewati tanpa `--overwrite` dan diganti hanya dengan `--overwrite`.
+  3. **Checklist Schema.org Stage 2 perlu diselaraskan dengan baseline aktual.** `src/lib/structured-data.ts` yang diperiksa sudah menambahkan `about` dan `inLanguage` pada `CourseInstance`, serta mendukung `courseMode` dan `location` secara opsional. Jangan mencatat item yang sudah tersedia sebagai pekerjaan baru; fokuskan tahap tersebut pada gap yang benar-benar tersisa dan regression test.
+  4. **QA visual browser tetap terbuka.** Dua commit CSS terbaru lolos CI dan memiliki test source-level, tetapi belum ada bukti pemeriksaan browser desktop/mobile. Catatan QA visual dari Review 002 tetap berlaku.
+- **Minor:**
+  1. Implementation plan image pipeline masih membiarkan checklist `Commit and push the completed pipeline` tidak dicentang, padahal implementasinya sudah masuk melalui commit `7b88be7`.
+  2. Test visual pada dua commit CSS memeriksa pola source CSS; itu berguna untuk menjaga kontrak selector, tetapi tidak membuktikan ukuran teks, marker, atau layout tampil benar di browser.
+
+**Validasi**
+
+- **Diff/code review:** Ketujuh commit diperiksa; script, test, dokumentasi, dan target structured-data dibaca.
+- **Test/typecheck/build:** Tidak dijalankan ulang secara lokal oleh reviewer. Workflow CI untuk ketujuh commit berstatus completed/success.
+- **Workflow/CI:** `Validate site` run **#587, #588, #589, #590, #591, #592, dan #593** seluruhnya completed/success.
+- **Pemeriksaan visual desktop:** Belum dilakukan.
+- **Pemeriksaan visual mobile:** Belum dilakukan.
+- **SEO, structured data, URL, internal links:** Tidak ada perubahan implementasi structured data pada rangkaian ini. Dokumen Schema.org masih berupa rencana; validasi graph untuk perubahan masa depan belum berlaku.
+- **Perbandingan repository sibling:** Baseline `src/lib/structured-data.ts` pada Adyuta diperiksa. Isi repository pembanding yang disebut dalam dokumen tidak dapat diverifikasi secara independen melalui akses GitHub yang tersedia pada review ini.
+
+**Tindak lanjut**
+
+1. Sinkronkan dokumentasi image pipeline dengan opsi CLI dan format yang benar-benar didukung.
+2. Tambahkan test CLI untuk overwrite, output yang sudah ada, input hilang, dan format yang tidak didukung; baru setelah itu checklist pengujian pada plan dapat dianggap terbukti.
+3. Revisi Stage 2 pada Schema.org tracking berdasarkan kemampuan `CourseInstance` yang sudah ada. Pertahankan prinsip tidak menyalin data bisnis yang belum diverifikasi.
+4. Perbarui checklist commit/push pada image pipeline plan.
+5. Lanjutkan QA visual browser desktop/mobile dari Review 002, termasuk ukuran daftar isi dan marker list.
+6. Review berikutnya untuk Schema.org dilakukan saat implementasi kode mulai masuk, bukan hanya saat dokumen tracking berubah.
+
+**Keputusan:** Rangkaian commit dapat dilanjutkan dan review kode ditutup dengan catatan. Image pipeline sebaiknya dianggap tersedia untuk penggunaan preset yang ada, tetapi kontrak dokumentasi dan pengujian overwrite masih perlu dirapikan. Pekerjaan visual system secara keseluruhan tetap belum selesai sebelum QA browser desktop/mobile dilakukan.
+
+---
+
 ## Template entri review berikutnya
 
 Salin bagian ini untuk setiap review baru dan isi berdasarkan bukti commit:
