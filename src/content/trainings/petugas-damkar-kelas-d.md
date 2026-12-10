@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Kebakaran"
 description: "Pelatihan Petugas Damkar Kelas D mengacu pada Paket D atau tingkat Dasar I dalam KEP.186/MEN/1999, untuk Petugas Peran Kebakaran dengan materi dasar K3, teori api, pencegahan, sistem proteksi, prosedur darurat, dan praktik APAR/hidran selama 25 JP."
 excerpt: "Pembinaan tingkat Dasar I (Paket D) bagi Petugas Peran Kebakaran, dengan 25 jam pelajaran untuk identifikasi bahaya, pemadaman tahap awal, evakuasi, dan pengamanan lokasi."
-definition: "Pelatihan Petugas Damkar Kelas D adalah program pembinaan untuk memberikan pengetahuan dasar kepada petugas mengenai pencegahan kebakaran, respons awal, pengenalan sarana proteksi, prosedur pelaporan, dan evakuasi sesuai tugas serta batas kompetensi yang ditetapkan."
+definition: "Pelatihan Petugas Damkar Kelas D adalah kursus teknis penanggulangan kebakaran Paket D tingkat Dasar I bagi Petugas Peran Kebakaran, yang membekali peserta dengan dasar K3, pencegahan, teori api, pengenalan sistem proteksi, prosedur darurat, serta praktik pemadaman awal menggunakan APAR dan hidran."
 glossary:
   - term: "Pencegahan Kebakaran"
     definition: "Upaya mengenali dan mengendalikan sumber penyalaan serta kondisi yang dapat memicu kebakaran."
@@ -14,6 +14,12 @@ glossary:
     definition: "Perangkat untuk mendeteksi atau memberi peringatan kepada penghuni ketika terjadi indikasi kebakaran."
   - term: "Respons Awal"
     definition: "Tindakan pertama yang dilakukan sesuai prosedur untuk melindungi jiwa dan mengaktifkan sistem tanggap darurat."
+  - term: "APAR"
+    definition: "Alat Pemadam Api Ringan yang digunakan untuk menangani kebakaran tahap awal sesuai jenis media pemadam, kelas bahaya, petunjuk penggunaan, dan kondisi aman."
+  - term: "Hidran"
+    definition: "Sarana penyedia air untuk pemadaman kebakaran yang terdiri atas jaringan dan perlengkapan pendukung; penggunaannya memerlukan pelatihan, prosedur, serta koordinasi."
+  - term: "Proteksi Pasif"
+    definition: "Bagian bangunan atau sistem konstruksi yang membantu membatasi penyebaran api dan asap serta mempertahankan ketahanan struktur dalam kondisi kebakaran."
 audience:
   - "Tenaga kerja yang ditunjuk perusahaan sebagai Petugas Peran Kebakaran di unit kerjanya."
   - "Karyawan yang diberi tugas tambahan untuk mengenali bahaya kebakaran dan melakukan respons awal sesuai prosedur."
@@ -41,7 +47,8 @@ prerequisites:
   - "KEP.186/MEN/1999 Pasal 7 ayat (2) menetapkan persyaratan Petugas Peran Kebakaran: sehat jasmani dan rohani; pendidikan minimal SLTP; serta telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I (Paket D)."
   - "Petugas Peran Kebakaran merupakan tenaga kerja yang ditunjuk dan diberi tugas tambahan untuk mengidentifikasi sumber bahaya serta melakukan upaya penanggulangan kebakaran di unit kerjanya."
   - "Persiapkan identitas, bukti pendidikan, dan dokumen administrasi yang diminta penyelenggara. Pastikan peserta memahami penugasan perusahaan dan prosedur tanggap darurat di lokasi kerja."
-relatedTerms: ["k3-kebakaran", "penanggulangan-kebakaran", "petugas-peran-kebakaran", "paket-d", "dasar-i", "apar", "hydrant"]
+relatedTerms: ["k3-kebakaran", "penanggulangan-kebakaran", "petugas-peran-kebakaran", "paket-d", "dasar-i", "apar", "hydrant", "proteksi-kebakaran", "evakuasi"]
+relatedTrainingIds: [32, 33, 34]
 contentStatus: "needs-review"
 faq:
   - question: "Apa yang dimaksud Petugas Damkar Kelas D?"
@@ -62,11 +69,17 @@ faq:
     answer: "Tidak otomatis. Paket D berkaitan dengan Petugas Peran Kebakaran. Anggota Regu Penanggulangan Kebakaran memiliki persyaratan dan pembinaan tingkat Dasar I serta Dasar II (Paket C), sebagaimana Pasal 8."
   - question: "Apakah praktik menggunakan APAR dan hidran?"
     answer: "Ya. Lampiran II Paket D mencantumkan praktik pemadaman dengan APAR dan hidran. Jenis alat, lokasi, APD, pengawasan, dan skenario latihan perlu dikonfirmasi kepada penyelenggara."
+  - question: "Apakah peserta memperoleh sertifikat?"
+    answer: "Pasal 13 KEP.186/MEN/1999 menyatakan tenaga kerja yang telah mengikuti kursus teknis sesuai ketentuan berhak mendapat sertifikat yang ditandatangani Menteri atau pejabat yang ditunjuk. Bentuk dokumen dan proses penerbitan untuk angkatan tertentu perlu dikonfirmasi kepada penyelenggara."
+  - question: "Apakah sertifikat otomatis menetapkan peserta sebagai Petugas Peran Kebakaran?"
+    answer: "Tidak. Sertifikat membuktikan keikutsertaan kursus sesuai ketentuan. Penunjukan sebagai Petugas Peran Kebakaran merupakan keputusan pengurus atau pengusaha dalam pembentukan unit di tempat kerja."
+  - question: "Apakah 25 JP berarti pelatihan berlangsung selama 25 hari?"
+    answer: "Tidak. Lampiran II menetapkan 25 jam pelajaran, dengan satu JP selama 45 menit. Total alokasi pembelajaran setara 18 jam 45 menit; pembagian ke hari dan jadwal aktual ditentukan penyelenggara."
   - question: "Apakah pelatihan ini sama dengan pendidikan aparatur pemadam kebakaran pemerintah daerah?"
     answer: "Tidak. Halaman ini membahas kursus teknis penanggulangan kebakaran untuk unit K3 di tempat kerja berdasarkan KEP.186/MEN/1999. Pendidikan aparatur pemadam kebakaran pemerintah daerah memiliki kerangka penyelenggaraan tersendiri."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas Damkar Kelas D adalah program pembinaan untuk memberikan pengetahuan dasar kepada petugas mengenai pencegahan kebakaran, respons awal, pengenalan sarana proteksi, prosedur pelaporan, dan evakuasi sesuai tugas serta batas kompetensi yang ditetapkan."
+    text: "Pelatihan Petugas Damkar Kelas D adalah kursus teknis penanggulangan kebakaran Paket D tingkat Dasar I bagi Petugas Peran Kebakaran, yang membekali peserta dengan dasar K3, pencegahan, teori api, pengenalan sistem proteksi, prosedur darurat, serta praktik pemadaman awal menggunakan APAR dan hidran."
   - type: note
     variant: warning
     title: "Paket D adalah tingkat Dasar I"
@@ -178,6 +191,17 @@ contentBlocks:
       - ["Fokus praktik", "Pemadaman awal dengan APAR/hidran", "APAR, hidran, dan penyelamatan"]
   - type: heading
     level: 2
+    text: "Penunjukan petugas, sertifikat, dan penyelenggara"
+  - type: paragraph
+    text: "Kursus Paket D merupakan salah satu persyaratan untuk dapat ditunjuk sebagai Petugas Peran Kebakaran, bukan surat penunjukan itu sendiri. Pengurus atau pengusaha perlu menetapkan personel dalam unit penanggulangan kebakaran dan memastikan tugasnya terhubung dengan prosedur darurat serta struktur koordinasi di tempat kerja."
+  - type: paragraph
+    text: "Pasal 13 KEP.186/MEN/1999 menyatakan tenaga kerja yang telah mengikuti kursus teknis sesuai kurikulum berhak memperoleh sertifikat yang ditandatangani Menteri atau pejabat yang ditunjuk. Pasal 14 mengatur penyelenggaraan kursus oleh Perusahaan Jasa Pembinaan K3 yang telah ditunjuk Menteri atau pejabat yang ditunjuk, dengan dasar kualifikasi tenaga ahli, instruktur, dan fasilitas penunjang."
+  - type: note
+    variant: info
+    title: "Jangan samakan sertifikat dengan penunjukan"
+    text: "Sertifikat kursus, penunjukan perusahaan sebagai Petugas Peran Kebakaran, dan kelengkapan unit penanggulangan kebakaran adalah hal yang berbeda. Periksa dokumen masing-masing sesuai kebutuhan tempat kerja."
+  - type: heading
+    level: 2
     text: "Penyelenggaraan dan dokumen"
   - type: paragraph
     text: "Pasal 14 menyatakan kursus teknis penanggulangan kebakaran diselenggarakan oleh Perusahaan Jasa Pembinaan K3 yang telah ditunjuk Menteri atau pejabat yang ditunjuk. Penunjukan penyelenggara didasarkan pada kualifikasi tenaga ahli, instruktur, dan fasilitas penunjang."
@@ -212,6 +236,8 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-ketenagakerjaan-nomor-186-tahun-1999"
       - label: "Naskah resmi KEP.186/MEN/1999 beserta Lampiran II kurikulum Paket A–D (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/1999kmnaker186.pdf"
+      - label: "Surat Edaran Menaker Nomor 13/MEN/XI/2015 tentang peningkatan pembinaan dan pengawasan K3 penanggulangan kebakaran di tempat kerja (status JDIH: berlaku)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan penugasan perusahaan, kesesuaian peserta, agenda 25 JP, fasilitas praktik, dan tanggung jawab Petugas Peran Kebakaran telah dikonfirmasi secara tertulis."
 ---
