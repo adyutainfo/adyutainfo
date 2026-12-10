@@ -14,6 +14,12 @@ glossary:
     definition: "Ketinggian air di dalam boiler yang harus dipantau agar proses pembentukan uap berlangsung dalam batas operasi aman."
   - term: "Blowdown"
     definition: "Pembuangan sebagian air boiler untuk mengendalikan konsentrasi zat terlarut dan endapan sesuai prosedur operasi."
+  - term: "Appendages"
+    definition: "Perlengkapan pesawat uap untuk mendukung pengoperasian, pemantauan, pengendalian, atau keselamatan sesuai rancangan peralatan."
+  - term: "Air umpan"
+    definition: "Air yang dipasok ke ketel uap untuk menggantikan air yang berubah menjadi uap; kualitasnya perlu dikendalikan agar tidak mempercepat kerak, korosi, atau gangguan operasi."
+  - term: "Lisensi K3"
+    definition: "Kartu tanda kewenangan untuk melaksanakan tugas sebagai Operator Pesawat Uap sebagaimana didefinisikan dalam Permenaker Nomor 4 Tahun 2025."
 audience:
   - "Tenaga kerja yang dipersiapkan untuk melayani dan mengoperasikan ketel uap sesuai kualifikasi Operator Pesawat Uap kelas II."
   - "Operator boiler, personel utility, engineering, maintenance, dan produksi yang terlibat dalam pengoperasian pesawat uap."
@@ -50,7 +56,7 @@ faq:
   - question: "Apa dasar hukum pelatihan Operator Boiler Kelas II?"
     answer: "Acuan utama saat ini adalah Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2025 tentang Operator Pesawat Uap. Peraturan tersebut berlaku sejak diundangkan dan mencabut Permenaker PER.01/MEN/1988."
   - question: "Berapa materi dan jam pelajaran pembinaan kelas II?"
-    answer: "Lampiran II Permenaker Nomor 4 Tahun 2025 menetapkan total 40 jam pelajaran untuk pembinaan Operator Pesawat Uap kelas II, terdiri atas 8 JP kelompok dasar, 22 JP kelompok inti, dan 10 JP evaluasi teori serta praktik."
+    answer: "Lampiran II Permenaker Nomor 4 Tahun 2025 mencantumkan 40 jam pelajaran untuk pembinaan Operator Pesawat Uap kelas II, terdiri atas 8 JP kelompok dasar, 22 JP kelompok inti, dan 10 JP evaluasi teori serta praktik. Keterangan lampiran menyebut durasi dapat disesuaikan dengan kebutuhan."
   - question: "Berapa lama jadwal pelatihan Adyuta?"
     answer: "Kalender pelatihan Adyuta mencatat kelas Operator Boiler Kelas II selama 4 hari kerja. Jumlah hari pada kalender perlu dibaca terpisah dari total 40 JP yang ditetapkan dalam Lampiran II. Konfirmasikan pembagian jam belajar dan agenda praktik pada angkatan yang dipilih."
   - question: "Apa persyaratan menjadi Operator Pesawat Uap kelas II?"
@@ -61,6 +67,8 @@ faq:
     answer: "Untuk ketel uap, Operator kelas II berwenang melayani dan mengoperasikan ketel dengan kapasitas uap paling tinggi 10 ton per jam. Peraturan juga mengatur kewenangan untuk sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran. Penempatan operator tetap harus memperhatikan konfigurasi instalasi dan ketentuan jumlah operator dalam Lampiran I."
   - question: "Apakah pelatihan mencakup praktik?"
     answer: "Ya. Lampiran II mencantumkan evaluasi praktik sebanyak 5 JP, selain evaluasi teori 5 JP. Bentuk, lokasi, peralatan, dan agenda praktik pada kelas tertentu perlu dipastikan kepada penyelenggara."
+  - question: "Apa yang wajib dicatat operator dalam laporan harian?"
+    answer: "Pasal 16 Permenaker Nomor 4 Tahun 2025 menyebut tekanan kerja, produksi uap, debit air pengisi ketel, pH air, jumlah bahan bakar, parameter lain sesuai jenis pesawat uap, dan tindakan operator selama pengoperasian. Format logbook mengikuti kebutuhan peralatan dan prosedur perusahaan."
   - question: "Apakah biaya pelatihan sudah tercantum?"
     answer: "Kalender pelatihan yang menjadi sumber jadwal tidak memuat nominal biaya. Hubungi tim Adyuta untuk memperoleh penawaran, rincian fasilitas, dan ketentuan pembayaran untuk kelas yang dipilih."
 contentBlocks:
@@ -72,7 +80,7 @@ contentBlocks:
   - type: paragraph
     text: "Pelatihan Operator Boiler Kelas II membahas dasar keselamatan dan kesehatan kerja (K3) pesawat uap serta pengetahuan yang diperlukan untuk melayani dan mengoperasikan pesawat uap sesuai kualifikasi. Dalam peraturan terbaru, nomenklatur resminya adalah Operator Pesawat Uap kelas II. Istilah “Operator Boiler Kelas II” tetap digunakan pada judul program agar mudah dikenali oleh calon peserta yang mencari pelatihan operator ketel uap."
   - type: paragraph
-    text: "Program ini mengacu pada materi pembinaan K3 dalam Lampiran II Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2025 tentang Operator Pesawat Uap. Lampiran tersebut menetapkan 40 jam pelajaran (JP) untuk kelas II, meliputi kelompok dasar, kelompok inti, dan evaluasi teori serta praktik."
+    text: "Program ini mengacu pada materi pembinaan K3 dalam Lampiran II Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2025 tentang Operator Pesawat Uap. Lampiran tersebut mencantumkan 40 jam pelajaran (JP) untuk kelas II, meliputi kelompok dasar, kelompok inti, dan evaluasi teori serta praktik; keterangan lampiran menyebut durasi dapat disesuaikan dengan kebutuhan."
   - type: paragraph
     text: "Penting: mengikuti pelatihan atau pembinaan tidak boleh dianggap otomatis sama dengan memiliki Sertifikat Kompetensi Kerja atau Lisensi K3. Permenaker Nomor 4 Tahun 2025 membedakan kompetensi yang dibuktikan dengan sertifikat dan kewenangan operator yang dibuktikan dengan Lisensi K3. Proses penerbitan dokumen tersebut mengikuti persyaratan dan mekanisme yang berlaku."
   - type: heading
@@ -182,6 +190,8 @@ contentBlocks:
     text: "5. Air pengisi ketel uap dan cara pengolahannya"
   - type: paragraph
     text: "Kualitas air berpengaruh terhadap keandalan dan keselamatan ketel uap. Materi membahas tujuan pengolahan air pengisi, karakteristik yang perlu diperhatikan, serta risiko yang dapat muncul apabila pengelolaan air tidak sesuai dengan kebutuhan instalasi dan instruksi teknis."
+  - type: paragraph
+    text: "Pembahasan teknis dapat mengaitkan kesadahan dan kandungan mineral dengan pembentukan kerak, oksigen terlarut dengan korosi, serta padatan terlarut dengan kebutuhan pengendalian konsentrasi air boiler. Pengukuran pH, pemeriksaan blowdown, dan penggunaan sistem pengolahan air harus mengikuti spesifikasi boiler, hasil analisis air, bahan kimia yang digunakan, serta prosedur perusahaan; materi ini tidak menetapkan satu nilai target universal untuk semua boiler."
   - type: heading
     level: 3
     text: "6. Sebab-sebab peledakan pesawat uap"
@@ -192,6 +202,8 @@ contentBlocks:
     text: "7. Cara pengoperasian pesawat uap"
   - type: paragraph
     text: "Materi membahas prinsip pengoperasian sesuai prosedur, pemantauan parameter, komunikasi kerja, dan pencatatan kondisi operasi. Peserta memahami pentingnya pemeriksaan sebelum pengoperasian, pemantauan selama operasi, serta tindakan aman ketika ditemukan kondisi abnormal. Pelaksanaan pekerjaan harus mengikuti instruksi pabrikan, prosedur perusahaan, dan kewenangan operator."
+  - type: paragraph
+    text: "Dalam penerapan di tempat kerja, urutan pemeriksaan, penyalaan, pengoperasian normal, penyesuaian beban, dan penghentian harus mengikuti SOP instalasi serta petunjuk pabrikan. Pembelajaran perlu menghubungkan pembacaan tekanan, temperatur, level air, aliran air umpan, kondisi pembakaran, dan indikator pengaman dengan batas operasi yang ditetapkan untuk boiler tersebut. Angka set point atau langkah teknis tidak boleh disamaratakan antarunit."
   - type: heading
     level: 3
     text: "8. Persiapan pemeriksaan dan pengujian pesawat uap"
@@ -212,6 +224,8 @@ contentBlocks:
     text: "11. Evaluasi teori dan praktik"
   - type: paragraph
     text: "Lampiran II menetapkan evaluasi teori sebanyak 5 JP dan praktik sebanyak 5 JP untuk kelas II. Evaluasi digunakan untuk menilai pemahaman peserta terhadap materi pembinaan. Rincian kegiatan praktik, fasilitas, instruktur, dan tata cara penilaian mengikuti dokumen penyelenggaraan kelas yang berlaku."
+  - type: paragraph
+    text: "Evaluasi praktik perlu dibedakan dari inspeksi atau pengujian teknis resmi pesawat uap. Peserta dapat dinilai atas pemahaman prosedur, pengenalan komponen, pembacaan indikator, pencatatan kondisi, dan respons sesuai instruksi latihan; kewenangan pemeriksaan/pengujian formal tetap mengikuti ketentuan dan personel yang berwenang."
   - type: heading
     level: 2
     text: "Kualifikasi dan batas kewenangan Operator Pesawat Uap kelas II"
@@ -219,8 +233,42 @@ contentBlocks:
     text: "Permenaker Nomor 4 Tahun 2025 mengatur bahwa Operator Pesawat Uap kelas II berwenang melayani dan mengoperasikan ketel uap dengan kapasitas uap paling tinggi 10 ton per jam. Peraturan yang sama juga mengatur kewenangan kelas II untuk melayani dan mengoperasikan sterilizer, pemanas minyak (oil heater), atau peralatan sejenis untuk semua ukuran."
   - type: paragraph
     text: "Kualifikasi operator tidak cukup ditentukan hanya dari nama kelas pelatihan. Perusahaan perlu memperhatikan jenis pesawat uap, kapasitas, konfigurasi instalasi, serta ketentuan jumlah dan kelas operator pada Lampiran I Permenaker Nomor 4 Tahun 2025. Pada kondisi tertentu, pengaturan jumlah operator juga mempertimbangkan beberapa ketel yang dipasang paralel dan sistem kontrol otomatis."
+  - type: table
+    headers:
+      - "Kapasitas uap satu ketel pada ruangan terpisah"
+      - "Operator kelas II"
+      - "Operator kelas I"
+    rows:
+      -
+        - "Sampai dengan 10 ton/jam"
+        - "1 orang"
+        - "—"
+      -
+        - "Lebih dari 10 sampai kurang dari 20 ton/jam"
+        - "—"
+        - "1 orang"
+      -
+        - "20 sampai kurang dari 40 ton/jam"
+        - "1 orang"
+        - "1 orang"
+      -
+        - "40 sampai kurang dari 60 ton/jam"
+        - "2 orang"
+        - "1 orang"
+      -
+        - "60 sampai kurang dari 80 ton/jam"
+        - "3 orang"
+        - "1 orang"
+      -
+        - "80 ton/jam atau lebih"
+        - "3 orang"
+        - "2 orang"
+  - type: paragraph
+    text: "Tabel ini hanya merangkum skenario satu ketel uap pada ruangan terpisah. Untuk beberapa ketel dalam satu ruangan, pemasangan paralel, atau sistem kontrol otomatis, gunakan ketentuan tersendiri pada Lampiran I; jangan menerapkan tabel ringkas ini secara langsung. Perhitungan kebutuhan operator juga harus mempertimbangkan pengaturan per sif."
   - type: paragraph
     text: "Operator kelas II juga memiliki kewajiban untuk mematuhi peraturan K3, menjalankan prosedur kerja aman, tidak meninggalkan tempat pelayanan dan pengoperasian, mengisi laporan harian pengoperasian, serta melaporkan kerusakan atau gangguan kepada atasan atau pimpinan."
+  - type: paragraph
+    text: "Buku laporan harian bukan sekadar catatan kehadiran. Pasal 16 menyebut data yang perlu dicatat, antara lain tekanan kerja, produksi uap, debit air pengisi ketel, pH air, jumlah bahan bakar, parameter lain sesuai jenis pesawat uap, serta tindakan operator. Catatan yang konsisten membantu menelusuri perubahan kondisi operasi dan mendukung komunikasi serah-terima antarpetugas."
   - type: heading
     level: 2
     text: "Persyaratan calon Operator Pesawat Uap kelas II"
@@ -249,7 +297,7 @@ contentBlocks:
   - type: paragraph
     text: "Permenaker Nomor 4 Tahun 2025 mengatur bahwa kompetensi operator dibuktikan dengan Sertifikat Kompetensi Kerja, sedangkan kewenangan sebagai operator dibuktikan dengan Lisensi K3. Pasal 9 memuat dokumen permohonan lisensi, antara lain surat permohonan, bukti pengalaman kerja atau ijazah, surat keterangan sehat, KTP, Sertifikat Kompetensi Kerja sesuai jenis dan kualifikasi, serta pas foto berlatar merah."
   - type: paragraph
-    text: "Peraturan tersebut juga memuat ketentuan peralihan pada Pasal 11: selama SKKNI Operator Pesawat Uap belum ditetapkan, Sertifikat Kompetensi Kerja dapat menggunakan surat keterangan pembinaan K3 yang diterbitkan oleh Direktur Jenderal setelah mengikuti pembinaan sesuai Lampiran II. Karena pelaksanaan dan dokumen dapat mengikuti perkembangan ketentuan, peserta dan perusahaan perlu mengonfirmasi proses aktual kepada penyelenggara serta instansi berwenang."
+    text: "Peraturan tersebut juga memuat ketentuan peralihan pada Pasal 11: apabila SKKNI Operator Pesawat Uap sebagaimana dimaksud Pasal 5 belum ditetapkan, bukti kompetensi untuk persyaratan operator dapat menggunakan surat keterangan pembinaan K3 yang diterbitkan Direktur Jenderal setelah mengikuti pembinaan sesuai Lampiran II. Ini merupakan mekanisme peralihan yang diatur regulasi, bukan berarti setiap sertifikat kehadiran dari penyelenggara otomatis menjadi surat keterangan tersebut. Status penetapan SKKNI dan jalur dokumen aktual perlu dikonfirmasi kepada Kemnaker."
   - type: heading
     level: 2
     text: "Siapa yang sebaiknya mengikuti program ini?"
@@ -287,4 +335,23 @@ contentBlocks:
     text: "Pelatihan Operator Boiler Kelas II memberikan landasan pengetahuan K3 pesawat uap sesuai materi pembinaan kelas II dalam Permenaker Nomor 4 Tahun 2025. Pemahaman terhadap jenis dan cara kerja pesawat uap, perlengkapan keselamatan, air pengisi, bahaya peledakan, prosedur pengoperasian, troubleshooting, serta evaluasi teori dan praktik membantu peserta memahami tanggung jawab operator."
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan kualifikasi peserta, kesesuaian kelas operator dengan instalasi perusahaan, jumlah jam pembelajaran, agenda praktik, serta proses dokumen kompetensi dan Lisensi K3 telah dijelaskan secara tertulis."
+  - type: heading
+    level: 2
+    text: "Sumber regulasi dan referensi teknis"
+  - type: paragraph
+    text: "Dasar utama untuk pembinaan, persyaratan, kewenangan, dan Lisensi K3 Operator Pesawat Uap adalah Permenaker Nomor 4 Tahun 2025. Kepmenaker Nomor 248 Tahun 2016 tentang SKKNI Bidang Operasi Boiler dapat dibaca sebagai referensi teknis kompetensi operasi boiler, tetapi tidak boleh disamakan begitu saja dengan SKKNI Operator Pesawat Uap yang disebut dalam Pasal 5 Permenaker 4/2025 atau digunakan untuk menggantikan ketentuan lisensi."
+  - type: sourceLinks
+    items:
+      - label: "Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap — status berlaku dan metadata (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/2684/peraturan-menteri-ketenagakerjaan-nomor-4-tahun-2025"
+      - label: "Naskah resmi Permenaker Nomor 4 Tahun 2025, termasuk Lampiran I dan II (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf"
+      - label: "Permenaker Nomor 4 Tahun 2025 — metadata dan status (Database Peraturan BPK)"
+        url: "https://peraturan.bpk.go.id/Details/319729/permenaker-no-4-tahun-2025"
+      - label: "Kepmenaker Nomor 248 Tahun 2016 — SKKNI Bidang Operasi Boiler (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202016-248.pdf"
+      - label: "Contoh penyajian kurikulum Operator Boiler Kelas II — BISA Safety (pembanding penyelenggara)"
+        url: "https://bisasafety.id/operator-boiler-kelas-ii-kemnaker-ri/"
+      - label: "Materi pelatihan Operator Boiler — KMMI (pembanding penyelenggara; halaman memuat rujukan regulasi lama)"
+        url: "https://kmmigroup.com/WEB001/index.php/en/jasa-layanan-kami/training-kompetensi-bidang-listrik/training-kompetensi-listrik-penyaluran/108-jasa-kami/pjk3/pubt/131-pelatihan-dan-sertifikasi-operator-boiler.html"
 ---
