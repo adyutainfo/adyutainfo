@@ -133,6 +133,26 @@ contentBlocks:
       - ["Penggerak mula", "Kapasitas lebih dari 214,47 HP", "Mengawasi dan membimbing operator kelas II"]
       - ["Mesin perkakas dan produksi", "Mengoperasikan mesin berbasis CNC", "Kelas II untuk mesin konvensional"]
       - ["Tanur (furnace)", "Kapasitas sama dengan atau lebih dari 50 ton", "Mengawasi dan membimbing operator kelas II; reheating furnace, kiln, dan oven dikecualikan"]
+  - type: heading
+    level: 2
+    text: "Jumlah dan kualifikasi operator menurut Tabel E"
+  - type: paragraph
+    text: "Selain menetapkan kewenangan individu, Lampiran Permenaker 38 Tahun 2016 melalui Tabel E juga memuat jumlah dan kualifikasi operator menurut jenis serta kapasitas pesawat. Tabel ini penting untuk membedakan kualifikasi yang harus tersedia pada instalasi, bukan hanya kelas yang boleh mengoperasikan satu unit."
+  - type: table
+    headers: ["Jenis dan kondisi peralatan", "Kebutuhan operator menurut Tabel E"]
+    rows:
+      - ["Penggerak mula sampai dengan 214,47 HP", "1 operator Kelas II"]
+      - ["Penggerak mula lebih dari 214,47 HP", "1 operator Kelas II dan 1 operator Kelas I"]
+      - ["Kincir angin", "1 operator nonkelas"]
+      - ["Tanur sampai dengan 50 ton", "1 operator Kelas II"]
+      - ["Tanur lebih dari 50 ton", "1 operator Kelas II dan 1 operator Kelas I"]
+      - ["Kiln, oven, dan reheating furnace", "1 operator nonkelas"]
+      - ["Mesin perkakas dan produksi konvensional", "1 operator Kelas II"]
+      - ["Mesin perkakas dan produksi CNC", "1 operator Kelas I"]
+  - type: note
+    variant: warning
+    title: "Jumlah operator tidak boleh disimpulkan dari nama kelas saja"
+    text: "Tabel E membedakan kebutuhan operator Kelas I, Kelas II, dan nonkelas menurut jenis serta kapasitas peralatan. Perusahaan perlu mencocokkan tabel ini dengan konfigurasi instalasi dan ketentuan yang berlaku; satu operator Kelas I tidak otomatis menggantikan kebutuhan operator Kelas II yang juga tercantum."
   - type: paragraph
     text: "Perbedaan ini penting untuk pemetaan kompetensi dan pengajuan Lisensi K3. Sebelum menyebut peserta sebagai Operator PTP kelas I, perusahaan perlu menentukan kategori peralatan, jenis mesin, kapasitas atau karakteristik teknis yang relevan, dan kewenangan yang diperlukan."
   - type: heading
