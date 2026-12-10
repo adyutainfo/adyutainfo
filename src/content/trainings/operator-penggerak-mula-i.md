@@ -101,7 +101,7 @@ contentBlocks:
     level: 2
     text: "Dasar hukum dan ruang lingkup"
   - type: paragraph
-    text: "Acuan utama adalah Permenaker Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi. JDIH Kemnaker mencatat peraturan ini berstatus berlaku. Peraturan tersebut mencabut Permenaker PER.04/MEN/1985 tentang Pesawat Tenaga dan Produksi."
+    text: "Acuan utama adalah Permenaker Nomor 38 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Pesawat Tenaga dan Produksi. Status pada JDIH Kemnaker diperiksa pada 10 Desember 2026 dan tercatat Berlaku. Peraturan tersebut mencabut Permenaker PER.04/MEN/1985 tentang Pesawat Tenaga dan Produksi, sehingga aturan tahun 1985 tidak digunakan sebagai dasar kewenangan operator saat ini."
   - type: list
     ordered: false
     items:
