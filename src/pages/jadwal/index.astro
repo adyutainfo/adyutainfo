@@ -17,7 +17,8 @@ const upcomingCount = schedules.filter((item) => item.endDate >= today).length;
 const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ketersediaan program pelatihan.';
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: canonical }]}>
-  <section class="catalog-hero">
+  <div class="schedule-calendar-page">
+  <section class="catalog-hero schedule-calendar-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Jadwal Pelatihan</p>
       <p class="catalog-overline">KALENDER PELATIHAN / {yearLabel}</p>
@@ -32,14 +33,14 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
     </div>
   </section>
 
-  <section class="catalog-section">
+  <section class="catalog-section schedule-calendar-section">
     <div class="catalog-container">
       <div class="catalog-section-heading">
         <div><p class="catalog-overline">KALENDER {yearLabel}</p><h2>Semua jadwal pelatihan</h2></div>
         <p>Gunakan pencarian dan filter untuk menemukan jadwal berdasarkan nama program, bulan, bidang, atau jenis pelatihan.</p>
       </div>
 
-      <div class="catalog-toolbar catalog-filter-toolbar" aria-label="Filter jadwal pelatihan">
+      <div class="catalog-toolbar catalog-filter-toolbar schedule-calendar-toolbar" aria-label="Filter jadwal pelatihan">
         <label class="sr-only" for="schedule-search">Cari program pelatihan</label>
         <input id="schedule-search" class="catalog-search" type="search" aria-label="Cari nama program pelatihan" autocomplete="off" />
         <label class="sr-only" for="month-filter">Filter bulan</label>
@@ -118,4 +119,50 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
     sourceFilter?.addEventListener('change', filterSchedules);
     resetButtons.forEach((button) => button.addEventListener('click', resetFilters));
   </script>
+  </div>
 </SiteLayout>
+
+<style>
+  .schedule-calendar-page { overflow: clip; }
+  .schedule-calendar-page .schedule-calendar-hero { position: relative; border-bottom: 1px solid #d9e1e5; background: #eef2f3; }
+  .schedule-calendar-page .schedule-calendar-hero::after { position: absolute; right: max(24px, calc((100% - 1160px) / 2)); bottom: 24px; color: #d8e1e5; font: 800 clamp(90px, 14vw, 190px)/.75 var(--font-display); letter-spacing: -.1em; content: "04"; pointer-events: none; }
+  .schedule-calendar-page .schedule-calendar-hero .catalog-container { position: relative; z-index: 1; }
+  .schedule-calendar-page .catalog-breadcrumb { color: #647184; }
+  .schedule-calendar-page .catalog-hero h1 { max-width: 760px; }
+  .schedule-calendar-page .catalog-lead { max-width: 720px; }
+  .schedule-calendar-page .catalog-hero-stats { gap: 30px; }
+  .schedule-calendar-page .catalog-hero-stats span { min-width: 145px; padding-top: 12px; border-top: 1px solid #cbd5da; }
+  .schedule-calendar-page .catalog-hero-stats strong { font-size: 28px; }
+  .schedule-calendar-page .schedule-hero-cta { position: relative; z-index: 2; }
+  .schedule-calendar-page .schedule-calendar-section { background: #fff; }
+  .schedule-calendar-page .catalog-section-heading { position: relative; padding-bottom: 12px; border-bottom: 1px solid #dfe5e9; }
+  .schedule-calendar-page .catalog-section-heading::after { position: absolute; bottom: -2px; left: 0; width: 72px; height: 3px; background: #e9781c; content: ""; }
+  .schedule-calendar-page .schedule-calendar-toolbar { position: sticky; top: 84px; z-index: 10; border: 0; border-top: 2px solid #17263a; border-radius: 0; background: rgb(250 251 252 / .94); box-shadow: 0 10px 24px #17263a0d; backdrop-filter: blur(12px); }
+  .schedule-calendar-page .schedule-calendar-toolbar:focus-within { background: #fff; box-shadow: 0 12px 28px #17263a14; }
+  .schedule-calendar-page .schedule-calendar-toolbar .catalog-search,
+  .schedule-calendar-page .schedule-calendar-toolbar .catalog-select { min-height: 48px; border-color: #cbd5da; border-radius: 2px; font-size: 15px; }
+  .schedule-calendar-page .schedule-calendar-toolbar .catalog-search:focus,
+  .schedule-calendar-page .schedule-calendar-toolbar .catalog-select:focus { outline: 2px solid #f5a15a; outline-offset: 2px; border-color: #c45d0d; }
+  .schedule-calendar-page .schedule-status-legend { margin: 26px 0 14px; padding: 10px 0; border-bottom: 1px solid #e5eaed; color: #526174; }
+  .schedule-calendar-page .schedule-list { gap: 0; border-top: 1px solid #dfe5e9; border-left: 1px solid #dfe5e9; }
+  .schedule-calendar-page .schedule-card { min-height: 126px; border: 0; border-right: 1px solid #dfe5e9; border-bottom: 1px solid #dfe5e9; border-radius: 0; background: #fff; transition: background .2s ease, box-shadow .2s ease, transform .2s ease; }
+  .schedule-calendar-page .schedule-card:nth-child(odd) { background: #f7f9f9; }
+  .schedule-calendar-page .schedule-card:hover { position: relative; z-index: 1; transform: translateY(-3px); background: #fff; box-shadow: 0 16px 28px #17263a14; }
+  .schedule-calendar-page .schedule-card-date { border-radius: 2px; background: #fff0e3; }
+  .schedule-calendar-page .schedule-card-body h2 a { color: #17263a; }
+  .schedule-calendar-page .schedule-card-body h2 a:hover { color: #c45d0d; }
+  .schedule-calendar-page .schedule-card-facts a { font-weight: 800; }
+  .schedule-calendar-page .schedule-data-note { max-width: 780px; padding-top: 18px; border-top: 1px solid #e5eaed; }
+  .schedule-calendar-page .catalog-empty { border-style: solid; border-color: #e5c4a8; border-radius: 0; background: #fff8f1; }
+  @media (max-width: 700px) {
+    .schedule-calendar-page .schedule-calendar-hero::after { right: 14px; bottom: 18px; font-size: 72px; }
+    .schedule-calendar-page .catalog-hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .schedule-calendar-page .catalog-hero-stats span { min-width: 0; }
+    .schedule-calendar-page .schedule-calendar-toolbar { position: static; }
+    .schedule-calendar-page .schedule-status-legend { margin-top: 20px; }
+    .schedule-calendar-page .schedule-card { min-height: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .schedule-calendar-page .schedule-card { transition: none; }
+  }
+</style>
