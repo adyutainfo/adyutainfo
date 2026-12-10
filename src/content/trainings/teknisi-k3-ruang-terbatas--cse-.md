@@ -14,6 +14,12 @@ glossary:
     definition: "Dokumen izin yang memastikan pemeriksaan, pengendalian bahaya, personel, dan kondisi masuk ruang terbatas telah ditetapkan."
   - term: "Standby Person"
     definition: "Petugas di luar ruang terbatas yang memantau pekerja masuk, menjaga komunikasi, dan mengaktifkan respons sesuai prosedur."
+  - term: "Atmosfer Berbahaya"
+    definition: "Kondisi atmosfer yang dapat menyebabkan kematian, cedera, gangguan kesehatan, atau menghambat kemampuan pekerja menyelamatkan diri."
+  - term: "Isolasi Energi"
+    definition: "Pemisahan dan pengamanan sumber energi atau aliran material yang dapat membahayakan pekerja selama pekerjaan berlangsung."
+  - term: "Penanggung Jawab Area"
+    definition: "Pihak di tempat kerja yang memastikan persyaratan K3 dipenuhi dan menerbitkan Izin Masuk setelah pemeriksaan kesesuaian oleh Ahli K3."
 audience:
   - "Pekerja teknis yang ditunjuk sebagai Teknisi K3 Ruang Terbatas."
   - "Personel maintenance, mechanical, electrical, utility, dan engineering yang bekerja pada instalasi atau peralatan di ruang terbatas."
@@ -23,6 +29,7 @@ learningOutcomes:
   - "Menjelaskan definisi, klasifikasi, dan persyaratan K3 ruang terbatas."
   - "Mengidentifikasi potensi bahaya pada ruang terbatas dan ruang terbatas dengan konfigurasi terbuka."
   - "Memahami prosedur izin masuk, JSA, isolasi energi, ventilasi, komunikasi, dan pengujian atmosfer."
+  - "Membedakan tanggung jawab Teknisi K3, Teknisi Deteksi Gas, Ahli K3, Penanggung Jawab Area, dan Petugas K3 Penyelamat."
   - "Memahami tugas dan kewenangan Teknisi K3 Ruang Terbatas berdasarkan Pasal 26 Permenaker 11 Tahun 2023."
   - "Memeriksa kesiapan instalasi, peralatan, komponen, dan perlengkapan sebelum pekerjaan."
   - "Melaksanakan pekerjaan pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan pemeriksaan sesuai kompetensi."
@@ -32,7 +39,8 @@ learningScope:
   - "Permenaker Nomor 11 Tahun 2023 tentang K3 di Ruang Terbatas."
   - "Definisi dan klasifikasi ruang terbatas dengan izin masuk dan tanpa izin masuk."
   - "Identifikasi bahaya atmosfer, mekanis, fisik, engulfment, entrapment, dan sumber energi."
-  - "Analisis keselamatan pekerjaan (JSA) dan Izin Masuk Ruang Terbatas."
+  - "Analisis keselamatan pekerjaan (JSA), klasifikasi ruang, pembatasan akses, dan Izin Masuk Ruang Terbatas."
+  - "Alur pemeriksaan syarat K3, penerbitan izin, pemantauan pekerjaan, penghentian, dan penutupan izin."
   - "Isolasi energi, penguncian dan penandaan (LOTO), ventilasi, komunikasi, dan penerangan."
   - "Pemeriksaan instalasi, rangkaian, perlengkapan, peralatan, dan komponen."
   - "Pemasangan, perakitan, pemeliharaan, perawatan, dan perbaikan."
@@ -51,6 +59,8 @@ faq:
     answer: "Teknisi K3 Ruang Terbatas adalah pekerja yang memiliki tugas teknis untuk melaksanakan ketentuan K3, mengidentifikasi bahaya, melaporkan kondisi tidak aman, dan bertanggung jawab atas hasil pekerjaannya sesuai Pasal 26 Permenaker Nomor 11 Tahun 2023."
   - question: "Apa dasar hukum pelatihan CSE?"
     answer: "Acuan utamanya adalah Permenaker Nomor 11 Tahun 2023 tentang K3 di Ruang Terbatas. Peraturan ini berstatus berlaku, dengan beberapa ketentuan mengenai Pengawas Ketenagakerjaan spesialis K3 yang kemudian dicabut secara parsial melalui Pasal 53 Permenaker Nomor 11 Tahun 2026."
+  - question: "Siapa yang menerbitkan Izin Masuk Ruang Terbatas?"
+    answer: "Menurut Pasal 7 Permenaker 11/2023, Izin Masuk diterbitkan oleh Penanggung Jawab Area setelah Ahli K3 memeriksa kesesuaian persyaratan K3. Teknisi K3 menjalankan pekerjaan teknis sesuai kewenangannya, tetapi tidak otomatis menjadi penerbit izin atau pihak yang mengesahkan seluruh persyaratan."
   - question: "Apa tugas Teknisi K3 Ruang Terbatas?"
     answer: "Pasal 26 menetapkan tugas melaksanakan ketentuan K3 dan standar, mengidentifikasi bahaya ruang terbatas termasuk konfigurasi terbuka, melaporkan kondisi tidak aman, bertanggung jawab atas kegiatan dan hasil pekerjaan, serta membantu Pengawas Ketenagakerjaan dalam pemeriksaan."
   - question: "Apa kewenangan Teknisi K3 Ruang Terbatas?"
@@ -59,8 +69,8 @@ faq:
     answer: "Pasal 22 mensyaratkan usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, sertifikat kompetensi sesuai jenis dan kualifikasi, serta pas foto 2x3 berlatar merah."
   - question: "Apakah surat keterangan pembinaan dapat menggantikan sertifikat kompetensi untuk teknisi?"
     answer: "Mekanisme surat keterangan pada Pasal 21 hanya berlaku bagi Teknisi Deteksi Gas dan Petugas K3 Penyelamat (Pasal 19 huruf b dan c). Teknisi K3 Ruang Terbatas pada huruf a tetap harus memenuhi ketentuan kompetensi Pasal 20 dan sertifikat kompetensi yang sesuai."
-  - question: "Apa SKKNI yang menjadi acuan?"
-    answer: "JDIH Kemnaker mencantumkan Kepmenakertrans KEP.326/MEN/XII/2011 tentang SKKNI K3 Subbidang Bekerja di Ruang Terbatas. Kesesuaian unit kompetensi dan skema asesmen dengan peran Teknisi K3 Ruang Terbatas menurut Permenaker 11/2023 perlu diverifikasi kepada LSP dan instansi berwenang."
+  - question: "Apa SKKNI dan jenjang kualifikasi yang menjadi acuan?"
+    answer: "JDIH Kemnaker masih mencantumkan KEP.326/MEN/XII/2011 tentang SKKNI K3 Subbidang Bekerja di Ruang Terbatas dengan status berlaku. Selain itu, Kepmenaker 233 Tahun 2023 menetapkan JKNI Bidang K3 yang mencakup subbidang ruang terbatas. SKKNI dan JKNI memiliki fungsi berbeda; kesesuaian unit, jenjang, skema asesmen, dan sertifikasi dengan jabatan Teknisi K3 Ruang Terbatas perlu diverifikasi kepada LSP dan instansi berwenang."
   - question: "Apakah Teknisi K3 Ruang Terbatas sama dengan Teknisi Deteksi Gas?"
     answer: "Tidak. Teknisi K3 Ruang Terbatas menangani pekerjaan teknis pemasangan, perakitan, pemeliharaan, perbaikan, dan pemeriksaan komponen. Teknisi Deteksi Gas mengukur gas atmosfer berbahaya dan memberi rekomendasi atas hasil pengukuran."
   - question: "Apakah teknisi ini juga bertugas sebagai rescuer?"
@@ -114,6 +124,17 @@ contentBlocks:
     text: "Pasal 26 ayat (2) memberikan kewenangan untuk melakukan pekerjaan pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan/atau pemeriksaan terhadap rangkaian, instalasi, perlengkapan, peralatan, dan komponen di ruang terbatas. Teknisi juga dapat melakukan tindakan korektif atau memberikan rekomendasi penghentian pekerjaan jika ditemukan potensi bahaya yang dapat menimbulkan keadaan darurat."
   - type: heading
     level: 2
+    text: "Klasifikasi ruang dan alur izin masuk"
+  - type: paragraph
+    text: "Permenaker 11/2023 membedakan ruang terbatas dengan Izin Masuk dan ruang terbatas tanpa Izin Masuk. Klasifikasi ditetapkan berdasarkan identifikasi potensi bahaya, bukan semata-mata berdasarkan nama atau bentuk ruang. Sumber bahaya yang menjadi dasar klasifikasi dengan Izin Masuk mencakup atmosfer berbahaya, potensi engulfment, konfigurasi yang dapat menyebabkan entrapment, dan bahaya lain yang dapat mengakibatkan cedera atau kematian."
+  - type: paragraph
+    text: "Untuk ruang yang memerlukan Izin Masuk, pekerjaan tidak boleh dimulai sebelum izin diterbitkan. Penanggung Jawab Area memastikan setiap orang yang akan masuk telah memiliki izin. Ahli K3 memeriksa kesesuaian persyaratan K3, antara lain pengujian dan pemantauan atmosfer, ventilasi, penguncian dan penandaan sumber energi, komunikasi, sumber daya listrik sesuai ketentuan, APD, serta kesiapan penyelamatan. Setelah pemeriksaan tersebut, Penanggung Jawab Area menerbitkan Izin Masuk."
+  - type: note
+    variant: warning
+    title: "Teknisi bukan penerbit izin secara otomatis"
+    text: "Teknisi K3 Ruang Terbatas bertanggung jawab pada pekerjaan teknis sesuai Pasal 26. Peran pemeriksaan kesesuaian syarat K3 oleh Ahli K3 dan penerbitan Izin Masuk oleh Penanggung Jawab Area tetap harus dijalankan oleh pihak yang ditetapkan peraturan dan organisasi tempat kerja."
+  - type: heading
+    level: 2
     text: "Identifikasi bahaya dan pengendalian"
   - type: list
     ordered: false
@@ -148,6 +169,13 @@ contentBlocks:
     text: "Kewenangan teknisi tidak menghapus kewajiban izin masuk, pengujian atmosfer, ventilasi, komunikasi, dan rencana tanggap darurat. Jika pengendalian tidak terpenuhi atau muncul potensi keadaan darurat, hentikan pekerjaan dan lakukan tindakan korektif."
   - type: heading
     level: 2
+    text: "Pengendalian selama pekerjaan dan perubahan kondisi"
+  - type: paragraph
+    text: "Pengendalian tidak berhenti ketika izin diterbitkan. Selama pekerjaan berlangsung, Penanggung Jawab Area dan/atau Ahli K3 memantau perubahan atmosfer, kondisi pekerja, durasi pekerjaan, dan penyimpangan dari persyaratan izin. Pengujian atmosfer dilakukan sebelum dan selama pekerjaan menggunakan alat yang terkalibrasi dan metode sesuai standar teknis. Jika ditemukan kondisi yang membahayakan, pekerjaan harus dihentikan sementara dan/atau Izin Masuk dicabut; pencabutan izin didokumentasikan untuk evaluasi."
+  - type: paragraph
+    text: "Teknisi harus memahami perubahan proses, pembukaan sambungan, masuknya kembali fluida, kegagalan ventilasi, hilangnya komunikasi, perubahan konfigurasi, atau gangguan isolasi sebagai pemicu evaluasi ulang. Perubahan kondisi dapat membuat asumsi awal JSA dan izin tidak lagi valid. Pekerjaan hanya dapat dilanjutkan setelah pengendalian diperiksa kembali dan izin yang diperlukan dinyatakan berlaku."
+  - type: heading
+    level: 2
     text: "Peralatan dan perlengkapan"
   - type: paragraph
     text: "Pasal 18 mewajibkan Pengusaha atau Pengurus menyediakan peralatan dan perlengkapan sesuai kebutuhan pekerjaan, termasuk peralatan uji dan pemantauan gas, ventilasi, penguncian dan penandaan sumber energi, komunikasi, pengukuran tegangan tembus, penerangan, peralatan tanggap darurat, dan APD. Peralatan harus memenuhi standar nasional atau internasional yang berlaku."
@@ -155,7 +183,9 @@ contentBlocks:
     level: 2
     text: "Kompetensi, SKKNI, dan Lisensi K3"
   - type: paragraph
-    text: "Pasal 20 mensyaratkan personel K3 ruang terbatas memiliki kompetensi yang dibuktikan sertifikat kompetensi sesuai SKKNI yang ditetapkan Menteri. JDIH Kemnaker mencantumkan Kepmenakertrans KEP.326/MEN/XII/2011 tentang SKKNI K3 Subbidang Bekerja di Ruang Terbatas. Kesesuaian unit kompetensi dan skema asesmen dengan nomenklatur Teknisi K3 Ruang Terbatas dalam Permenaker 11/2023 perlu diverifikasi kepada LSP dan instansi berwenang."
+    text: "Pasal 20 mensyaratkan personel K3 ruang terbatas memiliki kompetensi yang dibuktikan sertifikat kompetensi sesuai SKKNI yang ditetapkan Menteri. JDIH Kemnaker mencantumkan Kepmenakertrans KEP.326/MEN/XII/2011 tentang SKKNI K3 Subbidang Bekerja di Ruang Terbatas dengan status berlaku. Dokumen ini memetakan unit kompetensi, termasuk kompetensi teknisi ruang terbatas. Kesesuaian unit dan skema asesmen dengan nomenklatur Teknisi K3 Ruang Terbatas dalam Permenaker 11/2023 tetap perlu diverifikasi kepada LSP dan instansi berwenang."
+  - type: paragraph
+    text: "Sebagai kerangka kualifikasi yang lebih baru, Kepmenaker Nomor 233 Tahun 2023 menetapkan Jenjang Kualifikasi Nasional Indonesia Bidang K3 dan mencakup subbidang pekerjaan di ruang terbatas. JKNI menjelaskan jenjang kualifikasi, sedangkan SKKNI merinci unit kompetensi. Keduanya tidak saling menggantikan; penyelenggara perlu menjelaskan pemetaan unit SKKNI, jenjang JKNI, dan skema sertifikasi yang digunakan."
   - type: paragraph
     text: "Pasal 21 memberikan mekanisme surat keterangan telah mengikuti pembinaan K3 apabila SKKNI untuk Teknisi Deteksi Gas dan Petugas K3 Penyelamat belum ditetapkan. Mekanisme tersebut tidak disebut untuk Teknisi K3 Ruang Terbatas pada Pasal 19 huruf a. Karena itu, jangan menggunakan surat keterangan pembinaan sebagai pengganti sertifikat kompetensi teknisi tanpa dasar resmi."
   - type: paragraph
@@ -217,6 +247,8 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/asset/data_puu/2023PMNaker011.pdf"
       - label: "Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3070"
+      - label: "Kepmenaker Nomor 233 Tahun 2023 tentang JKNI Bidang K3 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/2408/keputusan-menteri-ketenagakerjaan-nomor-233-tahun-2023"
       - label: "Kepmenakertrans KEP.326/MEN/XII/2011 tentang SKKNI K3 Subbidang Bekerja di Ruang Terbatas — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/872/keputusan-menakertrans-nomor-kep-326-men-xii-2011"
       - label: "Naskah SKKNI K3 Subbidang Bekerja di Ruang Terbatas (PDF JDIH Kemnaker)"
