@@ -221,7 +221,6 @@ contentBlocks:
       - ["Sistem uap dan perpipaan", "Menyalurkan uap ke proses atau peralatan pengguna.", "Tekanan, temperatur, kondensat, kebocoran, penyangga pipa, drainase, dan risiko water hammer."]
       - ["Perangkat kontrol dan proteksi", "Memantau parameter serta memberi alarm atau menghentikan proses pada kondisi tertentu.", "Indikator, alarm, interlock, low-water cut-off, dan safety valve harus sesuai desain serta tidak boleh dibypass."]
       - ["Sistem blowdown", "Mengeluarkan sebagian air untuk mengendalikan konsentrasi zat terlarut dan endapan.", "Tekanan, temperatur, arah pembuangan, risiko semburan air panas, dan kepatuhan pada prosedur instalasi."]
-    caption: "Komponen dan perlengkapan berbeda menurut tipe, kapasitas, serta rancangan ketel. Daftar ini adalah peta pembelajaran, bukan spesifikasi minimum universal."
   - type: heading
     level: 3
     text: "Air pengisi dan pengolahan air"
