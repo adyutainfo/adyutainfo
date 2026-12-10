@@ -9,7 +9,7 @@ Status pada dokumen ini adalah status pekerjaan editorial, bukan klaim bahwa pro
 
 ## Snapshot status terbaru
 
-Snapshot ini diperbarui setelah validasi build pada 10 Desember 2026.
+Snapshot ini diperbarui pada 10 Desember 2026. Validasi build untuk perubahan konten Damkar Paket A masih menunggu hasil GitHub Actions.
 
 - **2 program menjadi referensi lengkap:** Calon Ahli K3 Listrik dan Calon Ahli K3 Umum.
 - **13 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, Operator Crane Kelas II, Operator Crane Kelas III, Operator Forklift Kelas II, Operator Penggerak Mula Kelas I, Operator Penggerak Mula Kelas II, Operator PTP I, Operator PTP II, dan Petugas Damkar Kelas A. Ketiga belasnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
