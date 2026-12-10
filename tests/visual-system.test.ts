@@ -5,6 +5,8 @@ import { test } from 'node:test';
 const tokens = readFileSync('src/styles/tokens.css', 'utf8');
 const globalStyles = readFileSync('src/styles/global.css', 'utf8');
 const catalogStyles = readFileSync('src/styles/catalog.css', 'utf8');
+const programCard = readFileSync('src/components/shared/ProgramCard.astro', 'utf8');
+const scheduleCard = readFileSync('src/components/shared/ScheduleCard.astro', 'utf8');
 
 test('visual tokens expose the shared safety editorial contract', () => {
   for (const token of [
@@ -33,7 +35,17 @@ test('catalog interactions expose component-level focus states', () => {
     '\.catalog-search:focus-visible',
     '\.catalog-button:focus-visible',
     '\.catalog-card-link:focus-visible',
+    '\.program-card-link:focus-visible',
+    '\.schedule-card-link:focus-visible',
   ]) {
     assert.match(catalogStyles, new RegExp(selector));
   }
+});
+
+test('shared cards expose stable interactive and state contracts', () => {
+  assert.match(programCard, /class="program-card group"/);
+  assert.match(programCard, /class="[^"]*program-card-link[^"]*"/);
+  assert.match(scheduleCard, /class="schedule-card group"/);
+  assert.match(scheduleCard, /class="schedule-status schedule-status-\$\{status\}"/);
+  assert.match(scheduleCard, /class="schedule-card-link"/);
 });

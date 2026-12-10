@@ -9,7 +9,7 @@ const searchable = [schedule.program, schedule.sourceLabel, schedule.field, sche
 const [year, month, day] = schedule.startDate.split('-');
 const detailUrl = `/jadwal/${year}/${month}/${day}/${schedule.slug}/`;
 ---
-<article class="schedule-card" data-month={schedule.startDate.slice(0, 7)} data-source={schedule.source} data-field={schedule.field.toLocaleLowerCase('id')} data-search={searchable} data-status={status}>
+<article class="schedule-card group" data-month={schedule.startDate.slice(0, 7)} data-source={schedule.source} data-field={schedule.field.toLocaleLowerCase('id')} data-search={searchable} data-status={status}>
   <div class="schedule-card-date">
     <span>{schedule.month}</span>
     <strong>{schedule.startDate.slice(8, 10)}</strong>
@@ -27,6 +27,6 @@ const detailUrl = `/jadwal/${year}/${month}/${day}/${schedule.slug}/`;
   <div class="schedule-card-facts">
     {schedule.duration && <span>{schedule.duration} hari</span>}
     {schedule.jp && <span>{schedule.jp} JP</span>}
-    <a href={detailUrl}>Detail jadwal <span aria-hidden="true">→</span></a>
+    <a class="schedule-card-link" href={detailUrl}>Detail jadwal <span aria-hidden="true">→</span></a>
   </div>
 </article>

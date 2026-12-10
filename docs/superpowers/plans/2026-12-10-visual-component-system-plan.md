@@ -76,11 +76,11 @@
 - Consumes the semantic tokens from Task 1.
 - Produces stable class contracts and defensive rendering used by page and block migrations.
 
-- [ ] **Step 1: Add failing assertions** for shared class contracts, focus-visible classes, optional content guards, and distinct schedule status classes.
-- [ ] **Step 2: Run the focused test** and confirm failure against the current component markup.
-- [ ] **Step 3: Update the components** with semantic class names, consistent spacing/typography, safe optional rendering, and no new fetching or business logic.
-- [ ] **Step 4: Run focused tests, `npm test`, and `npm run typecheck`**; fix only regressions caused by this task.
-- [ ] **Step 5: Commit** with `style: polish shared Astro components`.
+- [x] **Step 1: Add failing assertions** for shared class contracts, focus-visible classes, optional content guards, and distinct schedule status classes.
+- [x] **Step 2: Run the focused test** and confirm failure against the current component markup.
+- [x] **Step 3: Update the components** with semantic class names, consistent spacing/typography, safe optional rendering, and no new fetching or business logic.
+- [x] **Step 4: Run focused tests, `npm test`, and `npm run typecheck`**; fix only regressions caused by this task.
+- [x] **Step 5: Commit** with `style: polish shared Astro components`.
 
 ### Task 3: Refresh the shared layout shell
 
@@ -155,7 +155,7 @@
 - [x] Stage 0 — Design doc approved and committed.
 - [x] Stage 1 — Implementation plan created and approved.
 - [x] Stage 2 — Visual system contract.
-- [ ] Stage 3 — Shared primitives and cards.
+- [x] Stage 3 — Shared primitives and cards.
 - [ ] Stage 4 — Shared layout shell.
 - [ ] Stage 5 — Block rendering.
 - [ ] Stage 6 — Page-level migration.
