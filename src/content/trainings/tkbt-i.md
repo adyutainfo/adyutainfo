@@ -14,6 +14,12 @@ glossary:
     definition: "Rangkaian metode dan peralatan untuk mencegah pekerja jatuh atau mengurangi dampak jatuh."
   - term: "Full Body Harness"
     definition: "Alat pelindung tubuh yang mendistribusikan gaya penahan jatuh ke bagian tubuh yang dirancang untuk menahan beban."
+  - term: "Work Restraint"
+    definition: "Sistem pembatas gerak yang diatur agar pekerja tidak dapat mencapai tepi atau posisi tempat ia berpotensi jatuh."
+  - term: "Perlindungan Jatuh Kolektif"
+    definition: "Pengendalian yang melindungi beberapa pekerja sekaligus, seperti pagar pengaman atau jala pengaman yang dirancang dan dipasang sesuai ketentuan."
+  - term: "Fall Arrest"
+    definition: "Sistem yang menghentikan jatuh setelah pekerja mulai terjatuh; sistem ini berbeda dari work restraint yang mencegah pekerja mencapai posisi jatuh."
 audience:
   - "Pekerja yang melakukan pekerjaan pada lantai kerja tetap atau sementara di bangunan tinggi."
   - "Pekerja konstruksi, pemeliharaan gedung, instalasi, dan fasilitas yang menggunakan tangga untuk akses ke tempat kerja."
@@ -22,7 +28,7 @@ audience:
 learningOutcomes:
   - "Menjelaskan dasar hukum K3 dalam pekerjaan pada ketinggian."
   - "Membedakan lantai kerja tetap dan lantai kerja sementara serta mengenali potensi bahaya jatuh."
-  - "Memahami fungsi perlindungan jatuh kolektif, jala, bantalan, pagar pengaman, dan pembatas gerak."
+  - "Membedakan perlindungan jatuh kolektif, work restraint, dan fall arrest serta memahami batas penerapannya."
   - "Memahami prinsip faktor jatuh dan pentingnya pemilihan sistem perlindungan sesuai kondisi kerja."
   - "Menggunakan tangga untuk akses kerja sesuai persyaratan dan prosedur keselamatan."
   - "Memeriksa kondisi dasar peralatan dan mengenali kondisi yang tidak layak digunakan."
@@ -31,7 +37,7 @@ learningScope:
   - "Peraturan perundang-undangan K3 dalam pekerjaan pada ketinggian."
   - "Karakteristik lantai kerja tetap dan lantai kerja sementara."
   - "Alat pencegah dan penahan jatuh kolektif serta alat pembatas gerak."
-  - "Prinsip penerapan faktor jatuh."
+  - "Prinsip penerapan faktor jatuh dan jarak bebas."
   - "Teori dan praktik penggunaan tangga."
   - "Evaluasi teori dan praktik."
 prerequisites:
@@ -74,7 +80,9 @@ contentBlocks:
   - type: paragraph
     text: "Acuan utama adalah Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian, yang berstatus berlaku. Pasal 31 sampai Pasal 36 mengatur kewajiban menyediakan tenaga kerja kompeten dan berwenang, sertifikat kompetensi, Lisensi K3, serta tugas dan kewenangan TKBT I."
   - type: paragraph
-    text: "Standar kompetensi nasional yang lebih baru adalah Kepmenaker Nomor 393 Tahun 2020 tentang SKKNI Bidang K3 dalam Pekerjaan Ketinggian. Keputusan ini mencabut KEP.325/MEN/XII/2011 dan menjadi acuan pendidikan, pelatihan, serta sertifikasi kompetensi."
+    text: "Standar kompetensi nasional yang lebih baru adalah Kepmenaker Nomor 393 Tahun 2020 tentang SKKNI Bidang K3 dalam Pekerjaan Ketinggian. Keputusan ini mencabut KEP.325/MEN/XII/2011 dan menjadi acuan standar kompetensi; rincian skema asesmen dan unit yang dipakai penyelenggara tetap harus dikonfirmasi, bukan diasumsikan hanya dari nama program."
+  - type: paragraph
+    text: "Permenaker Nomor 11 Tahun 2026 mencabut sebagian ketentuan Permenaker 9/2016, yaitu Pasal 1 angka 14 dan Pasal 29 ayat (3). Pencabutan parsial tersebut tidak menghapus ketentuan tugas TKBT I pada Pasal 36 maupun kurikulum TKBT I 10 JP dalam lampiran. Karena itu, rujukan untuk ruang lingkup dan kurikulum program ini tetap perlu dibaca pada naskah Permenaker 9/2016 dengan memperhatikan perubahan parsial tersebut."
   - type: heading
     level: 2
     text: "Tugas dan kewenangan TKBT I"
@@ -129,14 +137,31 @@ contentBlocks:
     text: "Materi memperkenalkan jala, bantalan, pagar pengaman, dan sistem pembatas gerak. Pengendalian kolektif diprioritaskan bila dapat diterapkan. Peralatan harus sesuai desain, kondisi tempat kerja, dan ketentuan teknis; peserta tidak boleh memilih sistem hanya berdasarkan kebiasaan."
   - type: heading
     level: 3
-    text: "Faktor jatuh"
+    text: "Work restraint, fall arrest, dan perlindungan kolektif"
   - type: paragraph
-    text: "Peserta memahami hubungan posisi angkur, panjang lanyard, jarak jatuh, ayunan, dan jarak bebas di bawah pekerja. Prinsip ini digunakan untuk memahami mengapa sistem pencegah jatuh dan penahan jatuh harus dipilih serta dipasang sesuai kondisi."
+    text: "Perlindungan kolektif seperti pagar pengaman dan jala dirancang untuk mengendalikan risiko bagi pekerja di area kerja. Work restraint membatasi jangkauan gerak sehingga pekerja tidak dapat mencapai area jatuh. Keduanya tidak boleh disamakan dengan fall arrest, yang menghentikan pekerja setelah jatuh mulai terjadi dan membutuhkan rancangan sistem, titik tambat, jarak bebas, serta rencana penyelamatan yang sesuai."
+  - type: paragraph
+    text: "Pemilihan metode harus mengikuti penilaian risiko dan rancangan kerja. Peserta TKBT I perlu mengenali fungsi dan keterbatasan sistem, bukan menganggap penggunaan full body harness atau lanyard saja otomatis membuat pekerjaan aman. Peralatan harus kompatibel, diperiksa, digunakan sesuai petunjuk produsen, dan dipasang oleh personel yang memiliki kompetensi serta kewenangan sesuai tugas."
+  - type: heading
+    level: 3
+    text: "Faktor jatuh dan jarak bebas"
+  - type: paragraph
+    text: "Peserta diperkenalkan pada hubungan posisi titik tambat, panjang penghubung, potensi jarak jatuh, efek ayunan, dan ruang bebas di bawah pekerja. Faktor jatuh bukan satu-satunya ukuran keselamatan: konfigurasi sistem, karakteristik peralatan, kemungkinan benturan, kompatibilitas komponen, serta prosedur penyelamatan juga harus diperhitungkan oleh personel yang berwenang. TKBT I tidak boleh ditafsirkan sebagai kewenangan merancang sistem penahan jatuh yang kompleks."
   - type: heading
     level: 3
     text: "Penggunaan tangga"
   - type: paragraph
     text: "Materi praktik membahas pemilihan tangga yang sesuai, pemeriksaan kondisi, penempatan pada permukaan stabil, akses yang aman, dan pengendalian area. Tangga tidak boleh digunakan bila rusak, tidak stabil, atau tidak sesuai dengan jenis pekerjaan."
+  - type: heading
+    level: 3
+    text: "Pemeriksaan akses dan tangga"
+  - type: paragraph
+    text: "Sebelum digunakan, tangga perlu diperiksa dari kerusakan, kondisi anak tangga dan kaki, kebersihan, kestabilan, serta kesesuaiannya dengan pekerjaan. Penempatan harus mengikuti petunjuk penggunaan dan kondisi lokasi; akses bagian atas dan bawah dijaga agar tidak terhalang, dan area sekitar dikendalikan dari lalu lintas atau aktivitas yang dapat menggeser tangga. Tangga bukan pengganti platform kerja yang lebih aman apabila pekerjaan membutuhkan kedua tangan, durasi lama, atau gaya kerja yang dapat mengganggu keseimbangan."
+  - type: heading
+    level: 3
+    text: "Permukaan rapuh dan bahaya benda jatuh"
+  - type: paragraph
+    text: "Pekerja harus mengenali atap, skylight, lembaran penutup, atau permukaan lain yang kekuatannya tidak dapat dipastikan. Permukaan rapuh tidak boleh didekati atau dilalui tanpa pengendalian yang direncanakan. Area di bawah pekerjaan juga perlu dibatasi dan benda atau perkakas diamankan agar tidak mencederai orang lain."
   - type: heading
     level: 2
     text: "Pengendalian bahaya dan tanggap darurat"
@@ -147,7 +172,7 @@ contentBlocks:
       - "Memastikan akses dan jalur keluar aman serta ergonomis."
       - "Menggunakan perlindungan jatuh sesuai metode kerja dan risiko."
       - "Membatasi area kerja dan mengendalikan benda jatuh."
-      - "Memastikan prosedur kerja dan rencana tanggap darurat dipahami sebelum pekerjaan."
+      - "Memastikan prosedur kerja, komunikasi, dan rencana tanggap darurat dipahami sebelum pekerjaan; TKBT I tetap mengikuti instruksi tim penyelamat dan tidak otomatis menjadi petugas rescue."
       - "Melaporkan kondisi peralatan atau tempat kerja yang tidak aman."
   - type: note
     variant: warning
@@ -188,7 +213,9 @@ contentBlocks:
       - label: "Naskah Permenaker Nomor 9 Tahun 2016 beserta kurikulum TKBT I–II dan TKPK I–III (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/permen_9_tahun_2016.pdf"
       - label: "Kepmenaker Nomor 393 Tahun 2020 — SKKNI Bidang K3 dalam Pekerjaan Ketinggian (JDIH Kemnaker)"
-        url: "https://jdih.kemnaker.go.id/peraturan/detail/1993/keputusan-menteri-ketenagakerjaan-nomor-393-tahun-2020"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/1993/keputusan-menaker-nomor-393-tahun-2020"
+      - label: "Permenaker Nomor 11 Tahun 2026 — perubahan parsial ketentuan K3 (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3070"
       - label: "Naskah SKKNI Nomor 393 Tahun 2020 (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/download.php?id=1993"
   - type: paragraph
