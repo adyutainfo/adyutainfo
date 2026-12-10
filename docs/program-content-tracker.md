@@ -12,7 +12,7 @@ Status pada dokumen ini adalah status pekerjaan editorial, bukan klaim bahwa pro
 Snapshot ini diperbarui pada 10 Desember 2026 setelah konten Damkar Paket B diperkaya; validasi CI untuk perubahan ini masih menunggu hasil GitHub Actions.
 
 - **2 program menjadi referensi lengkap:** Calon Ahli K3 Listrik dan Calon Ahli K3 Umum.
-- **14 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, Operator Crane Kelas II, Operator Crane Kelas III, Operator Forklift Kelas II, Operator Penggerak Mula Kelas I, Operator Penggerak Mula II, Operator PTP I, Operator PTP II, Petugas Damkar Kelas A, dan Petugas Damkar Kelas B. Keempat belasnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
+- **14 program sudah diperkaya dan terbit, tetapi belum selesai review editorial:** Juru Ikat (Rigger), Operator Alat Berat, Operator Boiler Kelas I, Operator Boiler Kelas II, Operator Crane Kelas I, Operator Crane Kelas II, Operator Crane Kelas III, Operator Forklift Kelas II, Operator Penggerak Mula Kelas I, Operator Penggerak Mula Kelas II, Operator PTP I, Operator PTP II, Petugas Damkar Kelas A, dan Petugas Damkar Kelas B. Keempat belasnya masih memerlukan review fakta/editorial sebelum dianggap selesai.
 - **12 program belum memenuhi baseline lengkap** dalam dokumen ini, walaupun sebagian record sudah `draft: false` dan dapat tampil di situs.
 - **28 record sudah terbit secara teknis** (`draft: false`) dan **0 record masih draft**. Status terbit teknis tidak sama dengan konten selesai.
 
