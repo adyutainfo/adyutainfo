@@ -2,12 +2,12 @@
 id: 51
 ulid: "01M9C1K400000000000000001K"
 title: "Pelatihan Operator Crane Kelas I"
-draft: true
+draft: false
 categorySlug: "PAA"
 description: "Pelatihan Operator Crane Kelas I membahas kewenangan pengoperasian keran angkat sesuai jenisnya dengan kapasitas lebih dari 100 ton dan tower crane tanpa batasan ketinggian, termasuk evaluasi kapasitas, konfigurasi, kestabilan, pengendalian risiko, dan koordinasi pengangkatan."
 excerpt: "Pembinaan operator keran angkat Kelas I untuk memahami operasi berkapasitas besar, evaluasi load chart dan konfigurasi, pengendalian risiko kritis, serta pengawasan dan pembimbingan operator Kelas II dan III."
 contentStatus: "needs-review"
-definition: "Pelatihan Operator Crane Kelas I adalah program pembinaan K3 bagi personel yang dipersiapkan untuk mengoperasikan keran angkat sesuai jenisnya dengan kapasitas lebih dari 100 ton atau keran menara tanpa batasan ketinggian. Pembinaan mencakup pemahaman regulasi, kapasitas dan konfigurasi alat, stabilitas, pengoperasian aman, pemeriksaan harian, komunikasi, serta pengendalian risiko pengangkatan."
+definition: "Pelatihan Operator Crane Kelas I adalah program pembinaan untuk membekali personel mengoperasikan crane sesuai kelas, kapasitas, karakteristik alat, dan kondisi pengangkatan, dengan memperhatikan pemeriksaan, stabilitas, tabel beban, komunikasi, serta pengendalian bahaya selama operasi."
 glossary:
   - term: "Crane"
     definition: "Pesawat angkat yang dirancang untuk mengangkat dan memindahkan beban melalui mekanisme pengangkatan dan gerakan tertentu."
