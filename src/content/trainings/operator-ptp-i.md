@@ -229,6 +229,8 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf#page=56"
       - label: "Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan — pencabutan sebagian Permenaker 38/2016 (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3070/peraturan-menteri-ketenagakerjaan-nomor-11-tahun-2026"
+      - label: "Permenaker Nomor 15 Tahun 2026 — perubahan atas Permenaker 11 Tahun 2026 (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/3109"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan kategori operator yang dibutuhkan, jenis dan kapasitas peralatan, persyaratan peserta, agenda pembinaan, fasilitas praktik, serta proses penerbitan Lisensi K3 telah dijelaskan secara tertulis."
 ---
