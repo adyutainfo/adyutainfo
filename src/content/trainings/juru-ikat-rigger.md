@@ -2,7 +2,7 @@
 id: 48
 ulid: "01M9C1K400000000000000001G"
 title: "Pelatihan Juru Ikat (Rigger)"
-draft: true
+draft: false
 categorySlug: "PAA"
 description: "Pelatihan Juru Ikat (Rigger) membahas perencanaan pengikatan muatan, pemilihan sling dan aksesori, perhitungan berat serta gaya pada kaki sling, pusat gravitasi, inspeksi alat bantu, komunikasi aba-aba, dan pengendalian risiko lifting berdasarkan Permenaker Nomor 8 Tahun 2020."
 excerpt: "Pembinaan calon Juru Ikat untuk memahami keseluruhan proses rigging: mengenali muatan, memverifikasi berat dan titik angkat, memilih serta memeriksa alat bantu berdasarkan WLL dan konfigurasi, memasang pengikatan, berkoordinasi dengan operator, mengendalikan area kerja, dan mencatat pekerjaan."
@@ -17,18 +17,12 @@ glossary:
     definition: "Perlengkapan fleksibel atau rakitan pengangkat yang menghubungkan muatan dengan kait atau perangkat angkat, antara lain sling tali kawat baja, rantai, dan sling sintetis."
   - term: "WLL"
     definition: "Working Load Limit, yaitu batas beban kerja yang ditetapkan produsen untuk perlengkapan dalam kondisi, konfigurasi, dan cara penggunaan yang ditentukan."
-  - term: "SWL"
-    definition: "Safe Working Load, istilah kapasitas kerja aman yang dapat digunakan dalam dokumen atau penandaan tertentu; pengguna harus mengikuti istilah, nilai, dan ketentuan pada identifikasi serta dokumen teknis perlengkapan."
   - term: "Pusat Gravitasi"
     definition: "Titik resultan berat suatu benda. Posisi pusat gravitasi terhadap titik angkat menentukan kecenderungan muatan untuk miring, berputar, atau menggantung tidak seimbang."
   - term: "Sudut Sling"
     definition: "Sudut antara kaki sling dan bidang horizontal atau vertikal sesuai acuan pada tabel kapasitas. Acuan sudut harus dinyatakan dengan jelas karena penggunaan sudut yang berbeda dapat menghasilkan perhitungan gaya yang berbeda."
   - term: "Hitch"
     definition: "Cara sling menghubungkan muatan, misalnya vertical hitch, basket hitch, atau choker hitch. Kapasitas efektif bergantung pada jenis hitch, geometri, sudut, dan petunjuk produsen."
-  - term: "Shackle"
-    definition: "Komponen penghubung berbentuk belenggu dengan pin untuk menyambungkan sling, titik angkat, atau aksesori lain sesuai kapasitas dan konfigurasi yang diizinkan."
-  - term: "Buku Kerja"
-    definition: "Catatan kegiatan kerja Juru Ikat sesuai format dan ketentuan Permenaker Nomor 8 Tahun 2020 yang digunakan untuk merekam pekerjaan dan diperiksa oleh perusahaan."
   - term: "SKKNI"
     definition: "Standar Kompetensi Kerja Nasional Indonesia, yaitu rumusan kemampuan kerja yang mencakup pengetahuan, keterampilan, dan sikap kerja yang relevan dengan tugas serta persyaratan jabatan."
   - term: "KKNI"
