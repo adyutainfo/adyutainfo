@@ -14,18 +14,30 @@ Supported source formats include SVG, JPG, JPEG, PNG, GIF, TIFF, AVIF, and other
 - Do not reference a source file that is intentionally excluded from the repository at runtime or during the production build.
 - Do not add PNG/JPEG/SVG duplicates merely as conversion inputs when no runtime fallback requires them.
 
-## Planned conversion workflow
+## Conversion workflow
 
-The repository should provide a generic batch command with an input directory outside the tracked asset tree and an output directory inside `public/images/`. The converter should:
+Use the generic batch command with an input directory outside the tracked asset tree and an output directory inside `public/images/`:
 
-1. scan source files recursively;
+```bash
+npm run images:style -- --style card-icon --input /path/to/source-images --output public/images/styles
+```
+
+Available styles are currently `card-icon`, `card-thumb`, `hero`, `social`, and `avatar`. The converter:
+
+1. scans source files recursively;
 2. preserve the relative directory and base filename;
-3. write a `.webp` output with an explicit quality setting;
-4. support optional width/height limits while preserving aspect ratio;
+3. writes a `.webp` output with the style's explicit dimensions and quality setting;
+4. supports optional width/height limits while preserving aspect ratio;
 5. avoid overwriting existing files unless explicitly requested;
 6. report skipped, converted, and failed files clearly.
 
-The implementation should be added as a repository script and exposed through `package.json` only when the generic workflow is implemented. Until then, use the existing Sharp-based scripts as the reference implementation and do not commit source assets solely to make conversion possible.
+Use `--overwrite` only when intentionally regenerating existing derivatives:
+
+```bash
+npm run images:style -- --style card-thumb --input /path/to/source-images --output public/images/styles --overwrite
+```
+
+The implementation lives in `scripts/image-styles.mjs` and is exposed as `npm run images:style`. Do not commit source assets solely to make conversion possible.
 
 ## Validation
 
