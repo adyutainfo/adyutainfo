@@ -29,6 +29,12 @@ glossary:
     definition: "Komponen penghubung berbentuk belenggu dengan pin untuk menyambungkan sling, titik angkat, atau aksesori lain sesuai kapasitas dan konfigurasi yang diizinkan."
   - term: "Buku Kerja"
     definition: "Catatan kegiatan kerja Juru Ikat sesuai format dan ketentuan Permenaker Nomor 8 Tahun 2020 yang digunakan untuk merekam pekerjaan dan diperiksa oleh perusahaan."
+  - term: "SKKNI"
+    definition: "Standar Kompetensi Kerja Nasional Indonesia, yaitu rumusan kemampuan kerja yang mencakup pengetahuan, keterampilan, dan sikap kerja yang relevan dengan tugas serta persyaratan jabatan."
+  - term: "KKNI"
+    definition: "Kerangka Kualifikasi Nasional Indonesia yang mengelompokkan capaian pembelajaran atau kompetensi ke dalam jenjang kualifikasi; untuk bidang K3 Pesawat Angkat dan Pesawat Angkut, Kepmenaker 46/2025 menetapkan Jenjang Kualifikasi 3 Pengikatan."
+  - term: "Tag line"
+    definition: "Tali kendali yang dipasang pada muatan untuk membantu mengendalikan arah atau ayunan dari posisi aman sesuai rencana kerja; penggunaannya tidak menggantikan pengikatan utama atau pengendalian teknis lainnya."
 audience:
   - "Tenaga kerja yang dipersiapkan atau ditugaskan perusahaan untuk menjalankan fungsi Juru Ikat pada pekerjaan pengangkatan dan pemindahan muatan."
   - "Personel lifting, rigging, slinging, pergudangan, logistik, manufaktur, konstruksi, pelabuhan, pertambangan, dan kegiatan industri lainnya."
@@ -45,6 +51,8 @@ learningOutcomes:
   - "Menerapkan komunikasi aba-aba yang disepakati, menjaga pandangan atau komunikasi dengan operator, dan mengenali kondisi untuk menghentikan pekerjaan."
   - "Mengenali bahaya beban jatuh, ayunan, titik jepit, tepi tajam, hambatan lintasan, cuaca, instalasi listrik, dan kegagalan komunikasi."
   - "Mengisi buku kerja serta membuat laporan harian sesuai pekerjaan yang dilakukan."
+  - "Menjelaskan hubungan SKKNI Kepmenaker 319/2024 dengan KKNI Jenjang Kualifikasi 3 Pengikatan dalam Kepmenaker 46/2025, termasuk unit kompetensi inti dan pilihan."
+  - "Melaksanakan tahapan perencanaan, pemeriksaan, pengikatan, verifikasi keamanan, dan penggunaan tag line sesuai unit kompetensi M.71KKK04.021.1."
 learningScope:
   - "Kebijakan K3 dan ketentuan peraturan perundang-undangan bidang Pesawat Angkat dan Pesawat Angkut."
   - "Dasar K3, identifikasi bahaya, penilaian risiko, hierarki pengendalian, APD, dan prosedur keadaan darurat."
@@ -58,6 +66,8 @@ learningScope:
   - "Tanda isyarat tangan, komunikasi radio, pemberi aba-aba yang ditunjuk, dan prosedur penghentian."
   - "Bahaya dan pengendalian pada pekerjaan lifting rutin, non-rutin, blind lift, serta pengangkatan dengan risiko lebih tinggi."
   - "Kewajiban Juru Ikat, buku kerja, laporan harian, dan evaluasi teori serta praktik."
+  - "Pemetaan pembelajaran terhadap unit kompetensi Jenjang Kualifikasi 3 Pengikatan: regulasi, prosedur kerja aman, pemasangan/perakitan yang relevan, K3 pengikatan beban, serta unit pilihan pelaporan, aba-aba, atau pemeliharaan."
+  - "Elemen unit M.71KKK04.021.1: merencanakan pengikatan, memeriksa alat bantu angkat dan angkut, mendokumentasikan hasil pemeriksaan, melakukan pengikatan, memeriksa keamanan hasil pengikatan, dan memasang tag line sesuai prosedur."
 prerequisites:
   - "Pasal 157 Permenaker Nomor 8 Tahun 2020 menetapkan persyaratan Juru Ikat, yaitu pendidikan paling rendah SMA atau sederajat; pengalaman paling singkat satu tahun di bidangnya; sehat untuk bekerja menurut keterangan dokter; usia paling rendah 19 tahun; memiliki sertifikat kompetensi di bidangnya; dan memiliki Lisensi K3."
   - "Ketentuan tersebut adalah persyaratan bagi tenaga kerja yang menjalankan fungsi Juru Ikat menurut peraturan, bukan otomatis daftar administrasi untuk mendaftar pembinaan. Persyaratan masuk kelas, proses asesmen kompetensi, dan prosedur penerbitan Lisensi K3 harus dikonfirmasi kepada penyelenggara serta instansi berwenang."
@@ -76,7 +86,7 @@ faq:
   - question: "Apa persyaratan Juru Ikat menurut Pasal 157?"
     answer: "Persyaratannya meliputi pendidikan paling rendah SMA atau sederajat, pengalaman paling singkat satu tahun di bidangnya, sehat menurut keterangan dokter, usia paling rendah 19 tahun, memiliki sertifikat kompetensi di bidangnya, dan memiliki Lisensi K3."
   - question: "Berapa lama pembinaan Juru Ikat?"
-    answer: "Lampiran Permenaker Nomor 8 Tahun 2020 mencantumkan durasi pembinaan 30 jam pelajaran (JP) atau disesuaikan dengan kebutuhan. Durasi kalender, jadwal, serta pembagian teori dan praktik kelas Adyuta harus dikonfirmasi melalui informasi angkatan yang tersedia."
+    answer: "Durasi pembinaan harus dikonfirmasi berdasarkan kurikulum, dokumen penyelenggara, dan jadwal angkatan yang benar-benar ditawarkan. Naskah Permenaker Nomor 8 Tahun 2020 beserta lampirannya yang ditelusuri tidak mencantumkan ketentuan durasi pembinaan 30 jam pelajaran (JP). Karena itu, angka 30 JP tidak boleh dinyatakan sebagai ketentuan Permenaker tanpa sumber resmi lain yang secara khusus menetapkannya."
   - question: "Apa saja materi pembinaan Juru Ikat?"
     answer: "Lampiran memuat kebijakan K3, peraturan K3 pesawat angkat dan angkut, dasar K3 dan APD, pengetahuan tali kawat baja, alat bantu angkat dan angkut, cara pengikatan, perhitungan berat dan keseimbangan beban, tanda isyarat atau aba-aba, penyebab kecelakaan dan pencegahannya, manajemen perawatan, serta evaluasi teori dan praktik."
   - question: "Apa itu WLL dan apakah sama dengan beban putus?"
@@ -375,11 +385,11 @@ contentBlocks:
     text: "Sebelum mendaftar, calon peserta atau perusahaan perlu meminta informasi tertulis mengenai nama program, dasar hukum, penyelenggara, lembaga pembina, pihak yang melakukan evaluasi atau asesmen, bentuk dokumen akhir, proses sertifikat kompetensi, dan tahapan pengajuan Lisensi K3. Jangan menggunakan klaim 'pasti memperoleh Lisensi K3' apabila tahapan dan persyaratan penerbitannya belum dipastikan."
   - type: heading
     level: 2
-    text: "Materi pembinaan resmi dalam Lampiran Permenaker 8/2020"
+    text: "Peta materi pembelajaran Juru Ikat"
   - type: paragraph
-    text: "Lampiran Permenaker Nomor 8 Tahun 2020 memuat pedoman pembinaan Juru Ikat dengan pokok materi berikut. Uraian fokus pembelajaran di kolom kanan merupakan penjelasan untuk membantu pembaca memahami cakupan setiap pokok materi, bukan kutipan alokasi jam per mata pelajaran."
+    text: "Peta materi berikut merupakan susunan editorial pembelajaran yang diturunkan dari tugas dan kewenangan Juru Ikat dalam Permenaker Nomor 8 Tahun 2020 serta unit kompetensi SKKNI Kepmenaker Nomor 319 Tahun 2024. Daftar ini bukan kutipan kurikulum atau alokasi jam yang ditetapkan dalam Lampiran Permenaker 8/2020. Rincian kurikulum dan durasi kelas harus mengikuti dokumen resmi penyelenggara."
   - type: table
-    headers: ["No.", "Pokok materi dalam Lampiran", "Penjabaran fokus pembelajaran"]
+    headers: ["No.", "Pokok materi pembelajaran", "Penjabaran fokus pembelajaran"]
     rows:
       - ["1", "Kebijakan K3", "Kebijakan perusahaan, tanggung jawab, budaya kerja aman, dan peran personel dalam pencegahan kecelakaan."]
       - ["2", "Peraturan perundang-undangan K3 Pesawat Angkat dan Pesawat Angkut", "Ketentuan personel, peralatan, alat bantu, pemeriksaan, kewajiban, dan pengendalian pekerjaan."]
@@ -393,9 +403,28 @@ contentBlocks:
       - ["10", "Manajemen perawatan", "Inspeksi, pemeliharaan, penyimpanan, karantina, dan dokumentasi alat bantu."]
       - ["11", "Evaluasi teori dan praktik", "Penilaian pemahaman peraturan, pengetahuan alat, prosedur, dan keterampilan sesuai skema pembinaan."]
   - type: note
-    variant: info
-    title: "Durasi pembinaan dalam pedoman"
-    text: "Lampiran mencantumkan 30 jam pelajaran (JP) atau disesuaikan dengan kebutuhan. Peraturan tidak merinci alokasi JP untuk setiap pokok materi. Jumlah hari kalender, jadwal, porsi praktik, dan agenda kelas Adyuta harus dibuktikan melalui jadwal angkatan yang benar-benar ditawarkan."
+    variant: warning
+    title: "Jangan menganggap 30 JP sebagai ketentuan Permenaker"
+    text: "Pada naskah Permenaker Nomor 8 Tahun 2020 dan lampirannya yang ditelusuri, tidak ditemukan ketentuan durasi pembinaan Juru Ikat sebesar 30 JP. Cantumkan durasi hanya jika tersedia kurikulum atau dokumen resmi penyelenggara yang dapat diperiksa."
+  - type: heading
+    level: 2
+    text: "Standar kompetensi Juru Ikat: SKKNI 2024 dan KKNI 2025"
+  - type: paragraph
+    text: "Kepmenaker Nomor 319 Tahun 2024 menetapkan SKKNI bidang K3 Pesawat Angkat dan Pesawat Angkut dan menyatakan standar tersebut menjadi acuan penyusunan jenjang kualifikasi nasional, pendidikan, pelatihan, serta sertifikasi kompetensi. Selanjutnya, Kepmenaker Nomor 46 Tahun 2025 menetapkan Jenjang Kualifikasi 3 Pengikatan dengan kemungkinan jabatan Juru Ikat. Dua dokumen ini perlu dibaca bersama: SKKNI menjelaskan unit dan unjuk kerja, sedangkan KKNI mengemas unit kompetensi untuk kualifikasi jabatan."
+  - type: table
+    headers: ["Kelompok", "Kode unit", "Unit kompetensi"]
+    rows:
+      - ["Inti", "M.71KKK04.001.1", "Menerapkan Peraturan Perundangan Pesawat Angkat dan Pesawat Angkut."]
+      - ["Inti", "M.71KKK04.011.1", "Menerapkan Standar Prosedur Kerja Aman."]
+      - ["Inti", "M.71KKK04.012.1", "Melaksanakan Pemasangan atau Perakitan Pesawat Angkat dan Pesawat Angkut."]
+      - ["Inti", "M.71KKK04.021.1", "Melaksanakan K3 Pekerjaan Pengikatan Beban dengan Menggunakan Alat Bantu Angkat dan Angkut."]
+      - ["Pilihan", "M.71KKK04.017.1", "Membuat laporan hasil pekerjaan/perawatan/perubahan/perbaikan/pemeriksaan rutin sesuai ruang lingkup unit."]
+      - ["Pilihan", "M.71KKK04.020.1", "Memberikan Aba-Aba untuk Pengoperasian Pesawat Angkat dan Pesawat Angkut."]
+      - ["Pilihan", "M.71KKK04.013.1", "Melaksanakan Pemeliharaan Pesawat Angkat dan Pesawat Angkut."]
+  - type: paragraph
+    text: "Jenjang Kualifikasi 3 Pengikatan mensyaratkan pemenuhan paling sedikit enam unit: empat unit inti dan dua unit pilihan dari tiga unit yang tersedia. Hal ini adalah aturan pengemasan kualifikasi dalam Kepmenaker 46/2025, bukan pernyataan bahwa satu kelas Adyuta otomatis menyelenggarakan seluruh unit atau menerbitkan sertifikat kompetensi. Skema asesmen dan lembaga sertifikasi harus dipastikan secara terpisah."
+  - type: paragraph
+    text: "Unit M.71KKK04.021.1 secara khusus mencakup perencanaan pengikatan, identifikasi kesesuaian alat bantu, pemilihan metode dan perlengkapan, pemeriksaan alat bantu, dokumentasi hasil pemeriksaan, pelaksanaan pengikatan, pemeriksaan keamanan hasil pengikatan, serta pemasangan tag line sesuai prosedur. Materi dan evaluasi pembelajaran sebaiknya diarahkan pada bukti unjuk kerja tersebut."
   - type: heading
     level: 2
     text: "Metode pembelajaran dan evaluasi kompetensi"
@@ -429,9 +458,9 @@ contentBlocks:
     text: "Tidak. Juru Ikat melakukan pengikatan muatan, pemeriksaan alat bantu, dan pemberian aba-aba sesuai kewenangannya. Pengoperasian crane dilakukan oleh operator yang memenuhi persyaratan kompetensi dan Lisensi K3."
   - type: heading
     level: 3
-    text: "Apakah 30 JP merupakan durasi pasti semua kelas?"
+    text: "Apakah Permenaker 8/2020 menetapkan durasi pembinaan 30 JP?"
   - type: paragraph
-    text: "Lampiran Permenaker 8/2020 mencantumkan 30 JP atau disesuaikan dengan kebutuhan. Jumlah hari kalender, pembagian sesi, dan porsi praktik kelas Adyuta harus dikonfirmasi pada jadwal angkatan yang dipilih."
+    text: "Tidak ditemukan ketentuan 30 JP dalam naskah Permenaker 8/2020 dan lampirannya yang ditelusuri. Durasi kelas harus diperiksa pada kurikulum atau dokumen resmi penyelenggara. Jangan menyebut 30 JP sebagai ketentuan regulasi tanpa sumber yang dapat diverifikasi."
   - type: heading
     level: 3
     text: "Mengapa berat muatan harus diketahui sebelum memilih sling?"
@@ -483,6 +512,12 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020"
       - label: "Naskah Permenaker Nomor 8 Tahun 2020 (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf"
+      - label: "Kepmenaker Nomor 319 Tahun 2024 — SKKNI K3 Pesawat Angkat dan Pesawat Angkut (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/2615/keputusan-menteri-ketenagakerjaan-nomor-319-tahun-2024"
+      - label: "Kepmenaker Nomor 46 Tahun 2025 — KKNI K3 Pesawat Angkat dan Pesawat Angkut (JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/2645"
+      - label: "Lampiran Kepmenaker Nomor 46 Tahun 2025 — Jenjang Kualifikasi 3 Pengikatan (PDF JDIH Kemnaker)"
+        url: "https://jdih.kemnaker.go.id/asset/data_puu/2025kmnaker046.pdf"
       - label: "Permenaker Nomor 8 Tahun 2020 — Berita Negara Republik Indonesia"
         url: "https://peraturan.go.id/files/bn609-2020.pdf"
       - label: "HSE — Planning and organising lifting operations"
