@@ -115,6 +115,8 @@ contentBlocks:
     text: "Rujukan utama adalah Peraturan Menteri Ketenagakerjaan Nomor 4 Tahun 2025 tentang Operator Pesawat Uap. Peraturan ini berlaku sejak diundangkan pada 21 Mei 2025 dan mencabut Permenaker Nomor PER.01/MEN/1988. Dengan demikian, materi dan persyaratan operator perlu menggunakan ketentuan 2025, bukan menyalin ketentuan lama."
   - type: paragraph
     text: "Pasal 5 ayat (3) memberi tenggat paling lama dua tahun sejak pengundangan untuk penetapan SKKNI Operator Pesawat Uap. Dalam penelusuran JDIH Kemnaker pada 10 Desember 2026, saya belum menemukan keputusan penetapan SKKNI khusus Operator Pesawat Uap. Tenggat tersebut belum berakhir pada tanggal riset. Karena itu, Pasal 11 tetap penting: selama SKKNI belum ditetapkan, persyaratan bukti kompetensi dapat menggunakan surat keterangan pembinaan K3 yang diterbitkan Direktur Jenderal setelah pembinaan sesuai Lampiran II. Status ini wajib diperiksa kembali ketika peserta mengajukan lisensi."
+  - type: paragraph
+    text: "Permenaker Nomor 37 Tahun 2016 mengatur K3 bejana tekanan dan tangki timbun, sedangkan Permenaker Nomor 38 Tahun 2016 mengatur K3 pesawat tenaga dan produksi. Keduanya berstatus berlaku dan dapat relevan untuk peralatan lain di lingkungan instalasi, tetapi bukan pengganti ketentuan khusus operator pesawat uap dalam Permenaker Nomor 4 Tahun 2025. Penentuan aturan tambahan harus mengikuti klasifikasi masing-masing peralatan, bukan sekadar karena peralatan berada di ruang boiler."
   - type: list
     ordered: false
     items:
@@ -338,9 +340,7 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1429/peraturan-menteri-ketenagakerjaan-nomor-37-tahun-2016"
       - label: "Permenaker Nomor 38 Tahun 2016 — K3 Pesawat Tenaga dan Produksi (JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016"
-      - label: "Undang-Undang Uap Tahun 1930 — JDIH Kemnaker"
-        url: "https://jdih.kemnaker.go.id/peraturan?nomor=peraturan+uap+1930&sort=terlama"
-      - label: "Peraturan Uap Tahun 1930 — JDIH Kemnaker"
+      - label: "Undang-Undang Uap Tahun 1930 (Staatsblad 225/1930) dan Peraturan Uap Tahun 1930 (Staatsblad 339/1930) — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/peraturan?nomor=peraturan+uap+1930&sort=terlama"
       - label: "HSE/OSHA Technical Manual — supplementary boiler safety guidance"
         url: "https://www.osha.gov/otm/section-4-safety-hazards/chapter-2"
