@@ -6,7 +6,7 @@ draft: false
 categorySlug: "Ruang Terbatas"
 description: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas membahas kompetensi penyelamatan pekerja, identifikasi bahaya, rencana tanggap darurat, komunikasi, peralatan rescue, dan lisensi sesuai Permenaker 11 Tahun 2023."
 excerpt: "Pembinaan bagi personel yang ditunjuk melakukan penyelamatan di ruang terbatas, dengan fokus pada kesiapan tim, rencana darurat, peralatan, koordinasi, dan batas kewenangan."
-definition: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah program pembinaan untuk menyiapkan personel melakukan penyelamatan darurat pada ruang terbatas melalui pemahaman bahaya atmosfer dan fisik, sistem izin masuk, komunikasi, penggunaan peralatan penyelamatan, serta koordinasi tim."
+definition: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembinaan bagi pekerja yang dipersiapkan dan ditunjuk untuk menjalankan fungsi penyelamatan di ruang terbatas, dengan fokus pada bahaya, rencana darurat, koordinasi tim, metode evakuasi, serta kesiapan dan penggunaan peralatan penyelamatan sesuai kompetensi."
 glossary:
   - term: "Ruang Terbatas"
     definition: "Ruang yang tidak dirancang untuk hunian terus-menerus, memiliki akses keluar-masuk terbatas, dan berpotensi mengandung bahaya serius."
@@ -14,6 +14,12 @@ glossary:
     definition: "Personel yang memiliki pelatihan dan penugasan untuk melaksanakan fungsi penyelamatan sesuai rencana serta prosedur darurat."
   - term: "Rencana Penyelamatan"
     definition: "Pengaturan personel, metode, peralatan, komunikasi, dan koordinasi untuk merespons keadaan darurat di ruang terbatas."
+  - term: "Izin Masuk Ruang Terbatas"
+    definition: "Dokumen tertulis yang diterbitkan Pengurus untuk mengizinkan dan mengawasi kegiatan memasuki ruang terbatas sesuai persyaratan keselamatan."
+  - term: "Non-entry Rescue"
+    definition: "Metode penyelamatan yang dilakukan dari luar ruang terbatas tanpa petugas penyelamat ikut masuk, apabila kondisi dan konfigurasi memungkinkan."
+  - term: "Gas Atmosfer Berbahaya"
+    definition: "Kondisi atmosfer yang memenuhi ambang bahaya oksigen, bahan mudah terbakar atau meledak, maupun bahan beracun sebagaimana ditetapkan dalam Permenaker 11 Tahun 2023."
 audience:
   - "Pekerja yang ditunjuk Pengurus sebagai Petugas K3 Penyelamat Ruang Terbatas."
   - "Personel tanggap darurat, rescue team, dan HSE yang bertanggung jawab atas kesiapan penyelamatan di ruang terbatas."
@@ -43,7 +49,8 @@ prerequisites:
   - "Permenaker Nomor 11 Tahun 2023 tidak mencantumkan persyaratan pendidikan minimum khusus untuk mengikuti pembinaan Petugas K3 Penyelamat. Namun, Pasal 22 menetapkan persyaratan lisensi K3: usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, sertifikat kompetensi sesuai jenis dan kualifikasi, serta pas foto 2x3 berlatar merah."
   - "Petugas K3 Penyelamat Ruang Terbatas adalah pekerja yang ditunjuk oleh Pengurus untuk melakukan penyelamatan di ruang terbatas. Penunjukan dan kesiapan personel harus menjadi bagian dari rencana tanggap darurat perusahaan."
   - "Persyaratan pendaftaran pembinaan dapat mencakup dokumen tambahan sesuai pedoman pembinaan dan ketentuan penyelenggara. Verifikasi daftar dokumen serta mekanisme sertifikat atau surat keterangan pembinaan sebelum mendaftar."
-relatedTerms: ["k3-ruang-terbatas", "confined-space", "rescuer", "petugas-penyelamat", "izin-masuk", "emergency-response", "lo-to"]
+relatedTerms: ["k3-ruang-terbatas", "confined-space", "rescuer", "petugas-penyelamat", "izin-masuk", "emergency-response", "lo-to", "non-entry-rescue", "rencana-penyelamatan"]
+relatedTrainingIds: [38, 39, 40]
 contentStatus: "needs-review"
 faq:
   - question: "Apa itu Petugas K3 Penyelamat Ruang Terbatas?"
@@ -66,11 +73,17 @@ faq:
     answer: "Pasal 17 mensyaratkan dokumen tertulis yang memuat identifikasi potensi keadaan darurat, prosedur darurat, daftar petugas P3K dan Petugas K3 Penyelamat, peralatan, fasilitas P3K dan evakuasi, nomor kontak pihak terkait, serta denah dan jalur evakuasi korban."
   - question: "Apakah peserta otomatis memperoleh lisensi setelah pembinaan?"
     answer: "Tidak otomatis. Personel harus memenuhi ketentuan kompetensi dan mengajukan lisensi melalui Pengusaha, Pengurus, atau pejabat yang ditunjuk. Sertifikat kompetensi atau surat keterangan pembinaan yang berlaku dan lisensi K3 merupakan dokumen yang berbeda."
+  - question: "Apakah SKKNI K3 ruang terbatas tahun 2011 masih berlaku?"
+    answer: "JDIH Kemnaker mencatat KEP.326/MEN/XII/2011 tentang SKKNI K3 subbidang bekerja di ruang terbatas berstatus berlaku. Standar tersebut memuat unit terkait fasilitas penyelamatan dan tanggap darurat, tetapi kesesuaiannya sebagai standar kompetensi khusus Petugas K3 Penyelamat menurut Pasal 19 huruf c dan Pasal 21 Permenaker 11/2023 perlu dikonfirmasi kepada Kemnaker."
+  - question: "Apa perbedaan sertifikat kompetensi dan surat keterangan pembinaan?"
+    answer: "Pasal 20 mengatur pembuktian kompetensi melalui sertifikat kompetensi sesuai SKKNI. Pasal 21 mengatur kemungkinan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal apabila SKKNI untuk Petugas K3 Penyelamat belum ditetapkan. Dokumen yang berlaku harus dipastikan berdasarkan jalur resmi saat pengajuan lisensi."
+  - question: "Apakah penyelamatan tanpa masuk selalu dapat dilakukan?"
+    answer: "Tidak selalu. Kelayakan metode tanpa masuk bergantung pada akses, posisi korban, konfigurasi ruang, potensi bahaya, serta kesesuaian sistem penarikan. Metode harus direncanakan dan diuji; jika tidak layak, jangan menggantinya dengan tindakan masuk spontan."
   - question: "Berapa lama pelatihan dan berapa biayanya?"
     answer: "Permenaker Nomor 11 Tahun 2023 tidak menetapkan satu durasi hari atau harga komersial untuk semua penyelenggara. Jadwal, jam pembinaan, fasilitas simulasi, biaya, dan dokumen akhir mengikuti angkatan yang ditawarkan."
 contentBlocks:
   - type: paragraph
-    text: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah program pembinaan untuk menyiapkan personel melakukan penyelamatan darurat pada ruang terbatas melalui pemahaman bahaya atmosfer dan fisik, sistem izin masuk, komunikasi, penggunaan peralatan penyelamatan, serta koordinasi tim."
+    text: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembinaan bagi pekerja yang dipersiapkan dan ditunjuk untuk menjalankan fungsi penyelamatan di ruang terbatas, dengan fokus pada bahaya, rencana darurat, koordinasi tim, metode evakuasi, serta kesiapan dan penggunaan peralatan penyelamatan sesuai kompetensi."
   - type: note
     variant: warning
     title: "Penyelamatan ruang terbatas berisiko tinggi"
@@ -168,9 +181,39 @@ contentBlocks:
     text: "Peralatan harus memenuhi peraturan dan standar teknis yang berlaku. Kesiapan tidak hanya berarti alat tersedia, tetapi juga sesuai fungsi, terpelihara, diperiksa, digunakan oleh personel kompeten, dan terintegrasi dengan rencana penyelamatan."
   - type: heading
     level: 2
+    text: "Rencana penyelamatan dan metode evakuasi"
+  - type: paragraph
+    text: "Rencana penyelamatan perlu disusun untuk setiap jenis ruang, pekerjaan, dan skenario darurat yang relevan. Rencana tidak cukup hanya mencantumkan nomor telepon darurat; tim perlu memahami siapa yang memimpin respons, siapa yang menjaga komunikasi, siapa yang melakukan penilaian kondisi, metode mengeluarkan korban, jalur evakuasi, fasilitas P3K, dan layanan kesehatan tujuan."
+  - type: list
+    ordered: false
+    items:
+      - "Menetapkan skenario yang mungkin terjadi, termasuk pekerja tidak responsif, gangguan atmosfer, kegagalan komunikasi, atau gangguan akses."
+      - "Menentukan metode penyelamatan yang sesuai dengan konfigurasi ruang dan posisi korban."
+      - "Memastikan personel siaga, pembagian peran, komunikasi, dan pemanggilan bantuan."
+      - "Menyiapkan jalur pengeluaran korban, titik serah-terima, serta fasilitas P3K."
+      - "Memastikan peralatan penyelamatan sesuai kebutuhan, diperiksa, dan dapat digunakan."
+      - "Melakukan latihan atau simulasi yang relevan, mengevaluasi hasilnya, dan memperbaiki rencana."
+  - type: paragraph
+    text: "Penyelamatan tanpa masuk (non-entry rescue) dapat dipertimbangkan jika sistem penarikan, titik angkur, jalur keluar, dan kondisi korban memungkinkan. Jika metode tersebut tidak sesuai, rencana harus menetapkan metode alternatif dan tim yang kompeten. Tidak ada metode tunggal yang aman untuk semua ruang terbatas."
+  - type: heading
+    level: 2
+    text: "Peralatan penyelamatan dan kesiapan tim"
+  - type: paragraph
+    text: "KEP.326/MEN/XII/2011 memuat unit kompetensi KKK.RT02.014.01 tentang memastikan tersedianya fasilitas penyelamatan dalam pekerjaan di ruang terbatas. Unit tersebut mencakup identifikasi bahaya, penentuan jenis dan standar fasilitas, penyediaan serta pemasangan peralatan, pemeriksaan kelayakan, dan pelaporan. Contoh peralatan dalam panduan unit meliputi tripod, winch, carabiner, tali, dan full body harness; pemilihannya harus disesuaikan dengan ruang dan metode penyelamatan."
+  - type: paragraph
+    text: "Permenaker 11 Tahun 2023 Pasal 18 juga mewajibkan Pengusaha atau Pengurus menyediakan peralatan yang diperlukan pada pekerjaan ruang terbatas, termasuk peralatan tanggap darurat dan APD. Ketersediaan alat tidak menggantikan kebutuhan inspeksi, pemeliharaan, kesesuaian standar, latihan, dan personel yang kompeten."
+  - type: heading
+    level: 2
+    text: "Hubungan SKKNI ruang terbatas dengan kualifikasi Petugas K3 Penyelamat"
+  - type: paragraph
+    text: "JDIH Kemnaker mencatat KEP.326/MEN/XII/2011 tentang SKKNI K3 subbidang bekerja di ruang terbatas berstatus berlaku. Naskahnya memuat unit kompetensi terkait fasilitas penyelamatan (KKK.RT02.014.01), tindakan tanggap darurat, dan unsur P3K. Namun, standar tersebut disusun sebelum Permenaker 11 Tahun 2023 memperkenalkan nomenklatur personel Petugas K3 Penyelamat Ruang Terbatas dalam Pasal 19 huruf c. Karena itu, keberadaan SKKNI bidang ruang terbatas tidak boleh langsung diasumsikan telah menyelesaikan pertanyaan apakah ada SKKNI khusus yang sesuai dengan kualifikasi jabatan baru tersebut."
+  - type: paragraph
+    text: "Pasal 21 Permenaker 11 Tahun 2023 menyediakan surat keterangan telah mengikuti pembinaan K3 dari Direktur Jenderal apabila SKKNI untuk Petugas K3 Penyelamat belum ditetapkan, dan menyatakan SKKNI dimaksud ditetapkan paling lama dua tahun sejak peraturan diundangkan. Dalam penelusuran JDIH untuk penyusunan halaman ini, KEP.326/MEN/XII/2011 masih tercatat berlaku dan belum ditemukan dokumen terpisah yang secara jelas mengidentifikasi SKKNI khusus Petugas K3 Penyelamat sesuai nomenklatur Pasal 19 huruf c. Status standar yang dipakai untuk permohonan lisensi harus dikonfirmasi kepada Kemnaker/Dirjen Binwasnaker dan K3; jangan menjanjikan jenis dokumen akhir sebelum konfirmasi tersebut."
+  - type: heading
+    level: 2
     text: "Persyaratan kompetensi dan Lisensi K3"
   - type: paragraph
-    text: "Pasal 20 menetapkan personel K3 ruang terbatas harus memiliki kompetensi yang dibuktikan dengan sertifikat kompetensi sesuai peraturan. Kompetensi mengikuti SKKNI yang ditetapkan Menteri. Pasal 21 menyediakan mekanisme surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal apabila SKKNI untuk Teknisi Deteksi Gas dan Petugas K3 Penyelamat belum ditetapkan."
+    text: "Pasal 20 menetapkan personel K3 ruang terbatas harus memiliki kompetensi yang dibuktikan dengan sertifikat kompetensi sesuai peraturan dan SKKNI yang ditetapkan Menteri. Untuk Teknisi Deteksi Gas dan Petugas K3 Penyelamat, Pasal 21 mengatur mekanisme surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal apabila SKKNI untuk personel tersebut belum ditetapkan. Mekanisme ini mensyaratkan pembinaan mengikuti pedoman yang ditetapkan Direktur Jenderal."
   - type: paragraph
     text: "Pasal 22 menetapkan persyaratan permohonan Lisensi K3: usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas dari dokter, sertifikat kompetensi sesuai jenis dan kualifikasi, serta pas foto 2x3 berwarna dengan latar belakang merah. Permohonan diajukan secara daring oleh Pengusaha, Pengurus, atau pejabat yang ditunjuk."
   - type: list
@@ -184,7 +227,7 @@ contentBlocks:
   - type: note
     variant: info
     title: "Kompetensi, surat pembinaan, dan lisensi"
-    text: "Sertifikat kompetensi, surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal, dan Lisensi K3 adalah dokumen yang berbeda. Jalur yang berlaku perlu dikonfirmasi berdasarkan status SKKNI khusus Petugas K3 Penyelamat pada saat pengajuan."
+    text: "Sertifikat kompetensi, surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal, dan Lisensi K3 adalah dokumen yang berbeda. Pasal 22 tetap mensyaratkan lisensi K3; pastikan kepada Kemnaker dokumen kompetensi atau surat pembinaan yang diterima untuk kualifikasi Petugas K3 Penyelamat pada saat permohonan."
   - type: heading
     level: 2
     text: "Kurikulum dan praktik pembinaan"
@@ -248,6 +291,14 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/872/keputusan-menakertrans-nomor-kep-326-men-xii-2011"
       - label: "Naskah SKKNI K3 Subbidang Bekerja di Ruang Terbatas (PDF JDIH Kemnaker)"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202011-326.pdf"
+      - label: "Tata Cara Pembinaan Personel K3 di PJK3 dan PNBP V.3.2 (TemanK3 Kemnaker, 2024)"
+        url: "https://temank3.kemnaker.go.id/page/perundangan_detail/96/99596699cac2517e8ff43eb982938927"
+  - type: cta
+    eyebrow: "KONSULTASI KEBUTUHAN RESCUE RUANG TERBATAS"
+    title: "Sedang menyiapkan personel penyelamat ruang terbatas?"
+    text: "Sampaikan jenis ruang terbatas, potensi bahaya, skenario penyelamatan, dan peran calon peserta. Tim Adyuta dapat membantu menjelaskan informasi program serta hal-hal yang perlu diverifikasi mengenai pedoman pembinaan, simulasi, fasilitas, dan dokumen lisensi."
+    buttonLabel: "Konsultasikan program ini"
+    href: "#pendaftaran"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan status pedoman pembinaan yang digunakan, dokumen kompetensi atau surat keterangan pembinaan yang diterbitkan, agenda simulasi, fasilitas rescue, dan proses permohonan Lisensi K3 telah dikonfirmasi secara tertulis."
 ---
