@@ -77,6 +77,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-skp-ahli-k3-elevator-eskalator': {
+    category: 'SKP Ahli K3 Elevator dan Eskalator',
+    productName: 'Perpanjangan SKP Ahli K3 Elevator dan Eskalator',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
