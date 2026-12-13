@@ -73,8 +73,8 @@ const schedules = defineCollection({
     duration: z.string().default(''),
     field: z.string().default(''),
     jp: z.string().default(''),
-    startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
-    endDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    startDate: z.string().regex(/^\\d{4}-\\d{2}-\\d{2}$/),
+    endDate: z.string().regex(/^\\d{4}-\\d{2}-\\d{2}$/),
     note: z.string().default(''),
   }),
 });
@@ -89,4 +89,21 @@ const guides = defineCollection({
   schema: z.object(editorialFields),
 });
 
-export const collections = { trainings, articles, guides, schedules };
+const services = defineCollection({
+  loader: glob({ base: './src/content/services', pattern: '**/*.md' }),
+  schema: z.object({
+    ...identityFields,
+    ...publicationDateFields,
+    title: z.string().min(3),
+    description: z.string().min(40).max(320),
+    excerpt: z.string().max(500).optional(),
+    author: z.string().default('Tim Editorial Adyuta'),
+    category: z.string().min(2),
+    serviceSlug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+    contentBlocks: z.array(contentBlockSchema).default([]),
+    tags: z.array(z.string()).default([]),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { trainings, articles, guides, schedules, services };
