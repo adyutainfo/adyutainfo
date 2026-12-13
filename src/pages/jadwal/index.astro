@@ -19,7 +19,8 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: canonical }]}>
   <div class="schedule-calendar-page page-composition page-composition-schedule">
-  <section class="catalog-hero schedule-calendar-hero">
+  <section class="catalog-hero catalog-hero--image schedule-calendar-hero">
+    <img class="catalog-hero-image" src="/images/hero/hero-jadwal.webp" alt="Amel menyiapkan jadwal pelatihan di ruang kerja Adyuta" width="1536" height="900" fetchpriority="high" />
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Jadwal Pelatihan</p>
       <p class="catalog-overline">KALENDER PELATIHAN / {yearLabel}</p>
@@ -126,9 +127,9 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
 
 <style>
   .schedule-calendar-page { overflow: clip; }
-  .schedule-calendar-page .schedule-calendar-hero { position: relative; border-bottom: 1px solid #d9e1e5; background: #eef2f3; }
+  .schedule-calendar-page .schedule-calendar-hero { position: relative; padding-bottom: 0; border-bottom: 1px solid #d9e1e5; background: #eef2f3; }
   .schedule-calendar-page .schedule-calendar-hero::after { position: absolute; right: max(24px, calc((100% - 1160px) / 2)); bottom: 24px; color: #d8e1e5; font: 800 clamp(90px, 14vw, 190px)/.75 var(--font-display); letter-spacing: -.1em; content: "04"; pointer-events: none; }
-  .schedule-calendar-page .schedule-calendar-hero .catalog-container { position: relative; z-index: 1; }
+  .schedule-calendar-page .schedule-calendar-hero > .catalog-container { position: relative; z-index: 1; padding-bottom: calc(clamp(36px, 4.5vw, 62px) + 30px); }
   .schedule-calendar-page .catalog-breadcrumb { color: #647184; }
   .schedule-calendar-page .catalog-hero h1 { max-width: 760px; }
   .schedule-calendar-page .catalog-lead { max-width: 720px; }

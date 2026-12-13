@@ -12,7 +12,8 @@ const canonical = new URL('/kategori/', site.domain).href;
 const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: canonical }], primaryEntity: createItemList(groups.map((group) => ({ name: group.title, url: new URL('/kategori/' + group.slug + '/', site.domain).href })), canonical + '#categories') });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="kategori" jsonLd={graph}>
-  <section class="catalog-hero">
+  <section class="catalog-hero catalog-hero--image">
+    <img class="catalog-hero-image" src="/images/hero/hero-kategori.webp" alt="Peralatan keselamatan kerja dari beberapa bidang K3" width="1536" height="900" fetchpriority="high" />
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Kategori</p>
       <p class="catalog-overline">BIDANG KOMPETENSI / ADYUTA</p>

@@ -75,6 +75,7 @@ const structuredData = createPageGraph({
 
     <main id="konten" class="editorial-home page-composition page-composition-home">
       <section class="hero hero-stage">
+        <img class="hero-stage-background" src="/images/hero/hero-beranda.webp" data-fallback-image="/images/hero-pelatihan-k3.webp" alt="Tim Adyuta Buana Mandiri dalam lingkungan pelatihan K3" width="1536" height="900" fetchpriority="high" />
         <div class="container hero-grid hero-stage-grid">
           <div class="hero-copy">
             <p class="eyebrow"><span class="eyebrow-dot"></span> Pelatihan K3 & Konsultansi HSE</p>
@@ -86,12 +87,6 @@ const structuredData = createPageGraph({
             </div>
             <div class="hero-note"><span class="note-mark" aria-hidden="true">✓</span><span>Informasi program dan layanan langsung dari tim Adyuta.</span></div>
             <div class="hero-meta" aria-label="Profil layanan"><span><b>01</b> Kompetensi</span><span><b>02</b> Keselamatan</span><span><b>03</b> Kesiapan kerja</span></div>
-          </div>
-          <div class="hero-visual">
-            <img src="/images/hero-pelatihan-k3.webp" alt="Instruktur memandu safety briefing pelatihan K3 bersama peserta yang mengenakan alat pelindung diri" width="1536" height="1024" />
-            <div class="visual-overlay" aria-hidden="true"></div>
-            <div class="visual-topline"><span>ADYUTA / HSE</span><span>CILEGON · BANTEN</span></div>
-            <div class="visual-caption"><span>Safety briefing</span><span class="visual-arrow" aria-hidden="true">↗</span></div>
           </div>
         </div>
         <HeroBand />
@@ -213,6 +208,7 @@ const structuredData = createPageGraph({
             <div><span>Jam operasional</span><p>{site.hours.days}<br />{site.hours.time}</p></div>
           </div>
         </div>
+        <img class="contact-section-image" src="/images/hero/hero-kontak.webp" alt="Amel dan Rita berdiskusi mengenai kebutuhan pelatihan di ruang kerja Adyuta" width="1536" height="900" loading="lazy" />
       </section>
     </main>
 
@@ -255,7 +251,7 @@ const structuredData = createPageGraph({
   .button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 52px; padding: 0 22px; border-radius: 7px; background: #e9781c; color: #fff; text-decoration: none; font-size: 13px; font-weight: 750; transition: transform .18s ease, background .18s ease; }
   .button:hover { transform: translateY(-2px); background: #c45d0d; }
   .button-small { min-height: 42px; padding-inline: 16px; font-size: 12px; }
-  .hero { background: #f5f7f9; padding-top: 70px; }
+  .hero { background: #f5f7f9; }
   .hero-grid { display: grid; grid-template-columns: 1.06fr .94fr; align-items: center; gap: 68px; padding-bottom: 74px; }
   .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 22px; color: #b45b15; font: 800 11px/1.5 var(--font-body); letter-spacing: .14em; text-transform: uppercase; }
   .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: #e9781c; box-shadow: 0 0 0 4px #fce8d8; }
@@ -267,16 +263,13 @@ const structuredData = createPageGraph({
   .text-link span, .underlined-link span { margin-left: 8px; color: #d96c12; }
   .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 32px; color: #647184; font-size: 16px; }
   .note-mark { display: grid; width: 19px; height: 19px; place-items: center; border-radius: 50%; background: #e4efe9; color: #23664c; font-weight: 800; }
-  .hero-visual { position: relative; min-height: 420px; overflow: hidden; border-radius: 12px; background: #17263a; color: #fff; box-shadow: 0 28px 65px #18243824; isolation: isolate; }
-  .hero-visual img { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% center; }
   .visual-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #101d2dcc 0%, #101d2d80 27%, #101d2d12 70%), linear-gradient(145deg, #17263a52, #f0781c1c); }
-  .hero-visual::before, .hero-visual::after { position: absolute; content: ""; border: 1px solid #ffffff35; border-radius: 50%; pointer-events: none; }
-  .hero-visual::before { width: 360px; height: 360px; right: -95px; top: 54px; }
-  .hero-visual::after { width: 250px; height: 250px; right: -40px; top: 110px; }
   .visual-topline, .visual-caption { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 20px; }
   .visual-topline { color: #b9c4d1; font: 700 14px var(--font-body); letter-spacing: .14em; }
   .visual-caption { position: absolute; right: 28px; bottom: 27px; left: 28px; align-items: center; border-top: 1px solid #ffffff55; padding-top: 18px; color: #fff; font: 800 13px var(--font-body); letter-spacing: .12em; text-transform: uppercase; }
   .visual-arrow { color: #f78828; font-size: 30px; }
+  .hero-band { border-top: 1px solid #e5e9ee; background: #fff; }
+  .band-inner { display: flex; justify-content: space-between; gap: 24px; padding-block: 20px; color: #788496; font-size: 14px; font-weight: 800; letter-spacing: .14em; }
   .section { padding-block: clamp(76px, 9vw, 116px); }
   .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: start; }
   h2 { margin: 0; color: #111c2d; font: 750 clamp(31px, 3.8vw, 46px)/1.12 var(--font-display); letter-spacing: -.035em; }
@@ -331,8 +324,10 @@ const structuredData = createPageGraph({
   .knowledge-term-list { border-top: 1px solid #e6ebef; margin-bottom: 22px; }
   .knowledge-term-list a { display: flex; justify-content: space-between; gap: 12px; padding: 13px 0; border-bottom: 1px solid #e6ebef; color: #263448; font-size: 16px; font-weight: 750; text-decoration: none; }
   .knowledge-term-list b { color: #d96c12; }
-  .contact-section { padding-block: clamp(72px, 9vw, 108px); background: #111d2e; color: #fff; }
+  .contact-section { position: relative; overflow: hidden; padding-block: clamp(72px, 9vw, 108px); background: #111d2e; color: #fff; }
   .contact-grid { display: grid; grid-template-columns: 1fr .72fr; gap: 100px; }
+  .contact-section-image { position: absolute; right: 0; bottom: 0; z-index: 0; width: min(48%, 720px); height: 100%; object-fit: cover; object-position: 72% center; opacity: .24; mix-blend-mode: screen; }
+  .contact-section .contact-grid { position: relative; z-index: 1; }
   .eyebrow-light { color: #f5a15a; }
   .contact-section h2 { max-width: 630px; color: #fff; }
   .contact-lead { max-width: 510px; margin: 22px 0 30px; color: #bdc8d5; font-size: 16px; line-height: 1.85; }
@@ -366,13 +361,11 @@ const structuredData = createPageGraph({
     .brand img { width: 145px; }
     .main-nav { gap: 13px; }
     .main-nav a { font-size: 15px; }
-    .hero { padding-top: 48px; }
     .hero-grid, .about-grid, .training-grid, .contact-grid, .knowledge-grid { grid-template-columns: 1fr; gap: 24px; }
     .hero-grid { padding-bottom: 48px; }
     h1 { font-size: clamp(42px, 11vw, 58px); }
     .hero-description { font-size: 16px; }
-    .hero-visual { min-height: 340px; }
-    .hero-visual img { object-position: 72% center; }
+    .band-inner { flex-wrap: wrap; justify-content: center; text-align: center; gap: 10px 22px; font-size: 13px; }
     .section { padding-block: 70px; }
     .section-heading { display: block; }
     .section-heading > p { margin-top: 20px; }
@@ -381,6 +374,7 @@ const structuredData = createPageGraph({
     .service-card p { min-height: 0; }
     .training-grid { gap: 30px; }
     .contact-grid { gap: 35px; }
+    .contact-section-image { width: 100%; height: 55%; opacity: .18; }
     .footer-inner { flex-wrap: wrap; justify-content: center; padding-block: 24px; text-align: center; }
     .footer-inner p { flex-basis: 100%; order: 3; }
   }
@@ -390,9 +384,11 @@ const structuredData = createPageGraph({
   }
 
   .editorial-home { overflow: clip; }
-  .editorial-home .hero-stage { position: relative; padding-top: clamp(68px, 8vw, 104px); border-bottom: 1px solid #dfe5e9; background: #eef2f3; }
+  .editorial-home .hero-stage { position: relative; padding-top: 30px; border-bottom: 1px solid #dfe5e9; background: #eef2f3; isolation: isolate; }
+  .editorial-home .hero-stage-background { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .editorial-home .hero-stage::after { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #eef2f3f5 0%, #eef2f3e8 38%, #eef2f380 70%, #eef2f30f 100%); content: ""; pointer-events: none; }
   .editorial-home .hero-stage::before { position: absolute; inset: 0 0 auto; height: 1px; background: #17263a; content: ""; opacity: .15; }
-  .editorial-home .hero-stage-grid { align-items: end; gap: clamp(40px, 7vw, 104px); padding-bottom: clamp(64px, 7vw, 92px); }
+  .editorial-home .hero-stage-grid { grid-template-columns: 1fr; align-items: stretch; gap: clamp(28px, 4vw, 52px); min-height: 360px; padding-bottom: clamp(36px, 4.5vw, 62px); }
   .editorial-home .hero-copy { padding-bottom: 8px; }
   .editorial-home .hero-copy h1 { max-width: 720px; }
   .editorial-home .hero-description { max-width: 520px; }
@@ -400,8 +396,10 @@ const structuredData = createPageGraph({
   .editorial-home .hero-meta { display: flex; flex-wrap: wrap; gap: 18px 28px; margin-top: 42px; padding-top: 18px; border-top: 1px solid #cbd5da; color: #526174; font-size: 12px; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
   .editorial-home .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
   .editorial-home .hero-meta b { color: #c45d0d; font: 800 13px var(--font-body); }
-  .editorial-home .hero-visual { min-height: clamp(440px, 47vw, 600px); border-radius: 2px; box-shadow: 22px 22px 0 #d9e1e3; }
-  .editorial-home .hero-visual::after { width: 190px; height: 190px; right: -70px; top: 130px; }
+  .editorial-home .hero-band { border-top: 1px solid #cdd6da; background: #17263a; }
+  .editorial-home .band-inner { min-height: 66px; padding-block: 0; color: #d8e1e7; }
+  .editorial-home .band-inner span { display: inline-flex; align-items: center; gap: 12px; }
+  .editorial-home .band-inner span::before { width: 5px; height: 5px; border-radius: 50%; background: #f78828; content: ""; }
   .editorial-home .about-section { border-bottom: 1px solid #e3e8eb; }
   .editorial-home .about-grid { position: relative; }
   .editorial-home .about-grid::before { position: absolute; top: -1px; left: 0; width: 72px; height: 3px; background: #e9781c; content: ""; }
@@ -431,10 +429,11 @@ const structuredData = createPageGraph({
   .editorial-home .contact-grid { position: relative; z-index: 1; }
   .editorial-home .site-footer { border-top: 4px solid #f78828; }
   @media (max-width: 680px) {
-    .editorial-home .hero-stage { padding-top: 56px; }
-    .editorial-home .hero-stage-grid { gap: 42px; }
-    .editorial-home .hero-visual { min-height: 360px; box-shadow: 10px 10px 0 #d9e1e3; }
+    .editorial-home .hero-stage { padding-top: 30px; }
+    .editorial-home .hero-stage-grid { gap: 42px; min-height: 0; }
     .editorial-home .hero-meta { gap: 12px 18px; margin-top: 30px; font-size: 11px; }
+    .editorial-home .band-inner { min-height: 92px; padding-block: 18px; }
+    .editorial-home .band-inner span { width: 100%; justify-content: flex-start; }
     .editorial-home .service-layout::after { font-size: 76px; }
     .editorial-home .service-card { min-height: 260px; }
     .editorial-home .training-row:hover { padding-inline: 0; }
