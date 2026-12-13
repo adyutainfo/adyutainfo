@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import HeroBand from '../../components/shared/HeroBand.astro';
+import HeroSection from '../../components/shared/HeroSection.astro';
 import { site } from '../../config/site';
 import { createPageGraph, createItemList } from '../../lib/structured-data';
 
@@ -22,8 +22,7 @@ const graph = createPageGraph({
 });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
-  <section class="catalog-hero catalog-hero--image site-hero-frame">
-    <img class="catalog-hero-image" src="/images/hero/hero-artikel.webp" alt="Galih membaca catatan teknis di lingkungan pelatihan keselamatan kerja" width="1536" height="900" fetchpriority="high" />
+  <HeroSection className="catalog-hero catalog-hero--image" image="/images/hero/hero-artikel.webp" imageAlt="Galih membaca catatan teknis di lingkungan pelatihan keselamatan kerja">
     <div class="catalog-container site-hero-content">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Artikel</p>
       <p class="catalog-overline">WAWASAN / PRAKTIK K3</p>
@@ -31,9 +30,7 @@ const graph = createPageGraph({
       <p class="catalog-lead">Bacaan praktis untuk memahami konsep K3, mengenali risiko, merencanakan kompetensi, dan memperkuat penerapan keselamatan kerja.</p>
       <div class="catalog-hero-stats"><span><strong>{articles.length}</strong> artikel tersedia</span><span><strong>Berbasis praktik</strong> dan konteks kerja</span></div>
     </div>
-  <HeroBand />
-  
-  </section>
+  </HeroSection>
 
   <section class="catalog-section"><div class="catalog-container">
     <div class="editorial-card-grid">

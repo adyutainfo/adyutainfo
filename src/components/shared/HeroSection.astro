@@ -1,0 +1,26 @@
+---
+import HeroBand from './HeroBand.astro';
+
+interface Props {
+  image: string;
+  imageAlt: string;
+  className?: string;
+  imageFallback?: string;
+}
+
+const { image, imageAlt, className = '', imageFallback } = Astro.props;
+---
+
+<section class={`site-hero-frame ${className}`.trim()}>
+  <img
+    class="site-hero-image"
+    src={image}
+    alt={imageAlt}
+    data-fallback-image={imageFallback}
+    width="1536"
+    height="900"
+    fetchpriority="high"
+  />
+  <slot />
+  <HeroBand />
+</section>
