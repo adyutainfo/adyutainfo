@@ -1,7 +1,14 @@
 /* restored original catalog stylesheet plus schedule enhancements */
 .catalog-container{width:min(var(--container),calc(100% - (var(--space-container) * 2)));margin-inline:auto}
 .page-composition{min-width:0;overflow:clip}
-.page-composition .catalog-section{padding-block:clamp(4rem,7vw,7rem)}
+.page-composition /* Shared hero band: identical brand statement and responsive rhythm on every top-level page. */
+.site-hero-band{border-top:1px solid #344254;background:#17263a;color:#d8e1e7}
+.site-hero-band-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;min-height:66px;gap:24px;padding-block:10px}
+.site-hero-band-inner span{display:flex;align-items:center;justify-content:center;gap:12px;min-width:0;color:#d8e1e7;font-size:11px;font-weight:800;letter-spacing:.13em;line-height:1.45;text-align:center}
+.site-hero-band-inner span:before{width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:#f78828;content:""}
+@media(max-width:900px){.site-hero-band-inner{gap:14px}.site-hero-band-inner span{gap:9px;font-size:10px;letter-spacing:.08em}}
+@media(max-width:700px){.catalog-hero{padding-block:58px}.site-hero-band-inner{grid-template-columns:1fr;justify-items:stretch;min-height:0;gap:10px;padding-block:16px}.site-hero-band-inner span{justify-content:flex-start;font-size:11px;letter-spacing:.1em;text-align:left}}
+.catalog-section{padding-block:clamp(4rem,7vw,7rem)}
 .catalog-site{margin:0;color:var(--ink-950);background:#fff}
 .catalog-skip{position:absolute;left:16px;top:-60px;z-index:80;padding:12px 16px;border:1px solid var(--border-strong);border-radius:var(--radius-control);background:var(--surface-elevated);color:var(--ink-950);box-shadow:var(--shadow-soft);font-weight:750}
 .catalog-skip:focus{top:12px}
@@ -19,7 +26,7 @@
 .catalog-header-cta:hover,.catalog-button:hover{background:#c45d0d;transform:translateY(-1px)}
 .catalog-menu-toggle{display:none}
 .catalog-menu-toggle:focus-visible,.catalog-search:focus-visible,.catalog-button:focus-visible,.catalog-card-link:focus-visible,.program-card-link:focus-visible,.schedule-card-link:focus-visible{outline:var(--focus-ring-width) solid var(--focus-ring);outline-offset:var(--focus-ring-offset)}
-.catalog-hero{padding-block:clamp(68px,9vw,112px);background:#f5f7f9}
+.catalog-hero{position:relative;padding-block:clamp(68px,8vw,104px);border-bottom:1px solid #d9e1e5;background:#eef2f3}
 .catalog-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px;color:#7b8795;font-size:11px;font-weight:650}
 .catalog-breadcrumb a{color:#b45b15;text-decoration:none}
 .catalog-overline{margin:0 0 16px;color:#b45b15;font-size: 15px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}

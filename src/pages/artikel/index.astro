@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import HeroBand from '../../components/shared/HeroBand.astro';
 import { site } from '../../config/site';
 import { createPageGraph, createItemList } from '../../lib/structured-data';
 
@@ -30,6 +31,7 @@ const graph = createPageGraph({
       <div class="catalog-hero-stats"><span><strong>{articles.length}</strong> artikel tersedia</span><span><strong>Berbasis praktik</strong> dan konteks kerja</span></div>
     </div>
   </section>
+  <HeroBand />
   <section class="catalog-section"><div class="catalog-container">
     <div class="editorial-card-grid">
       {articles.map((article) => <article class="editorial-card editorial-card-featured">

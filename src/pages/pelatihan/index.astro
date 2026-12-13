@@ -1,5 +1,6 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import HeroBand from '../../components/shared/HeroBand.astro';
 import ProgramCard from '../../components/shared/ProgramCard.astro';
 import { loadTrainingCatalog } from '../../lib/training-catalog';
 import { site } from '../../config/site';
@@ -22,6 +23,7 @@ const graph = createPageGraph({ url: canonical, title, description, pageType: 'C
       <div class="catalog-hero-stats"><span><strong>{programs.length}</strong> program tercatat</span><span><strong>{categories.length}</strong> bidang program</span><span><strong>2027</strong> kalender aktif</span></div>
     </div>
   </section>
+  <HeroBand />
   <section class="catalog-section">
     <div class="catalog-container">
       <div class="catalog-section-heading"><div><p class="catalog-overline">DAFTAR PROGRAM</p><h2>Program pelatihan</h2></div><p>Gunakan pencarian untuk menemukan program berdasarkan nama atau bidang.</p></div>

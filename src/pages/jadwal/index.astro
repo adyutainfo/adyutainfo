@@ -1,5 +1,6 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import HeroBand from '../../components/shared/HeroBand.astro';
 import ScheduleCard from '../../components/shared/ScheduleCard.astro';
 import { loadScheduleData, formatMonth } from '../../lib/training-catalog';
 import { site, whatsappLink } from '../../config/site';
@@ -32,6 +33,7 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
       <a class="catalog-button schedule-hero-cta" href={whatsappLink(whatsappMessage)} target="_blank" rel="noopener noreferrer">Tanyakan ketersediaan kelas <span aria-hidden="true">↗</span></a>
     </div>
   </section>
+  <HeroBand />
 
   <section class="catalog-section schedule-calendar-section">
     <div class="catalog-container">
