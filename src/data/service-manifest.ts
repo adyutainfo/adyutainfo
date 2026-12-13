@@ -22,6 +22,26 @@ export const serviceTariffs = {
       'Penanganan kasus khusus seperti dokumen kedaluwarsa, mutasi, atau koreksi data kompleks; dikenakan penawaran terpisah.',
     ],
   },
+
+  sioOperator: {
+    id: 'sio-operator',
+    name: 'Perpanjangan Lisensi K3 / SIO Operator',
+    amount: 2_250_000,
+    unit: 'per orang',
+    status: 'public',
+    description: 'Tarif layanan standar pendampingan perpanjangan Lisensi K3/SIO Operator untuk kategori yang telah diverifikasi, termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar.',
+    includes: [
+      'Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB.',
+      'Biaya resmi pemerintah/PNBP yang berlaku untuk proses standar.',
+      'Pemeriksaan awal nama dokumen, rumpun alat, kelas/kualifikasi, dan masa berlaku.',
+      'Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi setelah kelayakan dikonfirmasi.',
+      'Informasi perkembangan proses dan tindak lanjut administrasi.',
+    ],
+    excludes: [
+      'Pajak yang berlaku dan biaya eksternal yang disetujui.',
+      'Penanganan kasus kedaluwarsa, mutasi, kehilangan dokumen, atau koreksi data kompleks; ditawarkan terpisah setelah pemeriksaan.',
+    ],
+  },
 } as const;
 
 export type ServiceTariffId = keyof typeof serviceTariffs;
@@ -40,6 +60,14 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     productName: 'Perpanjangan SKP Ahli K3 Umum',
     activation: 'active',
     tariffId: 'skpAhliK3Umum',
+    showTariff: true,
+  },
+
+  'perpanjangan-sio-operator': {
+    category: 'Lisensi K3 / SIO Operator',
+    productName: 'Perpanjangan Lisensi K3 / SIO Operator',
+    activation: 'active',
+    tariffId: 'sioOperator',
     showTariff: true,
   },
 };
