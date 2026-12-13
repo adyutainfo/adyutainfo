@@ -42,6 +42,35 @@ const graph = createPageGraph({
     url: canonical,
   },
 });
+const graphNodes = graph['@graph'] as Record<string, unknown>[];
+const processBlock = service.data.contentBlocks.find((block) => block.type === 'steps');
+if (processBlock?.type === 'steps' && processBlock.items.length >= 2) {
+  graphNodes.push({
+    '@type': 'HowTo',
+    '@id': `${canonical}#how-to`,
+    name: processBlock.title ?? `Tahapan ${service.data.title}`,
+    description: `Tahapan pendampingan untuk ${service.data.title}.`,
+    inLanguage: 'id-ID',
+    mainEntityOfPage: { '@id': `${canonical}#webpage` },
+    step: processBlock.items.map((item, index) => ({
+      '@type': 'HowToStep',
+      position: index + 1,
+      name: item.title,
+      text: item.text,
+    })),
+  });
+}
+if (service.data.faq.length > 0) {
+  graphNodes.push({
+    '@type': 'FAQPage',
+    '@id': `${canonical}#faq`,
+    mainEntity: service.data.faq.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  });
+}
 const contactMessage = `Halo PT Adyuta Buana Mandiri, saya ingin konsultasi mengenai ${service.data.title}.`;
 const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(amount);
 ---
