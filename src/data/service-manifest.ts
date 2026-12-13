@@ -91,6 +91,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-lisensi-teknisi-bejana-tekanan': {
+    category: 'Lisensi Teknisi Bejana Tekanan/Tangki Timbun',
+    productName: 'Perpanjangan Lisensi Teknisi Bejana Tekanan/Tangki Timbun',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
