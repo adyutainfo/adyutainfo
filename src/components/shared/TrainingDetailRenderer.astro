@@ -11,9 +11,11 @@ interface Props {
   programEntry?: CollectionEntry<'trainings'>;
   relatedArticles: CollectionEntry<'articles'>[];
   categoryUrl: string;
+  heroImage?: string;
+  heroImageAlt?: string;
 }
 
-const { program, programEntry, relatedArticles, categoryUrl } = Astro.props;
+const { program, programEntry, relatedArticles, categoryUrl, heroImage, heroImageAlt } = Astro.props;
 const sourceContentBlocks = programEntry && !programEntry.data.draft ? programEntry.data.contentBlocks : [];
 // Definition is already displayed as the catalog lead below the H1; omit its duplicate from the editorial body.
 const contentBlocks = sourceContentBlocks.filter((block) => !(programEntry && block.type === 'paragraph' && block.text === programEntry.data.definition));
@@ -31,7 +33,8 @@ const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && 
 ));
 const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, termasuk persyaratan dan pendaftaran.`;
 ---
-<section class="catalog-hero catalog-detail-hero">
+<section class:list={["catalog-hero", "catalog-detail-hero", heroImage && "catalog-detail-hero--image"]}>
+  {heroImage && <img class="catalog-detail-hero-image" src={heroImage} alt={heroImageAlt ?? displayTitle} width="1536" height="900" fetchpriority="high" />}
   <div class="catalog-container">
     <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/pelatihan/">Program</a><span>/</span><a href={categoryUrl}>{program.category}</a><span>/</span>{program.title}</p>
     <div class="training-hero-grid">
@@ -43,22 +46,26 @@ const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, ter
         <a class="catalog-button" href="#pendaftaran">Daftar / konsultasi <span aria-hidden="true">↓</span></a>
       </div>
       <aside class="hero-training__registration" id="pendaftaran" aria-labelledby="registration-title">
-        <p class="catalog-overline">PENDAFTARAN PELATIHAN</p>
-        <h2 id="registration-title">Daftar {displayTitle}</h2>
-        <p class="registration-intro">Isi informasi berikut. Tim Adyuta akan menerima detail kebutuhan Anda melalui WhatsApp.</p>
-        <form class="training-registration-form" data-registration-form data-whatsapp={site.whatsapp} data-program={displayTitle}>
-          <label>Nama lengkap<input name="name" type="text" autocomplete="name" placeholder="Nama Anda" required /></label>
-          <label>Nomor WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="08xxxxxxxxxx" required /></label>
-          <label>Asal perusahaan <span>(opsional)</span><input name="company" type="text" autocomplete="organization" placeholder="Nama perusahaan" /></label>
-          <label>Pilihan jadwal
-            <select name="schedule">
-              <option value="">Belum menentukan jadwal</option>
-              {program.schedules.map((schedule) => <option value={formatScheduleDate(schedule.startDate, schedule.endDate)}>{formatScheduleDate(schedule.startDate, schedule.endDate)}</option>)}
-            </select>
-          </label>
-          <button class="registration-submit" type="submit">Kirim pendaftaran via WhatsApp <span aria-hidden="true">↗</span></button>
-          <small class="registration-disclaimer">Dengan mengirim formulir, WhatsApp akan terbuka dengan detail pendaftaran untuk Anda periksa sebelum dikirim.</small>
-        </form>
+        <div class="hero-training__registration-header">
+          <p class="catalog-overline">PENDAFTARAN PELATIHAN</p>
+          <h2 id="registration-title">Daftar {displayTitle}</h2>
+          <p class="registration-intro">Isi informasi berikut. Tim Adyuta akan menerima detail kebutuhan Anda melalui WhatsApp.</p>
+        </div>
+        <div class="hero-training__registration-body">
+          <form class="training-registration-form" data-registration-form data-whatsapp={site.whatsapp} data-program={displayTitle}>
+            <label>Nama lengkap<input name="name" type="text" autocomplete="name" placeholder="Nama Anda" required /></label>
+            <label>Nomor WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="08xxxxxxxxxx" required /></label>
+            <label>Asal perusahaan <span>(opsional)</span><input name="company" type="text" autocomplete="organization" placeholder="Nama perusahaan" /></label>
+            <label>Pilihan jadwal
+              <select name="schedule">
+                <option value="">Belum menentukan jadwal</option>
+                {program.schedules.map((schedule) => <option value={formatScheduleDate(schedule.startDate, schedule.endDate)}>{formatScheduleDate(schedule.startDate, schedule.endDate)}</option>)}
+              </select>
+            </label>
+            <button class="registration-submit" type="submit">Kirim pendaftaran via WhatsApp <span aria-hidden="true">↗</span></button>
+            <small class="registration-disclaimer">Dengan mengirim formulir, WhatsApp akan terbuka dengan detail pendaftaran untuk Anda periksa sebelum dikirim.</small>
+          </form>
+        </div>
       </aside>
     </div>
   </div>

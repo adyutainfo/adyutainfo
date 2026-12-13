@@ -55,7 +55,8 @@ const structuredData = createPageGraph({
     <header class="catalog-header">
       <div class="catalog-container catalog-header-inner">
         <a class="catalog-brand" href="/" aria-label={`Beranda ${site.name}`}>
-          <img src={site.logo.horizontalDark} alt={`Logo ${site.name}`} width="190" height="72" />
+          <img src={site.logo.horizontalDark} alt={`Logo ${site.name}`} width="48" height="48" />
+          <span class="brand-wordmark" aria-hidden="true"><strong>ADYUTA</strong><small>BUANA MANDIRI</small></span>
         </a>
         <button class="catalog-menu-toggle" type="button" aria-expanded="false" aria-controls="catalog-navigation" data-menu-toggle>
           <span aria-hidden="true">☰</span><span class="sr-only">Buka navigasi</span>
@@ -211,7 +212,7 @@ const structuredData = createPageGraph({
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <a class="footer-brand" href="/"><img src={site.logo.horizontalLight} alt={`Logo ${site.name}`} width="150" height="57" /></a>
+        <a class="footer-brand" href="/"><img src={site.logo.horizontalLight} alt={`Logo ${site.name}`} width="48" height="48" /><span class="brand-wordmark" aria-hidden="true"><strong>ADYUTA</strong><small>BUANA MANDIRI</small></span></a>
         <p>© {new Date().getFullYear()} {site.name}. Hak cipta dilindungi.</p>
         <a href="#konten">Kembali ke atas ↑</a>
       </div>
@@ -333,7 +334,7 @@ const structuredData = createPageGraph({
   .contact-details a:hover { color: #ffb16f; }
   .site-footer { background: #0b1422; }
   .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 96px; }
-  .footer-brand img { width: 145px; }
+  .footer-brand img { width: 48px; height: 48px; object-fit: contain; }
   .footer-inner p { margin: 0; color: #aeb8c5; font-size: 12px; }
   .footer-inner a { color: #c3ccd6; font-size: 12px; }
   @media (max-width: 900px) {
@@ -351,7 +352,6 @@ const structuredData = createPageGraph({
     .home-schedule-row b { grid-column: 2; grid-row: 1 / span 2; }
     .container { width: min(100% - 36px, 520px); }
     .header-inner { min-height: 72px; }
-    .brand img { width: 145px; }
     .main-nav { gap: 13px; }
     .main-nav a { font-size: 15px; }
     .hero-grid, .about-grid, .training-grid, .contact-grid, .knowledge-grid { grid-template-columns: 1fr; gap: 24px; }

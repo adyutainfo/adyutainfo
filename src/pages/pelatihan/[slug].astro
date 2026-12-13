@@ -22,6 +22,8 @@ export async function getStaticPaths() {
 
 const { program, programEntry } = Astro.props;
 const displayTitle = programEntry?.data.title ?? program.title;
+const detailHeroImage = program.slug === 'calon-ahli-k3-listrik' ? '/images/hero/hero-ahli-k3-listrik.webp' : undefined;
+const detailHeroImageAlt = detailHeroImage ? `Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI dengan praktik pemeriksaan keselamatan panel listrik dan pengendalian risiko kelistrikan` : undefined;
 const title = `${displayTitle} | Program Pelatihan ${site.shortName}`;
 const description = programEntry?.data.description ?? `Informasi program ${program.title}, ruang lingkup pelatihan, dan jadwal yang tercatat pada kalender Adyuta.`;
 const canonical = new URL(`/pelatihan/${program.slug}/`, site.domain).href;
@@ -77,5 +79,5 @@ const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && 
 const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph} noindex={!hasEditorialContent}>
-  <TrainingDetailRenderer program={program} programEntry={programEntry} relatedArticles={relatedArticles} categoryUrl={categoryUrl} />
+  <TrainingDetailRenderer program={program} programEntry={programEntry} relatedArticles={relatedArticles} categoryUrl={categoryUrl} heroImage={detailHeroImage} heroImageAlt={detailHeroImageAlt} />
 </SiteLayout>

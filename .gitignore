@@ -28,3 +28,4 @@ package-lock.json
 
 # SDD ledger (local scratch)
 .superpowers/
+lighthouse
