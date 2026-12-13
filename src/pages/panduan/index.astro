@@ -13,6 +13,8 @@ const graph = createPageGraph({ url: canonical, title, description, breadcrumbs:
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
   <section class="catalog-hero catalog-hero--image site-hero-frame"><img class="catalog-hero-image" src="/images/hero/hero-panduan.webp" alt="Bambang dan Galih melakukan pemeriksaan keselamatan pada jalur kerja" width="1536" height="900" fetchpriority="high" /><div class="catalog-container site-hero-content"><p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Panduan</p><p class="catalog-overline">PANDUAN PRAKTIS / ADYUTA</p><h1>Langkah yang jelas untuk pengelolaan K3.</h1><p class="catalog-lead">Panduan terstruktur untuk membantu tim memahami proses, menyiapkan pekerjaan, dan meningkatkan praktik keselamatan secara sistematis.</p></div><HeroBand />
   
+  </section>
+
   <section class="catalog-section"><div class="catalog-container"><div class="editorial-card-grid">
     {guides.map((guide) => <article class="editorial-card"><p class="catalog-overline">{guide.data.category ?? 'Panduan K3'}</p><h2><a href={`/panduan/${guide.id}/`}>{guide.data.title}</a></h2><p>{guide.data.excerpt ?? guide.data.description}</p><a class="catalog-card-link" href={`/panduan/${guide.id}/`}>Baca panduan <span aria-hidden="true">↗</span></a></article>)}
   </div></div></section>

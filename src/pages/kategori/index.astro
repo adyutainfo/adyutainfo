@@ -23,6 +23,8 @@ const graph = createPageGraph({ url: canonical, title, description, pageType: 'C
     </div>
   <HeroBand />
   
+  </section>
+
   <section class="catalog-section"><div class="catalog-container">
     <div class="category-grid">
       {groups.map((group) => <a class="category-card" href={`/kategori/${group.slug}/`}><span class="catalog-overline">{group.programs.length} PROGRAM</span><h2>{group.title}</h2><span class="catalog-card-link">Jelajahi bidang ↗</span></a>)}
