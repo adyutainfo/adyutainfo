@@ -11,7 +11,7 @@ const canonical = new URL('/panduan/', site.domain).href;
 const graph = createPageGraph({ url: canonical, title, description, breadcrumbs: [{ name: 'Beranda', item: new URL('/',site.domain).href },{ name: 'Panduan', item: canonical }], primaryEntity: createItemList(guides.map((guide) => ({ name: guide.data.title, url: new URL(`/panduan/${guide.id}/`,site.domain).href })), `${canonical}#guides`) });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
-  <HeroSection className="catalog-hero catalog-hero--image" image="/images/hero/hero-panduan.webp" imageAlt="Bambang dan Galih melakukan pemeriksaan keselamatan pada jalur kerja">
+  <HeroSection class="catalog-hero catalog-hero--image" image="/images/hero/hero-panduan.webp" imageAlt="Bambang dan Galih melakukan pemeriksaan keselamatan pada jalur kerja">
 <div class="catalog-container site-hero-content"><p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Panduan</p><p class="catalog-overline">PANDUAN PRAKTIS / ADYUTA</p><h1>Langkah yang jelas untuk pengelolaan K3.</h1><p class="catalog-lead">Panduan terstruktur untuk membantu tim memahami proses, menyiapkan pekerjaan, dan meningkatkan praktik keselamatan secara sistematis.</p></div>
   </HeroSection>
 

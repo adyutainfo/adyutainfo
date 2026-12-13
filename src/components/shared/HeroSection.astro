@@ -4,11 +4,11 @@ import HeroBand from './HeroBand.astro';
 interface Props {
   image: string;
   imageAlt: string;
-  className?: string;
+  class?: string;
   imageFallback?: string;
 }
 
-const { image, imageAlt, className = '', imageFallback } = Astro.props;
+const { image, imageAlt, class: className = '', imageFallback } = Astro.props;
 ---
 
 <section class={`site-hero-frame ${className}`.trim()}>
