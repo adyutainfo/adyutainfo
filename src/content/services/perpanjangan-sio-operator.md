@@ -2,7 +2,7 @@
 id: 9802
 ulid: "01KCVZJQ7M0000000000000982"
 pubDate: "2026-12-14T00:00:01Z"
-updatedDate: "2026-12-14T00:00:04Z"
+updatedDate: "2026-12-14T00:00:06Z"
 title: "Perpanjangan Lisensi K3 / SIO Operator"
 description: "Perpanjangan Lisensi K3 / SIO Operator adalah layanan konsultasi awal dan pendampingan administrasi pengajuan setelah jenis alat, klasifikasi, kelas, status dokumen, dan kelayakan proses diverifikasi."
 excerpt: "Konsultasi awal gratis dan pendampingan perpanjangan Lisensi K3/SIO Operator berdasarkan jenis alat, kelas, serta ketentuan yang berlaku."
@@ -139,6 +139,21 @@ contentBlocks:
     text: "Apakah Adyuta menerbitkan SIO?"
   - type: paragraph
     text: "Tidak. Adyuta memberikan pendampingan administrasi dan pengajuan sesuai cakupan, SOP, serta akses resmi. Verifikasi, persetujuan, dan penerbitan tetap menjadi kewenangan instansi berwenang."
+  - type: heading
+    level: 3
+    text: "Dokumen apa yang perlu disiapkan untuk perpanjangan?"
+  - type: paragraph
+    text: "Persiapan awal umumnya mencakup lisensi lama, sertifikat kompetensi sesuai jenis dan kualifikasi, identitas, surat keterangan sehat, serta pas foto. Dokumen tambahan seperti surat permohonan dan bukti hubungan kerja bergantung pada rumpun alat dan peraturan yang mengaturnya."
+  - type: heading
+    level: 3
+    text: "Kapan sebaiknya mengajukan perpanjangan?"
+  - type: paragraph
+    text: "Jangan menunggu sampai lisensi habis. Untuk kategori Pesawat Angkat dan Pesawat Angkut serta Operator Pesawat Uap, ketentuan yang dirujuk menetapkan pengajuan paling lambat 30 hari sebelum masa berlaku berakhir. Persiapan lebih awal tetap disarankan untuk memberi ruang pemeriksaan dokumen."
+  - type: heading
+    level: 3
+    text: "Apakah lisensi tetap berlaku jika pindah perusahaan?"
+  - type: paragraph
+    text: "Ketentuan dapat mengharuskan perubahan data atau pengajuan melalui perusahaan baru. Mekanisme bergantung pada rumpun alat dan regulasi terkait, sehingga perpindahan perusahaan perlu diperiksa terpisah dari perpanjangan biasa."
   - type: sourceLinks
     items:
       - label: "Permenaker 8 Tahun 2020 — K3 Pesawat Angkat dan Pesawat Angkut (JDIH Kemnaker)"
