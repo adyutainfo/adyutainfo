@@ -58,6 +58,8 @@ contentBlocks:
     text: "Permenaker Nomor 37 Tahun 2016 membedakan peran personel pada Bejana Tekanan dan Tangki Timbun. Pasal 59 ayat (1) menetapkan pengangkutan dilakukan oleh Operator K3, sedangkan ayat (2) menetapkan pemasangan, pemeliharaan, perbaikan, modifikasi, dan pengisian dilakukan oleh Teknisi K3 bidang Bejana Tekanan dan Tangki Timbun. Pekerjaan pengelasan diatur tersendiri untuk juru las."
   - type: paragraph
     text: "Teknisi yang dimaksud bukan sekadar personel yang bekerja di area bejana atau tangki. Kewenangan teknisi mencakup pekerjaan teknis yang disebutkan dalam Pasal 59 ayat (2), serta kewenangan Pasal 65 untuk melakukan pemasangan, perbaikan, perawatan, pemeriksaan, penyetelan, dan evaluasi keadaan Bejana Tekanan dan Tangki Timbun sesuai kompetensinya."
+  - type: paragraph
+    text: "Catatan status regulasi: Permenaker Nomor 37 Tahun 2016 telah dicabut sebagian oleh Permenaker Nomor 11 Tahun 2026. Ketentuan yang dicabut mencakup Pasal 1 angka 9, Pasal 7 ayat (5), Pasal 79, Pasal 80 ayat (1), dan Pasal 86. Pasal 59 sampai dengan Pasal 67 yang menjadi dasar pengaturan personel, persyaratan, perpanjangan, kewenangan, kewajiban, dan pencabutan lisensi Teknisi tidak termasuk dalam daftar pencabutan tersebut. Permenaker Nomor 15 Tahun 2026 mengubah Permenaker 11 Tahun 2026, bukan ketentuan teknis Pasal 59–67 Permenaker 37 Tahun 2016."
   - type: heading
     level: 2
     text: "Masa berlaku dan batas waktu perpanjangan"
@@ -182,6 +184,12 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1429/peraturan-menteri-nomor-37-tahun-2016"
       - label: "Naskah PDF Permenaker Nomor 37 Tahun 2016 — JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/Permen_37_2016.pdf"
+      - label: "Permenaker Nomor 11 Tahun 2026 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/3070/peraturan-menteri-ketenagakerjaan-nomor-11-tahun-2026"
+      - label: "Permenaker Nomor 15 Tahun 2026 — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/detail/3109"
+      - label: "Status Permenaker 37 Tahun 2016 — JDIH BPK"
+        url: "https://peraturan.bpk.go.id/Details/146211/permenaker-no-37-tahun-2016"
       - label: "TemanK3 — NSPK Bejana Tekanan dan Tangki Timbun"
         url: "https://temank3.kemnaker.go.id/page/perundangan/1000"
       - label: "PT KMMI — Informasi teknis Permenaker 37 Tahun 2016"
