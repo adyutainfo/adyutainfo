@@ -22,8 +22,40 @@ export async function getStaticPaths() {
 
 const { program, programEntry } = Astro.props;
 const displayTitle = programEntry?.data.title ?? program.title;
-const detailHeroImage = program.slug === 'calon-ahli-k3-listrik' ? '/images/hero/hero-ahli-k3-listrik.webp' : undefined;
-const detailHeroImageAlt = detailHeroImage ? `Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI dengan praktik pemeriksaan keselamatan panel listrik dan pengendalian risiko kelistrikan` : undefined;
+const trainingHeroImages: Record<string, string> = {
+  'calon-ahli-k3-listrik': '/images/hero/hero-pelatihan-ahli-k3-listrik.webp',
+  'calon-ahli-k3-umum': '/images/hero/hero-pelatihan-calon-ahli-k3-umum.webp',
+  'juru-ikat-rigger': '/images/hero/hero-pelatihan-juru-ikat-rigger.webp',
+  'operator-alat-berat': '/images/hero/hero-pelatihan-operator-alat-berat.webp',
+  'operator-boiler-kelas-i': '/images/hero/hero-pelatihan-operator-boiler-kelas-i.webp',
+  'operator-boiler-kelas-ii': '/images/hero/hero-pelatihan-operator-boiler-kelas-ii.webp',
+  'operator-crane-kelas-i': '/images/hero/hero-pelatihan-operator-crane-kelas-i.webp',
+  'operator-crane-kelas-ii': '/images/hero/hero-pelatihan-operator-crane-kelas-ii.webp',
+  'operator-crane-kelas-iii': '/images/hero/hero-pelatihan-operator-crane-kelas-iii.webp',
+  'operator-forklift-kelas-ii': '/images/hero/hero-pelatihan-operator-forklift-kelas-ii.webp',
+  'operator-penggerak-mula-i': '/images/hero/hero-pelatihan-operator-penggerak-mula-i.webp',
+  'operator-penggerak-mula-ii': '/images/hero/hero-pelatihan-operator-penggerak-mula-ii.webp',
+  'operator-ptp-i': '/images/hero/hero-pelatihan-operator-ptp-i.webp',
+  'operator-ptp-ii': '/images/hero/hero-pelatihan-operator-ptp-ii.webp',
+  'petugas-damkar-kelas-a': '/images/hero/hero-pelatihan-petugas-damkar-kelas-a.webp',
+  'petugas-damkar-kelas-b': '/images/hero/hero-pelatihan-petugas-damkar-kelas-b.webp',
+  'petugas-damkar-kelas-c': '/images/hero/hero-pelatihan-petugas-damkar-kelas-c.webp',
+  'petugas-damkar-kelas-d': '/images/hero/hero-pelatihan-petugas-damkar-kelas-d.webp',
+  'petugas-k3-penyelamat-ruang-terbatas--rescuer-': '/images/hero/hero-pelatihan-petugas-k3-penyelamat-ruang-terbatas-rescuer.webp',
+  'supervisi-perancah': '/images/hero/hero-pelatihan-supervisi-perancah.webp',
+  'teknisi-k3-deteksi-gas-ruang-terbatas': '/images/hero/hero-pelatihan-teknisi-k3-deteksi-gas-ruang-terbatas.webp',
+  'teknisi-k3-listrik': '/images/hero/hero-pelatihan-teknisi-k3-listrik.webp',
+  'teknisi-k3-ruang-terbatas--cse-': '/images/hero/hero-pelatihan-teknisi-k3-ruang-terbatas-cse.webp',
+  'teknisi-perancah': '/images/hero/hero-pelatihan-teknisi-perancah.webp',
+  'tkbt-i': '/images/hero/hero-pelatihan-tkbt-i.webp',
+  'tkbt-ii': '/images/hero/hero-pelatihan-tkbt-ii.webp',
+  'tkpk-i': '/images/hero/hero-pelatihan-tkpk-i.webp',
+  'tkpk-ii': '/images/hero/hero-pelatihan-tkpk-ii.webp',
+};
+const detailHeroImage = trainingHeroImages[program.slug];
+const detailHeroImageAlt = detailHeroImage
+  ? `${displayTitle} adalah program pelatihan dengan praktik terarah, pengawasan instruktur, dan penggunaan APD sesuai risiko pekerjaan.`
+  : undefined;
 const title = `${displayTitle} | Program Pelatihan ${site.shortName}`;
 const description = programEntry?.data.description ?? `Informasi program ${program.title}, ruang lingkup pelatihan, dan jadwal yang tercatat pada kalender Adyuta.`;
 const canonical = new URL(`/pelatihan/${program.slug}/`, site.domain).href;
