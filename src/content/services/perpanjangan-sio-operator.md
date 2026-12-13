@@ -1,8 +1,8 @@
 ---
 id: 9802
 ulid: "01KCVZJQ7M0000000000000982"
-pubDate: "2026-12-14T00:00:00Z"
-updatedDate: "2026-12-14T00:00:00Z"
+pubDate: "2026-12-14T00:00:01Z"
+updatedDate: "2026-12-14T00:00:02Z"
 title: "Perpanjangan Lisensi K3 / SIO Operator"
 description: "Perpanjangan Lisensi K3 / SIO Operator adalah layanan konsultasi awal dan pendampingan administrasi pengajuan setelah jenis alat, klasifikasi, kelas, status dokumen, dan kelayakan proses diverifikasi."
 excerpt: "Konsultasi awal gratis dan pendampingan perpanjangan Lisensi K3/SIO Operator berdasarkan jenis alat, kelas, serta ketentuan yang berlaku."
