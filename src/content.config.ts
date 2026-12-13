@@ -101,6 +101,7 @@ const services = defineCollection({
     category: z.string().min(2),
     serviceSlug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
     contentBlocks: z.array(contentBlockSchema).default([]),
+    faq: z.array(z.object({ question: z.string().min(5), answer: z.string().min(10) })).default([]),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),
