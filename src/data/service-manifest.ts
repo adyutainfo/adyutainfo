@@ -70,6 +70,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     tariffId: 'sioOperator',
     showTariff: true,
   },
+
+  'perpanjangan-skp-ahli-k3-paa': {
+    category: 'SKP Ahli K3 PAA',
+    productName: 'Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
