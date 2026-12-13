@@ -12,7 +12,7 @@
 .catalog-brand img,.catalog-footer-brand img,.footer-brand img{display:block;width:48px;height:48px;object-fit:contain}
 .brand-wordmark{display:grid;gap:2px;line-height:1}
 .brand-wordmark strong{display:block;color:#111c2d;font:850 18px/1 var(--font-display);letter-spacing:.23em}
-.brand-wordmark small{display:block;color:#e9781c;font:800 10px/1 var(--font-body);letter-spacing:.13em;white-space:nowrap}
+.brand-wordmark small{display:block;color:#e9781c;font:800 12px/1 var(--font-body);letter-spacing:.13em;white-space:nowrap}
 .catalog-footer .brand-wordmark strong,.site-footer .brand-wordmark strong{color:#fff}
 .catalog-nav{display:flex;align-items:center;gap:clamp(14px,2.3vw,30px)}
 .catalog-nav a,.catalog-footer a{color:#455468;font-size:14px;font-weight:700;text-decoration:none;transition:color var(--motion-standard)}
