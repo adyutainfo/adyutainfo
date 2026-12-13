@@ -2,7 +2,7 @@
 id: 9801
 ulid: "01KCVZJQ7M0000000000000980"
 pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-14T00:00:03Z"
+updatedDate: "2026-12-14T00:00:05Z"
 title: "Perpanjangan SKP Ahli K3 Umum"
 description: "Perpanjangan SKP Ahli K3 Umum adalah layanan konsultasi awal dan pendampingan administrasi pengajuan bagi pemegang SKP yang akan memperpanjang masa berlakunya melalui Adyuta."
 excerpt: "Konsultasi awal gratis dan pendampingan proses perpanjangan SKP Ahli K3 Umum sesuai SOP serta akses resmi."
@@ -122,6 +122,21 @@ contentBlocks:
     text: "Berapa lama proses perpanjangan?"
   - type: paragraph
     text: "Waktu pemeriksaan, verifikasi, dan keputusan mengikuti kelengkapan berkas, SOP, serta proses instansi berwenang. Tim Adyuta dapat memberikan informasi perkembangan selama pendampingan."
+  - type: heading
+    level: 3
+    text: "Dokumen apa yang perlu disiapkan?"
+  - type: paragraph
+    text: "Sebagai persiapan, siapkan SKP dan kartu kewenangan yang akan diperpanjang, sertifikat Ahli K3, surat keterangan bekerja atau penugasan, laporan kegiatan K3 selama masa berlaku, serta dokumen identitas dan pas foto sesuai ketentuan. Daftar final dikonfirmasi setelah pemeriksaan kategori dan status dokumen."
+  - type: heading
+    level: 3
+    text: "Apakah SKP yang sudah kedaluwarsa tetap dapat diperpanjang?"
+  - type: paragraph
+    text: "Kasus kedaluwarsa tidak otomatis mengikuti jalur perpanjangan biasa. Tim perlu memeriksa tanggal berakhir, riwayat penugasan, dan ketentuan yang berlaku sebelum menyampaikan opsi administrasi."
+  - type: heading
+    level: 3
+    text: "Bagaimana jika saya pindah perusahaan?"
+  - type: paragraph
+    text: "Perubahan perusahaan perlu diperiksa sebagai kasus mutasi atau perubahan data, bukan langsung dianggap perpanjangan reguler. Siapkan informasi perusahaan lama dan baru serta dokumen pendukung yang diminta setelah konsultasi."
   - type: sourceLinks
     items:
       - label: "Permenaker PER-02/MEN/1992 — Tata Cara Penunjukan Ahli K3 (JDIH Kemnaker)"
