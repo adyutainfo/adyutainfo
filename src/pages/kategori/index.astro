@@ -12,17 +12,17 @@ const canonical = new URL('/kategori/', site.domain).href;
 const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: canonical }], primaryEntity: createItemList(groups.map((group) => ({ name: group.title, url: new URL('/kategori/' + group.slug + '/', site.domain).href })), canonical + '#categories') });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="kategori" jsonLd={graph}>
-  <section class="catalog-hero catalog-hero--image">
+  <section class="catalog-hero catalog-hero--image site-hero-frame">
     <img class="catalog-hero-image" src="/images/hero/hero-kategori.webp" alt="Peralatan keselamatan kerja dari beberapa bidang K3" width="1536" height="900" fetchpriority="high" />
-    <div class="catalog-container">
+    <div class="catalog-container site-hero-content">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Kategori</p>
       <p class="catalog-overline">BIDANG KOMPETENSI / ADYUTA</p>
       <h1>Jelajahi program berdasarkan bidang.</h1>
       <p class="catalog-lead">Kategori mengikuti bidang yang tercantum pada sumber jadwal pelatihan.</p>
       <div class="catalog-hero-stats"><span><strong>{groups.length}</strong> bidang</span><span><strong>{programs.length}</strong> program</span></div>
     </div>
-  </section>
   <HeroBand />
+  
   <section class="catalog-section"><div class="catalog-container">
     <div class="category-grid">
       {groups.map((group) => <a class="category-card" href={`/kategori/${group.slug}/`}><span class="catalog-overline">{group.programs.length} PROGRAM</span><h2>{group.title}</h2><span class="catalog-card-link">Jelajahi bidang ↗</span></a>)}

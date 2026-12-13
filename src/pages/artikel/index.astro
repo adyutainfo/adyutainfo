@@ -22,17 +22,17 @@ const graph = createPageGraph({
 });
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
-  <section class="catalog-hero catalog-hero--image">
+  <section class="catalog-hero catalog-hero--image site-hero-frame">
     <img class="catalog-hero-image" src="/images/hero/hero-artikel.webp" alt="Galih membaca catatan teknis di lingkungan pelatihan keselamatan kerja" width="1536" height="900" fetchpriority="high" />
-    <div class="catalog-container">
+    <div class="catalog-container site-hero-content">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Artikel</p>
       <p class="catalog-overline">WAWASAN / PRAKTIK K3</p>
       <h1>Pengetahuan yang membantu pekerjaan menjadi lebih aman.</h1>
       <p class="catalog-lead">Bacaan praktis untuk memahami konsep K3, mengenali risiko, merencanakan kompetensi, dan memperkuat penerapan keselamatan kerja.</p>
       <div class="catalog-hero-stats"><span><strong>{articles.length}</strong> artikel tersedia</span><span><strong>Berbasis praktik</strong> dan konteks kerja</span></div>
     </div>
-  </section>
   <HeroBand />
+  
   <section class="catalog-section"><div class="catalog-container">
     <div class="editorial-card-grid">
       {articles.map((article) => <article class="editorial-card editorial-card-featured">

@@ -19,9 +19,9 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: canonical }]}>
   <div class="schedule-calendar-page page-composition page-composition-schedule">
-  <section class="catalog-hero catalog-hero--image schedule-calendar-hero">
+  <section class="catalog-hero catalog-hero--image site-hero-frame schedule-calendar-hero">
     <img class="catalog-hero-image" src="/images/hero/hero-jadwal.webp" alt="Amel menyiapkan jadwal pelatihan di ruang kerja Adyuta" width="1536" height="900" fetchpriority="high" />
-    <div class="catalog-container">
+    <div class="catalog-container site-hero-content">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Jadwal Pelatihan</p>
       <p class="catalog-overline">KALENDER PELATIHAN / {yearLabel}</p>
       <h1>Temukan jadwal pelatihan yang tepat untuk Anda.</h1>
@@ -33,8 +33,8 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
       </div>
       <a class="catalog-button schedule-hero-cta" href={whatsappLink(whatsappMessage)} target="_blank" rel="noopener noreferrer">Tanyakan ketersediaan kelas <span aria-hidden="true">↗</span></a>
     </div>
-  </section>
   <HeroBand />
+  
 
   <section class="catalog-section schedule-calendar-section">
     <div class="catalog-container">
@@ -127,16 +127,9 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
 
 <style>
   .schedule-calendar-page { overflow: clip; }
-  .schedule-calendar-page .schedule-calendar-hero { position: relative; padding-bottom: 0; border-bottom: 1px solid #d9e1e5; background: #eef2f3; }
-  .schedule-calendar-page .schedule-calendar-hero::after { position: absolute; right: max(24px, calc((100% - 1160px) / 2)); bottom: 24px; color: #d8e1e5; font: 800 clamp(90px, 14vw, 190px)/.75 var(--font-display); letter-spacing: -.1em; content: "04"; pointer-events: none; }
-  .schedule-calendar-page .schedule-calendar-hero > .catalog-container { position: relative; z-index: 1; padding-bottom: calc(clamp(36px, 4.5vw, 62px) + 30px); }
-  .schedule-calendar-page .catalog-breadcrumb { color: #647184; }
-  .schedule-calendar-page .catalog-hero h1 { max-width: 760px; }
-  .schedule-calendar-page .catalog-lead { max-width: 720px; }
-  .schedule-calendar-page .catalog-hero-stats { gap: 30px; }
-  .schedule-calendar-page .catalog-hero-stats span { min-width: 145px; padding-top: 12px; border-top: 1px solid #cbd5da; }
-  .schedule-calendar-page .catalog-hero-stats strong { font-size: 28px; }
-  .schedule-calendar-page .schedule-hero-cta { position: relative; z-index: 2; }
+    .schedule-calendar-page .schedule-calendar-hero::after { position: absolute; right: max(24px, calc((100% - 1160px) / 2)); bottom: 24px; color: #d8e1e5; font: 800 clamp(90px, 14vw, 190px)/.75 var(--font-display); letter-spacing: -.1em; content: "04"; pointer-events: none; }
+    .schedule-calendar-page .catalog-breadcrumb { color: #647184; }
+            .schedule-calendar-page .schedule-hero-cta { position: relative; z-index: 2; }
   .schedule-calendar-page .schedule-calendar-section { background: #fff; }
   .schedule-calendar-page .catalog-section-heading { position: relative; padding-bottom: 12px; border-bottom: 1px solid #dfe5e9; }
   .schedule-calendar-page .catalog-section-heading::after { position: absolute; bottom: -2px; left: 0; width: 72px; height: 3px; background: #e9781c; content: ""; }
@@ -159,8 +152,6 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
   .schedule-calendar-page .catalog-empty { border-style: solid; border-color: #e5c4a8; border-radius: 0; background: #fff8f1; }
   @media (max-width: 700px) {
     .schedule-calendar-page .schedule-calendar-hero::after { right: 14px; bottom: 18px; font-size: 72px; }
-    .schedule-calendar-page .catalog-hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .schedule-calendar-page .catalog-hero-stats span { min-width: 0; }
     .schedule-calendar-page .schedule-calendar-toolbar { position: static; }
     .schedule-calendar-page .schedule-status-legend { margin-top: 20px; }
     .schedule-calendar-page .schedule-card { min-height: 0; }
