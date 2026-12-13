@@ -13,13 +13,15 @@ export const GET: APIRoute = async ({ site }) => {
   add('/jadwal/');
   add('/artikel/');
   add('/panduan/');
+  add('/layanan/');
 
-  const [programs, schedules, trainingEntries, articles, guides] = await Promise.all([
+  const [programs, schedules, trainingEntries, articles, guides, services] = await Promise.all([
     loadTrainingCatalog(),
     loadScheduleData(),
     getCollection('trainings'),
     getCollection('articles', ({ data }) => !data.draft),
     getCollection('guides', ({ data }) => !data.draft),
+    getCollection('services', ({ data }) => !data.draft),
   ]);
 
   const indexableProgramSlugs = new Set(trainingEntries.filter((entry) => !entry.data.draft && Boolean(entry.body?.trim())).map((entry) => slugify(entry.data.title)));
@@ -42,6 +44,7 @@ export const GET: APIRoute = async ({ site }) => {
 
   for (const article of articles) add(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate);
   for (const guide of guides) add(`/panduan/${guide.id}/`, guide.data.updatedDate ?? guide.data.pubDate);
+  for (const service of services) add(`/layanan/${service.data.serviceSlug}/`, service.data.updatedDate ?? service.data.pubDate);
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls.entries()].map(([url, lastmod]) => `  <url><loc>${escapeXml(url)}</loc>${lastmod ? `<lastmod>${lastmod.slice(0,10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
