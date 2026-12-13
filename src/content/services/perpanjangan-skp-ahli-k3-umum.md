@@ -1,7 +1,7 @@
 ---
 id: 9801
 ulid: "01KCVZJQ7M0000000000000980"
-pubDate: "2026-12-14T00:00:00Z"
+pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-14T00:00:00Z"
 title: "Perpanjangan SKP Ahli K3 Umum"
 description: "Perpanjangan SKP Ahli K3 Umum adalah layanan konsultasi awal dan pendampingan administrasi pengajuan bagi pemegang SKP yang akan memperpanjang masa berlakunya melalui Adyuta."
