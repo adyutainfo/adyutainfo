@@ -9,6 +9,15 @@ excerpt: "Konsultasi awal gratis dan pendampingan proses perpanjangan SKP Ahli K
 author: "Tim Editorial Adyuta"
 category: "Layanan SKP Ahli K3"
 serviceSlug: "perpanjangan-skp-ahli-k3-umum"
+faq:
+  - question: "Apakah konsultasi awal dikenakan biaya?"
+    answer: "Tidak. Konsultasi awal diberikan gratis untuk membantu mengidentifikasi kebutuhan dan status dokumen sebelum penawaran pendampingan disampaikan."
+  - question: "Apakah layanan ini untuk semua bidang Ahli K3?"
+    answer: "Halaman ini khusus membahas SKP Ahli K3 Umum. Kategori Ahli K3 spesialis atau bidang lain perlu diperiksa secara terpisah karena persyaratan dan mekanismenya dapat berbeda."
+  - question: "Apakah biaya sudah termasuk PNBP?"
+    answer: "Tarif standar yang ditampilkan pada halaman ini sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak yang berlaku, biaya eksternal yang disetujui, dan penanganan kasus khusus dijelaskan terpisah sebelum proses dimulai."
+  - question: "Berapa lama proses perpanjangan?"
+    answer: "Waktu pemeriksaan, verifikasi, dan keputusan mengikuti kelengkapan berkas, SOP, serta proses instansi berwenang. Tim Adyuta dapat memberikan informasi perkembangan selama pendampingan."
 tags:
   - "Perpanjangan SKP"
   - "Ahli K3 Umum"
