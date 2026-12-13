@@ -2,7 +2,7 @@
 id: 9801
 ulid: "01KCVZJQ7M0000000000000980"
 pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-14T00:00:00Z"
+updatedDate: "2026-12-14T00:00:03Z"
 title: "Perpanjangan SKP Ahli K3 Umum"
 description: "Perpanjangan SKP Ahli K3 Umum adalah layanan konsultasi awal dan pendampingan administrasi pengajuan bagi pemegang SKP yang akan memperpanjang masa berlakunya melalui Adyuta."
 excerpt: "Konsultasi awal gratis dan pendampingan proses perpanjangan SKP Ahli K3 Umum sesuai SOP serta akses resmi."
@@ -18,6 +18,12 @@ faq:
     answer: "Tarif standar yang ditampilkan pada halaman ini sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak yang berlaku, biaya eksternal yang disetujui, dan penanganan kasus khusus dijelaskan terpisah sebelum proses dimulai."
   - question: "Berapa lama proses perpanjangan?"
     answer: "Waktu pemeriksaan, verifikasi, dan keputusan mengikuti kelengkapan berkas, SOP, serta proses instansi berwenang. Tim Adyuta dapat memberikan informasi perkembangan selama pendampingan."
+  - question: "Dokumen apa yang perlu disiapkan?"
+    answer: "Sebagai persiapan, siapkan SKP dan kartu kewenangan yang akan diperpanjang, sertifikat Ahli K3, surat keterangan bekerja atau penugasan, laporan kegiatan K3 selama masa berlaku, serta dokumen identitas dan pas foto sesuai ketentuan. Daftar final dikonfirmasi setelah pemeriksaan kategori dan status dokumen."
+  - question: "Apakah SKP yang sudah kedaluwarsa tetap dapat diperpanjang?"
+    answer: "Kasus kedaluwarsa tidak otomatis mengikuti jalur perpanjangan biasa. Tim perlu memeriksa tanggal berakhir, riwayat penugasan, dan ketentuan yang berlaku sebelum menyampaikan opsi administrasi."
+  - question: "Bagaimana jika saya pindah perusahaan?"
+    answer: "Perubahan perusahaan perlu diperiksa sebagai kasus mutasi atau perubahan data, bukan langsung dianggap perpanjangan reguler. Siapkan informasi perusahaan lama dan baru serta dokumen pendukung yang diminta setelah konsultasi."
 tags:
   - "Perpanjangan SKP"
   - "Ahli K3 Umum"
@@ -38,6 +44,29 @@ contentBlocks:
       - "Pemeriksaan awal kategori dan status dokumen."
       - "Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi."
       - "Informasi perkembangan proses dan tindak lanjut administrasi."
+  - type: heading
+    level: 2
+    text: "Persyaratan dan dokumen awal"
+  - type: paragraph
+    text: "Persyaratan final mengikuti status SKP, kartu kewenangan, riwayat penugasan, serta ketentuan instansi yang memproses. Sebagai daftar persiapan awal, pemegang SKP Ahli K3 Umum umumnya perlu menyiapkan dokumen berikut untuk diperiksa oleh tim:"
+  - type: list
+    ordered: false
+    items:
+      - "SKP Ahli K3 Umum dan kartu tanda kewenangan yang masih dimiliki."
+      - "Sertifikat Ahli K3 Umum."
+      - "Surat keterangan bekerja atau surat penunjukan dari perusahaan."
+      - "Laporan kegiatan atau pelaksanaan program K3 selama masa penugasan."
+      - "Surat permohonan dan surat pernyataan personel/perusahaan sesuai format yang berlaku."
+      - "Dokumen identitas dan pas foto sesuai spesifikasi instansi."
+  - type: paragraph
+    text: "Daftar tersebut merupakan checklist persiapan, bukan jaminan bahwa semua dokumen selalu diminta dalam bentuk yang sama. Persyaratan dapat berbeda menurut status dokumen, perubahan perusahaan, kebijakan administrasi, dan hasil verifikasi. Dokumen pribadi lengkap baru disampaikan melalui kanal aman setelah tujuan serta kebutuhan dokumennya dijelaskan."
+  - type: heading
+    level: 2
+    text: "Kelayakan dan kondisi yang perlu dibedakan"
+  - type: paragraph
+    text: "Perpanjangan reguler perlu dibedakan dari mutasi perusahaan, perubahan data, dokumen hilang, atau SKP yang telah melewati masa berlaku. Status aktif, tanggal berakhir, kesesuaian identitas, dan kesinambungan penugasan perlu diperiksa terlebih dahulu. Jika ada perubahan perusahaan, sampaikan sejak konsultasi awal agar jalur administrasinya tidak keliru."
+  - type: paragraph
+    text: "Sebaiknya konsultasi dilakukan sebelum masa berlaku berakhir. Waktu penyelesaian tidak dapat dijanjikan hanya berdasarkan estimasi penyedia jasa lain karena pemeriksaan berkas, antrean, verifikasi, dan keputusan berada pada proses instansi berwenang."
   - type: heading
     level: 2
     text: "Informasi yang perlu disiapkan"
