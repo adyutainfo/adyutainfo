@@ -84,6 +84,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-sio-juru-ikat-rigger': {
+    category: 'Lisensi K3 Juru Ikat (Rigger)',
+    productName: 'Perpanjangan Lisensi K3 Juru Ikat (Rigger)',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
