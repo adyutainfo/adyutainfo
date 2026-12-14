@@ -394,7 +394,6 @@ export function createServiceGraph({
       provider: { '@id': organizationId },
       areaServed: { '@type': 'Country', name: service.areaServed ?? 'Indonesia' },
       ...(service.serviceType ? { serviceType: service.serviceType } : {}),
-      inLanguage: 'id-ID',
     },
     {
       '@type': 'WebPage',
