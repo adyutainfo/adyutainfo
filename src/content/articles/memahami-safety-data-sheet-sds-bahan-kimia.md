@@ -1,5 +1,5 @@
 ---
-id: 9836
+id: 9842
 ulid: "01M9C1K40000000000000000E6"
 title: "Safety Data Sheet (SDS): Cara Membaca Informasi Bahaya Bahan Kimia"
 description: "Pelajari fungsi Safety Data Sheet, informasi penting pada 16 bagiannya, cara menggunakannya saat penyimpanan dan penanganan bahan kimia, serta batas penggunaannya."
