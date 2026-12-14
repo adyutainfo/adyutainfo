@@ -68,6 +68,11 @@ contentBlocks:
     text: "Gondola merupakan platform atau sangkar kerja yang digunakan untuk mengangkat pekerja beserta perlengkapan kerja ke posisi tertentu, misalnya pada pekerjaan fasad gedung dan pemeliharaan bangunan. Pasal 58 ayat (2) menjelaskan komponen gondola antara lain rel, tiang, lengan (arm atau boom), tromol gulung (drum), motor listrik, dan sangkar (basket). Identifikasi tipe peralatan tetap perlu dilakukan berdasarkan dokumen dan konfigurasi aktual."
   - type: heading
     level: 2
+    text: "Catatan perubahan regulasi tahun 2026"
+  - type: paragraph
+    text: "Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan mencabut sebagian ketentuan Permenaker Nomor 8 Tahun 2020, yaitu Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Ketentuan yang menjadi dasar klasifikasi Operator Gondola, kualifikasi personal platform, masa berlaku dan perpanjangan lisensi, serta perubahan tempat kerja pada Pasal 145, Pasal 146, Pasal 162, dan Pasal 163 tidak termasuk bagian yang dicabut tersebut. JDIH Kemnaker masih mencatat Permenaker Nomor 8 Tahun 2020 berstatus berlaku."
+  - type: heading
+    level: 2
     text: "Bedakan Operator Gondola dan Operator Keran Angkat"
   - type: paragraph
     text: "Operator Gondola tidak menggunakan pembagian kelas I, II, dan III yang berlaku bagi Operator Keran Angkat. Pasal 147 mengatur klasifikasi kelas untuk Operator Keran Angkat, sedangkan gondola sudah ditempatkan secara terpisah sebagai personal platform pada Pasal 145 huruf d. Karena itu, jangan menerapkan batas kapasitas atau persyaratan kelas crane kepada pemegang Lisensi K3 Operator Gondola."
@@ -245,6 +250,8 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020"
       - label: "Naskah Permenaker Nomor 8 Tahun 2020 — PDF resmi JDIH Kemnaker"
         url: "https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf"
+      - label: "Permenaker Nomor 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan — JDIH Kemnaker"
+        url: "https://jdih.kemnaker.go.id/peraturan/baca_digital/3070"
       - label: "Materi Pengawasan Norma K3 Pesawat Angkat dan Pesawat Angkut — Kemnaker"
         url: "https://kclc.kemnaker.go.id/public/FilesUploaded/Media/2025/03/media_1741839354_72320201aa0235d28c9c.pdf"
       - label: "Phitagoras — Perpanjangan Lisensi Angkat Angkut"
