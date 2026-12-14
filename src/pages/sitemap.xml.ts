@@ -7,22 +7,29 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = new Map<string, string | undefined>();
   const add = (path: string, lastmod?: string) => urls.set(`${origin}${path}`, lastmod);
 
-  add('/');
-  add('/pelatihan/');
-  add('/kategori/');
-  add('/jadwal/');
-  add('/artikel/');
-  add('/panduan/');
-  add('/layanan/');
-
-  const [programs, schedules, trainingEntries, articles, guides, services] = await Promise.all([
+  const [programs, schedules, trainingEntries, articles, guides, services, pages] = await Promise.all([
     loadTrainingCatalog(),
     loadScheduleData(),
     getCollection('trainings'),
     getCollection('articles', ({ data }) => !data.draft),
     getCollection('guides', ({ data }) => !data.draft),
     getCollection('services', ({ data }) => !data.draft),
+    getCollection('pages', ({ data }) => !data.draft),
   ]);
+
+  const pageLastmod = (slug: string) => {
+    const page = pages.find((entry) => entry.data.pageSlug === slug);
+    return page?.data.updatedDate ?? page?.data.pubDate;
+  };
+
+  add('/', pageLastmod('beranda'));
+  add('/pelatihan/', pageLastmod('pelatihan'));
+  add('/kategori/', pageLastmod('kategori'));
+  add('/jadwal/', pageLastmod('jadwal'));
+  add('/artikel/', pageLastmod('artikel'));
+  add('/panduan/', pageLastmod('panduan'));
+  add('/layanan/', pageLastmod('layanan'));
+  add('/kontak/', pageLastmod('kontak'));
 
   const indexableTrainings = trainingEntries.filter((entry) => !entry.data.draft && Boolean(entry.body?.trim()));
   const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => slugify(entry.data.title)));

@@ -179,7 +179,7 @@ export function createPageGraph({
     organizationNode(),
     websiteNode(),
     {
-      '@type': pageType === 'CollectionPage' ? ['CollectionPage', 'WebPage'] : pageType,
+      '@type': pageType === 'WebPage' ? 'WebPage' : [pageType, 'WebPage'],
       '@id': url,
       url,
       name: title,
