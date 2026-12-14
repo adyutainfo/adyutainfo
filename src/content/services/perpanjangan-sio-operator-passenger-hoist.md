@@ -1,8 +1,8 @@
 ---
 id: 9826
 ulid: "01KCVZJQ7M0000000000001006"
-pubDate: "2026-12-14T01:10:00Z"
-updatedDate: "2026-12-14T01:10:01Z"
+pubDate: "2026-12-14T01:10:02Z"
+updatedDate: "2026-12-14T01:10:03Z"
 title: "Perpanjangan Lisensi K3 Operator Passenger Hoist"
 description: "Perpanjangan Lisensi K3 Operator Passenger Hoist adalah proses administrasi untuk memperpanjang Lisensi K3 operator personal platform yang mengoperasikan passenger hoist untuk pengangkutan orang sesuai kategori dan kualifikasinya."
 excerpt: "Panduan perpanjangan Lisensi K3 Operator Passenger Hoist berdasarkan Permenaker 8/2020, mencakup kategori personal platform, persyaratan operator, dokumen formal, masa berlaku, tenggat pengajuan, aspek keselamatan, dan pemeriksaan kategori alat."
