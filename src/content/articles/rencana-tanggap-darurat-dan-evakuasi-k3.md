@@ -1,5 +1,5 @@
 ---
-id: 9839
+id: 9845
 ulid: "01M9C1K40000000000000000E9"
 title: "Rencana Tanggap Darurat K3: Menyiapkan Evakuasi Sebelum Insiden"
 description: "Panduan menyusun rencana tanggap darurat, mengenali skenario, menentukan peran, jalur evakuasi, titik kumpul, komunikasi, dan evaluasi latihan."
