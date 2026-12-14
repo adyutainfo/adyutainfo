@@ -17,7 +17,7 @@ function frontmatter(text, file) {
   if (!match) throw new Error(file + ': YAML frontmatter tidak valid.');
   return match[1];
 }
-async function validateRelations(files, collection, trainingIds) {
+async function validateRelations(files, collection, trainingIds, scheduleIds = new Set()) {
   for (const file of files) {
     const yaml = frontmatter(await readFile(file, 'utf8'), path.relative(root, file));
     if (/^relatedPrograms\s*:/m.test(yaml)) {
@@ -40,6 +40,16 @@ async function validateRelations(files, collection, trainingIds) {
         throw new Error(file + ': relatedTrainingIds berisi ID pelatihan yang tidak ditemukan: ' + id + '.');
       }
     }
+    const scheduleMatch = yaml.match(/^scheduleId:\s*(\d+)\s*$/m);
+    if (/^scheduleId\s*:/m.test(yaml) && !scheduleMatch) {
+      throw new Error(file + ': scheduleId harus berupa bilangan bulat positif.');
+    }
+    if (scheduleMatch) {
+      const scheduleId = Number(scheduleMatch[1]);
+      if (!scheduleIds.has(scheduleId)) {
+        throw new Error(file + ': scheduleId berisi ID schedule yang tidak ditemukan: ' + scheduleId + '.');
+      }
+    }
   }
 }
 
@@ -55,14 +65,19 @@ for (const file of trainingFiles) {
 await validateRelations(trainingFiles, 'trainings', trainingIds);
 
 const scheduleFiles = await walk(path.join(root, 'src/content/schedule-items'));
+const scheduleIds = new Set();
 for (const file of scheduleFiles) {
   const yaml = frontmatter(await readFile(file, 'utf8'), path.relative(root, file));
+  const scheduleId = Number(yaml.match(/^id:\s*(\d+)\s*$/m)?.[1]);
+  if (!Number.isSafeInteger(scheduleId) || scheduleId <= 0) throw new Error(file + ': ID schedule tidak valid.');
+  if (scheduleIds.has(scheduleId)) throw new Error(file + ': ID schedule duplikat: ' + scheduleId + '.');
+  scheduleIds.add(scheduleId);
   const id = Number(yaml.match(/^trainingId:\s*(\d+)\s*$/m)?.[1]);
   if (!trainingIds.has(id)) throw new Error(file + ': trainingId ' + id + ' tidak memiliki master pelatihan.');
 }
 for (const collection of ['articles', 'guides']) {
   const directory = path.join(root, 'src/content', collection);
   const files = await walk(directory);
-  await validateRelations(files, collection, trainingIds);
+  await validateRelations(files, collection, trainingIds, scheduleIds);
 }
 console.log('Content relations validation passed: ' + trainingIds.size + ' training masters and ' + scheduleFiles.length + ' schedule records checked.');

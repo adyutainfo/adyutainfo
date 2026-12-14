@@ -11,6 +11,7 @@ category: "Pencegahan Kebakaran"
 tags: ["hot work", "pengelasan", "fire watch", "pencegahan kebakaran"]
 relatedTerms: ["hot work", "fire watch", "izin kerja panas", "bahan mudah terbakar"]
 relatedTrainingIds: []
+scheduleId: 73
 draft: false
 featured: false
 contentBlocks:

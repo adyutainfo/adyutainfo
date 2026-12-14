@@ -27,6 +27,7 @@ const editorialFields = {
   tags: z.array(z.string()).default([]),
   relatedTerms: z.array(z.string()).default([]),
   relatedTrainingIds: z.array(z.number().int().positive()).default([]),
+  scheduleId: z.number().int().positive().optional(),
   draft: z.boolean().default(false),
   featured: z.boolean().default(false),
   coverImage: z.string().optional(),

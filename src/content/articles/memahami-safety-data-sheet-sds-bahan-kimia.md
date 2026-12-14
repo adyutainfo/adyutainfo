@@ -11,6 +11,7 @@ category: "Keselamatan Bahan Kimia"
 tags: ["SDS", "safety data sheet", "bahan kimia", "GHS"]
 relatedTerms: ["safety data sheet", "lembar data keselamatan", "GHS", "bahan kimia berbahaya"]
 relatedTrainingIds: []
+scheduleId: 73
 draft: false
 featured: false
 contentBlocks:

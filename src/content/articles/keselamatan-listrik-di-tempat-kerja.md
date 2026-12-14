@@ -11,6 +11,7 @@ category: "Keselamatan Listrik"
 tags: ["K3 listrik", "bahaya listrik", "instalasi listrik", "inspeksi peralatan"]
 relatedTerms: ["K3 listrik", "isolasi listrik", "grounding", "arus listrik"]
 relatedTrainingIds: []
+scheduleId: 73
 draft: false
 featured: false
 contentBlocks:

@@ -5,12 +5,13 @@ title: "Rencana Tanggap Darurat K3: Menyiapkan Evakuasi Sebelum Insiden"
 description: "Panduan menyusun rencana tanggap darurat, mengenali skenario, menentukan peran, jalur evakuasi, titik kumpul, komunikasi, dan evaluasi latihan."
 excerpt: "Rencana darurat harus dapat dijalankan oleh orang di lokasi, bukan hanya tersimpan sebagai dokumen."
 pubDate: "2026-12-13T18:00:00Z"
-updatedDate: "2026-12-13T18:30:00Z"
+updatedDate: "2026-12-14T17:04:52Z"
 author: "Tim Editorial Adyuta"
 category: "Kesiapsiagaan Darurat"
 tags: ["tanggap darurat", "evakuasi", "simulasi darurat", "K3"]
 relatedTerms: ["rencana tanggap darurat", "evakuasi", "titik kumpul", "simulasi darurat"]
 relatedTrainingIds: []
+scheduleId: 73
 draft: false
 featured: false
 contentBlocks:
