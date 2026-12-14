@@ -105,6 +105,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-lisensi-ptp': {
+    category: 'Lisensi Operator/Teknisi PTP',
+    productName: 'Perpanjangan Lisensi PTP',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
