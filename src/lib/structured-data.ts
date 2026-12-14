@@ -218,7 +218,10 @@ export function createCourseGraph({
   page,
   course,
   instances = [],
+  definition,
+  glossary = [],
   faq = [],
+  howTo,
 }: CourseGraphOptions): Record<string, unknown> {
   const canonicalUrl = page.url;
   const courseId = course.id || `${canonicalUrl}#course`;
@@ -303,6 +306,48 @@ export function createCourseGraph({
         acceptedAnswer: { '@type': 'Answer', text: item.answer },
       })),
     });
+  }
+
+  if (howTo && howTo.steps.length >= 2) {
+    graph.push({
+      '@type': 'HowTo',
+      '@id': `${canonicalUrl}#how-to-register`,
+      name: howTo.name,
+      description: howTo.description,
+      inLanguage: 'id-ID',
+      step: howTo.steps.map((step, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        name: step.name,
+        text: step.text,
+        ...(step.url ? { url: step.url } : {}),
+      })),
+    });
+  }
+
+  if (definition) {
+    const terms = [
+      { id: 'definition', name: course.name, description: definition },
+      ...glossary.map((item) => ({ id: item.term, name: item.term, description: item.definition })),
+    ];
+    const termIds = terms.map((term) => termFragmentId(canonicalUrl, term.id));
+    graph.push({
+      '@type': 'DefinedTermSet',
+      '@id': `${canonicalUrl}#glossary`,
+      name: `Glosarium ${course.name}`,
+      description: `Definisi utama dan istilah teknis yang berkaitan dengan ${course.name}.`,
+      inLanguage: 'id-ID',
+      hasDefinedTerm: termIds.map((id) => ({ '@id': id })),
+    });
+    for (const term of terms) {
+      graph.push({
+        '@type': 'DefinedTerm',
+        '@id': termFragmentId(canonicalUrl, term.id),
+        name: term.name,
+        description: term.description,
+        inDefinedTermSet: { '@id': `${canonicalUrl}#glossary` },
+      });
+    }
   }
 
   return { '@context': 'https://schema.org', '@graph': graph };
