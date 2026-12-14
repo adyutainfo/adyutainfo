@@ -18,7 +18,6 @@ endDate: "2027-12-29"
 note: "Libur cuti bersama Natal (24 Des) tidak dihitung."
 pubDate: "2026-01-01T00:08:09Z"
 updatedDate: "2026-01-01T00:08:10Z"
----
 imageAlt: "Peserta Teknisi K3 Listrik mempelajari pemeriksaan instalasi dan prosedur kerja kelistrikan yang aman."
 howTo:
   name: "Cara mengikuti Teknisi K3 Listrik"

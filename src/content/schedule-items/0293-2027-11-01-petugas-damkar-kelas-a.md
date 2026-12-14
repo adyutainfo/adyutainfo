@@ -18,7 +18,6 @@ endDate: "2027-11-10"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Rabu, 10 Nov."
 pubDate: "2026-01-01T00:08:03Z"
 updatedDate: "2026-01-01T00:08:04Z"
----
 imageAlt: "Peserta Petugas Damkar Kelas A mempelajari penilaian risiko dan evaluasi sistem proteksi kebakaran."
 howTo:
   name: "Cara mengikuti Petugas Damkar Kelas A"

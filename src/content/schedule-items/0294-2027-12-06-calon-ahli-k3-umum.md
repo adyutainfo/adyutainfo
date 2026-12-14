@@ -18,7 +18,6 @@ endDate: "2027-12-21"
 note: ""
 pubDate: "2026-01-01T00:08:05Z"
 updatedDate: "2026-01-01T00:08:06Z"
----
 imageAlt: "Peserta Calon Ahli K3 Umum mengikuti pembelajaran pengawasan dan pengendalian risiko K3 lintas bidang."
 howTo:
   name: "Cara mengikuti Calon Ahli K3 Umum"

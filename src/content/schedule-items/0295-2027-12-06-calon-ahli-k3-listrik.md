@@ -18,7 +18,6 @@ endDate: "2027-12-21"
 note: ""
 pubDate: "2026-01-01T00:08:07Z"
 updatedDate: "2026-01-01T00:08:08Z"
----
 imageAlt: "Peserta Calon Ahli K3 Listrik mempelajari pengawasan instalasi dan pengendalian bahaya kelistrikan."
 howTo:
   name: "Cara mengikuti Calon Ahli K3 Listrik"

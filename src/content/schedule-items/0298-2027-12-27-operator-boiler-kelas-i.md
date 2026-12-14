@@ -18,7 +18,6 @@ endDate: "2027-12-31"
 note: "Kelas bersama Kelas II, I. Ujian Kelas I: Jumat, 31 Des."
 pubDate: "2026-01-01T00:08:13Z"
 updatedDate: "2026-01-01T00:08:14Z"
----
 imageAlt: "Peserta Operator Boiler Kelas I mempelajari pengendalian operasi ketel uap dan sistem keselamatannya."
 howTo:
   name: "Cara mengikuti Operator Boiler Kelas I"
