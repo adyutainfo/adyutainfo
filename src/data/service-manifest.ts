@@ -168,6 +168,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'guide',
     showTariff: false,
   },
+
+  'perpanjangan-lisensi-operator-k3-elevator-eskalator': {
+    category: 'Panduan Lisensi Operator Elevator dan Eskalator',
+    productName: 'Panduan Perpanjangan Lisensi Operator K3 Elevator dan Eskalator',
+    activation: 'guide',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
