@@ -61,7 +61,7 @@ for (const file of await walk(root)) {
   }
 
   const types = (type) => nodes.filter((node) => hasType(node, type));
-  for (const requiredType of ['Organization', 'WebSite', 'WebPage']) {
+  for (const requiredType of ['Organization', 'WebPage']) {
     if (types(requiredType).length !== 1) {
       failures.push(`${page}: expected exactly one ${requiredType} node, found ${types(requiredType).length}`);
     }
@@ -77,32 +77,21 @@ for (const file of await walk(root)) {
     failures.push(`${page}: training detail must contain exactly one Course node`);
   }
   if (isTrainingPage) {
-    const howTos = types('HowTo');
-    if (howTos.length !== 1 || !Array.isArray(howTos[0]?.step) || howTos[0].step.length < 2) {
-      failures.push(`${page}: training detail must contain one HowTo node with at least two steps`);
-    } else if (howTos[0].step.some((step) => !step.name || !step.text)) {
-      failures.push(`${page}: every HowToStep must contain name and text`);
+    const breadcrumbs = types('BreadcrumbList');
+    if (breadcrumbs.length !== 1) {
+      failures.push(`${page}: training detail must contain exactly one BreadcrumbList node`);
     }
-
-    const termSets = types('DefinedTermSet');
-    const definedTerms = types('DefinedTerm');
-    if (termSets.length !== 1) {
-      failures.push(`${page}: training detail must contain exactly one DefinedTermSet`);
-    } else {
-      const termRefs = termSets[0].hasDefinedTerm ?? [];
-      if (!Array.isArray(termRefs) || termRefs.length < 4) {
-        failures.push(`${page}: DefinedTermSet must include the main definition and at least three contextual terms`);
-      } else {
-        for (const ref of termRefs) {
-          const termId = typeof ref === 'object' ? ref['@id'] : null;
-          if (!termId || !ids.has(termId) || !hasType(ids.get(termId), 'DefinedTerm')) {
-            failures.push(`${page}: DefinedTermSet.hasDefinedTerm must reference an existing DefinedTerm`);
-          }
-        }
+    const events = types('Event');
+    if (events.length !== instances.length) {
+      failures.push(`${page}: training detail must contain one Event per CourseInstance`);
+    }
+    for (const event of events) {
+      if (!event.name || !event.startDate || !event.endDate || !event.url) {
+        failures.push(`${page}: Event requires name, startDate, endDate, and url`);
       }
-    }
-    if (definedTerms.length < 4) {
-      failures.push(`${page}: indexable training detail must contain at least four DefinedTerm nodes`);
+      if (!event.organizer || !event.performer || !event.image || !event.offers) {
+        failures.push(`${page}: Event requires organizer, performer, image, and offers`);
+      }
     }
   }
 

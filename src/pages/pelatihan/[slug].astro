@@ -4,7 +4,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import TrainingDetailRenderer from '../../components/shared/TrainingDetailRenderer.astro';
 import { loadTrainingCatalog } from '../../lib/training-catalog';
 import { site } from '../../config/site';
-import { createCourseGraph, createTrainingEvent } from '../../lib/structured-data';
+import { createCourseGraph } from '../../lib/structured-data';
 
 export async function getStaticPaths() {
   const [programs, editorialEntries] = await Promise.all([
@@ -69,7 +69,7 @@ const breadcrumbs = [
 const courseInstances = program.schedules.map((schedule) => {
   const scheduleUrl = new URL(`/jadwal/${schedule.startDate.slice(0, 4)}/${schedule.startDate.slice(5, 7)}/${schedule.startDate.slice(8, 10)}/${schedule.slug}/`, site.domain).href;
   return {
-    id: `${scheduleUrl}#course-instance`,
+    id: `${canonical}#course-instance-${schedule.startDate}`,
     name: `${displayTitle} — ${schedule.dateLabel}`,
     url: scheduleUrl,
     startDate: schedule.startDate,
@@ -87,33 +87,8 @@ const graph = createCourseGraph({
     courseCode: program.slug,
   },
   instances: courseInstances,
-  definition: programEntry?.data.definition,
-  glossary: programEntry?.data.glossary ?? [],
   faq: programEntry && !programEntry.data.draft ? programEntry.data.faq : [],
-  howTo: {
-    name: `Cara mengikuti ${displayTitle}`,
-    description: `Langkah konsultasi dan pendaftaran ${displayTitle} melalui PT Adyuta Buana Mandiri.`,
-    steps: [
-      { name: 'Sampaikan kebutuhan pelatihan', text: `Hubungi tim Adyuta dan jelaskan kebutuhan kompetensi, bidang pekerjaan, serta latar belakang calon peserta untuk program ${displayTitle}.` },
-      { name: 'Verifikasi persyaratan program', text: 'Konfirmasikan persyaratan peserta, dokumen, kurikulum, mekanisme evaluasi, dan dokumen akhir yang berlaku untuk angkatan yang akan diikuti.' },
-      { name: 'Konfirmasikan jadwal dan biaya', text: 'Pilih jadwal yang tersedia, lalu minta konfirmasi tanggal pelaksanaan, biaya, fasilitas, dan ketentuan kelas sebelum melakukan pendaftaran.' },
-      { name: 'Kirim data pendaftaran', text: 'Isi nama lengkap dan nomor WhatsApp pada formulir pendaftaran di halaman ini, tentukan jadwal jika sudah dipilih, lalu kirim melalui WhatsApp. Periksa kembali pesan sebelum mengirimkannya.' },
-    ],
-  },
 });
-const graphNodes = graph['@graph'] as Record<string, unknown>[];
-for (const instance of courseInstances) {
-  graphNodes.push(createTrainingEvent({
-    id: `${instance.url}#event`,
-    name: instance.name,
-    description: `Pelaksanaan ${displayTitle} di ${site.trainingVenue.name}.`,
-    url: instance.url,
-    startDate: instance.startDate,
-    endDate: instance.endDate,
-    image: detailHeroImage ? new URL(detailHeroImage, site.domain).href : undefined,
-    aboutId: `${canonical}#course`,
-  }));
-}
 const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && (
   programEntry.data.contentBlocks.length > 0 ||
   programEntry.data.audience.length > 0 ||

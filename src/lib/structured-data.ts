@@ -42,7 +42,9 @@ export interface TrainingEventInput {
   startDate: string;
   endDate: string;
   image?: string;
-  aboutId: string;
+  aboutId?: string;
+  offerPrice?: string;
+  registrationUrl?: string;
 }
 
 export interface CourseGraphOptions {
@@ -87,16 +89,20 @@ export function createTrainingEvent(input: TrainingEventInput): Record<string, u
     '@id': input.id,
     name: input.name,
     description: input.description,
-    url: input.url,
     startDate: input.startDate,
     endDate: input.endDate,
+    url: input.url,
     eventStatus: 'https://schema.org/EventScheduled',
-    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: trainingVenuePlace(),
     organizer: { '@id': organizationId },
     performer: { '@id': organizationId },
-    about: { '@id': input.aboutId },
-    ...(input.image ? { image: input.image } : {}),
+    image: input.image ?? new URL(site.logo.mark, site.domain).href,
+    offers: {
+      '@type': 'Offer',
+      url: input.registrationUrl ?? input.url,
+      ...(input.offerPrice ? { price: input.offerPrice, priceCurrency: 'IDR' } : {}),
+      validFrom: input.startDate,
+    },
   };
 }
 
@@ -108,24 +114,20 @@ function organizationNode(): Record<string, unknown> {
     alternateName: site.alternateName,
     legalName: site.legalName,
     url: homeUrl,
-    taxID: site.taxId,
-    identifier: site.nib,
-    logo: {
-      '@type': 'ImageObject',
-      url: new URL(site.logo.mark, site.domain).href,
-    },
-    image: new URL(site.logo.mark, site.domain).href,
     email: site.email,
     telephone: site.whatsappDisplay,
+    taxID: site.taxId,
+    identifier: site.nib,
+    image: new URL(site.logo.mark, site.domain).href,
+    logo: new URL(site.logo.mark, site.domain).href,
     address: {
       '@type': 'PostalAddress',
       streetAddress: site.address.street,
       addressLocality: site.address.city,
       addressRegion: site.address.province,
+      postalCode: site.address.postalCode,
       addressCountry: site.address.country,
-      ...(site.address.postalCode ? { postalCode: site.address.postalCode } : {}),
     },
-    sameAs: Object.values(site.socials),
   };
 }
 
@@ -156,13 +158,12 @@ export function createPageGraph({
   pageType = 'WebPage',
   primaryImage,
 }: PageGraphOptions): Record<string, unknown> {
-  const pageId = url;
   const graph: Record<string, unknown>[] = [
     organizationNode(),
     websiteNode(),
     {
       '@type': pageType === 'CollectionPage' ? ['CollectionPage', 'WebPage'] : pageType,
-      '@id': pageId,
+      '@id': url,
       url,
       name: title,
       description,
@@ -184,7 +185,7 @@ export function createPageGraph({
         '@type': 'ListItem',
         position: index + 1,
         name: crumb.name,
-        item: crumb.item,
+        ...(crumb.item ? { item: crumb.item } : {}),
       })),
     });
   }
@@ -198,7 +199,6 @@ export function createPageGraph({
     });
   }
 
-  // DefinedTerm nodes are page-local: no standalone glossary URL or route is implied.
   for (const term of mentionedTerms) {
     graph.push({
       '@type': 'DefinedTerm',
@@ -213,100 +213,90 @@ export function createPageGraph({
   return { '@context': 'https://schema.org', '@graph': graph };
 }
 
-/** Adds Course and CourseInstance nodes to the shared page graph. */
+/** Builds a Pusat-Training-style schema graph for one training detail page. */
 export function createCourseGraph({
   page,
   course,
   instances = [],
-  definition,
-  glossary = [],
   faq = [],
-  howTo,
 }: CourseGraphOptions): Record<string, unknown> {
-  const courseNode: Record<string, unknown> = {
-    '@type': 'Course',
-    '@id': course.id,
-    name: course.name,
-    description: course.description,
-    url: course.url,
-    inLanguage: 'id-ID',
-    provider: { '@id': organizationId },
-    ...(course.image ? { image: course.image } : {}),
-    ...(course.courseCode ? { courseCode: course.courseCode } : {}),
-    ...(instances.length ? { hasCourseInstance: instances.map((instance) => ({ '@id': instance.id })) } : {}),
-  };
+  const canonicalUrl = page.url;
+  const courseId = course.id || `${canonicalUrl}#course`;
 
-  const graph = createPageGraph({
-    ...page,
-    primaryEntity: courseNode,
-  });
-  const nodes = graph['@graph'] as Record<string, unknown>[];
-  if (definition) {
-    const terms = [
-      { id: 'definition', name: course.name, description: definition },
-      ...glossary.map((item) => ({
-        id: item.term,
-        name: item.term,
-        description: item.definition,
-      })),
-    ];
-    const termIds = terms.map((term) => termFragmentId(page.url, term.id));
-    nodes.push({
-      '@type': 'DefinedTermSet',
-      '@id': `${page.url}#glossary`,
-      name: `Glosarium ${course.name}`,
-      description: `Definisi utama dan istilah teknis yang berkaitan dengan ${course.name}.`,
-      inLanguage: 'id-ID',
-      about: { '@id': course.id },
-      hasDefinedTerm: termIds.map((id) => ({ '@id': id })),
-    });
-    const courseNodeInGraph = nodes.find((node) => node['@id'] === course.id);
-    if (courseNodeInGraph) courseNodeInGraph.mentions = termIds.map((id) => ({ '@id': id }));
-    for (const term of terms) {
-      nodes.push({
-        '@type': 'DefinedTerm',
-        '@id': termFragmentId(page.url, term.id),
-        name: term.name,
-        description: term.description,
-        inDefinedTermSet: { '@id': `${page.url}#glossary` },
-      });
-    }
-  }
-  for (const instance of instances) {
-    nodes.push({
-      '@type': 'CourseInstance',
-      '@id': instance.id,
-      name: instance.name,
+  const courseInstances = instances.map((instance) => ({
+    '@type': 'CourseInstance',
+    '@id': instance.id,
+    name: instance.name,
+    startDate: instance.startDate,
+    endDate: instance.endDate,
+    url: instance.url,
+    ...(instance.courseMode ? { courseMode: instance.courseMode } : {}),
+    location: instance.location ?? trainingVenuePlace(),
+  }));
+
+  const events = instances.map((instance) => ({
+    '@type': 'Event',
+    '@id': instance.id.replace(/#course-instance/, '#event'),
+    name: instance.name,
+    description: `Pelaksanaan ${course.name} di ${site.trainingVenue.name}.`,
+    startDate: instance.startDate,
+    endDate: instance.endDate,
+    url: instance.url,
+    eventStatus: 'https://schema.org/EventScheduled',
+    location: instance.location ?? trainingVenuePlace(),
+    organizer: { '@id': organizationId },
+    performer: { '@id': organizationId },
+    image: course.image ?? new URL(site.logo.mark, site.domain).href,
+    offers: {
+      '@type': 'Offer',
       url: instance.url,
-      startDate: instance.startDate,
-      endDate: instance.endDate,
+      validFrom: instance.startDate,
+    },
+  }));
+
+  const graph: Record<string, unknown>[] = [
+    organizationNode(),
+    {
+      '@type': 'Course',
+      '@id': courseId,
+      name: course.name,
+      description: course.description,
+      url: course.url,
+      ...(course.image ? { image: course.image } : {}),
+      provider: { '@id': organizationId },
       inLanguage: 'id-ID',
-      about: { '@id': course.id },
-      ...(instance.courseMode ? { courseMode: instance.courseMode } : {}),
-      location: instance.location ?? trainingVenuePlace(),
-    });
-  }
-  if (howTo && howTo.steps.length >= 2) {
-    nodes.push({
-      '@type': 'HowTo',
-      '@id': `${page.url}#how-to-register`,
-      name: howTo.name,
-      description: howTo.description,
+      ...(courseInstances.length
+        ? { hasCourseInstance: courseInstances.map((instance) => ({ '@id': instance['@id'] })) }
+        : {}),
+    },
+    {
+      '@type': 'WebPage',
+      '@id': canonicalUrl,
+      url: canonicalUrl,
+      name: page.title,
+      description: page.description,
       inLanguage: 'id-ID',
-      mainEntityOfPage: { '@id': page.url },
-      step: howTo.steps.map((step, index) => ({
-        '@type': 'HowToStep',
+      mainEntity: { '@id': courseId },
+      ...(page.primaryImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: page.primaryImage } } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: (page.breadcrumbs ?? []).map((crumb, index) => ({
+        '@type': 'ListItem',
         position: index + 1,
-        name: step.name,
-        text: step.text,
-        ...(step.url ? { url: step.url } : {}),
+        name: crumb.name,
+        ...(crumb.item ? { item: crumb.item } : {}),
       })),
-    });
-  }
+    },
+    ...courseInstances,
+    ...events,
+  ];
+
   if (faq.length) {
-    nodes.push({
+    graph.push({
       '@type': 'FAQPage',
-      '@id': `${page.url}#faq`,
+      '@id': `${canonicalUrl}#faq`,
       mainEntity: faq.map((item) => ({
         '@type': 'Question',
         name: item.question,
@@ -314,7 +304,8 @@ export function createCourseGraph({
       })),
     });
   }
-  return graph;
+
+  return { '@context': 'https://schema.org', '@graph': graph };
 }
 
 export function createItemList(items: Array<{ name: string; url: string }>, id: string) {
