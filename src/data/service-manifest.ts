@@ -154,6 +154,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-lisensi-operator-crane': {
+    category: 'Panduan Lisensi Operator Crane',
+    productName: 'Panduan Perpanjangan Lisensi Operator Crane',
+    activation: 'guide',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
