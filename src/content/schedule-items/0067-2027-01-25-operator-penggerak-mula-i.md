@@ -44,6 +44,15 @@ participantRequirements:
   - "Pastikan kondisi kesehatan memadai untuk mengikuti pembelajaran dan praktik pengoperasian."
   - "Perhatikan bahwa kelas dilaksanakan bersama tingkat II dan I, dengan ujian tingkat I pada Jumat, 29 Januari 2027."
   - "Konfirmasikan jenis unit praktik, persyaratan teknis, dan dokumen yang harus dibawa kepada penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Penggerak Mula I"
+  text: "Jadwal Operator Penggerak Mula I berlangsung 25–29 Januari 2027 pada bidang PTP dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas I"
 pubDate: "2026-12-14T12:00:10Z"
 updatedDate: "2026-12-14T12:00:11Z"
+
+
+
 ---

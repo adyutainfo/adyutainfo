@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan perusahaan memahami bahwa persyaratan penunjukan Ahli K3 Spesialis mencakup ketentuan tambahan dan surat penunjukan dari Menteri atau pejabat yang ditunjuk."
   - "Konfirmasikan kurikulum, tugas analisis, praktik atau kunjungan, evaluasi, dan dokumen akhir kepada penyelenggara."
   - "Pelajari profil bahaya, sistem proteksi aktif-pasif, kompartemen, jalur evakuasi, serta dokumentasi keselamatan kebakaran di tempat kerja."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas A"
+  text: "Jadwal Petugas Damkar Kelas A berlangsung 5–14 Juli 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-12-14T13:33:00Z"
 updatedDate: "2026-12-14T13:33:01Z"
+
+
+
 ---

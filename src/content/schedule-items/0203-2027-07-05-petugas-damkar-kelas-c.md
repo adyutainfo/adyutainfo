@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan penugasan atau rencana penempatan peserta dalam Regu Penanggulangan Kebakaran perusahaan."
   - "Konfirmasikan agenda praktik pemadaman, penyelamatan, pertolongan pertama, APD, dan fasilitas latihan."
   - "Pelajari struktur regu, prosedur evakuasi, komunikasi darurat, dan batas aman tindakan pemadaman."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas C"
+  text: "Jadwal Petugas Damkar Kelas C berlangsung 5–12 Juli 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-12-14T13:31:10Z"
 updatedDate: "2026-12-14T13:31:11Z"
+
+
+
 ---

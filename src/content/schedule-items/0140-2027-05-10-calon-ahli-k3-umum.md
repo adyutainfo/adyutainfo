@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan ruang lingkup Calon Ahli K3 Umum sesuai dengan pekerjaan serta penugasan di tempat kerja."
   - "Pahami bahaya utama pada bidang Umum dan ikuti prosedur keselamatan selama kegiatan."
   - "Ikuti pembelajaran, praktik, dan evaluasi sesuai arahan instruktur."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Umum"
+  text: "Jadwal Calon Ahli K3 Umum berlangsung 10–31 Mei 2027 pada bidang Umum dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-12-14T13:40:08Z"
 updatedDate: "2026-12-14T13:41:08Z"
+
+
+
 ---

@@ -16,6 +16,12 @@ jp: "30"
 startDate: "2027-08-24"
 endDate: "2027-08-26"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Juru Ikat (Rigger)"
+  text: "Jadwal Juru Ikat (Rigger) berlangsung 24–26 Agustus 2027 pada bidang PAA dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Juru Ikat (Rigger)"
 pubDate: "2026-01-01T00:10:17Z"
 updatedDate: "2026-01-01T00:10:18Z"
 imageAlt: "Peserta Juru Ikat Rigger memeriksa wire rope sling dan shackle, menghitung konfigurasi pengikatan, serta berkoordinasi saat lifting."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta perlu menyiapkan identitas dan dokumen administrasi sesuai ketentuan penyelenggara."
   - "Pengalaman atau penugasan kerja rigging perlu dikonfirmasi sesuai persyaratan program dan ketentuan yang berlaku."
   - "Peserta harus siap mengikuti praktik dengan APD serta mematuhi prosedur keselamatan pengangkatan."
+
+
+
 ---

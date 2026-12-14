@@ -45,6 +45,15 @@ participantRequirements:
   - "Siapkan bukti jenjang kursus sebelumnya, terutama Paket D, Paket C, dan Paket B, serta dokumen pendidikan dan pengalaman."
   - "Pastikan peserta memahami perbedaan antara mengikuti kursus Paket A dan memperoleh surat penunjukan Ahli K3 Spesialis."
   - "Konfirmasikan agenda pembelajaran, tugas atau kertas kerja, evaluasi, dan dokumen akhir kepada penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas A"
+  text: "Jadwal Petugas Damkar Kelas A berlangsung 2–11 Agustus 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-12-14T13:55:00Z"
 updatedDate: "2026-12-14T13:55:01Z"
+
+
+
 ---

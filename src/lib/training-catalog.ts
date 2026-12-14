@@ -22,6 +22,7 @@ export interface TrainingSchedule {
   faq: Array<{ question: string; answer: string }>;
   participantRequirements: string[];
   contentBlocks: Array<import('../content/schemas/content-blocks').ContentBlock>;
+  scheduleCta: { eyebrow?: string; title: string; text: string; whatsappLabel: string; trainingLabel: string } | undefined;
   pubDate: string;
   updatedDate: string;
 }
@@ -85,6 +86,7 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
       faq: data.faq,
       participantRequirements: data.participantRequirements,
       contentBlocks: data.contentBlocks,
+      scheduleCta: data.scheduleCta,
       pubDate: data.pubDate,
       updatedDate: data.updatedDate,
     } satisfies TrainingSchedule;

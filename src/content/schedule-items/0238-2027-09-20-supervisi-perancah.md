@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-20"
 endDate: "2027-09-27"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 20–27 September 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-01-01T00:06:13Z"
 updatedDate: "2026-01-01T00:06:14Z"
 imageAlt: "Pelatihan Supervisi Perancah membahas pemeriksaan gambar kerja, stabilitas scaffolding, inspeksi, dan pengawasan pekerjaan."
@@ -44,5 +50,8 @@ participantRequirements:
   - "Program rujukan PBK Pengawas Scaffolding mencantumkan pendidikan minimal SMA/SMK sederajat dan pengalaman kerja minimal tiga tahun; pastikan ketentuan angkatan yang berlaku sebelum mendaftar."
   - "Persyaratan usia dan kesehatan perlu dikonfirmasi tertulis kepada penyelenggara karena terdapat perbedaan antar-sumber program yang ditinjau."
   - "Siapkan identitas, ijazah, bukti pengalaman, dan dokumen kesehatan sesuai ketentuan kelas."
+
+
+
 
 ---

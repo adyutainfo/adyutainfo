@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-28"
 endDate: "2027-09-30"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Deteksi Gas Ruang Terbatas"
+  text: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas berlangsung 28–30 September 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas"
 pubDate: "2026-01-01T00:06:19Z"
 updatedDate: "2026-01-01T00:06:20Z"
 imageAlt: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas membahas pengukuran atmosfer, pemeriksaan gas detector, dan interpretasi hasil."
@@ -44,5 +50,8 @@ participantRequirements:
   - "Peserta merupakan pekerja yang ditunjuk Pengurus untuk melakukan pengukuran dan pemantauan gas atmosfer berbahaya di ruang terbatas."
   - "Persyaratan lisensi mencakup usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, serta bukti kompetensi atau dokumen pembinaan sesuai ketentuan yang berlaku."
   - "Siapkan identitas dan dokumen administrasi yang diminta; konfirmasikan persyaratan khusus dan jalur dokumen kepada penyelenggara."
+
+
+
 
 ---

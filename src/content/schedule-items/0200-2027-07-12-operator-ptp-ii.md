@@ -46,6 +46,15 @@ participantRequirements:
   - "Periksa persyaratan pendidikan, pengalaman, kesehatan, dan dokumen sesuai kategori operator yang akan diproses."
   - "Konfirmasikan unit praktik, perlengkapan, APD, dan agenda evaluasi kepada penyelenggara."
   - "Pelajari pemeriksaan praoperasi, penggunaan alat pengaman, penghentian mesin, dan pelaporan kerusakan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator PTP II"
+  text: "Jadwal Operator PTP II berlangsung 12–15 Juli 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator PTP II"
 pubDate: "2026-12-14T13:18:00Z"
 updatedDate: "2026-12-14T13:18:01Z"
+
+
+
 ---

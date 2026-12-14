@@ -16,6 +16,12 @@ jp: "30"
 startDate: "2027-01-26"
 endDate: "2027-01-28"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Crane Kelas III"
+  text: "Jadwal Operator Crane Kelas III berlangsung 26–28 Januari 2027 pada bidang PAA dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Crane Kelas III"
 pubDate: "2026-01-01T00:08:55Z"
 updatedDate: "2026-01-01T00:08:56Z"
 imageAlt: "Peserta Operator Crane Kelas III mempelajari pemeriksaan crane, pembacaan kapasitas, dan komunikasi dengan juru ikat."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta dipersiapkan untuk mengoperasikan keran angkat sesuai jenis dan lingkup kualifikasi Kelas III."
   - "Pasal 148 ayat (1) Permenaker Nomor 8 Tahun 2020 mencantumkan persyaratan operator Kelas III, termasuk pendidikan minimal SMP, pengalaman membantu pelayanan minimal satu tahun, sehat, usia minimal 19 tahun, sertifikat kompetensi, dan Lisensi K3."
   - "Batas umum Pasal 165 ayat (5) adalah kapasitas sampai 25 ton atau tower crane dengan tinggi menara sampai 40 meter; kecocokan jenis crane tetap harus diperiksa."
+
+
+
 ---

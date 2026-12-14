@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-12-20"
 endDate: "2027-12-28"
 note: "Libur cuti bersama Natal (24 Des) tidak dihitung."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 20–28 Desember 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-01-01T00:08:25Z"
 updatedDate: "2026-01-01T00:08:26Z"
 imageAlt: "Pengawas perancah memeriksa gambar kerja, kestabilan struktur, dan perlindungan pekerja."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas, ijazah, bukti pengalaman kerja, dan dokumen kesehatan sesuai ketentuan penyelenggara."
   - "Periksa persyaratan pendidikan, pengalaman, usia, dan kesehatan yang berlaku untuk angkatan ini."
   - "Konfirmasikan skema asesmen, unit kompetensi, dan dokumen yang diterbitkan sebelum pembinaan."
+
+
+
 ---

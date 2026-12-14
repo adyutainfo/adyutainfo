@@ -45,6 +45,15 @@ participantRequirements:
   - "Periksa kebutuhan kualifikasi operator berdasarkan jenis pesawat uap, kapasitas, dan konfigurasi instalasi di tempat kerja."
   - "Siapkan identitas, ijazah atau bukti pengalaman, surat keterangan sehat, serta dokumen administrasi sesuai daftar resmi penyelenggara."
   - "Konfirmasikan agenda 40 JP, unit praktik, prosedur operasi aman, APD, evaluasi teori dan praktik, serta proses dokumen kompetensi dan lisensi."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas II"
+  text: "Jadwal Operator Boiler Kelas II berlangsung 13–16 September 2027 pada bidang PUBT dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas II"
 pubDate: "2026-12-14T13:59:00Z"
 updatedDate: "2026-12-14T13:59:01Z"
+
+
+
 ---

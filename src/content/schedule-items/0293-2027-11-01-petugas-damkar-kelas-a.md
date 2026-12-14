@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-01"
 endDate: "2027-11-10"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Rabu, 10 Nov."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas A"
+  text: "Jadwal Petugas Damkar Kelas A berlangsung 1–10 November 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-01-01T00:08:03Z"
 updatedDate: "2026-01-01T00:08:04Z"
 imageAlt: "Peserta Petugas Damkar Kelas A mempelajari penilaian risiko dan evaluasi sistem proteksi kebakaran."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas dan bukti administrasi pendaftaran sesuai ketentuan penyelenggara."
   - "Pastikan bukti penyelesaian Paket D, Paket C, dan Paket B tersedia untuk pemeriksaan prasyarat."
   - "Peserta perlu memiliki konteks pekerjaan terkait pengelolaan K3 atau penanggulangan kebakaran agar materi analisis dapat diterapkan."
+
+
+
 ---

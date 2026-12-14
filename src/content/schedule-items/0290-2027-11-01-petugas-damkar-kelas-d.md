@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-01"
 endDate: "2027-11-03"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas D: Rabu, 3 Nov."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas D"
+  text: "Jadwal Petugas Damkar Kelas D berlangsung 1–3 November 2027 pada bidang Kebakaran dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas D"
 pubDate: "2026-01-01T00:07:57Z"
 updatedDate: "2026-01-01T00:07:58Z"
 imageAlt: "Peserta Petugas Damkar Kelas D mengikuti pembelajaran dan praktik keselamatan sesuai ruang lingkup program."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Persyaratan Petugas Peran Kebakaran mencakup sehat jasmani dan rohani, pendidikan minimal SLTP, serta telah mengikuti kursus teknis tingkat Dasar I."
   - "Siapkan identitas, bukti pendidikan, dan dokumen administrasi yang diminta penyelenggara."
   - "Peserta perlu memahami penugasan perusahaan dan prosedur tanggap darurat di lokasi kerja."
+
+
+
 ---

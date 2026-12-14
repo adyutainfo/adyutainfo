@@ -46,6 +46,15 @@ participantRequirements:
   - "Gunakan helm, sepatu keselamatan, sarung tangan, dan APD perlindungan jatuh sesuai risiko praktik."
   - "Pahami bahwa kapasitas dan konfigurasi perancah harus mengikuti rancangan serta petunjuk teknis."
   - "Ikuti instruksi praktik dan jangan mengubah atau menggunakan perancah tanpa pemeriksaan yang dipersyaratkan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi Perancah"
+  text: "Jadwal Teknisi Perancah berlangsung 16–19 Maret 2027 pada bidang Ketinggian dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-12-14T12:20:05Z"
 updatedDate: "2026-12-14T12:21:05Z"
+
+
+
 ---

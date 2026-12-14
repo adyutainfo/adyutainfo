@@ -3,16 +3,25 @@ import { getCollection } from 'astro:content';
 import SiteLayout from '../../../../../../layouts/SiteLayout.astro';
 import { loadScheduleData, formatScheduleDate, formatMonth } from '../../../../../../lib/training-catalog';
 import { site, whatsappLink } from '../../../../../../config/site';
-import ScheduleContent from '../../../../../../components/shared/ScheduleContent.astro';
+import ScheduleCta from '../../../../../../components/shared/ScheduleCta.astro';
+import ScheduleCard from '../../../../../../components/shared/ScheduleCard.astro';
+import StructuredContent from '../../../../../../components/shared/StructuredContent.astro';
 import { createFaqNode, createHowToNode, createPageGraph, createRequirementListNode, createTrainingEvent, trainingVenuePlace } from '../../../../../../lib/structured-data';
 export async function getStaticPaths() {
  const schedules=await loadScheduleData();
- return schedules.map((schedule)=>{const [year,month,day]=schedule.startDate.split('-');return {params:{year,month,day,slug:schedule.slug},props:{schedule}};});
+ return schedules.map((schedule)=>{const [year,month,day]=schedule.startDate.split('-');return {params:{year,month,day,slug:schedule.slug},props:{schedule,allSchedules:schedules}};});
 }
-const {schedule}=Astro.props;
+const {schedule,allSchedules}=Astro.props;
 const [year,month,day]=schedule.startDate.split('-');
 const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jakarta'});
 const status=schedule.endDate<today?'Selesai':schedule.startDate<=today?'Berlangsung':'Akan datang';
+const nextSchedule = allSchedules
+  .filter((item) => item.trainingId === schedule.trainingId && item.startDate > schedule.startDate)
+  .sort((a, b) => a.startDate.localeCompare(b.startDate))[0];
+const otherSchedules = allSchedules
+  .filter((item) => item.id !== schedule.id && item.id !== nextSchedule?.id && ((schedule.field && item.field === schedule.field) || item.source === schedule.source))
+  .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.program.localeCompare(b.program, 'id'))
+  .slice(0, 4);
 const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;
 const pageTitle = `Jadwal Pelatihan ${schedule.program} ${year} - ${dateLabel}`;
@@ -112,7 +121,7 @@ const trainingHref = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain
 {schedule.note&&<p class="catalog-lead">{schedule.note}</p>}
 <a class="catalog-back-link" href={`/pelatihan/${schedule.programSlug}/`}>Lihat detail program pelatihan →</a>
 </div></section>
-{schedule.contentBlocks.length > 0 && <section class="catalog-section schedule-editorial-section" id="informasi-jadwal" aria-labelledby="schedule-content-title"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">CATATAN PROGRAM</p><h2 id="schedule-content-title">Informasi penting sebelum mendaftar</h2></div></div><ScheduleContent blocks={schedule.contentBlocks} whatsappHref={whatsappLink(message)} trainingHref={trainingHref} /></div></section>}
+{schedule.contentBlocks.length > 0 && <section class="catalog-section schedule-editorial-section" id="informasi-jadwal" aria-labelledby="schedule-content-title"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">CATATAN PROGRAM</p><h2 id="schedule-content-title">Informasi penting sebelum mendaftar</h2></div></div><StructuredContent blocks={schedule.contentBlocks} /></div></section>}
 {schedule.howTo && <section class="catalog-section editorial-howto" id="cara-mengikuti-jadwal" aria-labelledby="schedule-howto-title"><div class="catalog-container">
 <div class="catalog-section-heading"><div><p class="catalog-overline">PANDUAN PENDAFTARAN</p><h2 id="schedule-howto-title">{schedule.howTo.name}</h2></div><p>{schedule.howTo.description}</p></div>
 <ol class="editorial-howto-steps">{schedule.howTo.steps.map((step) => <li><h3>{step.name}</h3><p>{step.text}</p></li>)}</ol>
@@ -128,4 +137,7 @@ const trainingHref = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain
 <ol class="schedule-requirements-list">{schedule.participantRequirements.map((requirement, index) => <li><span class="schedule-requirement-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><div><h3>Persyaratan peserta</h3><p>{requirement}</p></div></li>)}</ol>
 </div>
 </div></section>}
+{schedule.scheduleCta && <section class="catalog-section schedule-cta-section" id="pendaftaran-jadwal" aria-labelledby="schedule-cta-title"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">PENDAFTARAN JADWAL</p><h2 id="schedule-cta-title">Lanjutkan ke tahap pendaftaran</h2></div></div><ScheduleCta cta={schedule.scheduleCta} whatsappHref={whatsappLink(message)} trainingHref={trainingHref} /></div></section>}
+{nextSchedule && <section class="catalog-section schedule-related-section schedule-next-section" aria-labelledby="next-schedule-title"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">REKOMENDASI BERIKUTNYA</p><h2 id="next-schedule-title">Jadwal berikutnya</h2></div><p>Angkatan berikutnya untuk program yang sama setelah jadwal ini.</p></div><div class="schedule-list schedule-related-list"><ScheduleCard schedule={nextSchedule} today={today} /></div></div></section>}
+{otherSchedules.length > 0 && <section class="catalog-section schedule-related-section schedule-other-section" aria-labelledby="other-schedules-title"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">PILIHAN TERKAIT</p><h2 id="other-schedules-title">Jadwal lainnya</h2></div><p>Jadwal lain yang masih terkait dengan bidang atau jenis pelatihan ini.</p></div><div class="schedule-list schedule-related-list">{otherSchedules.map((item) => <ScheduleCard schedule={item} today={today} />)}</div></div></section>}
 </SiteLayout>

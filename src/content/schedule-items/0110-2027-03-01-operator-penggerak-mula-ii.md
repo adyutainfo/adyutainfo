@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan jenis serta kapasitas penggerak mula yang akan dioperasikan sesuai kategori kelas yang dituju."
   - "Gunakan APD dan ikuti prosedur pemeriksaan praoperasi serta pengamanan energi."
   - "Pahami batas kewenangan operator dan kewajiban melaporkan gangguan atau kondisi tidak aman."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Penggerak Mula II"
+  text: "Jadwal Operator Penggerak Mula II berlangsung 1–4 Maret 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas II"
 pubDate: "2026-12-14T12:20:10Z"
 updatedDate: "2026-12-14T12:21:10Z"
+
+
+
 ---

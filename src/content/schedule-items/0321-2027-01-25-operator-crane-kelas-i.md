@@ -16,6 +16,12 @@ jp: "50"
 startDate: "2027-01-25"
 endDate: "2027-01-29"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Crane Kelas I"
+  text: "Jadwal Operator Crane Kelas I berlangsung 25–29 Januari 2027 pada bidang PAA dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Crane Kelas I"
 pubDate: "2026-01-01T00:08:59Z"
 updatedDate: "2026-01-01T00:09:00Z"
 imageAlt: "Peserta Operator Crane Kelas I mengevaluasi load chart, stabilitas crane, dan rencana pengangkatan berkapasitas besar."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta merupakan operator berpengalaman yang dipersiapkan untuk lingkup kewenangan Operator Keran Angkat Kelas I."
   - "Pasal 148 ayat (3) Permenaker Nomor 8 Tahun 2020 mencantumkan persyaratan operator Kelas I, antara lain pendidikan minimal SMA, pengalaman membantu pelayanan minimal dua tahun, sehat, usia minimal 20 tahun, sertifikat kompetensi, dan Lisensi K3."
   - "Pasal 165 ayat (3) mengatur kapasitas lebih dari 100 ton sesuai jenis crane atau tower crane tanpa batasan tinggi menara; penetapan tetap harus mencocokkan jenis unit dan lampiran."
+
+
+
 ---

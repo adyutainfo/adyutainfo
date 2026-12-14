@@ -44,6 +44,15 @@ participantRequirements:
   - "Pastikan kondisi kesehatan memadai untuk mengikuti pembelajaran dan praktik pengoperasian."
   - "Perhatikan kelas gabungan tingkat I dan II; ujian tingkat II dijadwalkan Kamis, 21 Januari 2027."
   - "Konfirmasikan jenis pesawat tenaga dan produksi yang digunakan dalam praktik serta persyaratan teknis peserta."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator PTP II"
+  text: "Jadwal Operator PTP II berlangsung 18–21 Januari 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator PTP II"
 pubDate: "2026-12-14T12:00:12Z"
 updatedDate: "2026-12-14T12:00:13Z"
+
+
+
 ---

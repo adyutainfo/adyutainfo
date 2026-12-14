@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan dapat mengikuti 12 hari efektif dengan memperhatikan hari libur yang tercantum pada jadwal."
   - "Siapkan perangkat belajar dan akses pembelajaran apabila sebagian sesi dilaksanakan secara daring."
   - "Konfirmasikan persyaratan pendidikan, pengalaman, kesehatan, evaluasi, dan proses administrasi lanjutan kepada penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Umum"
+  text: "Jadwal Calon Ahli K3 Umum berlangsung 1–24 Maret 2027 pada bidang Umum dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-12-14T11:50:05Z"
 updatedDate: "2026-12-14T11:51:05Z"
+
+
+
 ---

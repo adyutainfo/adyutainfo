@@ -16,6 +16,12 @@ jp: "30"
 startDate: "2027-11-23"
 endDate: "2027-11-25"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Forklift Kelas II"
+  text: "Jadwal Operator Forklift Kelas II berlangsung 23–25 November 2027 pada bidang PAA dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Forklift Kelas II"
 pubDate: "2026-01-01T00:10:49Z"
 updatedDate: "2026-01-01T00:10:50Z"
 imageAlt: "Peserta Operator Forklift Kelas II memeriksa pelat kapasitas, mast, garpu, sistem hidraulik, dan jalur material handling."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta menyiapkan identitas dan dokumen administrasi sesuai ketentuan penyelenggara."
   - "Persyaratan pendidikan, pengalaman, kesehatan, usia, serta sertifikat kompetensi atau Lisensi K3 perlu diverifikasi sesuai ketentuan Operator Forklift Kelas II."
   - "Peserta harus siap mengikuti teori dan praktik serta mematuhi aturan keselamatan di area material handling."
+
+
+
 ---

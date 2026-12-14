@@ -46,6 +46,15 @@ participantRequirements:
   - "Bawa dokumen teknis yang diminta untuk pembelajaran, misalnya gambar kerja atau contoh checklist inspeksi jika diarahkan penyelenggara."
   - "Pastikan dapat mengikuti pembahasan teknis, studi kasus, dan evaluasi sesuai agenda kelas."
   - "Konfirmasikan kebutuhan perangkat kerja, alat tulis, dan perlengkapan praktik sebelum pelatihan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 15–22 Februari 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-12-14T11:42:03Z"
 updatedDate: "2026-12-14T11:43:03Z"
+
+
+
 ---

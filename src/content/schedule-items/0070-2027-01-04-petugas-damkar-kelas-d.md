@@ -44,6 +44,15 @@ participantRequirements:
   - "Gunakan APD dan perlengkapan praktik sesuai arahan instruktur."
   - "Pahami bahwa kelas D merupakan Paket D atau tingkat Dasar I; jangan menyamakannya dengan klasifikasi jenis kebakaran."
   - "Perhatikan catatan kelas bersama Paket D, C, B, dan A serta ujian Kelas D pada Kamis, 7 Januari 2027; libur 5 Januari tidak dihitung."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas D"
+  text: "Jadwal Petugas Damkar Kelas D berlangsung 4–7 Januari 2027 pada bidang Kebakaran dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas D"
 pubDate: "2026-12-14T12:00:16Z"
 updatedDate: "2026-12-14T12:00:17Z"
+
+
+
 ---

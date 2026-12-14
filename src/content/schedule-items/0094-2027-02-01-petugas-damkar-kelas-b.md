@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan informasi jabatan atau penugasan yang berkaitan dengan koordinasi unit penanggulangan kebakaran."
   - "Bawa dokumen kerja atau contoh program, checklist inspeksi, dan catatan sistem proteksi jika diminta untuk studi kasus."
   - "Konfirmasikan persyaratan masa kerja, kesehatan, dan dokumen resmi kepada penyelenggara sebelum pelatihan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas B"
+  text: "Jadwal Petugas Damkar Kelas B berlangsung 1–10 Februari 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas B"
 pubDate: "2026-12-14T11:50:03Z"
 updatedDate: "2026-12-14T11:51:03Z"
+
+
+
 ---

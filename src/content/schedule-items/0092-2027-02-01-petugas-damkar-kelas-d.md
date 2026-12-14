@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan surat penugasan atau informasi unit kerja yang menjadi lingkup tugas peserta."
   - "Gunakan pakaian kerja dan APD yang ditentukan untuk praktik pemadaman."
   - "Ikuti praktik APAR/hidran hanya sesuai instruksi instruktur dan prosedur keselamatan; perhatikan ujian Kelas D pada 3 Februari."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas D"
+  text: "Jadwal Petugas Damkar Kelas D berlangsung 1–3 Februari 2027 pada bidang Kebakaran dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas D"
 pubDate: "2026-12-14T11:50:01Z"
 updatedDate: "2026-12-14T11:51:01Z"
+
+
+
 ---

@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-01"
 endDate: "2027-11-08"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Senin, 8 Nov."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas C"
+  text: "Jadwal Petugas Damkar Kelas C berlangsung 1–8 November 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-01-01T00:07:59Z"
 updatedDate: "2026-01-01T00:08:00Z"
 imageAlt: "Peserta Petugas Damkar Kelas C mengikuti pembelajaran dan praktik keselamatan sesuai ruang lingkup program."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta Paket C perlu telah mengikuti Paket D atau tingkat Dasar I sebagai jenjang sebelumnya."
   - "Ketentuan anggota regu yang dirujuk mencakup sehat jasmani dan rohani, usia 25–45 tahun, pendidikan minimal SLTA, serta kursus Dasar I dan Dasar II."
   - "Siapkan bukti pendidikan, kesehatan, bukti kursus sebelumnya, dan dokumen administrasi sesuai ketentuan penyelenggara."
+
+
+
 ---

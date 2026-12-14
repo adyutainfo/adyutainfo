@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-12-13"
 endDate: "2027-12-16"
 note: "Kelas bersama II, I. Ujian II: Kamis, 16 Des."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator PTP II"
+  text: "Jadwal Operator PTP II berlangsung 13–16 Desember 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator PTP II"
 pubDate: "2026-01-01T00:08:37Z"
 updatedDate: "2026-01-01T00:08:38Z"
 imageAlt: "Peserta Operator PTP II mempelajari klasifikasi mesin produksi, perlengkapan pengaman, dan pemeriksaan praoperasi."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas dan dokumen pendidikan atau bukti pengalaman sesuai kategori dan ketentuan penyelenggara."
   - "Persiapkan surat keterangan sehat serta dokumen Lisensi K3 apabila dipersyaratkan."
   - "Tentukan kategori peralatan dan konfirmasikan persyaratan formal serta administrasi kepada penyelenggara."
+
+
+
 ---

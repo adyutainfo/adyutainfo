@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan kondisi sehat jasmani dan rohani; verifikasi ketentuan usia dan dokumen kesehatan dengan penyelenggara."
   - "Siapkan informasi penugasan sebagai anggota Regu Penanggulangan Kebakaran."
   - "Gunakan APD latihan dan ikuti prosedur pemadaman serta penyelamatan di bawah pengawasan instruktur."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas C"
+  text: "Jadwal Petugas Damkar Kelas C berlangsung 1–9 Februari 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-12-14T11:50:02Z"
 updatedDate: "2026-12-14T11:51:02Z"
+
+
+
 ---

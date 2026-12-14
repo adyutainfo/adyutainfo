@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-06"
 endDate: "2027-09-15"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Rabu, 15 Sep."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas A"
+  text: "Jadwal Petugas Damkar Kelas A berlangsung 6–15 September 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-01-01T00:06:35Z"
 updatedDate: "2026-01-01T00:06:36Z"
 imageAlt: "Pelatihan Petugas Damkar Kelas A membahas analisis risiko, desain keselamatan kebakaran, pengendalian asap, audit, dan evaluasi proteksi."
@@ -44,5 +50,8 @@ participantRequirements:
   - "Persyaratan Ahli K3 Spesialis mencakup sehat, pendidikan minimal D3 teknik, masa kerja minimal 5 tahun, kursus Paket D sampai A, serta surat penunjukan dari Menteri atau pejabat yang ditunjuk."
   - "Siapkan identitas, ijazah atau bukti pengalaman, dokumen kesehatan, dan berkas administrasi sesuai daftar resmi penyelenggara."
   - "Konfirmasikan persyaratan pendaftaran, kurikulum, mekanisme evaluasi, dan dokumen akhir sebelum mengikuti program."
+
+
+
 
 ---

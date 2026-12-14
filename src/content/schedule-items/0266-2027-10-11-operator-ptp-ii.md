@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-10-11"
 endDate: "2027-10-14"
 note: "Kelas bersama II, I. Ujian II: Kamis, 14 Okt."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator PTP II"
+  text: "Jadwal Operator PTP II berlangsung 11–14 Oktober 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator PTP II"
 pubDate: "2026-01-01T00:07:09Z"
 updatedDate: "2026-01-01T00:07:10Z"
 imageAlt: "Peserta Operator PTP Kelas II mempelajari klasifikasi pesawat tenaga dan produksi, pengamanan mesin, dan pemeriksaan sebelum operasi."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Persyaratan operator kelas II menurut Permenaker Nomor 38 Tahun 2016 bergantung pada kategori dan pada pokoknya mencakup pendidikan minimal SLTP atau pengalaman paling sedikit 3 tahun di bidang terkait."
   - "Persyaratan lain mencakup sehat menurut keterangan dokter, usia paling rendah 21 tahun, dan memiliki Lisensi K3 sesuai kategori operator."
   - "Konfirmasikan kategori peralatan, pasal persyaratan, dokumen pengalaman, evaluasi, dan proses lisensi sebelum pendaftaran."
+
+
+
 ---

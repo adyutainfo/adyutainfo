@@ -45,6 +45,15 @@ participantRequirements:
   - "Pastikan peserta memahami potensi bahaya kekurangan atau kelebihan oksigen, gas mudah terbakar, dan gas beracun."
   - "Siapkan identitas dan dokumen administrasi serta kesehatan yang diminta penyelenggara."
   - "Konfirmasikan ketersediaan detektor gas, gas uji, perlengkapan sampling, APD, praktik, dan evaluasi sebelum kelas."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Deteksi Gas Ruang Terbatas"
+  text: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas berlangsung 10–12 Agustus 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas"
 pubDate: "2026-12-14T13:47:00Z"
 updatedDate: "2026-12-14T13:47:01Z"
+
+
+
 ---

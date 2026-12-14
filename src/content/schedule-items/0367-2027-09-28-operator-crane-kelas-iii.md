@@ -16,6 +16,12 @@ jp: "30"
 startDate: "2027-09-28"
 endDate: "2027-09-30"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Crane Kelas III"
+  text: "Jadwal Operator Crane Kelas III berlangsung 28–30 September 2027 pada bidang PAA dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Crane Kelas III"
 pubDate: "2026-01-01T00:10:31Z"
 updatedDate: "2026-01-01T00:10:32Z"
 imageAlt: "Peserta Operator Crane Kelas III mempelajari pemeriksaan harian, kapasitas unit, perangkat pengaman, dan komunikasi dengan rigger."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta menyiapkan identitas dan dokumen administrasi sesuai ketentuan penyelenggara."
   - "Persyaratan pendidikan, pengalaman, kesehatan, usia, sertifikat kompetensi, dan Lisensi K3 perlu diverifikasi untuk Operator Crane Kelas III."
   - "Peserta harus siap mengikuti teori dan praktik sesuai jenis crane yang ditetapkan serta menaati prosedur keselamatan."
+
+
+
 ---

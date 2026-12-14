@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-10-25"
 endDate: "2027-10-28"
 note: "Kelas bersama II, I. Ujian II: Kamis, 28 Okt."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Penggerak Mula II"
+  text: "Jadwal Operator Penggerak Mula II berlangsung 25–28 Oktober 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas II"
 pubDate: "2026-01-01T00:07:05Z"
 updatedDate: "2026-01-01T00:07:06Z"
 imageAlt: "Peserta Operator Penggerak Mula Kelas II mempelajari pemeriksaan praoperasi dan pengendalian mesin penggerak berkapasitas terbatas."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Pasal 114 ayat (1) Permenaker Nomor 38 Tahun 2016 mencantumkan pendidikan minimal SLTP atau pengalaman paling sedikit 3 tahun membantu pengoperasian di bidangnya."
   - "Peserta harus sehat menurut keterangan dokter, berumur paling rendah 21 tahun, dan memiliki Lisensi K3 untuk menjalankan kewenangan operator sesuai ketentuan."
   - "Persyaratan pendaftaran pembinaan dapat berbeda dari persyaratan lisensi; siapkan identitas, ijazah atau bukti pengalaman, surat keterangan sehat, dan dokumen yang diminta."
+
+
+
 ---

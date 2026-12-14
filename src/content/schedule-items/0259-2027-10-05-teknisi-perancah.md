@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-10-05"
 endDate: "2027-10-08"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi Perancah"
+  text: "Jadwal Teknisi Perancah berlangsung 5–8 Oktober 2027 pada bidang Ketinggian dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-01-01T00:06:55Z"
 updatedDate: "2026-01-01T00:06:56Z"
 imageAlt: "Pelatihan Teknisi Perancah membahas pemilihan material, persiapan lokasi, pemasangan, pemeriksaan, dan pembongkaran scaffolding."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta sebaiknya memiliki paparan atau pengalaman kerja terkait perancah agar dapat memahami penerapan materi di lapangan."
   - "Persyaratan pendidikan, usia, pengalaman formal, dan unit kompetensi mengikuti skema sertifikasi serta ketentuan penyelenggara atau LSP."
   - "Siapkan identitas dan dokumen administrasi yang diminta setelah persyaratan angkatan dikonfirmasi."
+
+
+
 ---

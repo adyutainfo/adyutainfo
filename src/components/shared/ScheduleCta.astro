@@ -1,0 +1,26 @@
+---
+interface Props {
+  cta: {
+    eyebrow?: string;
+    title: string;
+    text: string;
+    whatsappLabel: string;
+    trainingLabel: string;
+  };
+  whatsappHref: string;
+  trainingHref: string;
+}
+
+const { cta, whatsappHref, trainingHref } = Astro.props;
+---
+<aside class="editorial-inline-cta editorial-inline-cta--schedule">
+  <div>
+    {cta.eyebrow && <p class="catalog-overline">{cta.eyebrow}</p>}
+    <h3>{cta.title}</h3>
+    <p>{cta.text}</p>
+  </div>
+  <div class="editorial-inline-cta-actions">
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer">{cta.whatsappLabel} <span aria-hidden="true">↗</span></a>
+    <a class="editorial-inline-cta-secondary" href={trainingHref}>{cta.trainingLabel} <span aria-hidden="true">↗</span></a>
+  </div>
+</aside>

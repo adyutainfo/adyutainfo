@@ -48,6 +48,15 @@ participantRequirements:
   - "Pastikan kondisi kesehatan memadai untuk mengikuti pembelajaran dan evaluasi teori maupun praktik."
   - "Siapkan dokumen pengalaman kerja atau surat keterangan perusahaan apabila dipersyaratkan."
   - "Konfirmasikan persyaratan teknis dan ketentuan ujian kelas II kepada tim Adyuta."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas II"
+  text: "Jadwal Operator Boiler Kelas II berlangsung 11–14 Januari 2027 pada bidang PUBT dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas II"
 pubDate: "2026-12-14T11:16:47Z"
 updatedDate: "2026-12-14T11:16:48Z"
+
+
+
 ---

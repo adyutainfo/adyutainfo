@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan pengalaman atau penugasan yang berkaitan dengan K3, HSE, engineering, fasilitas, atau pengelolaan proteksi kebakaran."
   - "Bawa bahan teknis untuk analisis atau studi kasus apabila diminta, seperti denah, data bahaya, dan dokumen sistem proteksi."
   - "Konfirmasikan persyaratan penunjukan dan dokumen lanjutan kepada pihak berwenang; kelulusan kursus tidak otomatis menerbitkan penunjukan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas A"
+  text: "Jadwal Petugas Damkar Kelas A berlangsung 1–11 Februari 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-12-14T11:50:04Z"
 updatedDate: "2026-12-14T11:51:04Z"
+
+
+
 ---

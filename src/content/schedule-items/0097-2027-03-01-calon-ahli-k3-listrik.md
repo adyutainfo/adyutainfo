@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan dapat mengikuti 12 hari efektif dan memperhatikan hari libur yang tercantum pada jadwal."
   - "Gunakan APD kelistrikan hanya sesuai arahan instruktur saat kegiatan praktik."
   - "Konfirmasikan persyaratan pendidikan, pengalaman, kesehatan, evaluasi, dan proses penunjukan kepada penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Listrik"
+  text: "Jadwal Calon Ahli K3 Listrik berlangsung 1–24 Maret 2027 pada bidang Listrik dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
 pubDate: "2026-12-14T11:50:06Z"
 updatedDate: "2026-12-14T11:51:06Z"
+
+
+
 ---

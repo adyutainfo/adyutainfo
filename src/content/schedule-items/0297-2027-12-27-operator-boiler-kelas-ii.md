@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-12-27"
 endDate: "2027-12-30"
 note: "Kelas bersama Kelas II, I. Ujian Kelas II: Kamis, 30 Des."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas II"
+  text: "Jadwal Operator Boiler Kelas II berlangsung 27–30 Desember 2027 pada bidang PUBT dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas II"
 pubDate: "2026-01-01T00:08:11Z"
 updatedDate: "2026-01-01T00:08:12Z"
 imageAlt: "Peserta Operator Boiler Kelas II mempelajari pengoperasian ketel uap dan pemeriksaan perlengkapan keselamatan."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas dan dokumen pendidikan atau bukti pengalaman membantu pelayanan serta pengoperasian pesawat uap."
   - "Persyaratan formal yang dirujuk mencakup usia minimal 19 tahun dan kondisi sehat untuk bekerja menurut keterangan dokter."
   - "Konfirmasikan sertifikat kompetensi, Lisensi K3, persyaratan kelas, serta dokumen administrasi sesuai ketentuan yang berlaku."
+
+
+
 ---

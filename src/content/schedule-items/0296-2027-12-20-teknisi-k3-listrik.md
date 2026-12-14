@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-12-20"
 endDate: "2027-12-29"
 note: "Libur cuti bersama Natal (24 Des) tidak dihitung."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Listrik"
+  text: "Jadwal Teknisi K3 Listrik berlangsung 20–29 Desember 2027 pada bidang Listrik dengan durasi 7 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-01-01T00:08:09Z"
 updatedDate: "2026-01-01T00:08:10Z"
 imageAlt: "Peserta Teknisi K3 Listrik mempelajari pemeriksaan instalasi dan prosedur kerja kelistrikan yang aman."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas, dokumen pendidikan atau kompetensi teknis, dan persyaratan administrasi dari penyelenggara."
   - "Pastikan pengalaman atau kualifikasi teknis sesuai ruang lingkup pekerjaan listrik yang akan dijalankan."
   - "Konfirmasikan persyaratan kesehatan, proses evaluasi, lisensi, dan dokumen akhir sesuai ketentuan yang berlaku."
+
+
+
 ---

@@ -45,6 +45,15 @@ participantRequirements:
   - "Siapkan bukti telah mengikuti kursus teknis tingkat Dasar I atau Paket D sebagai jenjang sebelumnya."
   - "Lengkapi identitas, bukti pendidikan, bukti kursus sebelumnya, dan dokumen administrasi sesuai permintaan penyelenggara."
   - "Pastikan peserta memahami struktur regu, prosedur evakuasi, penggunaan APD, serta agenda praktik dan evaluasi."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas C"
+  text: "Jadwal Petugas Damkar Kelas C berlangsung 2–9 Agustus 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-12-14T13:53:00Z"
 updatedDate: "2026-12-14T13:53:01Z"
+
+
+
 ---

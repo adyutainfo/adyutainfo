@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-10-04"
 endDate: "2027-10-11"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Senin, 11 Okt."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas C"
+  text: "Jadwal Petugas Damkar Kelas C berlangsung 4–11 Oktober 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-01-01T00:07:15Z"
 updatedDate: "2026-01-01T00:07:16Z"
 imageAlt: "Peserta Petugas Damkar Kelas C mempraktikkan kerja regu, evakuasi, pertolongan pertama, dan sistem proteksi kebakaran."
@@ -44,4 +50,7 @@ participantRequirements:
   - "KEP.186/MEN/1999 Pasal 8 ayat (2) mencantumkan persyaratan anggota Regu Penanggulangan Kebakaran berupa sehat jasmani dan rohani, usia minimal 25 dan maksimal 45 tahun, serta pendidikan minimal SLTA."
   - "Peserta perlu telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I dan Dasar II; bukti Paket D menjadi persyaratan jenjang sebelumnya."
   - "Siapkan identitas, bukti pendidikan, dokumen kesehatan, bukti kursus Paket D, dan dokumen lain yang diminta penyelenggara."
+
+
+
 ---

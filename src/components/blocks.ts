@@ -9,7 +9,6 @@ export const blockRegistry = {
   table: { component: 'BlockRenderer', group: 'information' },
   code: { component: 'BlockRenderer', group: 'reference' },
   cta: { component: 'BlockRenderer', group: 'conversion' },
-  scheduleCta: { component: 'BlockRenderer', group: 'conversion' },
   note: { component: 'BlockRenderer', group: 'information' },
   quote: { component: 'BlockRenderer', group: 'text' },
   steps: { component: 'BlockRenderer', group: 'learning' },

@@ -46,6 +46,15 @@ participantRequirements:
   - "Pelajari jenis perancah dan aktivitas kerja yang menjadi ruang lingkup pengawasan di tempat kerja."
   - "Konfirmasikan agenda, lokasi praktik, dokumen teknis, perlengkapan, dan APD kepada penyelenggara."
   - "Pastikan memahami prosedur penghentian pekerjaan dan pelaporan kondisi perancah yang tidak aman."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 19–26 Juli 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-12-14T13:12:00Z"
 updatedDate: "2026-12-14T13:12:01Z"
+
+
+
 ---

@@ -46,6 +46,15 @@ participantRequirements:
   - "Sampaikan latar belakang pekerjaan dan pengalaman kelistrikan calon peserta untuk pemeriksaan kesesuaian."
   - "Pastikan kurikulum, praktik lapangan, evaluasi, mekanisme penunjukan, dan dokumen akhir dijelaskan sebelum pendaftaran."
   - "Bedakan fungsi Ahli K3 bidang Listrik dari Teknisi K3 Listrik karena keduanya memiliki peran dan kewenangan yang berbeda."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Listrik"
+  text: "Jadwal Calon Ahli K3 Listrik berlangsung 9–25 Agustus 2027 pada bidang Listrik dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
 pubDate: "2026-12-14T13:35:00Z"
 updatedDate: "2026-12-14T13:35:01Z"
+
+
+
 ---

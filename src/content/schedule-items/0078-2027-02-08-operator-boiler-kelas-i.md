@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan bukti pengalaman minimal 2 tahun membantu pelayanan dan pengoperasian pesawat uap atau pendidikan minimal SLTA/sederajat sesuai jalur persyaratan yang berlaku."
   - "Persyaratan formal juga mencakup Sertifikat Kompetensi Kerja sesuai bidang dan Lisensi K3 Operator Pesawat Uap kelas I; verifikasi proses dan dokumen yang diterima kepada penyelenggara serta instansi berwenang."
   - "Perhatikan kelas bersama tingkat II dan I serta ujian Kelas I pada Jumat, 12 Februari 2027."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas I"
+  text: "Jadwal Operator Boiler Kelas I berlangsung 8–12 Februari 2027 pada bidang PUBT dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas I"
 pubDate: "2026-12-14T13:00:12Z"
 updatedDate: "2026-12-14T13:00:13Z"
+
+
+
 ---

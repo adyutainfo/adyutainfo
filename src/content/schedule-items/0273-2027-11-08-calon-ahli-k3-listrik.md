@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-08"
 endDate: "2027-11-23"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Listrik"
+  text: "Jadwal Calon Ahli K3 Listrik berlangsung 8–23 November 2027 pada bidang Listrik dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
 pubDate: "2026-01-01T00:07:23Z"
 updatedDate: "2026-01-01T00:07:24Z"
 imageAlt: "Peserta Calon Ahli K3 Listrik mempelajari materi, pengendalian risiko, dan praktik keselamatan sesuai program pelatihan."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Periksa persyaratan pendidikan, pengalaman, dan dokumen sesuai skema pembinaan serta ketentuan penunjukan yang berlaku."
   - "Siapkan identitas, ijazah, riwayat hidup, dan dokumen pengalaman atau penugasan yang diminta penyelenggara."
   - "Kewenangan formal dan pekerjaan teknis kelistrikan mengikuti persyaratan kompetensi serta penugasan tersendiri."
+
+
+
 ---

@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan ruang lingkup Petugas Damkar Kelas C sesuai dengan pekerjaan serta penugasan di tempat kerja."
   - "Pahami bahaya utama pada bidang Kebakaran dan ikuti prosedur keselamatan selama kegiatan."
   - "Ikuti pembelajaran, praktik, dan evaluasi sesuai arahan instruktur."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas C"
+  text: "Jadwal Petugas Damkar Kelas C berlangsung 5–12 April 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-12-14T13:40:05Z"
 updatedDate: "2026-12-14T13:41:05Z"
+
+
+
 ---

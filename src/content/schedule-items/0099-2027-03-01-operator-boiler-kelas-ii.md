@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan informasi pengalaman membantu pelayanan atau pengoperasian pesawat uap jika tersedia."
   - "Pastikan jenis dan kapasitas boiler yang menjadi kebutuhan pekerjaan sesuai kualifikasi Kelas II."
   - "Perhatikan jadwal kelas gabungan dan ujian Operator Boiler Kelas II pada 4 Maret 2027."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas II"
+  text: "Jadwal Operator Boiler Kelas II berlangsung 1–4 Maret 2027 pada bidang PUBT dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas II"
 pubDate: "2026-12-14T11:50:08Z"
 updatedDate: "2026-12-14T11:51:08Z"
+
+
+
 ---

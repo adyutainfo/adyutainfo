@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-28"
 endDate: "2027-09-30"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Ruang Terbatas (CSE)"
+  text: "Jadwal Teknisi K3 Ruang Terbatas (CSE) berlangsung 28–30 September 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-01-01T00:06:17Z"
 updatedDate: "2026-01-01T00:06:18Z"
 imageAlt: "Pelatihan Teknisi K3 Ruang Terbatas membahas identifikasi bahaya, izin masuk, isolasi energi, dan pekerjaan teknis."
@@ -44,5 +50,8 @@ participantRequirements:
   - "Persyaratan lisensi mencakup usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, serta sertifikat kompetensi sesuai jenis dan kualifikasi."
   - "Peserta perlu memahami pekerjaan teknis yang akan dilakukan dan mengikuti persyaratan unit kompetensi atau skema asesmen yang berlaku."
   - "Siapkan identitas, dokumen kesehatan, dan dokumen kompetensi atau administrasi lain sesuai ketentuan penyelenggara."
+
+
+
 
 ---

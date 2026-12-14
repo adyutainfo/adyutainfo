@@ -45,6 +45,15 @@ participantRequirements:
   - "Periksa persyaratan pendidikan, pengalaman, kesehatan, dan dokumen calon peserta berdasarkan ketentuan serta arahan penyelenggara yang berlaku."
   - "Siapkan identitas, ijazah, surat keterangan kerja atau penugasan, dan dokumen lain sesuai daftar resmi penyelenggara."
   - "Pastikan fasilitas praktik, alat ukur, perangkat isolasi energi, APD, instruktur, dan evaluasi tersedia serta dijelaskan sebelum kelas."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Listrik"
+  text: "Jadwal Teknisi K3 Listrik berlangsung 20–28 September 2027 pada bidang Listrik dengan durasi 7 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-12-14T13:58:00Z"
 updatedDate: "2026-12-14T13:58:01Z"
+
+
+
 ---

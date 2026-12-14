@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-12-21"
 endDate: "2027-12-23"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Ruang Terbatas (CSE)"
+  text: "Jadwal Teknisi K3 Ruang Terbatas (CSE) berlangsung 21–23 Desember 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-01-01T00:08:29Z"
 updatedDate: "2026-01-01T00:08:30Z"
 imageAlt: "Teknisi K3 Ruang Terbatas memeriksa izin masuk, isolasi energi, ventilasi, dan kondisi kerja."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas dan dokumen administrasi yang diminta penyelenggara."
   - "Persiapkan surat keterangan sehat serta dokumen kompetensi atau pendidikan sesuai persyaratan skema."
   - "Konfirmasikan unit kompetensi, lembaga asesmen, dokumen hasil pembinaan, dan jalur lisensi sebelum mendaftar."
+
+
+
 ---

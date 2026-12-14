@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-22"
 endDate: "2027-11-30"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Listrik"
+  text: "Jadwal Teknisi K3 Listrik berlangsung 22–30 November 2027 pada bidang Listrik dengan durasi 7 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-01-01T00:07:25Z"
 updatedDate: "2026-01-01T00:07:26Z"
 imageAlt: "Peserta Teknisi K3 Listrik mempelajari materi, pengendalian risiko, dan praktik keselamatan sesuai program pelatihan."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Persyaratan pendidikan, pengalaman, dan dokumen mengikuti skema serta ketentuan penyelenggara; mintalah daftar tertulis."
   - "Peserta perlu memiliki dasar pengetahuan kelistrikan sesuai persyaratan kelas dan mampu mengikuti pembelajaran teknis."
   - "Pekerjaan dan pengujian instalasi harus dilakukan personel berwenang dengan prosedur keselamatan yang berlaku."
+
+
+
 ---

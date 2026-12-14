@@ -16,6 +16,12 @@ jp: "30"
 startDate: "2027-01-26"
 endDate: "2027-01-28"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Juru Ikat (Rigger)"
+  text: "Jadwal Juru Ikat (Rigger) berlangsung 26–28 Januari 2027 pada bidang PAA dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Juru Ikat (Rigger)"
 pubDate: "2026-01-01T00:08:53Z"
 updatedDate: "2026-01-01T00:08:54Z"
 imageAlt: "Peserta Juru Ikat Rigger mempelajari pemilihan sling, pemeriksaan alat bantu angkat, dan komunikasi aman dalam pekerjaan lifting."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta dipersiapkan atau ditugaskan perusahaan untuk melakukan pengikatan muatan atau mendukung pengaturan operasi pesawat angkat."
   - "Pasal 157 Permenaker Nomor 8 Tahun 2020 memuat persyaratan Juru Ikat, antara lain pendidikan minimal SMA, pengalaman minimal satu tahun, sehat, usia minimal 19 tahun, sertifikat kompetensi, dan Lisensi K3."
   - "Persyaratan formal operator/Juru Ikat tidak otomatis sama dengan syarat pendaftaran pembinaan; verifikasi dokumen dan tahapan lisensi kepada penyelenggara."
+
+
+
 ---

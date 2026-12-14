@@ -44,6 +44,15 @@ participantRequirements:
   - "Pastikan kondisi kesehatan memadai untuk mengikuti pembelajaran dan kegiatan praktik lapangan."
   - "Konfirmasikan persyaratan usia dan kesehatan kepada penyelenggara karena terdapat perbedaan informasi antar dokumen program yang menjadi rujukan."
   - "Bawa alat tulis dan perlengkapan kerja yang diinformasikan penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 18–25 Januari 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-12-14T12:00:00Z"
 updatedDate: "2026-12-14T12:00:01Z"
+
+
+
 ---

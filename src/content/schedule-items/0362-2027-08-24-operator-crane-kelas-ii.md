@@ -16,6 +16,12 @@ jp: "40"
 startDate: "2027-08-24"
 endDate: "2027-08-27"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Crane Kelas II"
+  text: "Jadwal Operator Crane Kelas II berlangsung 24–27 Agustus 2027 pada bidang PAA dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Crane Kelas II"
 pubDate: "2026-01-01T00:10:21Z"
 updatedDate: "2026-01-01T00:10:22Z"
 imageAlt: "Peserta Operator Crane Kelas II mempelajari load chart, konfigurasi crane, pemeriksaan perangkat keselamatan, dan koordinasi lifting."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta menyiapkan identitas dan dokumen administrasi sesuai daftar yang diberikan penyelenggara."
   - "Persyaratan pendidikan, pengalaman, kesehatan, usia, sertifikat kompetensi, dan Lisensi K3 perlu diverifikasi sesuai ketentuan untuk kelas serta jenis crane terkait."
   - "Peserta harus siap mengikuti pembelajaran teori dan praktik serta mematuhi instruksi keselamatan di area pengangkatan."
+
+
+
 ---

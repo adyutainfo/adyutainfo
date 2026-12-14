@@ -45,6 +45,15 @@ participantRequirements:
   - "Siapkan ijazah, bukti pengalaman kerja, identitas, dan dokumen kesehatan sesuai ketentuan program serta penyelenggara."
   - "Pastikan peserta memahami dasar membaca gambar kerja, inspeksi komponen, stabilitas, dan kapasitas struktur perancah."
   - "Konfirmasikan persyaratan usia, pengalaman, jam pelajaran, porsi praktik, asesmen, dan dokumen akhir untuk angkatan ini."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 9–16 Agustus 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-12-14T13:44:00Z"
 updatedDate: "2026-12-14T13:44:01Z"
+
+
+
 ---

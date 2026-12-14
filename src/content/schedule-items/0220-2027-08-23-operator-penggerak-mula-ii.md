@@ -45,6 +45,15 @@ participantRequirements:
   - "Peserta perlu memahami jenis serta kapasitas motor bakar atau turbin yang akan dioperasikan di tempat kerja."
   - "Siapkan identitas, bukti pendidikan atau pengalaman, dan dokumen administrasi yang diminta penyelenggara."
   - "Konfirmasikan unit praktik, prosedur pemeriksaan praoperasi, APD, agenda evaluasi, dan proses dokumen akhir."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Penggerak Mula II"
+  text: "Jadwal Operator Penggerak Mula II berlangsung 23–26 Agustus 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas II"
 pubDate: "2026-12-14T13:48:00Z"
 updatedDate: "2026-12-14T13:48:01Z"
+
+
+
 ---

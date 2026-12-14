@@ -46,6 +46,15 @@ participantRequirements:
   - "Pelajari dasar pemeriksaan praoperasi, sistem pengaman, dan prosedur penghentian aman sesuai peralatan yang digunakan."
   - "Gunakan APD yang ditetapkan untuk kegiatan teori maupun praktik."
   - "Perhatikan pembagian kelas dan ujian Kelas II yang tercatat pada 25 Februari 2027."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Penggerak Mula II"
+  text: "Jadwal Operator Penggerak Mula II berlangsung 22–25 Februari 2027 pada bidang PTP dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas II"
 pubDate: "2026-12-14T11:42:07Z"
 updatedDate: "2026-12-14T11:43:07Z"
+
+
+
 ---

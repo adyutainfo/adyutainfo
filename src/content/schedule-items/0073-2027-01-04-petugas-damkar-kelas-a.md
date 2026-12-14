@@ -49,14 +49,17 @@ participantRequirements:
 contentBlocks:
   - type: "paragraph"
     text: "Jadwal ini cocok untuk peserta yang ingin mempersiapkan kompetensi penanggulangan kebakaran secara terarah. Tinjau detail program dan konfirmasikan kesiapan kelas sebelum mengirimkan data peserta."
-  - type: "scheduleCta"
-    eyebrow: "LANGKAH BERIKUTNYA"
-    title: "Siapkan keikutsertaan Anda untuk kelas Januari"
-    text: "Tanyakan ketersediaan, persyaratan administrasi, dan rincian pelaksanaan melalui WhatsApp, atau pelajari halaman program untuk memahami ruang lingkup pelatihannya."
-    whatsappLabel: "Tanya via WhatsApp"
-    trainingLabel: "Lihat halaman training"
   - type: "paragraph"
     text: "Setelah kebutuhan program sesuai, tim Adyuta dapat membantu mengarahkan proses pendaftaran untuk jadwal Petugas Damkar Kelas A ini."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas A"
+  text: "Jadwal Petugas Damkar Kelas A berlangsung 4–14 Januari 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-12-14T13:00:02Z"
 updatedDate: "2026-12-14T13:00:03Z"
+
+
+
 ---

@@ -46,6 +46,15 @@ participantRequirements:
   - "Pahami fungsi detektor, batas sensor, alarm, bump test, kalibrasi, dan pencatatan hasil."
   - "Gunakan detektor dan gas uji sesuai prosedur serta arahan instruktur."
   - "Jangan menyimpulkan ruang aman hanya dari satu pembacaan; ikuti prosedur sampling dan pemantauan yang berlaku."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Deteksi Gas Ruang Terbatas"
+  text: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas berlangsung 16–18 Maret 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas"
 pubDate: "2026-12-14T12:20:09Z"
 updatedDate: "2026-12-14T12:21:09Z"
+
+
+
 ---

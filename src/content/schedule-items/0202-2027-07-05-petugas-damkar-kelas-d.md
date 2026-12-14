@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan peserta merupakan tenaga kerja yang ditunjuk atau dipersiapkan perusahaan untuk tugas Petugas Peran Kebakaran."
   - "Pelajari prosedur alarm, pelaporan, evakuasi, dan tanggap darurat yang berlaku di tempat kerja."
   - "Konfirmasikan jadwal praktik APAR/hidran, lokasi latihan, APD, instruktur, dan evaluasi."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas D"
+  text: "Jadwal Petugas Damkar Kelas D berlangsung 5–7 Juli 2027 pada bidang Kebakaran dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas D"
 pubDate: "2026-12-14T13:30:21Z"
 updatedDate: "2026-12-14T13:30:22Z"
+
+
+
 ---

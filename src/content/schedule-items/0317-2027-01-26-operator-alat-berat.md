@@ -16,6 +16,12 @@ jp: "40"
 startDate: "2027-01-26"
 endDate: "2027-01-29"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Alat Berat"
+  text: "Jadwal Operator Alat Berat berlangsung 26–29 Januari 2027 pada bidang PAA dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Alat Berat"
 pubDate: "2026-01-01T00:08:51Z"
 updatedDate: "2026-01-01T00:08:52Z"
 imageAlt: "Peserta Operator Alat Berat mempelajari pemeriksaan unit, pengendalian area kerja, dan pengoperasian alat berat secara aman."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Peserta merupakan calon operator atau operator aktif yang membutuhkan pembinaan sesuai jenis unit alat berat yang ditetapkan."
   - "Persyaratan operator alat berat harus diperiksa berdasarkan jenis peralatan dan Pasal 155 Permenaker Nomor 8 Tahun 2020; ketentuan dapat berbeda menurut klasifikasi alat dan sektor kerja."
   - "Siapkan dokumen identitas, pendidikan, pengalaman, kesehatan, dan administrasi sesuai skema pembinaan atau sertifikasi yang dikonfirmasi penyelenggara."
+
+
+
 ---

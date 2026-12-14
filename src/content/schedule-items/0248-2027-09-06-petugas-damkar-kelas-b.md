@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-06"
 endDate: "2027-09-14"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas B: Selasa, 14 Sep."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas B"
+  text: "Jadwal Petugas Damkar Kelas B berlangsung 6–14 September 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas B"
 pubDate: "2026-01-01T00:06:33Z"
 updatedDate: "2026-01-01T00:06:34Z"
 imageAlt: "Pelatihan Petugas Damkar Kelas B membahas koordinasi unit penanggulangan kebakaran, inspeksi, perencanaan proteksi, dan tanggap darurat."
@@ -44,5 +50,8 @@ participantRequirements:
   - "Persyaratan Koordinator Unit mencakup sehat, pendidikan minimal SLTA, masa kerja minimal 5 tahun pada perusahaan, dan telah mengikuti Paket D, Paket C, serta Paket B."
   - "Siapkan identitas, ijazah atau bukti pengalaman, dokumen kesehatan, dan berkas administrasi sesuai daftar resmi penyelenggara."
   - "Konfirmasikan persyaratan pendaftaran, kurikulum, mekanisme evaluasi, dan dokumen akhir sebelum mengikuti program."
+
+
+
 
 ---

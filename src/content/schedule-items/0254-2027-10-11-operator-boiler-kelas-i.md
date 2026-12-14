@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-10-11"
 endDate: "2027-10-15"
 note: "Kelas bersama Kelas II, I. Ujian Kelas I: Jumat, 15 Okt."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas I"
+  text: "Jadwal Operator Boiler Kelas I berlangsung 11–15 Oktober 2027 pada bidang PUBT dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas I"
 pubDate: "2026-01-01T00:06:45Z"
 updatedDate: "2026-01-01T00:06:46Z"
 imageAlt: "Pelatihan Operator Boiler Kelas I membahas pengoperasian ketel uap berkapasitas besar, pengendalian tekanan, dan sistem keselamatan."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Persyaratan formal kelas I mencakup usia minimal 20 tahun, sehat untuk bekerja menurut keterangan dokter, serta pengalaman minimal dua tahun membantu pengoperasian pesawat uap atau pendidikan minimal SLTA/sederajat."
   - "Persyaratan juga mencakup Sertifikat Kompetensi Kerja sesuai bidang dan Lisensi K3 Operator Pesawat Uap kelas I."
   - "Siapkan identitas, ijazah atau bukti pengalaman, surat keterangan sehat, serta dokumen lain sesuai daftar resmi penyelenggara."
+
+
+
 ---

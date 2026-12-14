@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan dapat mengikuti 7 hari efektif dengan memperhatikan hari libur yang dicantumkan."
   - "Bawa perlengkapan praktik hanya sesuai instruksi penyelenggara dan gunakan APD yang ditentukan."
   - "Pahami bahwa pekerjaan instalasi memerlukan isolasi energi, verifikasi bebas tegangan, izin kerja, dan pengawasan sesuai prosedur."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Listrik"
+  text: "Jadwal Teknisi K3 Listrik berlangsung 1–17 Maret 2027 pada bidang Listrik dengan durasi 7 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-12-14T11:50:07Z"
 updatedDate: "2026-12-14T11:51:07Z"
+
+
+
 ---

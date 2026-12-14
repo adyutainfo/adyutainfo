@@ -46,6 +46,15 @@ participantRequirements:
   - "Sampaikan pengalaman di bidang kelistrikan agar kesesuaian materi teknis dapat ditinjau."
   - "Pastikan agenda praktik, alat ukur, perlengkapan kerja, APD, dan evaluasi telah dikonfirmasi."
   - "Pastikan mekanisme lisensi dan batas kewenangan Teknisi K3 Listrik dijelaskan serta tidak disamakan dengan fungsi Ahli K3 bidang Listrik."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Listrik"
+  text: "Jadwal Teknisi K3 Listrik berlangsung 23–31 Agustus 2027 pada bidang Listrik dengan durasi 7 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-12-14T13:36:00Z"
 updatedDate: "2026-12-14T13:36:01Z"
+
+
+
 ---

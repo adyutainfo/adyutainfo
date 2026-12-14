@@ -46,6 +46,15 @@ participantRequirements:
   - "Pahami gambar kerja, kapasitas struktur, fondasi, bracing, tie, platform, dan akses sebagai unsur pemeriksaan."
   - "Gunakan APD sesuai ketentuan lokasi praktik dan ikuti instruksi instruktur."
   - "Siapkan perangkat pencatatan atau dokumen inspeksi apabila diminta untuk latihan dan evaluasi."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 22–31 Maret 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-12-14T12:20:06Z"
 updatedDate: "2026-12-14T12:21:06Z"
+
+
+
 ---

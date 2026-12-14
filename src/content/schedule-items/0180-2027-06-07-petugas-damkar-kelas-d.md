@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan kondisi kesehatan sesuai tuntutan pembelajaran dan kegiatan praktik yang dijadwalkan."
   - "Konfirmasikan lokasi, agenda, perlengkapan, APD, serta ketentuan evaluasi sebelum kegiatan dimulai."
   - "Patuhi instruksi keselamatan, prosedur tempat pelatihan, dan batas kewenangan selama kegiatan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas D"
+  text: "Jadwal Petugas Damkar Kelas D berlangsung 7–9 Juni 2027 pada bidang Kebakaran dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas D"
 pubDate: "2026-12-14T15:08:01Z"
 updatedDate: "2026-12-14T15:08:02Z"
+
+
+
 ---

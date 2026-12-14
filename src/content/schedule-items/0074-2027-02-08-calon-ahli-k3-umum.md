@@ -46,6 +46,15 @@ participantRequirements:
   - "Persyaratan pendidikan dan pengalaman untuk penunjukan Ahli K3 harus diperiksa berdasarkan ketentuan yang berlaku; persyaratan penunjukan tidak selalu sama dengan persyaratan pendaftaran kelas."
   - "Pastikan perusahaan memahami tahapan pembinaan, evaluasi, pengusulan, dan penunjukan setelah pelatihan."
   - "Konfirmasikan jadwal sesi, agenda praktik lapangan, evaluasi, dan dokumen akhir untuk angkatan 8–23 Februari 2027."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Umum"
+  text: "Jadwal Calon Ahli K3 Umum berlangsung 8–23 Februari 2027 pada bidang Umum dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-12-14T13:00:04Z"
 updatedDate: "2026-12-14T13:00:05Z"
+
+
+
 ---

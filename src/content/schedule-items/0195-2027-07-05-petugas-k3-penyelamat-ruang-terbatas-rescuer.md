@@ -46,6 +46,15 @@ participantRequirements:
   - "Pelajari prosedur izin masuk, isolasi energi, pengujian atmosfer, dan rencana penyelamatan di tempat kerja."
   - "Konfirmasikan skenario latihan, alat bantu pernapasan bila digunakan, peralatan komunikasi, APD, dan pengawasan instruktur."
   - "Ikuti latihan hanya sesuai arahan instruktur dan jangan memasuki ruang terbatas tanpa izin serta pengendalian yang sah."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+  text: "Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) berlangsung 5–9 Juli 2027 pada bidang Ruang Terbatas dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
 pubDate: "2026-12-14T13:13:00Z"
 updatedDate: "2026-12-14T13:13:01Z"
+
+
+
 ---

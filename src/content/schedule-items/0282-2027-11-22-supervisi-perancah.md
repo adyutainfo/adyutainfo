@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-22"
 endDate: "2027-11-29"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Supervisi Perancah"
+  text: "Jadwal Supervisi Perancah berlangsung 22–29 November 2027 pada bidang Ketinggian dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-01-01T00:07:41Z"
 updatedDate: "2026-01-01T00:07:42Z"
 imageAlt: "Peserta Supervisi Perancah mengikuti pembelajaran dan praktik keselamatan sesuai ruang lingkup program."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Siapkan identitas, ijazah, bukti pengalaman kerja, dan dokumen kesehatan sesuai ketentuan penyelenggara."
   - "Dokumen program rujukan mencantumkan pendidikan minimal SMA/SMK dan pengalaman minimal 3 tahun; pastikan persyaratan angkatan terbaru secara tertulis."
   - "Persyaratan asesmen atau sertifikasi dapat berbeda dari administrasi kelas dan perlu dikonfirmasi kepada penyelenggara."
+
+
+
 ---

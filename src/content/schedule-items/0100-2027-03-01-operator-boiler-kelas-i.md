@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan informasi pengalaman pengoperasian atau pemeliharaan pesawat uap dan jenis boiler yang relevan."
   - "Pastikan kebutuhan pekerjaan sesuai klasifikasi kapasitas ketel uap untuk Kelas I."
   - "Perhatikan kelas gabungan dan ujian Operator Boiler Kelas I pada 5 Maret 2027."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas I"
+  text: "Jadwal Operator Boiler Kelas I berlangsung 1–5 Maret 2027 pada bidang PUBT dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas I"
 pubDate: "2026-12-14T11:50:09Z"
 updatedDate: "2026-12-14T11:51:09Z"
+
+
+
 ---

@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan kapasitas serta jenis motor bakar atau turbin sesuai ruang lingkup Kelas I."
   - "Gunakan APD dan ikuti prosedur pemeriksaan praoperasi serta pengendalian energi."
   - "Pahami kewajiban pengawasan, pelaporan gangguan, dan batas kewenangan operator."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Penggerak Mula I"
+  text: "Jadwal Operator Penggerak Mula I berlangsung 1–5 Maret 2027 pada bidang PTP dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas I"
 pubDate: "2026-12-14T12:20:11Z"
 updatedDate: "2026-12-14T12:21:11Z"
+
+
+
 ---

@@ -46,6 +46,15 @@ participantRequirements:
   - "Siapkan bukti telah mengikuti kursus teknis Paket D (Dasar I) dan Paket C (Dasar II) sebelum Paket B; Paket B tidak menggantikan dua jenjang tersebut."
   - "Bedakan persyaratan mengikuti kelas dari persyaratan formal penunjukan Koordinator Unit. Konfirmasikan dokumen verifikasi dan mekanisme angkatan kepada penyelenggara."
   - "Perhatikan catatan kelas bersama Paket D, C, B, dan A serta ujian Kelas B pada Rabu, 13 Januari 2027. Libur 5 Januari tidak dihitung."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas B"
+  text: "Jadwal Petugas Damkar Kelas B berlangsung 4–13 Januari 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas B"
 pubDate: "2026-12-14T13:00:00Z"
 updatedDate: "2026-12-14T13:00:01Z"
+
+
+
 ---

@@ -45,6 +45,15 @@ participantRequirements:
   - "Siapkan identitas dan dokumen pendidikan atau pengalaman sesuai ketentuan penyelenggara."
   - "Gunakan APD yang sesuai untuk praktik perancah dan ikuti pengarahan keselamatan sebelum memasuki area latihan."
   - "Pastikan gambar kerja, spesifikasi komponen, perkakas, area praktik, dan metode evaluasi dijelaskan sebelum pelatihan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi Perancah"
+  text: "Jadwal Teknisi Perancah berlangsung 10–13 Agustus 2027 pada bidang Ketinggian dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-12-14T13:43:00Z"
 updatedDate: "2026-12-14T13:43:01Z"
+
+
+
 ---

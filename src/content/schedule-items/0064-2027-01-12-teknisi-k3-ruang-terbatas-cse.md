@@ -44,6 +44,15 @@ participantRequirements:
   - "Siapkan dokumen penugasan atau surat pengantar perusahaan apabila dipersyaratkan."
   - "Pahami bahwa pekerjaan ruang terbatas memerlukan izin kerja, pengujian atmosfer, pengawasan, komunikasi, dan rencana penyelamatan."
   - "Konfirmasikan persyaratan pendidikan, pengalaman, dan dokumen kesehatan kepada penyelenggara sebelum mendaftar."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Ruang Terbatas (CSE)"
+  text: "Jadwal Teknisi K3 Ruang Terbatas (CSE) berlangsung 12–14 Januari 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-12-14T12:00:04Z"
 updatedDate: "2026-12-14T12:00:05Z"
+
+
+
 ---

@@ -4,10 +4,9 @@ import { hasBlockRenderer } from '../blocks';
 
 interface Props {
   block: ContentBlock;
-  scheduleCtaLinks?: { whatsappHref: string; trainingHref: string };
 }
 
-const { block, scheduleCtaLinks } = Astro.props;
+const { block } = Astro.props;
 const registered = hasBlockRenderer(block.type);
 const slugify = (value: string) => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const headingId = block.type === 'heading' ? slugify(block.text) : '';
@@ -25,7 +24,6 @@ const headingId = block.type === 'heading' ? slugify(block.text) : '';
   {block.type === 'table' && <div class="editorial-table-wrap"><table><thead><tr>{block.headers.map((cell) => <th scope="col">{cell}</th>)}</tr></thead><tbody>{block.rows.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody></table></div>}
   {block.type === 'code' && <pre><code>{block.text}</code></pre>}
   {block.type === 'cta' && <aside class="editorial-inline-cta"><div>{block.eyebrow && <p class="catalog-overline">{block.eyebrow}</p>}<h3>{block.title}</h3><p>{block.text}</p></div><a href={block.href}>{block.buttonLabel} <span aria-hidden="true">↗</span></a></aside>}
-  {block.type === 'scheduleCta' && <aside class="editorial-inline-cta editorial-inline-cta--schedule"><div>{block.eyebrow && <p class="catalog-overline">{block.eyebrow}</p>}<h3>{block.title}</h3><p>{block.text}</p></div>{scheduleCtaLinks && <div class="editorial-inline-cta-actions"><a href={scheduleCtaLinks.whatsappHref} target="_blank" rel="noopener noreferrer">{block.whatsappLabel} <span aria-hidden="true">↗</span></a><a class="editorial-inline-cta-secondary" href={scheduleCtaLinks.trainingHref}>{block.trainingLabel} <span aria-hidden="true">↗</span></a></div>}</aside>}
   {block.type === 'note' && <aside class:list={['editorial-note', `editorial-note--${block.variant}`]} role="note">{block.title && <strong>{block.title}</strong>}<p>{block.text}</p></aside>}
   {block.type === 'quote' && <blockquote class="editorial-quote"><p>{block.text}</p>{block.attribution && <cite>{block.attribution}</cite>}</blockquote>}
   {block.type === 'steps' && <section class="editorial-steps">{block.title && <h3>{block.title}</h3>}<ol>{block.items.map((item) => <li><h4>{item.title}</h4><p>{item.text}</p></li>)}</ol></section>}

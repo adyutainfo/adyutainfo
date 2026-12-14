@@ -45,6 +45,15 @@ participantRequirements:
   - "Siapkan bukti telah mengikuti Paket D dan Paket C serta dokumen pendidikan dan pengalaman kerja yang dipersyaratkan."
   - "Pastikan perusahaan mempersiapkan peserta untuk fungsi koordinasi Unit Penanggulangan Kebakaran."
   - "Konfirmasikan agenda pembelajaran, praktik atau kunjungan, tugas perencanaan, evaluasi, dan dokumen akhir kepada penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas B"
+  text: "Jadwal Petugas Damkar Kelas B berlangsung 2–10 Agustus 2027 pada bidang Kebakaran dengan durasi 6 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas B"
 pubDate: "2026-12-14T13:54:00Z"
 updatedDate: "2026-12-14T13:54:01Z"
+
+
+
 ---

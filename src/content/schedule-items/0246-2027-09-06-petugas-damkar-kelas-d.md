@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-06"
 endDate: "2027-09-08"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas D: Rabu, 8 Sep."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas Damkar Kelas D"
+  text: "Jadwal Petugas Damkar Kelas D berlangsung 6–8 September 2027 pada bidang Kebakaran dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas D"
 pubDate: "2026-01-01T00:06:29Z"
 updatedDate: "2026-01-01T00:06:30Z"
 imageAlt: "Peserta pelatihan Petugas Damkar Kelas D berlatih pencegahan kebakaran dan pemadaman awal menggunakan APAR dan hidran."
@@ -44,5 +50,8 @@ participantRequirements:
   - "KEP.186/MEN/1999 mencantumkan persyaratan Petugas Peran Kebakaran berupa sehat jasmani dan rohani serta pendidikan minimal SLTP."
   - "Siapkan identitas, ijazah atau bukti pengalaman, dokumen kesehatan, dan berkas administrasi sesuai daftar resmi penyelenggara."
   - "Konfirmasikan persyaratan pendaftaran, kurikulum, mekanisme evaluasi, dan dokumen akhir sebelum mengikuti program."
+
+
+
 
 ---

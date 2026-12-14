@@ -46,6 +46,15 @@ participantRequirements:
   - "Pelajari prosedur izin masuk, isolasi energi, komunikasi, dan pengendalian bahaya yang berlaku di tempat kerja Anda."
   - "Gunakan APD dan perlengkapan pengujian atau pemantauan hanya sesuai instruksi dan prosedur praktik."
   - "Pastikan memahami pembagian peran pekerja masuk, standby person, penanggung jawab area, dan tim tanggap darurat."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Ruang Terbatas (CSE)"
+  text: "Jadwal Teknisi K3 Ruang Terbatas (CSE) berlangsung 2–4 Februari 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-12-14T11:42:05Z"
 updatedDate: "2026-12-14T11:43:05Z"
+
+
+
 ---

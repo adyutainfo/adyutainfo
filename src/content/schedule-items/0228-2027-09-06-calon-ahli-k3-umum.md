@@ -45,6 +45,15 @@ participantRequirements:
   - "Siapkan identitas, ijazah, riwayat hidup, keterangan pengalaman kerja, serta dokumen lain setelah memperoleh daftar persyaratan resmi."
   - "Pastikan perusahaan memahami proses pembinaan, evaluasi, pengusulan, dan penunjukan setelah pelatihan."
   - "Konfirmasikan jadwal praktik lapangan, seminar, evaluasi, kehadiran, dan dokumen akhir kepada penyelenggara."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Umum"
+  text: "Jadwal Calon Ahli K3 Umum berlangsung 6–21 September 2027 pada bidang Umum dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-12-14T13:56:00Z"
 updatedDate: "2026-12-14T13:56:01Z"
+
+
+
 ---

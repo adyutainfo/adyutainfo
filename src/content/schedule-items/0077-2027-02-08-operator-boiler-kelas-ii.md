@@ -46,6 +46,15 @@ participantRequirements:
   - "Persyaratan pengalaman paling singkat 1 tahun membantu pelayanan dan pengoperasian pesawat uap atau pendidikan minimal SLTP/sederajat perlu diperiksa sesuai ketentuan tersebut."
   - "Bedakan persyaratan mengikuti kelas dari persyaratan sertifikat kompetensi dan Lisensi K3. Verifikasi jalur pemenuhan persyaratan lisensi kepada penyelenggara dan instansi berwenang."
   - "Perhatikan kelas bersama tingkat II dan I serta ujian Kelas II pada Kamis, 11 Februari 2027."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Operator Boiler Kelas II"
+  text: "Jadwal Operator Boiler Kelas II berlangsung 8–11 Februari 2027 pada bidang PUBT dengan durasi 4 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas II"
 pubDate: "2026-12-14T13:00:10Z"
 updatedDate: "2026-12-14T13:00:11Z"
+
+
+
 ---

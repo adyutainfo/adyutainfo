@@ -46,6 +46,15 @@ participantRequirements:
   - "Pastikan kondisi kesehatan sesuai tuntutan pembelajaran dan kegiatan praktik yang dijadwalkan."
   - "Konfirmasikan lokasi, perlengkapan, APD, serta ketentuan evaluasi sebelum kegiatan dimulai."
   - "Patuhi instruksi keselamatan, prosedur tempat pelatihan, dan batas kewenangan selama kegiatan."
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Teknisi K3 Ruang Terbatas (CSE)"
+  text: "Jadwal Teknisi K3 Ruang Terbatas (CSE) berlangsung 25–27 Mei 2027 pada bidang Ruang Terbatas dengan durasi 3 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-12-14T14:10:01Z"
 updatedDate: "2026-12-14T14:10:02Z"
+
+
+
 ---

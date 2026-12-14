@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-09-20"
 endDate: "2027-09-24"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+  text: "Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) berlangsung 20–24 September 2027 pada bidang Ruang Terbatas dengan durasi 5 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
 pubDate: "2026-01-01T00:06:15Z"
 updatedDate: "2026-01-01T00:06:16Z"
 imageAlt: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas membahas rencana darurat, koordinasi tim, dan kesiapan peralatan penyelamatan."
@@ -44,5 +50,8 @@ participantRequirements:
   - "Peserta merupakan pekerja yang ditunjuk atau dipersiapkan untuk fungsi penyelamatan ruang terbatas."
   - "Persyaratan lisensi mencakup usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, dan dokumen kompetensi sesuai ketentuan."
   - "Siapkan identitas dan dokumen administrasi; persyaratan tambahan mengikuti pedoman pembinaan dan ketentuan penyelenggara."
+
+
+
 
 ---

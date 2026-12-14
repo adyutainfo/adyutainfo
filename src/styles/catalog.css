@@ -68,6 +68,10 @@
 .program-card-meta{margin:12px 0 20px;color:#657285;font-size:11px;line-height:1.7}
 .catalog-card-link{display:inline-flex;align-items:center;gap:10px;margin-top:auto;color:#c45d0d;font-size:11px;font-weight:850;text-decoration:none}
 .schedule-list{display:grid;gap:12px}
+.schedule-related-section{border-top:1px solid #e8edf0}
+.schedule-next-section{background:#fffaf5}
+.schedule-other-section{background:#f7f9f9}
+.schedule-related-list{max-width:980px}
 .schedule-card{display:grid;grid-template-columns:78px minmax(0,1fr) auto;align-items:center;gap:22px;padding:20px;border:1px solid #e5eaf0;border-radius:9px;background:var(--surface-elevated);transition:box-shadow var(--motion-standard),transform var(--motion-standard),border-color var(--motion-standard)}
 .schedule-card:hover,.schedule-card:focus-within{transform:translateY(-2px);border-color:var(--brand-400);box-shadow:var(--shadow-soft)}
 .schedule-card-date{display:grid;justify-items:center;align-content:center;min-height:76px;border-radius:7px;background:#fff2e7;color:#a94e08}

@@ -16,6 +16,12 @@ jp: ""
 startDate: "2027-11-01"
 endDate: "2027-11-16"
 note: ""
+scheduleCta:
+  eyebrow: "PENDAFTARAN JADWAL"
+  title: "Siapkan keikutsertaan Calon Ahli K3 Umum"
+  text: "Jadwal Calon Ahli K3 Umum berlangsung 1–16 November 2027 pada bidang Umum dengan durasi 12 hari. Hubungi tim Adyuta untuk memastikan persyaratan, ketersediaan kelas, dan rincian pelaksanaan jadwal ini."
+  whatsappLabel: "Tanyakan jadwal ini"
+  trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-01-01T00:07:21Z"
 updatedDate: "2026-01-01T00:07:22Z"
 imageAlt: "Peserta Calon Ahli K3 Umum mempelajari materi, pengendalian risiko, dan praktik keselamatan sesuai program pelatihan."
@@ -44,4 +50,7 @@ participantRequirements:
   - "Persyaratan pendidikan dan pengalaman untuk penunjukan Ahli K3 mengacu pada ketentuan berlaku; periksa kesesuaian sebelum proses penunjukan."
   - "Pendaftaran kelas dan persyaratan penunjukan formal merupakan tahapan berbeda. Minta daftar dokumen resmi kepada penyelenggara."
   - "Siapkan identitas, ijazah, riwayat hidup, dan keterangan pengalaman kerja sesuai permintaan administrasi kelas."
+
+
+
 ---
