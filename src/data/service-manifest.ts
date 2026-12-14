@@ -161,6 +161,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'guide',
     showTariff: false,
   },
+
+  'perpanjangan-lisensi-operator-forklift': {
+    category: 'Panduan Lisensi Operator Forklift',
+    productName: 'Panduan Perpanjangan Lisensi Operator Forklift',
+    activation: 'guide',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
