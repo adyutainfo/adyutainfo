@@ -1,5 +1,5 @@
 ---
-id: 9832
+id: 9838
 ulid: "01M9C1K40000000000000000E2"
 title: "Lockout Tagout (LOTO): Mencegah Mesin Aktif Saat Perawatan"
 description: "Kenali prinsip pengendalian energi berbahaya, tahapan isolasi, verifikasi kondisi aman, dan koordinasi pekerja sebelum perawatan mesin dilakukan."
