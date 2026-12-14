@@ -15,12 +15,15 @@ export const site = {
   legalName: 'PT Adyuta Buana Mandiri',
   name: 'PT Adyuta Buana Mandiri',
   shortName: 'Adyuta',
+  alternateName: 'Adyuta',
   tagline: 'Professional HSE Training & Consulting',
   description:
     'Pusat pelatihan dan konsultansi K3 di Cilegon, Banten. Program sertifikasi Kemnaker dan BNSP untuk operator, teknisi, dan ahli K3.',
   whatsapp: '6285883583090',
   whatsappDisplay: '+62 858-8358-3090',
   email: 'adyutainfo@gmail.com',
+  taxId: '636062713417000',
+  nib: '1003220003794',
   address: {
     street: 'Griya Sambirata Permai 2 No. 3',
     village: 'Cibeber',

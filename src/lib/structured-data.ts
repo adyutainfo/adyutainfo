@@ -66,6 +66,21 @@ const homeUrl = new URL('/', site.domain).href;
 export const organizationId = `${homeUrl}#organization`;
 export const websiteId = `${homeUrl}#website`;
 
+export function trainingVenuePlace(): Record<string, unknown> {
+  return {
+    '@type': 'Place',
+    name: site.trainingVenue.name,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: site.trainingVenue.streetAddress,
+      addressLocality: site.trainingVenue.addressLocality,
+      addressRegion: site.trainingVenue.addressRegion,
+      postalCode: site.trainingVenue.postalCode,
+      addressCountry: site.trainingVenue.addressCountry,
+    },
+  };
+}
+
 export function createTrainingEvent(input: TrainingEventInput): Record<string, unknown> {
   return {
     '@type': 'Event',
@@ -77,18 +92,7 @@ export function createTrainingEvent(input: TrainingEventInput): Record<string, u
     endDate: input.endDate,
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-    location: {
-      '@type': 'Place',
-      name: site.trainingVenue.name,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: site.trainingVenue.streetAddress,
-        addressLocality: site.trainingVenue.addressLocality,
-        addressRegion: site.trainingVenue.addressRegion,
-        postalCode: site.trainingVenue.postalCode,
-        addressCountry: site.trainingVenue.addressCountry,
-      },
-    },
+    location: trainingVenuePlace(),
     organizer: { '@id': organizationId },
     performer: { '@id': organizationId },
     about: { '@id': input.aboutId },
@@ -101,8 +105,11 @@ function organizationNode(): Record<string, unknown> {
     '@type': 'Organization',
     '@id': organizationId,
     name: site.legalName,
+    alternateName: site.alternateName,
     legalName: site.legalName,
     url: homeUrl,
+    taxID: site.taxId,
+    identifier: site.nib,
     logo: {
       '@type': 'ImageObject',
       url: new URL(site.logo.mark, site.domain).href,
@@ -276,7 +283,7 @@ export function createCourseGraph({
       inLanguage: 'id-ID',
       about: { '@id': course.id },
       ...(instance.courseMode ? { courseMode: instance.courseMode } : {}),
-      ...(instance.location ? { location: instance.location } : {}),
+      location: instance.location ?? trainingVenuePlace(),
     });
   }
   if (howTo && howTo.steps.length >= 2) {
