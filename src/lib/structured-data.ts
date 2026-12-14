@@ -33,6 +33,17 @@ export interface CourseInstanceInput {
   location?: Record<string, unknown>;
 }
 
+export interface TrainingEventInput {
+  id: string;
+  name: string;
+  description: string;
+  url: string;
+  startDate: string;
+  endDate: string;
+  image?: string;
+  aboutId: string;
+}
+
 export interface CourseGraphOptions {
   page: PageGraphOptions;
   course: {
@@ -53,6 +64,35 @@ export interface CourseGraphOptions {
 const homeUrl = new URL('/', site.domain).href;
 export const organizationId = `${homeUrl}#organization`;
 export const websiteId = `${homeUrl}#website`;
+
+export function createTrainingEvent(input: TrainingEventInput): Record<string, unknown> {
+  return {
+    '@type': 'Event',
+    '@id': input.id,
+    name: input.name,
+    description: input.description,
+    url: input.url,
+    startDate: input.startDate,
+    endDate: input.endDate,
+    eventStatus: 'https://schema.org/EventScheduled',
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: {
+      '@type': 'Place',
+      name: site.trainingVenue.name,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: site.trainingVenue.streetAddress,
+        addressLocality: site.trainingVenue.addressLocality,
+        addressRegion: site.trainingVenue.addressRegion,
+        postalCode: site.trainingVenue.postalCode,
+        addressCountry: site.trainingVenue.addressCountry,
+      },
+    },
+    organizer: { '@id': organizationId },
+    about: { '@id': input.aboutId },
+    ...(input.image ? { image: input.image } : {}),
+  };
+}
 
 function organizationNode(): Record<string, unknown> {
   return {

@@ -4,7 +4,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import TrainingDetailRenderer from '../../components/shared/TrainingDetailRenderer.astro';
 import { loadTrainingCatalog } from '../../lib/training-catalog';
 import { site } from '../../config/site';
-import { createCourseGraph } from '../../lib/structured-data';
+import { createCourseGraph, createTrainingEvent } from '../../lib/structured-data';
 
 export async function getStaticPaths() {
   const [programs, editorialEntries] = await Promise.all([
@@ -101,6 +101,19 @@ const graph = createCourseGraph({
     ],
   },
 });
+const graphNodes = graph['@graph'] as Record<string, unknown>[];
+for (const instance of courseInstances) {
+  graphNodes.push(createTrainingEvent({
+    id: `${instance.url}#event`,
+    name: instance.name,
+    description: `Pelaksanaan ${displayTitle} di ${site.trainingVenue.name}.`,
+    url: instance.url,
+    startDate: instance.startDate,
+    endDate: instance.endDate,
+    image: detailHeroImage ? new URL(detailHeroImage, site.domain).href : undefined,
+    aboutId: `${canonical}#course`,
+  }));
+}
 const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && (
   programEntry.data.contentBlocks.length > 0 ||
   programEntry.data.audience.length > 0 ||

@@ -30,6 +30,14 @@ export const site = {
     country: 'ID',
     full: 'Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten',
   },
+  trainingVenue: {
+    name: 'Adyuta Academy',
+    streetAddress: 'Griya Sambirata Permai 2 No. 3',
+    addressLocality: 'Cilegon',
+    addressRegion: 'Banten',
+    postalCode: '42423',
+    addressCountry: 'ID',
+  },
   hours: {
     days: 'Senin–Jumat',
     time: '08.00–17.00 WIB',
