@@ -1,5 +1,5 @@
 ---
-id: 9834
+id: 9840
 ulid: "01M9C1K40000000000000000E4"
 title: "Keselamatan Kerja di Ketinggian: Perencanaan Sebelum Naik"
 description: "Panduan mengenali bahaya jatuh, memilih metode akses, memeriksa sistem perlindungan, mengatur area bawah, dan menyiapkan rencana penyelamatan pekerjaan di ketinggian."
