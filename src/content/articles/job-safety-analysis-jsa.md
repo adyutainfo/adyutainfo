@@ -1,5 +1,5 @@
 ---
-id: 9831
+id: 9837
 ulid: "01M9C1K40000000000000000E1"
 title: "Job Safety Analysis (JSA): Mengurai Bahaya pada Setiap Langkah Kerja"
 description: "Panduan menyusun Job Safety Analysis dengan memecah pekerjaan menjadi langkah, mengenali bahaya, menentukan pengendalian, dan meninjau ulang analisis saat kondisi berubah."
