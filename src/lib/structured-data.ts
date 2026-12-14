@@ -21,6 +21,7 @@ export interface PageGraphOptions {
   primaryEntity?: Record<string, unknown>;
   mentionedTerms?: MentionedTerm[];
   pageType?: 'WebPage' | 'CollectionPage' | 'AboutPage' | 'ContactPage';
+  primaryImage?: string;
 }
 
 export interface CourseInstanceInput {
@@ -103,8 +104,9 @@ function organizationNode(): Record<string, unknown> {
     url: homeUrl,
     logo: {
       '@type': 'ImageObject',
-      url: new URL(site.logo.horizontalDark, site.domain).href,
+      url: new URL(site.logo.mark, site.domain).href,
     },
+    image: new URL(site.logo.mark, site.domain).href,
     email: site.email,
     telephone: site.whatsappDisplay,
     address: {
@@ -144,8 +146,9 @@ export function createPageGraph({
   primaryEntity,
   mentionedTerms = [],
   pageType = 'WebPage',
+  primaryImage,
 }: PageGraphOptions): Record<string, unknown> {
-  const pageId = `${url}#webpage`;
+  const pageId = url;
   const graph: Record<string, unknown>[] = [
     organizationNode(),
     websiteNode(),
@@ -158,6 +161,7 @@ export function createPageGraph({
       inLanguage: 'id-ID',
       isPartOf: { '@id': websiteId },
       about: { '@id': organizationId },
+      ...(primaryImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: primaryImage } } : {}),
       ...(breadcrumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
       ...(primaryEntity?.['@id'] ? { mainEntity: { '@id': primaryEntity['@id'] } } : {}),
       ...(mentionedTerms.length ? { mentions: mentionedTerms.map((term) => ({ '@id': termFragmentId(url, term.id) })) } : {}),
@@ -281,7 +285,7 @@ export function createCourseGraph({
       name: howTo.name,
       description: howTo.description,
       inLanguage: 'id-ID',
-      mainEntityOfPage: { '@id': `${page.url}#webpage` },
+      mainEntityOfPage: { '@id': page.url },
       step: howTo.steps.map((step, index) => ({
         '@type': 'HowToStep',
         position: index + 1,

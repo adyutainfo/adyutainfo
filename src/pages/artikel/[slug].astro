@@ -31,7 +31,7 @@ const graph = createPageGraph({
     headline: article.data.title,
     description,
     url: canonical,
-    mainEntityOfPage: { '@id': `${canonical}#webpage` },
+    mainEntityOfPage: { '@id': canonical },
     author: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.name },
     publisher: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.name },
     inLanguage: 'id-ID',

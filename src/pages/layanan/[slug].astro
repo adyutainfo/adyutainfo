@@ -51,7 +51,7 @@ if (processBlock?.type === 'steps' && processBlock.items.length >= 2) {
     name: processBlock.title ?? `Tahapan ${service.data.title}`,
     description: `Tahapan pendampingan untuk ${service.data.title}.`,
     inLanguage: 'id-ID',
-    mainEntityOfPage: { '@id': `${canonical}#webpage` },
+    mainEntityOfPage: { '@id': canonical },
     step: processBlock.items.map((item, index) => ({
       '@type': 'HowToStep',
       position: index + 1,

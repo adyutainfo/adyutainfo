@@ -77,7 +77,7 @@ const courseInstances = program.schedules.map((schedule) => {
   };
 });
 const graph = createCourseGraph({
-  page: { url: canonical, title, description, breadcrumbs },
+  page: { url: canonical, title, description, breadcrumbs, primaryImage: detailHeroImage ? new URL(detailHeroImage, site.domain).href : undefined },
   course: {
     id: `${canonical}#course`,
     name: displayTitle,
