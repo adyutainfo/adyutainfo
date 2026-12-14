@@ -18,6 +18,10 @@ const pageTitle = `Jadwal Pelatihan ${schedule.program} ${year} - ${dateLabel}`;
 const pageDescription = `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}. Informasi jadwal, durasi, dan pendaftaran pelatihan dari ${site.name}.`;
 const trainingHeroSlug = schedule.programSlug === 'calon-ahli-k3-listrik'
   ? 'ahli-k3-listrik'
+  : schedule.programSlug === 'petugas-k3-penyelamat-ruang-terbatas--rescuer-'
+    ? 'petugas-k3-penyelamat-ruang-terbatas-rescuer'
+  : schedule.programSlug === 'teknisi-k3-ruang-terbatas--cse-'
+    ? 'teknisi-k3-ruang-terbatas-cse'
   : schedule.programSlug;
 const scheduleHeroImage = `/images/hero/hero-pelatihan-${trainingHeroSlug}.webp`;
 const scheduleHeroImageUrl = new URL(scheduleHeroImage, site.domain).href;
