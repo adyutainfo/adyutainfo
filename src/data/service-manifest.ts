@@ -196,6 +196,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'guide',
     showTariff: false,
   },
+
+  'perpanjangan-sio-operator-personal-basket': {
+    category: 'Lisensi K3 Operator Personal Basket',
+    productName: 'Perpanjangan Lisensi K3 Operator Personal Basket',
+    activation: 'guide',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
