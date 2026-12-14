@@ -26,7 +26,7 @@ export const site = {
     village: 'Cibeber',
     city: 'Cilegon',
     province: 'Banten',
-    postalCode: '',
+    postalCode: '42423',
     country: 'ID',
     full: 'Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten',
   },

@@ -83,6 +83,7 @@ const graph = createCourseGraph({
     name: displayTitle,
     description: programEntry?.data.definition ?? description,
     url: canonical,
+    image: detailHeroImage ? new URL(detailHeroImage, site.domain).href : undefined,
     courseCode: program.slug,
   },
   instances: courseInstances,
