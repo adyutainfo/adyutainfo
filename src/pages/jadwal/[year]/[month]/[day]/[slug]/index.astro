@@ -90,7 +90,7 @@ if (schedule.participantRequirements.length > 0) {
 }
 const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.program} tanggal ${dateLabel}.`;
 ---
-<SiteLayout title={pageTitle} description={pageDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
+<SiteLayout title={pageTitle} description={pageDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} socialImage={scheduleHeroImageUrl} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
 <section class:list={["catalog-hero", "catalog-detail-hero", scheduleHeroImage && "catalog-detail-hero--image"]}>
 {scheduleHeroImage && <img class="catalog-detail-hero-image" src={scheduleHeroImage} alt={scheduleHeroImageAlt} width="1536" height="900" fetchpriority="high" />}
 <div class="catalog-container">
