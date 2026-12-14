@@ -45,7 +45,3 @@ participantRequirements:
   - "Siapkan identitas, ijazah, riwayat hidup, dan dokumen pengalaman atau penugasan yang diminta penyelenggara."
   - "Kewenangan formal dan pekerjaan teknis kelistrikan mengikuti persyaratan kompetensi serta penugasan tersendiri."
 ---
-
-Pembinaan calon personel K3 listrik untuk memahami bahaya kelistrikan, pengawasan instalasi, pengendalian risiko, dan prosedur kerja aman.
-
-Jadwal ini merupakan bagian dari kalender pelatihan Adyuta. Peserta perlu mencocokkan tanggal pelaksanaan, durasi, bidang, dan catatan kelas dengan kebutuhan serta kualifikasi masing-masing. Rincian kurikulum, fasilitas praktik, persyaratan administrasi, dan dokumen akhir perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran.

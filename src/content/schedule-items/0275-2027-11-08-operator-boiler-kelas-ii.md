@@ -45,7 +45,3 @@ participantRequirements:
   - "Siapkan identitas dan dokumen pendukung; pastikan kesesuaian kelas dengan jenis serta kapasitas boiler."
   - "Kelulusan pelatihan tidak menggantikan lisensi, penunjukan, atau penugasan operator."
 ---
-
-Pembinaan operator boiler kelas II mengenai prinsip kerja pesawat uap, operasi aman, pemeriksaan rutin, pengendalian tekanan, dan kondisi abnormal.
-
-Jadwal ini merupakan bagian dari kalender pelatihan Adyuta. Peserta perlu mencocokkan tanggal pelaksanaan, durasi, bidang, dan catatan kelas dengan kebutuhan serta kualifikasi masing-masing. Rincian kurikulum, fasilitas praktik, persyaratan administrasi, dan dokumen akhir perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran.

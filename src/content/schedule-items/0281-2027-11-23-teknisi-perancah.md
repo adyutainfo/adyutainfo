@@ -45,7 +45,3 @@ participantRequirements:
   - "Peserta sebaiknya memiliki paparan pekerjaan perancah; persyaratan formal harus dikonfirmasi kepada penyelenggara."
   - "Pemasangan dan pembongkaran mengikuti gambar kerja, prosedur, kondisi landasan, dan pengawasan personel kompeten."
 ---
-
-Pelatihan teknisi perancah untuk memahami persiapan lokasi dan material, pemasangan, pemeriksaan, pemeliharaan, serta pembongkaran scaffolding.
-
-Jadwal ini merupakan bagian dari kalender pelatihan Adyuta. Peserta perlu mencocokkan tanggal pelaksanaan, durasi, bidang, dan catatan kelas dengan kebutuhan serta kualifikasi masing-masing. Rincian kurikulum, fasilitas praktik, persyaratan administrasi, dan dokumen akhir perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran.

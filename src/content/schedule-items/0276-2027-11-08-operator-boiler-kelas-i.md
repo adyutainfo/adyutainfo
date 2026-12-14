@@ -45,7 +45,3 @@ participantRequirements:
   - "Siapkan dokumen administrasi dan bukti kualifikasi atau pengalaman yang diminta penyelenggara."
   - "Konfirmasikan jenis boiler, ruang lingkup kompetensi, proses evaluasi, dan dokumen akhir sebelum mendaftar."
 ---
-
-Pembinaan operator boiler kelas I untuk memperdalam operasi pesawat uap, pengendalian proses, pemantauan parameter, dan penanganan kondisi abnormal.
-
-Jadwal ini merupakan bagian dari kalender pelatihan Adyuta. Peserta perlu mencocokkan tanggal pelaksanaan, durasi, bidang, dan catatan kelas dengan kebutuhan serta kualifikasi masing-masing. Rincian kurikulum, fasilitas praktik, persyaratan administrasi, dan dokumen akhir perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran.

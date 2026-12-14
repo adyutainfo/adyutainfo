@@ -45,7 +45,3 @@ participantRequirements:
   - "Peserta perlu memiliki dasar pengetahuan kelistrikan sesuai persyaratan kelas dan mampu mengikuti pembelajaran teknis."
   - "Pekerjaan dan pengujian instalasi harus dilakukan personel berwenang dengan prosedur keselamatan yang berlaku."
 ---
-
-Pelatihan teknis keselamatan instalasi dan peralatan listrik, identifikasi bahaya, pemeriksaan sesuai kompetensi, dan pengendalian kerja aman.
-
-Jadwal ini merupakan bagian dari kalender pelatihan Adyuta. Peserta perlu mencocokkan tanggal pelaksanaan, durasi, bidang, dan catatan kelas dengan kebutuhan serta kualifikasi masing-masing. Rincian kurikulum, fasilitas praktik, persyaratan administrasi, dan dokumen akhir perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran.

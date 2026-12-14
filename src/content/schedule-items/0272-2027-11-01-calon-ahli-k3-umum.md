@@ -45,7 +45,3 @@ participantRequirements:
   - "Pendaftaran kelas dan persyaratan penunjukan formal merupakan tahapan berbeda. Minta daftar dokumen resmi kepada penyelenggara."
   - "Siapkan identitas, ijazah, riwayat hidup, dan keterangan pengalaman kerja sesuai permintaan administrasi kelas."
 ---
-
-Pembinaan lintas bidang untuk memahami pengawasan K3, identifikasi bahaya, penilaian risiko, SMK3, pemeriksaan tempat kerja, dan pelaporan.
-
-Jadwal ini merupakan bagian dari kalender pelatihan Adyuta. Peserta perlu mencocokkan tanggal pelaksanaan, durasi, bidang, dan catatan kelas dengan kebutuhan serta kualifikasi masing-masing. Rincian kurikulum, fasilitas praktik, persyaratan administrasi, dan dokumen akhir perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran.
