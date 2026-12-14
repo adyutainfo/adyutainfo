@@ -90,6 +90,7 @@ export function createTrainingEvent(input: TrainingEventInput): Record<string, u
       },
     },
     organizer: { '@id': organizationId },
+    performer: { '@id': organizationId },
     about: { '@id': input.aboutId },
     ...(input.image ? { image: input.image } : {}),
   };
