@@ -126,6 +126,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-sio-operator-gondola': {
+    category: 'Lisensi K3 Operator Gondola',
+    productName: 'Perpanjangan Lisensi K3 Operator Gondola',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
