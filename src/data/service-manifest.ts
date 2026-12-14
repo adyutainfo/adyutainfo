@@ -197,6 +197,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     showTariff: false,
   },
 
+  'perpanjangan-sio-operator-kereta': {
+    category: 'Lisensi K3 Operator Kereta',
+    productName: 'Perpanjangan Lisensi K3 Operator Kereta dan Wahana',
+    activation: 'guide',
+    showTariff: false,
+  },
+
   'perpanjangan-sio-operator-personal-basket': {
     category: 'Lisensi K3 Operator Personal Basket',
     productName: 'Perpanjangan Lisensi K3 Operator Personal Basket',
