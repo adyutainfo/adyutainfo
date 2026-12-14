@@ -97,7 +97,7 @@ contentBlocks:
       - "Surat keterangan sehat dari dokter."
       - "Fotokopi Kartu Tanda Penduduk (KTP)."
       - "Fotokopi sertifikat kompetensi."
-      - "Pas foto berwarna ukuran 2 x 3 cm dan 4 x 6 cm, masing-masing 2 lembar sesuai Pasal 59 ayat (1) huruf f."
+      - "Pas foto berwarna ukuran 2 x 3 cm dan 4 x 6 cm sebanyak 2 lembar sebagaimana bunyi Pasal 59 ayat (1) huruf f."
       - "Lisensi K3 yang akan diperpanjang."
   - type: paragraph
     text: "Daftar ini mengikuti rujukan langsung Pasal 60 ayat (2) kepada Pasal 59 ayat (1). Pastikan dokumen yang disiapkan terbaca dan data identitas konsisten. Persyaratan teknis atau format tambahan dari kanal pengajuan resmi perlu dikonfirmasi pada saat permohonan diproses dan tidak boleh disamakan dengan daftar yang tertulis eksplisit di peraturan."
