@@ -119,6 +119,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-sio-pesawat-uap': {
+    category: 'Lisensi K3 Operator Pesawat Uap',
+    productName: 'Perpanjangan Lisensi K3 Operator Pesawat Uap',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
