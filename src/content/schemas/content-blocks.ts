@@ -7,6 +7,7 @@ export const contentBlockSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('table'), headers: z.array(z.string().min(1)).min(1), rows: z.array(z.array(z.string())) }),
   z.object({ type: z.literal('code'), text: z.string() }),
   z.object({ type: z.literal('cta'), eyebrow: z.string().optional(), title: z.string().min(1), text: z.string().min(1), buttonLabel: z.string().min(1), href: z.string().default('#pendaftaran') }),
+  z.object({ type: z.literal('scheduleCta'), eyebrow: z.string().optional(), title: z.string().min(1), text: z.string().min(1), whatsappLabel: z.string().min(1), trainingLabel: z.string().min(1) }),
   z.object({ type: z.literal('note'), variant: z.enum(['info', 'warning', 'success']).default('info'), title: z.string().optional(), text: z.string().min(1) }),
   z.object({ type: z.literal('quote'), text: z.string().min(1), attribution: z.string().optional() }),
   z.object({ type: z.literal('steps'), title: z.string().optional(), items: z.array(z.object({ title: z.string().min(1), text: z.string().min(1) })).min(1) }),
@@ -20,7 +21,7 @@ export const contentBlockSchema = z.discriminatedUnion('type', [
 
 export type ContentBlock = z.infer<typeof contentBlockSchema>;
 export const supportedContentBlockTypes = [
-  'heading', 'paragraph', 'list', 'table', 'code', 'cta',
+  'heading', 'paragraph', 'list', 'table', 'code', 'cta', 'scheduleCta',
   'note', 'quote', 'steps', 'checklist', 'glossary', 'timeline',
   'sourceLinks', 'documentList', 'statistics',
 ] as const satisfies readonly ContentBlock['type'][];

@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import SiteLayout from '../../../../../../layouts/SiteLayout.astro';
 import { loadScheduleData, formatScheduleDate, formatMonth } from '../../../../../../lib/training-catalog';
 import { site, whatsappLink } from '../../../../../../config/site';
+import ScheduleContent from '../../../../../../components/shared/ScheduleContent.astro';
 import { createFaqNode, createHowToNode, createPageGraph, createRequirementListNode, createTrainingEvent, trainingVenuePlace } from '../../../../../../lib/structured-data';
 export async function getStaticPaths() {
  const schedules=await loadScheduleData();
@@ -89,6 +90,7 @@ if (schedule.participantRequirements.length > 0) {
   (structuredData['@graph'] as Record<string, unknown>[]).push(createRequirementListNode(schedule.participantRequirements, canonical, schedule.program));
 }
 const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.program} tanggal ${dateLabel}.`;
+const trainingHref = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain).href;
 ---
 <SiteLayout title={pageTitle} description={pageDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} socialImage={scheduleHeroImageUrl} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
 <section class:list={["catalog-hero", "catalog-detail-hero", scheduleHeroImage && "catalog-detail-hero--image"]}>
@@ -110,6 +112,7 @@ const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.progra
 {schedule.note&&<p class="catalog-lead">{schedule.note}</p>}
 <a class="catalog-back-link" href={`/pelatihan/${schedule.programSlug}/`}>Lihat detail program pelatihan →</a>
 </div></section>
+{schedule.contentBlocks.length > 0 && <section class="catalog-section schedule-editorial-section" id="informasi-jadwal" aria-labelledby="schedule-content-title"><div class="catalog-container"><div class="catalog-section-heading"><div><p class="catalog-overline">CATATAN PROGRAM</p><h2 id="schedule-content-title">Informasi penting sebelum mendaftar</h2></div></div><ScheduleContent blocks={schedule.contentBlocks} whatsappHref={whatsappLink(message)} trainingHref={trainingHref} /></div></section>}
 {schedule.howTo && <section class="catalog-section editorial-howto" id="cara-mengikuti-jadwal" aria-labelledby="schedule-howto-title"><div class="catalog-container">
 <div class="catalog-section-heading"><div><p class="catalog-overline">PANDUAN PENDAFTARAN</p><h2 id="schedule-howto-title">{schedule.howTo.name}</h2></div><p>{schedule.howTo.description}</p></div>
 <ol class="editorial-howto-steps">{schedule.howTo.steps.map((step) => <li><h3>{step.name}</h3><p>{step.text}</p></li>)}</ol>

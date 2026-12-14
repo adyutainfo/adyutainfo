@@ -46,6 +46,17 @@ participantRequirements:
   - "Siapkan bukti telah mengikuti kursus Paket D, Paket C, Paket B, dan Paket A untuk memenuhi urutan jenjang yang disebut dalam ketentuan penunjukan."
   - "Penunjukan Ahli K3 Spesialis memerlukan surat penunjukan dari Menteri atau pejabat yang ditunjuk; keikutsertaan kursus Paket A saja tidak otomatis menghasilkan penunjukan."
   - "Perhatikan catatan kelas bersama Paket D, C, B, dan A serta ujian Kelas A pada Kamis, 14 Januari 2027. Libur 5 Januari tidak dihitung."
+contentBlocks:
+  - type: "paragraph"
+    text: "Jadwal ini cocok untuk peserta yang ingin mempersiapkan kompetensi penanggulangan kebakaran secara terarah. Tinjau detail program dan konfirmasikan kesiapan kelas sebelum mengirimkan data peserta."
+  - type: "scheduleCta"
+    eyebrow: "LANGKAH BERIKUTNYA"
+    title: "Siapkan keikutsertaan Anda untuk kelas Januari"
+    text: "Tanyakan ketersediaan, persyaratan administrasi, dan rincian pelaksanaan melalui WhatsApp, atau pelajari halaman program untuk memahami ruang lingkup pelatihannya."
+    whatsappLabel: "Tanya via WhatsApp"
+    trainingLabel: "Lihat halaman training"
+  - type: "paragraph"
+    text: "Setelah kebutuhan program sesuai, tim Adyuta dapat membantu mengarahkan proses pendaftaran untuk jadwal Petugas Damkar Kelas A ini."
 pubDate: "2026-12-14T13:00:02Z"
 updatedDate: "2026-12-14T13:00:03Z"
 ---

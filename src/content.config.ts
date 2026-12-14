@@ -85,6 +85,7 @@ const schedules = defineCollection({
     }).optional(),
     faq: z.array(z.object({ question: z.string().min(5), answer: z.string().min(10) })).default([]),
     participantRequirements: z.array(z.string().min(20)).default([]),
+    contentBlocks: z.array(contentBlockSchema).default([]),
     pubDate: utcDateTime,
     updatedDate: utcDateTime,
   }),
