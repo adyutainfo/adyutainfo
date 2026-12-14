@@ -14,8 +14,8 @@ const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jakarta'});
 const status=schedule.endDate<today?'Selesai':schedule.startDate<=today?'Berlangsung':'Akan datang';
 const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;
-const pageTitle = `Jadwal ${schedule.program} ${year} | ${site.name}`;
-const pageDescription = `Detail jadwal ${schedule.program}, ${dateLabel}. Informasi program pelatihan Adyuta.`;
+const pageTitle = `Jadwal Pelatihan ${schedule.program} ${year} - ${dateLabel}`;
+const pageDescription = `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}. Informasi jadwal, durasi, dan pendaftaran pelatihan dari ${site.name}.`;
 const trainingEntries = await getCollection('trainings');
 const trainingEntry = trainingEntries.find((entry) => entry.data.id === schedule.trainingId);
 const courseUrl = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain).href;
@@ -34,7 +34,7 @@ const courseNode = {
 const instanceNode = {
   '@type': 'CourseInstance',
   '@id': instanceId,
-  name: `${schedule.program} — ${dateLabel}`,
+  name: `Jadwal Pelatihan ${schedule.program} — ${dateLabel}`,
   url: canonical,
   startDate: schedule.startDate,
   endDate: schedule.endDate,
@@ -44,8 +44,8 @@ const instanceNode = {
 };
 const eventNode = createTrainingEvent({
   id: `${canonical}#event`,
-  name: `${schedule.program} — ${dateLabel}`,
-  description: `Pelaksanaan ${schedule.program} di ${site.trainingVenue.name}.`,
+  name: `Jadwal Pelatihan ${schedule.program} — ${dateLabel}`,
+  description: `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}.`,
   url: canonical,
   startDate: schedule.startDate,
   endDate: schedule.endDate,
@@ -72,8 +72,8 @@ const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.progra
 <SiteLayout title={pageTitle} description={pageDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
 <section class="catalog-hero catalog-detail-hero"><div class="catalog-container">
 <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span><a href={`/jadwal/${year}/${month}/`}>{formatMonth(`${year}-${month}`)}</a><span>/</span><a href={`/jadwal/${year}/${month}/${day}/`}>{day}</a><span>/</span>{schedule.program}</p>
-<p class="catalog-overline">{schedule.sourceLabel}{schedule.field?` / ${schedule.field}`:''}</p><h1>{schedule.program}</h1>
-<p class="catalog-lead">Jadwal pelaksanaan: {dateLabel}{schedule.days?` · ${schedule.days}`:''}.</p>
+<p class="catalog-overline">{schedule.sourceLabel}{schedule.field?` / ${schedule.field}`:''}</p><h1>{`Jadwal Pelatihan ${schedule.program} - ${dateLabel}`}</h1>
+<p class="catalog-lead">{`Jadwal Pelatihan ${schedule.program} Tanggal ${dateLabel} ${site.name}`}</p>
 <div class="catalog-hero-stats"><span><strong>{status}</strong> status jadwal</span>{schedule.duration&&<span><strong>{schedule.duration}</strong> hari pelatihan</span>}{schedule.jp&&<span><strong>{schedule.jp}</strong> JP</span>}</div>
 <a class="catalog-button" href={whatsappLink(message)} target="_blank" rel="noopener noreferrer">Tanyakan jadwal ini <span aria-hidden="true">↗</span></a>
 </div></section>
