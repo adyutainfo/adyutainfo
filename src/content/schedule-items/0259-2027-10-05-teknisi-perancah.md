@@ -18,7 +18,6 @@ endDate: "2027-10-08"
 note: ""
 pubDate: "2026-01-01T00:06:55Z"
 updatedDate: "2026-01-01T00:06:56Z"
----
 imageAlt: "Pelatihan Teknisi Perancah membahas pemilihan material, persiapan lokasi, pemasangan, pemeriksaan, dan pembongkaran scaffolding."
 howTo:
   name: "Cara mengikuti pelatihan Teknisi Perancah"
@@ -45,3 +44,4 @@ participantRequirements:
   - "Peserta sebaiknya memiliki paparan atau pengalaman kerja terkait perancah agar dapat memahami penerapan materi di lapangan."
   - "Persyaratan pendidikan, usia, pengalaman formal, dan unit kompetensi mengikuti skema sertifikasi serta ketentuan penyelenggara atau LSP."
   - "Siapkan identitas dan dokumen administrasi yang diminta setelah persyaratan angkatan dikonfirmasi."
+---

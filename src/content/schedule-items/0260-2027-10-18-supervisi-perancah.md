@@ -18,7 +18,6 @@ endDate: "2027-10-25"
 note: ""
 pubDate: "2026-01-01T00:06:57Z"
 updatedDate: "2026-01-01T00:06:58Z"
----
 imageAlt: "Pelatihan Supervisi Perancah membahas gambar kerja, stabilitas scaffolding, pemeriksaan struktur, pengawasan, dan pelaporan."
 howTo:
   name: "Cara mengikuti pelatihan Supervisi Perancah"
@@ -45,3 +44,4 @@ participantRequirements:
   - "Dokumen program PBK Pengawas Scaffolding rujukan mencantumkan pendidikan minimal SMA/SMK sederajat dan pengalaman kerja minimal tiga tahun."
   - "Usia dan persyaratan kesehatan perlu dikonfirmasi tertulis karena terdapat perbedaan rincian antar-sumber program yang ditinjau."
   - "Siapkan identitas, ijazah, bukti pengalaman, dan dokumen kesehatan sesuai ketentuan angkatan."
+---

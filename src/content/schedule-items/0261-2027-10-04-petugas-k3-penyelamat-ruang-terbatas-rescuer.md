@@ -18,7 +18,6 @@ endDate: "2027-10-08"
 note: ""
 pubDate: "2026-01-01T00:06:59Z"
 updatedDate: "2026-01-01T00:07:00Z"
----
 imageAlt: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas membahas rencana darurat, koordinasi tim, metode evakuasi, dan kesiapan peralatan rescue."
 howTo:
   name: "Cara mengikuti pelatihan Petugas K3 Penyelamat Ruang Terbatas"
@@ -45,3 +44,4 @@ participantRequirements:
   - "Peserta merupakan pekerja yang ditunjuk atau dipersiapkan Pengurus untuk fungsi penyelamatan di ruang terbatas."
   - "Persyaratan lisensi K3 mencakup usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, dan sertifikat kompetensi sesuai jenis serta kualifikasi."
   - "Siapkan identitas dan dokumen administrasi; persyaratan tambahan mengikuti pedoman pembinaan dan ketentuan penyelenggara."
+---

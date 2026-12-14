@@ -18,7 +18,6 @@ endDate: "2027-10-15"
 note: "Kelas bersama Kelas II, I. Ujian Kelas I: Jumat, 15 Okt."
 pubDate: "2026-01-01T00:06:45Z"
 updatedDate: "2026-01-01T00:06:46Z"
----
 imageAlt: "Pelatihan Operator Boiler Kelas I membahas pengoperasian ketel uap berkapasitas besar, pengendalian tekanan, dan sistem keselamatan."
 howTo:
   name: "Cara mengikuti pelatihan Operator Boiler Kelas I"
@@ -45,3 +44,4 @@ participantRequirements:
   - "Persyaratan formal kelas I mencakup usia minimal 20 tahun, sehat untuk bekerja menurut keterangan dokter, serta pengalaman minimal dua tahun membantu pengoperasian pesawat uap atau pendidikan minimal SLTA/sederajat."
   - "Persyaratan juga mencakup Sertifikat Kompetensi Kerja sesuai bidang dan Lisensi K3 Operator Pesawat Uap kelas I."
   - "Siapkan identitas, ijazah atau bukti pengalaman, surat keterangan sehat, serta dokumen lain sesuai daftar resmi penyelenggara."
+---

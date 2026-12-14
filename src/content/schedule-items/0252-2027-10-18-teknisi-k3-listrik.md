@@ -18,7 +18,6 @@ endDate: "2027-10-26"
 note: ""
 pubDate: "2026-01-01T00:06:41Z"
 updatedDate: "2026-01-01T00:06:42Z"
----
 imageAlt: "Pelatihan Teknisi K3 Listrik membahas bahaya kelistrikan, prosedur kerja aman, pengendalian energi, dan pemeriksaan instalasi."
 howTo:
   name: "Cara mengikuti pelatihan Teknisi K3 Listrik"
@@ -45,3 +44,4 @@ participantRequirements:
   - "Peserta sebaiknya memiliki latar belakang atau pengalaman kerja yang relevan dengan bidang kelistrikan."
   - "Persyaratan pendidikan, pengalaman, kesehatan, dan dokumen lisensi mengikuti ketentuan pembinaan serta arahan resmi penyelenggara."
   - "Siapkan identitas, ijazah, surat keterangan kerja atau penugasan, dan dokumen lain sesuai daftar resmi angkatan."
+---

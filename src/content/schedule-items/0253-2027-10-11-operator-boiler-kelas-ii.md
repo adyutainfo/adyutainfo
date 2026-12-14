@@ -18,7 +18,6 @@ endDate: "2027-10-14"
 note: "Kelas bersama Kelas II, I. Ujian Kelas II: Kamis, 14 Okt."
 pubDate: "2026-01-01T00:06:43Z"
 updatedDate: "2026-01-01T00:06:44Z"
----
 imageAlt: "Pelatihan Operator Boiler Kelas II membahas pengoperasian ketel uap, pengolahan air umpan, appendages, dan perlengkapan keselamatan."
 howTo:
   name: "Cara mengikuti pelatihan Operator Boiler Kelas II"
@@ -45,3 +44,4 @@ participantRequirements:
   - "Persyaratan formal kelas II mencakup usia minimal 19 tahun, sehat untuk bekerja menurut keterangan dokter, serta pengalaman minimal satu tahun membantu pengoperasian pesawat uap atau pendidikan minimal SLTP/sederajat."
   - "Persyaratan lisensi juga mencakup Sertifikat Kompetensi Kerja sesuai bidang dan Lisensi K3 Operator Pesawat Uap kelas II."
   - "Siapkan identitas, ijazah atau bukti pengalaman, surat keterangan sehat, serta dokumen lain sesuai daftar resmi penyelenggara."
+---
