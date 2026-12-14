@@ -46,6 +46,6 @@ participantRequirements:
   - "Pastikan peserta merupakan tenaga kerja yang ditunjuk atau dipersiapkan perusahaan untuk tugas Petugas Peran Kebakaran."
   - "Pelajari prosedur alarm, pelaporan, evakuasi, dan tanggap darurat yang berlaku di tempat kerja."
   - "Konfirmasikan jadwal praktik APAR/hidran, lokasi latihan, APD, instruktur, dan evaluasi."
-pubDate: "2026-12-14T13:30:00Z"
-updatedDate: "2026-12-14T13:30:01Z"
+pubDate: "2026-12-14T13:30:21Z"
+updatedDate: "2026-12-14T13:30:22Z"
 ---
