@@ -1,5 +1,5 @@
 ---
-id: 9833
+id: 9839
 ulid: "01M9C1K40000000000000000E3"
 title: "Permit to Work: Fungsi Izin Kerja pada Aktivitas Berisiko"
 description: "Pahami fungsi permit to work, jenis pekerjaan yang perlu dikendalikan, pemeriksaan sebelum izin diterbitkan, dan cara menjaga koordinasi selama pekerjaan berlangsung."
