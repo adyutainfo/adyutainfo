@@ -46,6 +46,6 @@ participantRequirements:
   - "Pastikan kondisi kesehatan sesuai tuntutan pekerjaan dan persyaratan kegiatan teori maupun praktik."
   - "Konfirmasikan jadwal, lokasi, perlengkapan atau APD, serta ketentuan evaluasi sebelum hari pertama."
   - "Ikuti seluruh instruksi keselamatan, batas kewenangan, dan arahan instruktur selama kegiatan."
-pubDate: "2026-12-14T13:57:00Z"
-updatedDate: "2026-12-14T13:58:00Z"
+pubDate: "2026-12-14T14:00:15Z"
+updatedDate: "2026-12-14T14:00:16Z"
 ---
