@@ -46,6 +46,6 @@ participantRequirements:
   - "Siapkan identitas, ijazah atau bukti pengalaman kerja, surat keterangan sehat, dan dokumen sesuai daftar resmi."
   - "Pastikan peserta memahami kebutuhan Sertifikat Kompetensi Kerja dan Lisensi K3 Operator Pesawat Uap kelas I."
   - "Cocokkan kapasitas dan konfigurasi boiler di tempat kerja, lalu konfirmasikan agenda 60 JP atau penyesuaiannya, praktik, evaluasi, dan proses dokumen."
-pubDate: "2026-12-14T20:08:00Z"
-updatedDate: "2026-12-14T20:08:01Z"
+pubDate: "2026-12-14T13:50:00Z"
+updatedDate: "2026-12-14T13:50:01Z"
 ---

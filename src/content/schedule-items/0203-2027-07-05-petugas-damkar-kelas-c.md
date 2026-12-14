@@ -46,6 +46,6 @@ participantRequirements:
   - "Pastikan penugasan atau rencana penempatan peserta dalam Regu Penanggulangan Kebakaran perusahaan."
   - "Konfirmasikan agenda praktik pemadaman, penyelamatan, pertolongan pertama, APD, dan fasilitas latihan."
   - "Pelajari struktur regu, prosedur evakuasi, komunikasi darurat, dan batas aman tindakan pemadaman."
-pubDate: "2026-12-14T20:01:00Z"
-updatedDate: "2026-12-14T20:01:01Z"
+pubDate: "2026-12-14T13:43:00Z"
+updatedDate: "2026-12-14T13:43:01Z"
 ---

@@ -46,6 +46,6 @@ participantRequirements:
   - "Siapkan identitas, ijazah atau bukti pengalaman kerja, surat keterangan sehat, serta dokumen lain sesuai daftar resmi."
   - "Cocokkan jenis dan kapasitas ketel uap di tempat kerja dengan ruang lingkup kewenangan kelas II."
   - "Konfirmasikan pembagian jam pembinaan, agenda praktik, evaluasi teori/praktik, dan proses sertifikat serta Lisensi K3."
-pubDate: "2026-12-14T20:07:00Z"
-updatedDate: "2026-12-14T20:07:01Z"
+pubDate: "2026-12-14T13:49:00Z"
+updatedDate: "2026-12-14T13:49:01Z"
 ---

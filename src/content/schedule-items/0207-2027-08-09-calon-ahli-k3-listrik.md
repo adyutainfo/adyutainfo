@@ -46,6 +46,6 @@ participantRequirements:
   - "Sampaikan latar belakang pekerjaan dan pengalaman kelistrikan calon peserta untuk pemeriksaan kesesuaian."
   - "Pastikan kurikulum, praktik lapangan, evaluasi, mekanisme penunjukan, dan dokumen akhir dijelaskan sebelum pendaftaran."
   - "Bedakan fungsi Ahli K3 bidang Listrik dari Teknisi K3 Listrik karena keduanya memiliki peran dan kewenangan yang berbeda."
-pubDate: "2026-12-14T20:05:00Z"
-updatedDate: "2026-12-14T20:05:01Z"
+pubDate: "2026-12-14T13:47:00Z"
+updatedDate: "2026-12-14T13:47:01Z"
 ---
