@@ -197,6 +197,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     showTariff: false,
   },
 
+  'perpanjangan-sio-operator-robotik-konveyor': {
+    category: 'Lisensi K3 Operator Robotik dan Konveyor',
+    productName: 'Perpanjangan Lisensi K3 Operator Robotik dan Konveyor',
+    activation: 'guide',
+    showTariff: false,
+  },
+
   'perpanjangan-sio-operator-kereta': {
     category: 'Lisensi K3 Operator Kereta',
     productName: 'Perpanjangan Lisensi K3 Operator Kereta dan Wahana',
