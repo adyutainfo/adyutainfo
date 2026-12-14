@@ -77,6 +77,13 @@ const schedules = defineCollection({
     startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     endDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     note: z.string().default(''),
+    howTo: z.object({
+      name: z.string().min(3),
+      description: z.string().min(20),
+      steps: z.array(z.object({ name: z.string().min(3), text: z.string().min(10) })).min(2),
+    }).optional(),
+    faq: z.array(z.object({ question: z.string().min(5), answer: z.string().min(10) })).default([]),
+    participantRequirements: z.array(z.string().min(20)).default([]),
     pubDate: utcDateTime,
     updatedDate: utcDateTime,
   }),

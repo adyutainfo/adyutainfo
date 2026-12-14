@@ -95,9 +95,11 @@ for (const file of await walk(root)) {
     }
 
     const howTos = types('HowTo');
-    if (howTos.length !== 1 || !Array.isArray(howTos[0]?.step) || howTos[0].step.length < 2) {
-      failures.push(`${page}: training detail must contain one HowTo node with at least two steps`);
-    } else if (howTos[0].step.some((step) => !step.name || !step.text)) {
+    if (howTos.length > 1) {
+      failures.push(`${page}: graph must contain at most one HowTo node`);
+    } else if (howTos.length === 1 && (!Array.isArray(howTos[0]?.step) || howTos[0].step.length < 2)) {
+      failures.push(`${page}: HowTo must contain at least two steps when supplied by frontmatter`);
+    } else if (howTos.length === 1 && howTos[0].step.some((step) => !step.name || !step.text)) {
       failures.push(`${page}: every HowToStep must contain name and text`);
     }
 

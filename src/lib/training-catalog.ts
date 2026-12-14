@@ -18,6 +18,9 @@ export interface TrainingSchedule {
   startDate: string;
   endDate: string;
   note: string;
+  howTo: { name: string; description: string; steps: Array<{ name: string; text: string }> } | undefined;
+  faq: Array<{ question: string; answer: string }>;
+  participantRequirements: string[];
   pubDate: string;
   updatedDate: string;
 }
@@ -77,6 +80,9 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
       startDate: data.startDate,
       endDate: data.endDate,
       note: data.note,
+      howTo: data.howTo,
+      faq: data.faq,
+      participantRequirements: data.participantRequirements,
       pubDate: data.pubDate,
       updatedDate: data.updatedDate,
     } satisfies TrainingSchedule;

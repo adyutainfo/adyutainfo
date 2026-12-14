@@ -47,6 +47,17 @@ export interface TrainingEventInput {
   registrationUrl?: string;
 }
 
+export interface HowToInput {
+  name: string;
+  description: string;
+  steps: Array<{ name: string; text: string; url?: string }>;
+}
+
+export interface FaqInput {
+  question: string;
+  answer: string;
+}
+
 export interface CourseGraphOptions {
   page: PageGraphOptions;
   course: {
@@ -84,6 +95,52 @@ export interface ServiceGraphOptions {
 const homeUrl = new URL('/', site.domain).href;
 export const organizationId = `${homeUrl}#organization`;
 export const websiteId = `${homeUrl}#website`;
+
+export function createHowToNode(input: HowToInput, pageUrl: string): Record<string, unknown> {
+  return {
+    '@type': 'HowTo',
+    '@id': `${pageUrl}#how-to-register`,
+    name: input.name,
+    description: input.description,
+    inLanguage: 'id-ID',
+    mainEntityOfPage: { '@id': pageUrl },
+    step: input.steps.map((step, index) => ({
+      '@type': 'HowToStep',
+      position: index + 1,
+      name: step.name,
+      text: step.text,
+      ...(step.url ? { url: step.url } : {}),
+    })),
+  };
+}
+
+export function createFaqNode(items: FaqInput[], pageUrl: string): Record<string, unknown> {
+  return {
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#faq`,
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  };
+}
+
+export function createRequirementListNode(items: string[], pageUrl: string, programName: string): Record<string, unknown> {
+  return {
+    '@type': 'ItemList',
+    '@id': `${pageUrl}#participant-requirements`,
+    name: `Persyaratan peserta ${programName}`,
+    description: `Persyaratan peserta untuk ${programName} pada jadwal ini.`,
+    numberOfItems: items.length,
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item,
+    })),
+  };
+}
 
 export function trainingVenuePlace(): Record<string, unknown> {
   return {

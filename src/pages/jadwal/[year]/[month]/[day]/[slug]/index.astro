@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import SiteLayout from '../../../../../../layouts/SiteLayout.astro';
 import { loadScheduleData, formatScheduleDate, formatMonth } from '../../../../../../lib/training-catalog';
 import { site, whatsappLink } from '../../../../../../config/site';
-import { createPageGraph, createTrainingEvent, trainingVenuePlace } from '../../../../../../lib/structured-data';
+import { createFaqNode, createHowToNode, createPageGraph, createRequirementListNode, createTrainingEvent, trainingVenuePlace } from '../../../../../../lib/structured-data';
 export async function getStaticPaths() {
  const schedules=await loadScheduleData();
  return schedules.map((schedule)=>{const [year,month,day]=schedule.startDate.split('-');return {params:{year,month,day,slug:schedule.slug},props:{schedule}};});
@@ -16,6 +16,13 @@ const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;
 const pageTitle = `Jadwal Pelatihan ${schedule.program} ${year} - ${dateLabel}`;
 const pageDescription = `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}. Informasi jadwal, durasi, dan pendaftaran pelatihan dari ${site.name}.`;
+const scheduleHeroImage = schedule.programSlug === 'petugas-damkar-kelas-a'
+  ? '/images/hero/hero-pelatihan-petugas-damkar-kelas-a.webp'
+  : undefined;
+const scheduleHeroImageUrl = scheduleHeroImage ? new URL(scheduleHeroImage, site.domain).href : undefined;
+const scheduleHeroImageAlt = scheduleHeroImage
+  ? `Jadwal Pelatihan ${schedule.program} ${dateLabel} di ${site.trainingVenue.name}`
+  : undefined;
 const trainingEntries = await getCollection('trainings');
 const trainingEntry = trainingEntries.find((entry) => entry.data.id === schedule.trainingId);
 const courseUrl = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain).href;
@@ -50,11 +57,13 @@ const eventNode = createTrainingEvent({
   startDate: schedule.startDate,
   endDate: schedule.endDate,
   aboutId: courseId,
+  image: scheduleHeroImageUrl,
 });
 const structuredData = createPageGraph({
   url: canonical,
   title: pageTitle,
   description: pageDescription,
+  primaryImage: scheduleHeroImageUrl,
   breadcrumbs: [
     { name: 'Beranda', item: new URL('/', site.domain).href },
     { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href },
@@ -67,10 +76,21 @@ const structuredData = createPageGraph({
 });
 (structuredData['@graph'] as Record<string, unknown>[]).push(courseNode);
 (structuredData['@graph'] as Record<string, unknown>[]).push(eventNode);
+if (schedule.howTo) {
+  (structuredData['@graph'] as Record<string, unknown>[]).push(createHowToNode(schedule.howTo, canonical));
+}
+if (schedule.faq.length > 0) {
+  (structuredData['@graph'] as Record<string, unknown>[]).push(createFaqNode(schedule.faq, canonical));
+}
+if (schedule.participantRequirements.length > 0) {
+  (structuredData['@graph'] as Record<string, unknown>[]).push(createRequirementListNode(schedule.participantRequirements, canonical, schedule.program));
+}
 const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.program} tanggal ${dateLabel}.`;
 ---
 <SiteLayout title={pageTitle} description={pageDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
-<section class="catalog-hero catalog-detail-hero"><div class="catalog-container">
+<section class:list={["catalog-hero", "catalog-detail-hero", scheduleHeroImage && "catalog-detail-hero--image"]}>
+{scheduleHeroImage && <img class="catalog-detail-hero-image" src={scheduleHeroImage} alt={scheduleHeroImageAlt} width="1536" height="900" fetchpriority="high" />}
+<div class="catalog-container">
 <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span><a href={`/jadwal/${year}/${month}/`}>{formatMonth(`${year}-${month}`)}</a><span>/</span><a href={`/jadwal/${year}/${month}/${day}/`}>{day}</a><span>/</span>{schedule.program}</p>
 <p class="catalog-overline">{schedule.sourceLabel}{schedule.field?` / ${schedule.field}`:''}</p><h1>{`Jadwal Pelatihan ${schedule.program} - ${dateLabel}`}</h1>
 <p class="catalog-lead">{`Jadwal Pelatihan ${schedule.program} Tanggal ${dateLabel} ${site.name}`}</p>
@@ -81,10 +101,22 @@ const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.progra
 <div class="catalog-section-heading"><div><p class="catalog-overline">INFORMASI PELAKSANAAN</p><h2>Detail jadwal</h2></div></div>
 <div class="program-grid">
 <article class="program-card"><p class="catalog-overline">TANGGAL PELAKSANAAN</p><h2>{dateLabel}</h2><p class="program-card-meta">{schedule.days||'Tanggal sesuai kalender pelatihan'}</p></article>
-<article class="program-card"><p class="catalog-overline">JENIS PROGRAM</p><h2>{schedule.sourceLabel}</h2><p class="program-card-meta">{schedule.field||'Bidang pelatihan'}</p></article>
+<article class="program-card" id="schedule-program-card"><p class="catalog-overline">JENIS PROGRAM</p><h2>{schedule.sourceLabel}</h2><p class="program-card-meta">{schedule.field||'Bidang pelatihan'}</p><p class="catalog-overline">NAMA PROGRAM</p><h3>{trainingEntry?.data.title ?? schedule.program}</h3></article>
 <article class="program-card"><p class="catalog-overline">DURASI & JAM PELAJARAN</p><h2>{schedule.duration?`${schedule.duration} hari`:'Mengikuti program'}</h2><p class="program-card-meta">{schedule.jp?`${schedule.jp} JP`:'Informasi JP dapat dikonfirmasi kepada tim kami.'}</p></article>
 </div>
 {schedule.note&&<p class="catalog-lead">{schedule.note}</p>}
 <a class="catalog-back-link" href={`/pelatihan/${schedule.programSlug}/`}>Lihat detail program pelatihan →</a>
 </div></section>
+{schedule.howTo && <section class="catalog-section editorial-howto" id="cara-mengikuti-jadwal" aria-labelledby="schedule-howto-title"><div class="catalog-container">
+<div class="catalog-section-heading"><div><p class="catalog-overline">PANDUAN PENDAFTARAN</p><h2 id="schedule-howto-title">{schedule.howTo.name}</h2></div><p>{schedule.howTo.description}</p></div>
+<ol class="editorial-howto-steps">{schedule.howTo.steps.map((step) => <li><h3>{step.name}</h3><p>{step.text}</p></li>)}</ol>
+</div></section>}
+{schedule.faq.length > 0 && <section class="catalog-section editorial-faq-section" id="faq-jadwal" aria-labelledby="schedule-faq-title"><div class="catalog-container">
+<div class="catalog-section-heading"><div><p class="catalog-overline">PERTANYAAN UMUM</p><h2 id="schedule-faq-title">Pertanyaan tentang jadwal ini</h2></div></div>
+<div class="editorial-faq">{schedule.faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div>
+</div></section>}
+{schedule.participantRequirements.length > 0 && <section class="catalog-section" id="persyaratan-peserta" aria-labelledby="schedule-requirements-title"><div class="catalog-container">
+<div class="catalog-section-heading"><div><p class="catalog-overline">PERSYARATAN PESERTA</p><h2 id="schedule-requirements-title">Persyaratan mengikuti jadwal ini</h2></div><p>Periksa persyaratan berikut sebelum mengonfirmasi pendaftaran.</p></div>
+<div class="editorial-faq">{schedule.participantRequirements.map((requirement, index) => <details><summary>Persyaratan {index + 1}</summary><p>{requirement}</p></details>)}</div>
+</div></section>}
 </SiteLayout>
