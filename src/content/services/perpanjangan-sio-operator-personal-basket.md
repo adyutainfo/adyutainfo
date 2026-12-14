@@ -1,8 +1,8 @@
 ---
 id: 9821
 ulid: "01KCVZJQ7M0000000000001001"
-pubDate: "2026-12-14T00:45:00Z"
-updatedDate: "2026-12-14T00:45:01Z"
+pubDate: "2026-12-14T00:47:00Z"
+updatedDate: "2026-12-14T00:47:01Z"
 title: "Perpanjangan Lisensi K3 Operator Personal Basket"
 description: "Perpanjangan Lisensi K3 Operator Personal Basket adalah proses administrasi untuk memperpanjang kewenangan Operator manlift, boomlift, scissor lift, hydraulic stairs, dan peralatan sejenis sesuai ketentuan K3 Pesawat Angkut."
 excerpt: "Panduan perpanjangan Lisensi K3 Operator Personal Basket berdasarkan Permenaker 8/2020. Pelajari kategori alat, persyaratan personel, masa berlaku lima tahun, tenggat 30 hari, dokumen perpanjangan, dan keselamatan pengoperasian."
