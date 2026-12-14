@@ -46,10 +46,3 @@ participantRequirements:
   - "Siapkan identitas dan dokumen administrasi yang diminta; konfirmasikan persyaratan khusus dan jalur dokumen kepada penyelenggara."
 
 ---
-
-
-Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas adalah agenda pembinaan personel yang ditunjuk untuk mengukur dan memantau gas atmosfer berbahaya di ruang terbatas, menggunakan detektor yang sesuai, menafsirkan hasil, serta menyampaikan rekomendasi kondisi kerja.
-
-Materi mencakup parameter oksigen, gas mudah terbakar, dan gas beracun; pemeriksaan fungsi atau bump test; kalibrasi; pemilihan sensor; teknik sampling; waktu respons alat; interpretasi hasil; dan pengelolaan Formulir Bebas Gas Berbahaya. Pengujian atmosfer dilakukan sebelum masuk dan pemantauan dilanjutkan selama pekerjaan sesuai kondisi serta prosedur.
-
-Pelaksanaan dijadwalkan 28–30 September 2027 selama tiga hari. Kalender tidak mencantumkan catatan ujian khusus untuk program ini.

@@ -46,10 +46,3 @@ participantRequirements:
   - "Siapkan identitas dan dokumen administrasi yang diminta setelah persyaratan angkatan dikonfirmasi."
 
 ---
-
-
-Jadwal Teknisi Perancah adalah agenda pembinaan personel yang melaksanakan pekerjaan teknis perancah, mulai dari persiapan lokasi dan pemilihan material hingga pemasangan, perubahan, pemeriksaan, pemeliharaan, serta pembongkaran.
-
-Peserta mempelajari komponen perancah, gambar dan instruksi kerja, kondisi landasan, base plate, sole board, bracing, tie, platform, akses, dan perlindungan tepi. Pembinaan juga menekankan pemisahan material rusak, pengendalian bahaya jatuh dan benda jatuh, serta pemeriksaan hasil pemasangan terhadap rancangan dan batas kapasitas.
-
-Pelatihan dijadwalkan 7–10 September 2027. Kalender mencantumkan empat hari pelaksanaan dan tidak mencantumkan catatan ujian khusus untuk program ini.

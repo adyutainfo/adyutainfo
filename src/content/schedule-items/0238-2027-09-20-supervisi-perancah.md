@@ -46,10 +46,3 @@ participantRequirements:
   - "Siapkan identitas, ijazah, bukti pengalaman, dan dokumen kesehatan sesuai ketentuan kelas."
 
 ---
-
-
-Jadwal Supervisi Perancah adalah agenda pembinaan personel pengawas scaffolding untuk merencanakan, memeriksa, mengawasi, dan mengevaluasi pekerjaan perancah agar konstruksi, akses, stabilitas, kapasitas, serta pengendalian risikonya sesuai ketentuan.
-
-Materi mencakup pembacaan dan pemeriksaan gambar kerja, jadwal mobilisasi, penilaian risiko, pemeriksaan material dan fondasi, bracing, ties, platform, akses, perlindungan tepi, serta verifikasi kekuatan dan stabilitas. Peserta juga mempelajari komunikasi dengan teknisi, pemeriksaan hasil pemasangan, dan penyusunan laporan inspeksi serta tindak lanjut temuan.
-
-Pelaksanaan dijadwalkan 20–27 September 2027 selama enam hari kerja. Kalender tidak mencantumkan catatan ujian khusus untuk program ini.

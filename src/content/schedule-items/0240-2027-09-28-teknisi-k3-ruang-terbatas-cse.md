@@ -46,10 +46,3 @@ participantRequirements:
   - "Siapkan identitas, dokumen kesehatan, dan dokumen kompetensi atau administrasi lain sesuai ketentuan penyelenggara."
 
 ---
-
-
-Jadwal Teknisi K3 Ruang Terbatas (CSE) adalah agenda pembinaan personel teknis yang melaksanakan pekerjaan pada instalasi, peralatan, atau komponen di ruang terbatas sesuai kompetensi, izin kerja, dan pengendalian bahaya.
-
-Materi mencakup klasifikasi ruang terbatas, identifikasi bahaya atmosfer dan mekanis, analisis keselamatan pekerjaan, Izin Masuk, isolasi energi dan LOTO, ventilasi, komunikasi, pemeriksaan instalasi, serta pekerjaan pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan pemeriksaan. Teknisi CSE berbeda dari Teknisi Deteksi Gas dan Petugas K3 Penyelamat; ketiganya memiliki fungsi tersendiri.
-
-Pelaksanaan dijadwalkan 28–30 September 2027 selama tiga hari. Kalender tidak mencantumkan catatan ujian khusus untuk program ini.

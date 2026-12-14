@@ -46,10 +46,3 @@ participantRequirements:
   - "Persyaratan Sertifikat Kompetensi Kerja dan Lisensi K3 perlu diperiksa terpisah dari administrasi pendaftaran pembinaan."
 
 ---
-
-
-Jadwal Operator Boiler Kelas I ini memuat pembinaan personel untuk memahami pengoperasian ketel uap sesuai kualifikasi kelas I, termasuk pengendalian tekanan, kualitas air umpan, pembakaran, perlengkapan keselamatan, pemeriksaan, dan respons gangguan.
-
-Dalam nomenklatur peraturan, program ini berkaitan dengan Operator Pesawat Uap kelas I. Ruang lingkupnya mencakup pengoperasian ketel uap berkapasitas uap lebih dari 10 ton per jam serta pemahaman tanggung jawab operator dalam menjaga kondisi operasi yang aman. Materi juga membahas appendages, penunjuk tekanan dan tinggi air, katup pengaman, pengolahan air, dan pencatatan parameter.
-
-Jadwal September 2027 berlangsung 13–17 September. Kelas dilaksanakan bersama Operator Boiler Kelas II; evaluasi kelas I tercantum pada Jumat, 17 September 2027. Alokasi hari pada kalender tidak boleh disamakan dengan jumlah jam pelajaran kurikulum.

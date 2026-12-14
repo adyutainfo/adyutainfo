@@ -46,10 +46,3 @@ participantRequirements:
   - "Siapkan identitas dan dokumen administrasi; persyaratan tambahan mengikuti pedoman pembinaan dan ketentuan penyelenggara."
 
 ---
-
-
-Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah agenda pembinaan pekerja yang ditunjuk untuk menjalankan fungsi penyelamatan di ruang terbatas, dengan memahami bahaya, rencana tanggap darurat, koordinasi tim, metode evakuasi, dan kesiapan peralatan.
-
-Materi meliputi klasifikasi ruang terbatas, bahaya atmosfer dan fisik, izin masuk, pengujian gas oleh personel berwenang, isolasi energi, ventilasi, komunikasi, serta rencana penyelamatan. Peserta mempelajari prinsip penyelamatan tanpa masuk (non-entry rescue) dan batas penggunaan entry rescue sesuai rencana, kompetensi tim, serta ketersediaan pengendalian yang memadai.
-
-Pelaksanaan berlangsung 20–24 September 2027 selama lima hari. Kalender tidak mencantumkan catatan ujian khusus untuk program ini.
