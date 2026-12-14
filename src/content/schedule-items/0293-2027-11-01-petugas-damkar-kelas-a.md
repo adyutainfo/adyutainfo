@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-11-01"
 endDate: "2027-11-10"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Rabu, 10 Nov."
+pubDate: "2026-01-01T00:08:03Z"
+updatedDate: "2026-01-01T00:08:04Z"
 ---

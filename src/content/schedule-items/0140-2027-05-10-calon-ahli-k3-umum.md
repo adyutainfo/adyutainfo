@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-05-10"
 endDate: "2027-05-31"
 note: "Libur Idul Adha & cuti bersama (17–18 Mei), Waisak & cuti bersama (19–20 Mei) tidak dihitung."
+pubDate: "2026-01-01T00:02:57Z"
+updatedDate: "2026-01-01T00:02:58Z"
 ---

@@ -24,8 +24,10 @@ export const GET: APIRoute = async ({ site }) => {
     getCollection('services', ({ data }) => !data.draft),
   ]);
 
-  const indexableProgramSlugs = new Set(trainingEntries.filter((entry) => !entry.data.draft && Boolean(entry.body?.trim())).map((entry) => slugify(entry.data.title)));
-  for (const program of programs) if (indexableProgramSlugs.has(program.slug)) add(`/pelatihan/${program.slug}/`);
+  const indexableTrainings = trainingEntries.filter((entry) => !entry.data.draft && Boolean(entry.body?.trim()));
+  const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => slugify(entry.data.title)));
+  const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.updatedDate ?? entry.data.pubDate]));
+  for (const program of programs) if (indexableProgramSlugs.has(program.slug)) add(`/pelatihan/${program.slug}/`, trainingLastmodBySlug.get(program.slug));
   for (const category of new Set(programs.map((program) => program.categorySlug))) add(`/kategori/${category}/`);
 
   const years = new Set<string>();
@@ -36,7 +38,7 @@ export const GET: APIRoute = async ({ site }) => {
     years.add(year);
     months.add(`${year}/${month}`);
     days.add(`${year}/${month}/${day}`);
-    add(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`);
+    add(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`, schedule.updatedDate ?? schedule.pubDate);
   }
   for (const year of years) add(`/jadwal/${year}/`);
   for (const month of months) add(`/jadwal/${month}/`);

@@ -251,4 +251,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan bukti Paket D dan C, kesesuaian persyaratan Koordinator Unit, agenda 60 JP, praktik kunjungan, evaluasi, status penyelenggara, serta dokumen akhir telah dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:11:43Z"
+updatedDate: "2026-01-01T00:11:44Z"
 ---

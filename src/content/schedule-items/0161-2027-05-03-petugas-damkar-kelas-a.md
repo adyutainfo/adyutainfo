@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-05-03"
 endDate: "2027-05-13"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Kamis, 13 Mei. Libur Kenaikan Yesus Kristus (6 Mei) tidak dihitung."
+pubDate: "2026-01-01T00:03:39Z"
+updatedDate: "2026-01-01T00:03:40Z"
 ---

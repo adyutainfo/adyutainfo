@@ -244,4 +244,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/asset/data_puu/2020SKKNI393.pdf.pdf"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan peserta memahami metode kerja yang sesuai TKBT II, agenda pembinaan 20 JP, praktik pergerakan pada struktur, pekerjaan miring, penggunaan sistem katrol, dan evaluasi praktik. Konfirmasikan juga instruktur, fasilitas praktik, skema asesmen, serta dokumen akhir yang benar-benar diterbitkan untuk angkatan Adyuta."
+pubDate: "2026-01-01T00:12:03Z"
+updatedDate: "2026-01-01T00:12:04Z"
 ---

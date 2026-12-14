@@ -220,4 +220,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/download.php?id=1993"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan metode kerja peserta sesuai TKBT I, agenda pembinaan 10 JP, praktik penggunaan tangga, evaluasi, serta proses sertifikat dan Lisensi K3 dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:12:01Z"
+updatedDate: "2026-01-01T00:12:02Z"
 ---

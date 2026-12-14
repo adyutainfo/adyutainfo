@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-01-04"
 endDate: "2027-01-14"
 note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Kamis, 14 Jan. Libur Isra Mikraj (5 Jan) tidak dihitung."
+pubDate: "2026-01-01T00:00:43Z"
+updatedDate: "2026-01-01T00:00:44Z"
 ---

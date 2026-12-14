@@ -240,4 +240,6 @@ contentBlocks:
         url: "https://www.osha.gov/training/library/powered-industrial-trucks/checklist-0"
       - label: "KMMI — Pelatihan dan Sertifikasi Operator Forklift (referensi pembanding penyelenggara)"
         url: "https://www.kmmigroup.com/WEB001/index.php/id/jasa-layanan-kami/pjk3-kementrian-ri/bid-ptp-pesawat-tenaga-produksi/115-pelatihan-dan-sertifikasi-operator-forklift.amp.html"
+pubDate: "2026-01-01T00:11:31Z"
+updatedDate: "2026-01-01T00:11:32Z"
 ---

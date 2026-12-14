@@ -220,4 +220,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/download.php?id=1993"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan pengalaman 500 jam TKPK I tercatat dalam buku kerja, sertifikat pelatihan dan Lisensi K3 TKPK I masih berlaku, agenda pembinaan 35 JP sesuai kurikulum, fasilitas praktik penyelamatan tersedia, dan mekanisme evaluasi serta penerbitan dokumen setelah pelatihan dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:12:07Z"
+updatedDate: "2026-01-01T00:12:08Z"
 ---

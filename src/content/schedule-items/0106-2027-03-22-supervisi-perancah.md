@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-03-22"
 endDate: "2027-03-31"
 note: "Libur Wafat Yesus Kristus & cuti bersama (25–26 Mar) tidak dihitung."
+pubDate: "2026-01-01T00:01:49Z"
+updatedDate: "2026-01-01T00:01:50Z"
 ---

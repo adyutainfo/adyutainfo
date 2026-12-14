@@ -262,4 +262,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan prasyarat Paket D, kesesuaian peserta, agenda 60 JP, fasilitas praktik, dan tugas anggota Regu Penanggulangan Kebakaran telah dikonfirmasi secara tertulis."
+pubDate: "2026-01-01T00:11:45Z"
+updatedDate: "2026-01-01T00:11:46Z"
 ---

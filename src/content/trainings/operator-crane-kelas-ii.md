@@ -206,4 +206,6 @@ contentBlocks:
         url: "https://kmmigroup.com/WEB001/index.php/id/jasa-layanan-kami/pjk3-kementrian-ri/97-jasa-kami/pjk3/paa/103-pelatihan-dan-sertifikasi-operator-mobile-crane.html"
       - label: "Contoh informasi program Operator Crane Kelas II — HSE.co.id (referensi pembanding penyelenggara)"
         url: "https://hse.co.id/pembinaan-sertifikasi/operator-crane-kelas-2"
+pubDate: "2026-01-01T00:11:27Z"
+updatedDate: "2026-01-01T00:11:28Z"
 ---

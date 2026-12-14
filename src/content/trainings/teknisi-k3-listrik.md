@@ -386,5 +386,6 @@ contentBlocks:
         url: "https://jdih.esdm.go.id/dokumen/view?id=2179"
       - label: "Permen ESDM Nomor 10 Tahun 2021 tentang Keselamatan Ketenagalistrikan — JDIH ESDM"
         url: "https://jdih.esdm.go.id/dokumen/view?id=2153"
-
+pubDate: "2026-01-01T00:11:55Z"
+updatedDate: "2026-01-01T00:11:56Z"
 ---

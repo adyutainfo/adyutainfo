@@ -4,7 +4,7 @@ import SiteLayout from '../../layouts/SiteLayout.astro';
 import StructuredContent from '../../components/shared/StructuredContent.astro';
 import HeroBand from '../../components/shared/HeroBand.astro';
 import { site, whatsappLink } from '../../config/site';
-import { createPageGraph } from '../../lib/structured-data';
+import { createServiceGraph } from '../../lib/structured-data';
 import { getPublicServiceTariff, getServiceManifestEntry } from '../../data/service-manifest';
 
 export async function getStaticPaths() {
@@ -21,60 +21,46 @@ const tariff = getPublicServiceTariff(service.data.serviceSlug);
 const canonical = new URL(`/layanan/${service.data.serviceSlug}/`, site.domain).href;
 const title = `${service.data.title} | Layanan ${site.shortName}`;
 const description = service.data.description;
+const heroImage = service.data.heroImage ? new URL(service.data.heroImage, site.domain).href : undefined;
 const breadcrumbs = [
   { name: 'Beranda', item: new URL('/', site.domain).href },
   { name: 'Layanan', item: new URL('/layanan/', site.domain).href },
   { name: service.data.title, item: canonical },
 ];
-const graph = createPageGraph({
-  url: canonical,
-  title,
-  description,
-  breadcrumbs,
-  primaryEntity: {
-    '@type': 'Service',
-    '@id': `${canonical}#service`,
-    name: service.data.title,
-    serviceType: manifestEntry.category,
-    description,
-    provider: { '@type': 'Organization', '@id': new URL('/#organization', site.domain).href, name: site.legalName },
-    areaServed: { '@type': 'Country', name: 'Indonesia' },
-    url: canonical,
-  },
-});
-const graphNodes = graph['@graph'] as Record<string, unknown>[];
+
 const processBlock = service.data.contentBlocks.find((block) => block.type === 'steps');
-if (processBlock?.type === 'steps' && processBlock.items.length >= 2) {
-  graphNodes.push({
-    '@type': 'HowTo',
-    '@id': `${canonical}#how-to`,
-    name: processBlock.title ?? `Tahapan ${service.data.title}`,
-    description: `Tahapan pendampingan untuk ${service.data.title}.`,
-    inLanguage: 'id-ID',
-    mainEntityOfPage: { '@id': canonical },
-    step: processBlock.items.map((item, index) => ({
-      '@type': 'HowToStep',
-      position: index + 1,
-      name: item.title,
-      text: item.text,
-    })),
-  });
-}
-if (service.data.faq.length > 0) {
-  graphNodes.push({
-    '@type': 'FAQPage',
-    '@id': `${canonical}#faq`,
-    mainEntity: service.data.faq.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: { '@type': 'Answer', text: item.answer },
-    })),
-  });
-}
+const graph = createServiceGraph({
+  page: {
+    url: canonical,
+    title,
+    description,
+    breadcrumbs,
+    primaryImage: heroImage,
+  },
+  service: {
+    id: `${canonical}#service`,
+    name: service.data.title,
+    description: service.data.description,
+    url: canonical,
+    image: heroImage,
+    serviceType: manifestEntry.category,
+    areaServed: 'Indonesia',
+  },
+  definition: service.data.description,
+  faq: service.data.faq,
+  howTo: processBlock?.type === 'steps' && processBlock.items.length >= 2
+    ? {
+        name: processBlock.title ?? `Tahapan ${service.data.title}`,
+        description: `Tahapan pendampingan untuk ${service.data.title}.`,
+        steps: processBlock.items.map((item) => ({ name: item.title, text: item.text })),
+      }
+    : undefined,
+});
+
 const contactMessage = `Halo PT Adyuta Buana Mandiri, saya ingin konsultasi mengenai ${service.data.title}.`;
 const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(amount);
 ---
-<SiteLayout title={title} description={description} canonical={canonical} active="layanan" jsonLd={graph}>
+<SiteLayout title={title} description={description} canonical={canonical} active="layanan" jsonLd={graph} breadcrumbItems={breadcrumbs}>
   <div class="service-detail-page">
     <section class="catalog-hero catalog-detail-hero catalog-detail-hero--image">
       <img class="catalog-detail-hero-image" src={service.data.heroImage} alt={service.data.heroImageAlt} width="1536" height="900" fetchpriority="high" />

@@ -354,4 +354,6 @@ contentBlocks:
         url: "https://bisasafety.id/operator-boiler-kelas-ii-kemnaker-ri/"
       - label: "Materi pelatihan Operator Boiler — KMMI (pembanding penyelenggara; halaman memuat rujukan regulasi lama)"
         url: "https://kmmigroup.com/WEB001/index.php/en/jasa-layanan-kami/training-kompetensi-bidang-listrik/training-kompetensi-listrik-penyaluran/108-jasa-kami/pjk3/pubt/131-pelatihan-dan-sertifikasi-operator-boiler.html"
+pubDate: "2026-01-01T00:11:23Z"
+updatedDate: "2026-01-01T00:11:24Z"
 ---

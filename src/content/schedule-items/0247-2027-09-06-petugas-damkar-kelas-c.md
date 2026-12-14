@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-09-06"
 endDate: "2027-09-13"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Senin, 13 Sep."
+pubDate: "2026-01-01T00:06:31Z"
+updatedDate: "2026-01-01T00:06:32Z"
 ---

@@ -290,5 +290,6 @@ contentBlocks:
         url: "https://kemnaker.go.id/news/detail/gebrakan-baru-kemnaker-buka-pelatihan-ahli-k3-umum-gratis"
       - label: "Pedoman Pembinaan Calon Ahli K3 Umum, Kepdirjen 69/2015 (salinan dokumen)"
         url: "https://k3indonesia.co.id/wp-content/uploads/2022/07/Kepdirjen-69-thn-2015-Pedoman-Pembinaan-Calon-Ahli-K3-Umum-Kemnaker-RI.pdf"
-
+pubDate: "2026-01-01T00:11:15Z"
+updatedDate: "2026-01-01T00:11:16Z"
 ---

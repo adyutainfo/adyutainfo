@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-01-04"
 endDate: "2027-01-12"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Selasa, 12 Jan. Libur Isra Mikraj (5 Jan) tidak dihitung."
+pubDate: "2026-01-01T00:00:39Z"
+updatedDate: "2026-01-01T00:00:40Z"
 ---

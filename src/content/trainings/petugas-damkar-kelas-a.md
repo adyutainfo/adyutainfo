@@ -276,4 +276,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan kesesuaian jenjang Paket A, pemenuhan prasyarat, status penyelenggara, kurikulum, fasilitas praktik, evaluasi, dan dokumen akhir telah dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:11:41Z"
+updatedDate: "2026-01-01T00:11:42Z"
 ---

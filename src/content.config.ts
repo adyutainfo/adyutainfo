@@ -36,7 +36,8 @@ const trainings = defineCollection({
   loader: glob({ base: './src/content/trainings', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
-    ...publicationDateFields,
+    pubDate: utcDateTime,
+    updatedDate: utcDateTime,
     title: z.string().min(3),
     contentBlocks: z.array(contentBlockSchema).default([]),
     draft: z.boolean().default(false),
@@ -76,6 +77,8 @@ const schedules = defineCollection({
     startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     endDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     note: z.string().default(''),
+    pubDate: utcDateTime,
+    updatedDate: utcDateTime,
   }),
 });
 
@@ -109,4 +112,21 @@ const services = defineCollection({
   }),
 });
 
-export const collections = { trainings, articles, guides, schedules, services };
+const pages = defineCollection({
+  loader: glob({ base: './src/content/pages', pattern: '**/*.md' }),
+  schema: z.object({
+    ...identityFields,
+    title: z.string().min(3),
+    description: z.string().min(40).max(320),
+    pageSlug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+    path: z.string().min(1),
+    menuLabel: z.string().min(2),
+    menuOrder: z.number().int().positive(),
+    draft: z.boolean().default(false),
+    contentBlocks: z.array(contentBlockSchema).default([]),
+    pubDate: utcDateTime,
+    updatedDate: utcDateTime,
+  }),
+});
+
+export const collections = { trainings, articles, guides, schedules, services, pages };

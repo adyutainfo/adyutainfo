@@ -355,4 +355,6 @@ contentBlocks:
         url: "https://www.osha.gov/otm/section-4-safety-hazards/chapter-2"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan kualifikasi peserta, kesesuaian kelas operator dengan instalasi perusahaan, jumlah jam pembelajaran, agenda praktik, serta proses dokumen kompetensi dan Lisensi K3 telah dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:11:21Z"
+updatedDate: "2026-01-01T00:11:22Z"
 ---

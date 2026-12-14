@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-11-09"
 endDate: "2027-11-11"
 note: ""
+pubDate: "2026-01-01T00:07:45Z"
+updatedDate: "2026-01-01T00:07:46Z"
 ---

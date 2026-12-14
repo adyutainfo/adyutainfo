@@ -307,4 +307,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/1433/peraturan-menaker-nomor-4-tahun-1985"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan jenis dan kapasitas penggerak mula di tempat kerja, kualifikasi yang dibutuhkan, persyaratan peserta, agenda pembinaan, fasilitas praktik, serta proses penerbitan Lisensi K3 telah dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:11:33Z"
+updatedDate: "2026-01-01T00:11:34Z"
 ---

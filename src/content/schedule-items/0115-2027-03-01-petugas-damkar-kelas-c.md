@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-03-01"
 endDate: "2027-03-16"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Selasa, 16 Mar. Libur Nyepi (8 Mar), Idul Fitri & cuti bersama (9–15 Mar) tidak dihitung."
+pubDate: "2026-01-01T00:02:07Z"
+updatedDate: "2026-01-01T00:02:08Z"
 ---

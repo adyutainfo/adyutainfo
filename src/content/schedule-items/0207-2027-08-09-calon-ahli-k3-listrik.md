@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-08-09"
 endDate: "2027-08-25"
 note: "Libur HUT RI (17 Agt) tidak dihitung."
+pubDate: "2026-01-01T00:05:11Z"
+updatedDate: "2026-01-01T00:05:12Z"
 ---

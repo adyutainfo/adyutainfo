@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-07-12"
 endDate: "2027-07-15"
 note: "Kelas bersama Kelas II, I. Ujian Kelas II: Kamis, 15 Jul."
+pubDate: "2026-01-01T00:04:31Z"
+updatedDate: "2026-01-01T00:04:32Z"
 ---

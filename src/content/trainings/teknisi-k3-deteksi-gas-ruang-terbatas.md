@@ -297,4 +297,6 @@ contentBlocks:
         url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146AppB"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan status SKKNI khusus, pedoman pembinaan, jenis alat deteksi, gas uji, praktik bump test dan kalibrasi, teknik sampling, evaluasi praktik, dokumen kompetensi, dan proses permohonan Lisensi K3 telah dikonfirmasi secara tertulis."
+pubDate: "2026-01-01T00:11:53Z"
+updatedDate: "2026-01-01T00:11:54Z"
 ---

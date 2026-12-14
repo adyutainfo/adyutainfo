@@ -64,6 +64,23 @@ export interface CourseGraphOptions {
   howTo?: { name: string; description: string; steps: Array<{ name: string; text: string; url?: string }> };
 }
 
+export interface ServiceGraphOptions {
+  page: PageGraphOptions;
+  service: {
+    id: string;
+    name: string;
+    description: string;
+    url: string;
+    image?: string;
+    serviceType?: string;
+    areaServed?: string;
+  };
+  definition?: string;
+  glossary?: Array<{ term: string; definition: string }>;
+  faq?: Array<{ question: string; answer: string }>;
+  howTo?: { name: string; description: string; steps: Array<{ name: string; text: string; url?: string }> };
+}
+
 const homeUrl = new URL('/', site.domain).href;
 export const organizationId = `${homeUrl}#organization`;
 export const websiteId = `${homeUrl}#website`;
@@ -336,6 +353,111 @@ export function createCourseGraph({
       '@id': `${canonicalUrl}#glossary`,
       name: `Glosarium ${course.name}`,
       description: `Definisi utama dan istilah teknis yang berkaitan dengan ${course.name}.`,
+      inLanguage: 'id-ID',
+      hasDefinedTerm: termIds.map((id) => ({ '@id': id })),
+    });
+    for (const term of terms) {
+      graph.push({
+        '@type': 'DefinedTerm',
+        '@id': termFragmentId(canonicalUrl, term.id),
+        name: term.name,
+        description: term.description,
+        inDefinedTermSet: { '@id': `${canonicalUrl}#glossary` },
+      });
+    }
+  }
+
+  return { '@context': 'https://schema.org', '@graph': graph };
+}
+
+/** Builds a training-style schema graph for one service detail page (no Event/CourseInstance). */
+export function createServiceGraph({
+  page,
+  service,
+  definition,
+  glossary = [],
+  faq = [],
+  howTo,
+}: ServiceGraphOptions): Record<string, unknown> {
+  const canonicalUrl = page.url;
+  const serviceId = service.id || `${canonicalUrl}#service`;
+
+  const graph: Record<string, unknown>[] = [
+    organizationNode(),
+    {
+      '@type': 'Service',
+      '@id': serviceId,
+      name: service.name,
+      description: service.description,
+      url: service.url,
+      ...(service.image ? { image: service.image } : {}),
+      provider: { '@id': organizationId },
+      areaServed: { '@type': 'Country', name: service.areaServed ?? 'Indonesia' },
+      ...(service.serviceType ? { serviceType: service.serviceType } : {}),
+      inLanguage: 'id-ID',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': canonicalUrl,
+      url: canonicalUrl,
+      name: page.title,
+      description: page.description,
+      inLanguage: 'id-ID',
+      mainEntity: { '@id': serviceId },
+      ...(page.primaryImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: page.primaryImage } } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: (page.breadcrumbs ?? []).map((crumb, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: crumb.name,
+        ...(crumb.item ? { item: crumb.item } : {}),
+      })),
+    },
+  ];
+
+  if (faq.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${canonicalUrl}#faq`,
+      mainEntity: faq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
+      })),
+    });
+  }
+
+  if (howTo && howTo.steps.length >= 2) {
+    graph.push({
+      '@type': 'HowTo',
+      '@id': `${canonicalUrl}#how-to`,
+      name: howTo.name,
+      description: howTo.description,
+      inLanguage: 'id-ID',
+      step: howTo.steps.map((step, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        name: step.name,
+        text: step.text,
+        ...(step.url ? { url: step.url } : {}),
+      })),
+    });
+  }
+
+  if (definition) {
+    const terms = [
+      { id: 'definition', name: service.name, description: definition },
+      ...glossary.map((item) => ({ id: item.term, name: item.term, description: item.definition })),
+    ];
+    const termIds = terms.map((term) => termFragmentId(canonicalUrl, term.id));
+    graph.push({
+      '@type': 'DefinedTermSet',
+      '@id': `${canonicalUrl}#glossary`,
+      name: `Glosarium ${service.name}`,
+      description: `Definisi utama dan istilah teknis yang berkaitan dengan ${service.name}.`,
       inLanguage: 'id-ID',
       hasDefinedTerm: termIds.map((id) => ({ '@id': id })),
     });

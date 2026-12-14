@@ -234,4 +234,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3121/peraturan-menteri-tenaga-kerja-dan-transmigrasi-nomor-1-tahun-1980"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan program yang dijalankan benar-benar mengacu pada Pengawas Scaffolding KKNI Jenjang 5, 40 JP, SKKNI 46/2022, dan skema asesmen yang dijelaskan kepada peserta."
+pubDate: "2026-01-01T00:11:51Z"
+updatedDate: "2026-01-01T00:11:52Z"
 ---

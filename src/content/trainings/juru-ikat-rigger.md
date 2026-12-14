@@ -532,4 +532,6 @@ contentBlocks:
         url: "https://www.nsw.gov.au/employment/dogging-and-rigging/guide/part-1-general-rigging-principles/sling-selection-and-working-load-limit/selection-and-use-slings"
       - label: "NSW Government — Selecting the connection method and sling angle"
         url: "https://www.nsw.gov.au/employment/dogging-and-rigging/guide/part-1-general-rigging-principles/sling-selection-and-working-load-limit/selecting-connection-method"
+pubDate: "2026-01-01T00:11:17Z"
+updatedDate: "2026-01-01T00:11:18Z"
 ---

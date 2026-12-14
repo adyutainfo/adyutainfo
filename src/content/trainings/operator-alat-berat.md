@@ -365,4 +365,6 @@ contentBlocks:
         url: "https://bnsp.go.id/jadwal-sertifikasi/a31a4118-2fab-4363-a4e5-cdedd1e20701"
       - label: "Direktorat Jenderal Bina Konstruksi — Daftar Jabatan Kerja dan Acuan Standar Kompetensi"
         url: "https://binakonstruksi.pu.go.id/dokumen-skkni/"
+pubDate: "2026-01-01T00:11:19Z"
+updatedDate: "2026-01-01T00:11:20Z"
 ---

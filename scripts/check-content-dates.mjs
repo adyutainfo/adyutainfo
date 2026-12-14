@@ -10,7 +10,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const contentRoot = path.resolve('src/content');
-const collections = ['articles', 'guides', 'pages', 'services'];
+const collections = ['articles', 'guides', 'pages', 'services', 'schedule-items', 'trainings'];
 const utcTimestampPattern = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
 const errors = [];
 

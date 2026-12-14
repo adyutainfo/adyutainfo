@@ -205,4 +205,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/peraturan/detail/3102/keputusan-menteri-ketenagakerjaan-nomor-277-tahun-2026"
       - label: "Contoh materi dan durasi pembinaan operator PAA dari penyelenggara (KMMI; perlu dicocokkan dengan lampiran resmi dan jenis crane)"
         url: "https://www.kmmigroup.com/WEB001/index.php/id/jasa-layanan-kami/pjk3-kementrian-ri/97-jasa-kami/pjk3/paa/messages"
+pubDate: "2026-01-01T00:11:25Z"
+updatedDate: "2026-01-01T00:11:26Z"
 ---

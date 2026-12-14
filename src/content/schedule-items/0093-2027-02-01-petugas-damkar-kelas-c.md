@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-02-01"
 endDate: "2027-02-09"
 note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Selasa, 9 Feb. Libur cuti bersama Imlek (5 Feb) tidak dihitung."
+pubDate: "2026-01-01T00:01:23Z"
+updatedDate: "2026-01-01T00:01:24Z"
 ---

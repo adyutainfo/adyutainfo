@@ -242,4 +242,6 @@ contentBlocks:
         url: "https://binakonstruksi.pu.go.id/dokumen-skkni/"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan unit kompetensi yang diajarkan, jenis perancah untuk praktik, porsi pemasangan dan pembongkaran, skema asesmen, serta sertifikat yang akan diterbitkan telah dikonfirmasi secara tertulis."
+pubDate: "2026-01-01T00:11:59Z"
+updatedDate: "2026-01-01T00:12:00Z"
 ---

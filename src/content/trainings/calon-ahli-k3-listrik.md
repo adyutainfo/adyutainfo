@@ -355,4 +355,6 @@ contentBlocks:
     text: "Sampaikan bidang usaha, jenis instalasi yang dikelola, latar belakang calon peserta, dan kebutuhan perusahaan kepada tim Adyuta. Informasi tersebut membantu tim menjelaskan jadwal yang tersedia serta hal-hal yang perlu diverifikasi mengenai persyaratan, kurikulum, dan dokumen program."
   - type: paragraph
     text: "PT Adyuta Buana Mandiri membantu perusahaan memperoleh informasi program pelatihan K3 listrik dan menyesuaikan pilihan kelas dengan kebutuhan pengembangan kompetensi personel. Konfirmasikan seluruh persyaratan dan mekanisme penunjukan kepada penyelenggara sebelum pendaftaran."
+pubDate: "2026-01-01T00:11:13Z"
+updatedDate: "2026-01-01T00:11:14Z"
 ---

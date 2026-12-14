@@ -16,4 +16,6 @@ jp: ""
 startDate: "2027-05-03"
 endDate: "2027-05-12"
 note: "Libur Kenaikan Yesus Kristus (6 Mei) tidak dihitung."
+pubDate: "2026-01-01T00:03:01Z"
+updatedDate: "2026-01-01T00:03:02Z"
 ---

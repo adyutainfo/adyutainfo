@@ -255,4 +255,6 @@ contentBlocks:
         url: "https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202011-326.pdf"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan unit kompetensi yang dipakai, lembaga sertifikasi, agenda praktik, jenis instalasi yang dibahas, serta proses penerbitan sertifikat kompetensi dan Lisensi K3 telah dikonfirmasi secara tertulis."
+pubDate: "2026-01-01T00:11:57Z"
+updatedDate: "2026-01-01T00:11:58Z"
 ---

@@ -217,4 +217,6 @@ contentBlocks:
         url: "https://atapi.or.id/layanan/pelatihan-k3/operator-crane-kelas-3"
       - label: "Informasi program Operator Overhead Crane Kelas III — Transafe (referensi pembanding penyelenggara)"
         url: "https://transafeindonesia.com/pelatihan/detail/118"
+pubDate: "2026-01-01T00:11:29Z"
+updatedDate: "2026-01-01T00:11:30Z"
 ---

@@ -301,4 +301,6 @@ contentBlocks:
     href: "#pendaftaran"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan status pedoman pembinaan yang digunakan, dokumen kompetensi atau surat keterangan pembinaan yang diterbitkan, agenda simulasi, fasilitas rescue, dan proses permohonan Lisensi K3 telah dikonfirmasi secara tertulis."
+pubDate: "2026-01-01T00:11:49Z"
+updatedDate: "2026-01-01T00:11:50Z"
 ---

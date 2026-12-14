@@ -287,4 +287,6 @@ contentBlocks:
         url: "https://markatiga.co.id/produk/pelatihan/kemnaker/pesawat-tenaga-dan-produksi/operator-mesin-perkakas-dan-produksi-kelas-2/"
   - type: paragraph
     text: "Sebelum mengikuti kelas, pastikan kategori operator yang dibutuhkan, jenis dan kapasitas peralatan, persyaratan peserta, agenda pembinaan, fasilitas praktik, evaluasi, serta proses penerbitan Lisensi K3 telah dijelaskan secara tertulis."
+pubDate: "2026-01-01T00:11:39Z"
+updatedDate: "2026-01-01T00:11:40Z"
 ---
