@@ -1,5 +1,5 @@
 ---
-id: 9830
+id: 9836
 ulid: "01M9C1K40000000000000000E0"
 title: "Near Miss K3: Mengapa Kejadian Nyaris Celaka Perlu Dilaporkan"
 description: "Pelajari arti near miss, informasi yang perlu dicatat, cara menindaklanjuti laporan, dan bagaimana perusahaan mengubah kejadian nyaris celaka menjadi perbaikan pengendalian risiko."
