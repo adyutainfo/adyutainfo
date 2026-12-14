@@ -133,6 +133,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-sio-operator-mobile-crane': {
+    category: 'Lisensi K3 Operator Mobile Crane',
+    productName: 'Perpanjangan Lisensi K3 Operator Mobile Crane',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
