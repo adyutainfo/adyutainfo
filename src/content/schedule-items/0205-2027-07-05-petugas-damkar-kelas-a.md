@@ -46,6 +46,6 @@ participantRequirements:
   - "Pastikan perusahaan memahami bahwa persyaratan penunjukan Ahli K3 Spesialis mencakup ketentuan tambahan dan surat penunjukan dari Menteri atau pejabat yang ditunjuk."
   - "Konfirmasikan kurikulum, tugas analisis, praktik atau kunjungan, evaluasi, dan dokumen akhir kepada penyelenggara."
   - "Pelajari profil bahaya, sistem proteksi aktif-pasif, kompartemen, jalur evakuasi, serta dokumentasi keselamatan kebakaran di tempat kerja."
-pubDate: "2026-12-14T13:33:00Z"
-updatedDate: "2026-12-14T13:33:01Z"
+pubDate: "2026-12-14T20:03:00Z"
+updatedDate: "2026-12-14T20:03:01Z"
 ---

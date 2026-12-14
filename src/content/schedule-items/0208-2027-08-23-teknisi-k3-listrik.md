@@ -46,6 +46,6 @@ participantRequirements:
   - "Sampaikan pengalaman di bidang kelistrikan agar kesesuaian materi teknis dapat ditinjau."
   - "Pastikan agenda praktik, alat ukur, perlengkapan kerja, APD, dan evaluasi telah dikonfirmasi."
   - "Pastikan mekanisme lisensi dan batas kewenangan Teknisi K3 Listrik dijelaskan serta tidak disamakan dengan fungsi Ahli K3 bidang Listrik."
-pubDate: "2026-12-14T13:36:00Z"
-updatedDate: "2026-12-14T13:36:01Z"
+pubDate: "2026-12-14T20:06:00Z"
+updatedDate: "2026-12-14T20:06:01Z"
 ---

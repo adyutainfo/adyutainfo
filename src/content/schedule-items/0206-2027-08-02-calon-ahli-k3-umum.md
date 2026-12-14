@@ -46,6 +46,6 @@ participantRequirements:
   - "Sampaikan bidang pekerjaan dan penugasan peserta agar kesesuaian program dapat diperiksa."
   - "Pastikan agenda pembinaan, praktik pemeriksaan, seminar, evaluasi, dan mekanisme pengusulan dijelaskan sebelum pendaftaran."
   - "Pahami bahwa mengikuti pelatihan tidak dengan sendirinya menerbitkan surat penunjukan Ahli K3."
-pubDate: "2026-12-14T13:34:00Z"
-updatedDate: "2026-12-14T13:34:01Z"
+pubDate: "2026-12-14T20:04:00Z"
+updatedDate: "2026-12-14T20:04:01Z"
 ---

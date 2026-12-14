@@ -46,6 +46,6 @@ participantRequirements:
   - "Pastikan perusahaan mempersiapkan peserta untuk fungsi Koordinator Unit Penanggulangan Kebakaran."
   - "Konfirmasikan kurikulum, kunjungan atau praktik, tugas perencanaan, evaluasi, dan dokumen akhir kepada penyelenggara."
   - "Pelajari struktur unit, profil bahaya kebakaran, program kerja, serta mekanisme koordinasi keadaan darurat."
-pubDate: "2026-12-14T13:32:00Z"
-updatedDate: "2026-12-14T13:32:01Z"
+pubDate: "2026-12-14T20:02:00Z"
+updatedDate: "2026-12-14T20:02:01Z"
 ---
