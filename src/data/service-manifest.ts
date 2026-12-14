@@ -182,6 +182,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'guide',
     showTariff: false,
   },
+
+  'perpanjangan-sio-operator-alat-berat': {
+    category: 'Perpanjangan Lisensi K3 Operator Alat Berat',
+    productName: 'Perpanjangan Lisensi K3 Operator Alat Berat',
+    activation: 'guide',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
