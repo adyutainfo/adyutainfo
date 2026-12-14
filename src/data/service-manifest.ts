@@ -204,6 +204,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     showTariff: false,
   },
 
+  'perpanjangan-sio-operator-dongkrak-lier': {
+    category: 'Lisensi K3 Operator Dongkrak dan Lier',
+    productName: 'Perpanjangan Lisensi K3 Operator Dongkrak dan Lier',
+    activation: 'guide',
+    showTariff: false,
+  },
+
   'perpanjangan-sio-operator-kereta': {
     category: 'Lisensi K3 Operator Kereta',
     productName: 'Perpanjangan Lisensi K3 Operator Kereta dan Wahana',
