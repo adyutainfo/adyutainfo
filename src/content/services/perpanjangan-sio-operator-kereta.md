@@ -9,6 +9,8 @@ excerpt: "Panduan perpanjangan Lisensi K3 Operator Kereta dan Wahana berdasarkan
 author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Kereta"
 serviceSlug: "perpanjangan-sio-operator-kereta"
+heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-kereta.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi K3 Operator Kereta dan Wahana"
 faq:
   - question: "Peralatan apa yang termasuk kategori Operator Kereta?"
     answer: "Pasal 151 huruf b Permenaker 8/2020 menyebut kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif beserta rangkaiannya, dan peralatan lain yang sejenis."

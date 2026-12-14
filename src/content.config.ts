@@ -100,6 +100,8 @@ const services = defineCollection({
     author: z.string().default('Tim Editorial Adyuta'),
     category: z.string().min(2),
     serviceSlug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+    heroImage: z.string().regex(/^\/images\/hero\/[^/]+\.webp$/),
+    heroImageAlt: z.string().min(20).max(180),
     contentBlocks: z.array(contentBlockSchema).default([]),
     faq: z.array(z.object({ question: z.string().min(5), answer: z.string().min(10) })).default([]),
     tags: z.array(z.string()).default([]),

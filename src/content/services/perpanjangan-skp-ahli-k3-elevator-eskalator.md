@@ -9,6 +9,8 @@ excerpt: "Pendampingan administrasi perpanjangan SKP Ahli K3 Elevator dan Eskala
 author: "Tim Editorial Adyuta"
 category: "Layanan SKP Ahli K3 Elevator dan Eskalator"
 serviceSlug: "perpanjangan-skp-ahli-k3-elevator-eskalator"
+heroImage: "/images/hero/hero-layanan-perpanjangan-skp-ahli-k3-elevator-eskalator.webp"
+heroImageAlt: "Layanan Perpanjangan SKP Ahli K3 Elevator dan Eskalator"
 faq:
   - question: "Apa yang dimaksud SKP Ahli K3 Elevator dan Eskalator?"
     answer: "SKP merupakan Surat Keputusan Penunjukan bagi Ahli K3 bidang Elevator dan Eskalator. Permenaker Nomor 6 Tahun 2017 mengatur bahwa Ahli K3 bidang ini ditunjuk oleh Menteri dan harus memiliki kompetensi yang dipersyaratkan. SKP ini berbeda dari lisensi K3 Teknisi maupun Operator."

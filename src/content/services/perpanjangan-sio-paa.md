@@ -9,6 +9,8 @@ excerpt: "Pendampingan perpanjangan SIO Operator Pesawat Angkat dan Pesawat Angk
 author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Angkat dan Pesawat Angkut"
 serviceSlug: "perpanjangan-sio-paa"
+heroImage: "/images/hero/hero-layanan-perpanjangan-sio-paa.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi K3 Operator PAA"
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 Operator PAA?"
     answer: "Lisensi K3 Operator PAA adalah bukti kewenangan bagi tenaga kerja yang mengoperasikan Pesawat Angkat atau Pesawat Angkut sesuai jenis, kapasitas, dan kualifikasi yang ditetapkan. Dalam praktik, dokumen ini juga sering disebut SIO."

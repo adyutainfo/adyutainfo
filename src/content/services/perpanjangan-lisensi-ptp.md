@@ -9,6 +9,8 @@ excerpt: "Pendampingan perpanjangan Lisensi K3 Operator dan Teknisi Pesawat Tena
 author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Tenaga dan Produksi"
 serviceSlug: "perpanjangan-lisensi-ptp"
+heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-ptp.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi PTP"
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 PTP?"
     answer: "Lisensi K3 PTP adalah lisensi bagi personel yang memiliki kompetensi dan kewenangan sebagai Operator atau Teknisi K3 bidang Pesawat Tenaga dan Produksi. Permenaker Nomor 38 Tahun 2016 membedakan tugas pengoperasian oleh Operator dan pekerjaan teknis seperti pemasangan, perakitan, pemeliharaan, perbaikan, perubahan, atau modifikasi oleh Teknisi."

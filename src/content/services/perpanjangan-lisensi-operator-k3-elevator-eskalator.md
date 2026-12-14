@@ -9,6 +9,8 @@ excerpt: "Pelajari persyaratan dan dokumen perpanjangan Lisensi K3 Operator Elev
 author: "Tim Editorial Adyuta"
 category: "Panduan Lisensi K3 Elevator dan Eskalator"
 serviceSlug: "perpanjangan-lisensi-operator-k3-elevator-eskalator"
+heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-operator-k3-elevator-eskalator.webp"
+heroImageAlt: "Layanan Panduan Perpanjangan Lisensi Operator K3 Elevator dan Eskalator"
 faq:
   - question: "Apa yang dimaksud dengan Operator K3 Elevator dan Eskalator?"
     answer: "Operator K3 Elevator dan Eskalator adalah personel yang memiliki kompetensi dan kewenangan K3 untuk pemeliharaan dan/atau pengoperasian elevator dan eskalator sesuai penugasan, dibuktikan dengan Lisensi K3."

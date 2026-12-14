@@ -9,6 +9,8 @@ excerpt: "Pendampingan perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki
 author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi Teknisi Bejana Tekanan dan Tangki Timbun"
 serviceSlug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
+heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-teknisi-bejana-tekanan.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi Teknisi Bejana Tekanan dan Tangki Timbun"
 faq:
   - question: "Berapa masa berlaku Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun?"
     answer: "Pasal 62 ayat (1) Permenaker Nomor 37 Tahun 2016 menetapkan masa berlaku Lisensi K3 selama 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."

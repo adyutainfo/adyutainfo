@@ -76,7 +76,8 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style:
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="layanan" jsonLd={graph}>
   <div class="service-detail-page">
-    <section class="catalog-hero catalog-detail-hero">
+    <section class="catalog-hero catalog-detail-hero catalog-detail-hero--image">
+      <img class="catalog-detail-hero-image" src={service.data.heroImage} alt={service.data.heroImageAlt} width="1536" height="900" fetchpriority="high" />
       <div class="catalog-container">
         <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/layanan/">Layanan</a><span>/</span>{service.data.title}</p>
         <p class="catalog-overline">LAYANAN / {manifestEntry.category.toUpperCase()}</p>

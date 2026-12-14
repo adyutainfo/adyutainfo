@@ -9,6 +9,8 @@ excerpt: "Panduan perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Pi
 author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane"
 serviceSlug: "perpanjangan-sio-operator-hydraulic-drilling-piling"
+heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-hydraulic-drilling-piling.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane"
 faq:
   - question: "Apa dasar kategori Operator Hydraulic Drilling Rig dan Piling Crane?"
     answer: "Permenaker 8/2020 Pasal 147 ayat (2) menyebut Operator hydraulic drilling rig, pilling crane/mesin pancang sebagai kelompok Operator Pesawat Angkat."

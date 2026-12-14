@@ -9,6 +9,8 @@ excerpt: "Panduan umum perpanjangan Lisensi K3 Operator crane: identifikasi jeni
 author: "Tim Editorial Adyuta"
 category: "Panduan Lisensi K3 Pesawat Angkat dan Pesawat Angkut"
 serviceSlug: "perpanjangan-lisensi-operator-crane"
+heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-operator-crane.webp"
+heroImageAlt: "Layanan Panduan Perpanjangan Lisensi K3 Operator Crane"
 faq:
   - question: "Apa saja jenis crane yang termasuk keran angkat?"
     answer: "Pasal 145 huruf b Permenaker Nomor 8 Tahun 2020 menyebut antara lain overhead crane, overhead travelling crane, hoist crane, gantry crane, mobile crane, crawler crane, truck crane, tower crane, pedestal crane, dan jenis lain yang sejenis. Jenis yang tertulis pada dokumen personel harus dicocokkan dengan alat yang dioperasikan."

@@ -9,6 +9,8 @@ excerpt: "Informasi perpanjangan Lisensi K3 Operator Pesawat Uap kelas I dan II,
 author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Uap"
 serviceSlug: "perpanjangan-sio-pesawat-uap"
+heroImage: "/images/hero/hero-layanan-perpanjangan-sio-pesawat-uap.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi K3 Operator Pesawat Uap"
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 Operator Pesawat Uap?"
     answer: "Lisensi K3 Operator Pesawat Uap adalah kartu tanda kewenangan untuk melayani dan mengoperasikan pesawat uap sesuai jenis peralatan dan kualifikasi kelas operator. Dalam percakapan sehari-hari, dokumen ini juga kerap disebut SIO Operator Boiler."

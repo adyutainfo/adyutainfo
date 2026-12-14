@@ -9,6 +9,8 @@ excerpt: "Informasi perpanjangan Lisensi K3 Operator Overhead Crane, meliputi kl
 author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Angkat dan Pesawat Angkut"
 serviceSlug: "perpanjangan-sio-operator-overhead-crane"
+heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-overhead-crane.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi K3 Operator Overhead Crane"
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 Operator Overhead Crane?"
     answer: "Lisensi K3 Operator Overhead Crane adalah bukti kewenangan personel untuk mengoperasikan overhead crane sesuai jenis dan kualifikasi yang tercantum pada lisensi serta sertifikat kompetensinya."

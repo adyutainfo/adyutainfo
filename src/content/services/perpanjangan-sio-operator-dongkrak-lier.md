@@ -9,6 +9,8 @@ excerpt: "Panduan perpanjangan Lisensi K3 Operator Dongkrak dan Lier berdasarkan
 author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Dongkrak dan Lier"
 serviceSlug: "perpanjangan-sio-operator-dongkrak-lier"
+heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-dongkrak-lier.webp"
+heroImageAlt: "Layanan Perpanjangan Lisensi K3 Operator Dongkrak dan Lier"
 faq:
   - question: "Peralatan apa yang termasuk kelompok Operator Dongkrak?"
     answer: "Pasal 145 huruf a Permenaker 8/2020 menyebut operator lier, dongkrak hidraulik, dongkrak pneumatik, post lift, truck/car lift, dan peralatan lain yang sejenis."
