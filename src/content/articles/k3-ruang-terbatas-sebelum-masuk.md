@@ -1,5 +1,5 @@
 ---
-id: 9835
+id: 9841
 ulid: "01M9C1K40000000000000000E5"
 title: "K3 Ruang Terbatas: Pemeriksaan Wajib Sebelum Pekerja Masuk"
 description: "Kenali karakteristik ruang terbatas, bahaya atmosfer dan fisik, izin masuk, isolasi, pemantauan, personel pendukung, serta kesiapan penyelamatan."
