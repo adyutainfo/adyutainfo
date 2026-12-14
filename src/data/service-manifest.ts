@@ -211,6 +211,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     showTariff: false,
   },
 
+  'perpanjangan-sio-operator-alat-angkat-pengatur-posisi': {
+    category: 'Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja',
+    productName: 'Perpanjangan Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja',
+    activation: 'guide',
+    showTariff: false,
+  },
+
   'perpanjangan-sio-operator-kereta': {
     category: 'Lisensi K3 Operator Kereta',
     productName: 'Perpanjangan Lisensi K3 Operator Kereta dan Wahana',
