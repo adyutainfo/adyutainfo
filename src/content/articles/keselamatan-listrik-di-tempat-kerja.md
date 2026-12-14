@@ -1,5 +1,5 @@
 ---
-id: 9837
+id: 9843
 ulid: "01M9C1K40000000000000000E7"
 title: "Keselamatan Listrik di Tempat Kerja: Pemeriksaan Sebelum Menggunakan Peralatan"
 description: "Panduan mengenali bahaya listrik, memeriksa kondisi peralatan, mengendalikan akses, dan memastikan pekerjaan listrik dilakukan oleh personel yang kompeten."
