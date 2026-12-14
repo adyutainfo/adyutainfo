@@ -23,7 +23,7 @@ const otherSchedules = allSchedules
   .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.program.localeCompare(b.program, 'id'))
   .slice(0, 4);
 const relatedArticles = (await getCollection('articles', ({ data }) => !data.draft && data.scheduleId === Number(schedule.id)))
-  .sort((a, b) => new Date(b.data.pubDate ?? 0).getTime() - new Date(a.data.pubDate ?? 0).getTime())
+  .sort((a, b) => new Date(b.data.updatedDate ?? b.data.pubDate ?? 0).getTime() - new Date(a.data.updatedDate ?? a.data.pubDate ?? 0).getTime())
   .slice(0, 3);
 const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;

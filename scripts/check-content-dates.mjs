@@ -3,8 +3,8 @@
 //   1. Format wajib UTC tanpa milisekon: YYYY-MM-DDTHH:mm:ssZ.
 //   2. updatedDate tidak boleh lebih awal dari pubDate.
 //   3. updatedDate tidak boleh sama dengan pubDate (agar urutan menurun deterministik).
-//   4. pubDate dan updatedDate harus unik secara global lintas koleksi — dua konten
-//      tidak mungkin disubmit pada detik yang sama.
+//   4. pubDate dan updatedDate harus unik secara global lintas koleksi agar
+//      urutan publikasi dan pembaruan deterministik.
 // Catatan: draft ikut diperiksa supaya masalah tertangkap sebelum diterbitkan.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
