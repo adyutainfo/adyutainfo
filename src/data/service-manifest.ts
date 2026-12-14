@@ -225,6 +225,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     showTariff: false,
   },
 
+  'perpanjangan-sio-operator-hydraulic-drilling-piling': {
+    category: 'Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane',
+    productName: 'Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane',
+    activation: 'guide',
+    showTariff: false,
+  },
+
   'perpanjangan-sio-operator-kereta': {
     category: 'Lisensi K3 Operator Kereta',
     productName: 'Perpanjangan Lisensi K3 Operator Kereta dan Wahana',
