@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import HeroSection from '../../components/shared/HeroSection.astro';
 import StructuredContent from '../../components/shared/StructuredContent.astro';
 import { site } from '../../config/site';
 import { createPageGraph } from '../../lib/structured-data';
@@ -44,7 +45,7 @@ const catalogPrograms = await loadTrainingCatalog();
 const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate} modifiedAt={article.data.updatedDate ?? article.data.pubDate} articleSection={article.data.category} articleTags={article.data.tags}>
-  <section class="catalog-hero catalog-detail-hero">
+  <HeroSection class="catalog-hero catalog-hero--image catalog-detail-hero" image="/images/hero/hero-artikel.webp" imageAlt={`Pembahasan ${article.data.title} untuk mendukung penerapan keselamatan kerja`}>
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/artikel/">Artikel</a><span>/</span>{article.data.title}</p>
       <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${new Date(article.data.pubDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
@@ -52,7 +53,7 @@ const relatedPrograms = catalogPrograms.filter((program) => article.data.related
       <p class="catalog-lead">{article.data.description}</p>
       <p class="editorial-byline">Ditulis oleh {article.data.author}{article.data.updatedDate ? ` · Diperbarui ${new Date(article.data.updatedDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
     </div>
-  </section>
+  </HeroSection>
   <section class="catalog-section editorial-section"><div class="catalog-container editorial-layout">
     <article class="editorial-prose"><StructuredContent blocks={article.data.contentBlocks} /></article>
     {headings.length > 0 && <aside class="editorial-sidebar"><nav class="editorial-toc" aria-label="Daftar isi"><strong>Daftar isi</strong><ol>{headings.filter((heading) => heading.depth <= 3).map((heading) => <li class:list={[heading.depth === 3 && 'is-subheading']}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></nav></aside>}

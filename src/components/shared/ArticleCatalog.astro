@@ -1,0 +1,63 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import HeroSection from './HeroSection.astro';
+
+interface ArticleEntry {
+  id: string;
+  data: {
+    title: string;
+    category?: string;
+    pubDate?: string;
+    excerpt?: string;
+    description: string;
+    tags: string[];
+  };
+}
+
+interface Props {
+  articles: ArticleEntry[];
+  currentPage: number;
+  totalPages: number;
+  totalArticles: number;
+  title: string;
+  description: string;
+  canonical: string;
+  jsonLd: Record<string, unknown>;
+}
+
+const { articles, currentPage, totalPages, totalArticles, title, description, canonical, jsonLd } = Astro.props;
+const pagePath = (page: number) => page === 1 ? '/artikel/' : `/artikel/halaman/${page}/`;
+---
+<SiteLayout title={title} description={description} canonical={canonical} jsonLd={jsonLd}>
+  <main>
+    <HeroSection class="catalog-hero catalog-hero--image" image="/images/hero/hero-artikel.webp" imageAlt="Galih membaca catatan teknis di lingkungan pelatihan keselamatan kerja">
+      <div class="catalog-container site-hero-content">
+        <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> <a href="/artikel/">Artikel</a>{currentPage > 1 && <><span>/</span> Halaman {currentPage}</>}</p>
+        <p class="catalog-overline">WAWASAN / PRAKTIK K3</p>
+        <h1>Pengetahuan yang membantu pekerjaan menjadi lebih aman.</h1>
+        <p class="catalog-lead">Bacaan praktis untuk memahami konsep K3, mengenali risiko, merencanakan kompetensi, dan memperkuat penerapan keselamatan kerja.</p>
+        <div class="catalog-hero-stats"><span><strong>{articles.length === 0 ? 0 : `${(currentPage - 1) * 9 + 1}–${(currentPage - 1) * 9 + articles.length}`}</strong> dari {totalArticles} artikel</span><span><strong>Berbasis praktik</strong> dan konteks kerja</span></div>
+      </div>
+    </HeroSection>
+
+    <section class="catalog-section"><div class="catalog-container">
+      <div class="editorial-card-grid">
+        {articles.map((article) => <article class="editorial-card editorial-card-featured">
+          <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${new Date(article.data.pubDate).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })}` : ''}</p>
+          <h2><a href={`/artikel/${article.id}/`}>{article.data.title}</a></h2>
+          <p>{article.data.excerpt ?? article.data.description}</p>
+          {article.data.tags.length > 0 && <div class="editorial-tags">{article.data.tags.map((tag) => <span>{tag}</span>)}</div>}
+          <a class="catalog-card-link" href={`/artikel/${article.id}/`}>Baca artikel <span aria-hidden="true">↗</span></a>
+        </article>)}
+      </div>
+
+      {totalPages > 1 && <nav class="catalog-pagination" aria-label="Navigasi halaman artikel">
+        {currentPage > 1 ? <a class="catalog-pagination-link" href={pagePath(currentPage - 1)}>Sebelumnya</a> : <span class="catalog-pagination-link is-disabled" aria-hidden="true">Sebelumnya</span>}
+        <ol>
+          {Array.from({ length: totalPages }, (_, index) => index + 1).map((page) => <li><a class:list-is-current={page === currentPage} href={pagePath(page)} aria-current={page === currentPage ? 'page' : undefined}>{page}</a></li>)}
+        </ol>
+        {currentPage < totalPages ? <a class="catalog-pagination-link" href={pagePath(currentPage + 1)}>Berikutnya</a> : <span class="catalog-pagination-link is-disabled" aria-hidden="true">Berikutnya</span>}
+      </nav>}
+    </div></section>
+  </main>
+</SiteLayout>

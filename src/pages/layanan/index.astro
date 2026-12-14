@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import HeroSection from '../../components/shared/HeroSection.astro';
 import { site } from '../../config/site';
 import { createPageGraph, createItemList } from '../../lib/structured-data';
 import { getServiceManifestEntry, getPublicServiceTariff } from '../../data/service-manifest';
@@ -25,14 +26,14 @@ const graph = createPageGraph({
 const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(amount);
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="layanan" jsonLd={graph}>
-  <section class="catalog-hero catalog-detail-hero service-index-hero">
+  <HeroSection class="catalog-hero catalog-hero--image service-index-hero" image="/images/hero/hero-layanan-perpanjangan-sio-operator.webp" imageAlt="Pendampingan perpanjangan lisensi K3 dan SKP untuk kebutuhan administrasi perusahaan">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span>Layanan</p>
       <p class="catalog-overline">LAYANAN / ADYUTA</p>
       <h1>Pendampingan administrasi layanan K3.</h1>
       <p class="catalog-lead">Informasi layanan perpanjangan SKP dan Lisensi K3/SIO, ruang lingkup pendampingan, serta tarif yang ditampilkan secara transparan.</p>
     </div>
-  </section>
+  </HeroSection>
   <section class="catalog-section">
     <div class="catalog-container">
       <div class="catalog-section-heading"><div><p class="catalog-overline">KATALOG LAYANAN</p><h2>Layanan yang tersedia</h2></div><p>Konsultasi awal untuk mengidentifikasi kategori dokumen dan kebutuhan administrasi.</p></div>
@@ -50,7 +51,6 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style:
   <section class="catalog-cta-band"><div class="catalog-container"><div><p class="catalog-overline">KONSULTASI AWAL GRATIS</p><h2>Belum yakin kategori dokumen yang perlu diperpanjang?</h2><p>Tim Adyuta dapat membantu pemeriksaan awal kebutuhan Anda.</p></div><a href="/#kontak" class="catalog-button-light">Hubungi tim Adyuta <span aria-hidden="true">↗</span></a></div></section>
 </SiteLayout>
 <style>
-  .service-index-hero { min-height: 360px; }
   .service-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin-top: 30px; border-top: 1px solid #dfe5e9; border-left: 1px solid #dfe5e9; }
   .service-catalog-card { display: flex; min-height: 260px; flex-direction: column; align-items: flex-start; padding: 28px; border-right: 1px solid #dfe5e9; border-bottom: 1px solid #dfe5e9; background: #fff; }
   .service-catalog-card:nth-child(odd) { background: #f7f9f9; }

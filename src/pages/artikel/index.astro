@@ -1,7 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import SiteLayout from '../../layouts/SiteLayout.astro';
-import HeroSection from '../../components/shared/HeroSection.astro';
+import ArticleCatalog from '../../components/shared/ArticleCatalog.astro';
 import { site } from '../../config/site';
 import { createPageGraph, createItemList } from '../../lib/structured-data';
 
@@ -10,6 +9,8 @@ const articles = (await getCollection('articles', ({ data }) => !data.draft))
 const title = `Artikel K3 dan HSE | Wawasan Keselamatan Kerja ${site.name}`;
 const description = 'Artikel dan wawasan praktis mengenai keselamatan dan kesehatan kerja, manajemen risiko, kompetensi, dan penerapan HSE.';
 const canonical = new URL('/artikel/', site.domain).href;
+const pageSize = 9;
+const pageArticles = articles.slice(0, pageSize);
 const graph = createPageGraph({
   url: canonical,
   title,
@@ -18,29 +19,7 @@ const graph = createPageGraph({
     { name: 'Beranda', item: new URL('/', site.domain).href },
     { name: 'Artikel', item: canonical },
   ],
-  primaryEntity: createItemList(articles.map((article) => ({ name: article.data.title, url: new URL(`/artikel/${article.id}/`, site.domain).href })), `${canonical}#articles`),
+  primaryEntity: createItemList(pageArticles.map((article) => ({ name: article.data.title, url: new URL(`/artikel/${article.id}/`, site.domain).href })), `${canonical}#articles`),
 });
 ---
-<SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph}>
-  <HeroSection class="catalog-hero catalog-hero--image" image="/images/hero/hero-artikel.webp" imageAlt="Galih membaca catatan teknis di lingkungan pelatihan keselamatan kerja">
-    <div class="catalog-container site-hero-content">
-      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span> Artikel</p>
-      <p class="catalog-overline">WAWASAN / PRAKTIK K3</p>
-      <h1>Pengetahuan yang membantu pekerjaan menjadi lebih aman.</h1>
-      <p class="catalog-lead">Bacaan praktis untuk memahami konsep K3, mengenali risiko, merencanakan kompetensi, dan memperkuat penerapan keselamatan kerja.</p>
-      <div class="catalog-hero-stats"><span><strong>{articles.length}</strong> artikel tersedia</span><span><strong>Berbasis praktik</strong> dan konteks kerja</span></div>
-    </div>
-  </HeroSection>
-
-  <section class="catalog-section"><div class="catalog-container">
-    <div class="editorial-card-grid">
-      {articles.map((article) => <article class="editorial-card editorial-card-featured">
-        <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${new Date(article.data.pubDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
-        <h2><a href={`/artikel/${article.id}/`}>{article.data.title}</a></h2>
-        <p>{article.data.excerpt ?? article.data.description}</p>
-        {article.data.tags.length > 0 && <div class="editorial-tags">{article.data.tags.map((tag) => <span>{tag}</span>)}</div>}
-        <a class="catalog-card-link" href={`/artikel/${article.id}/`}>Baca artikel <span aria-hidden="true">↗</span></a>
-      </article>)}
-    </div>
-  </div></section>
-</SiteLayout>
+<ArticleCatalog articles={pageArticles} currentPage={1} totalPages={Math.ceil(articles.length / pageSize)} totalArticles={articles.length} title={title} description={description} canonical={canonical} jsonLd={graph} />

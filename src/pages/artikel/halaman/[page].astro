@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import ArticleCatalog from '../../../components/shared/ArticleCatalog.astro';
+import { site } from '../../../config/site';
+import { createPageGraph, createItemList } from '../../../lib/structured-data';
+
+const pageSize = 9;
+const allArticles = (await getCollection('articles', ({ data }) => !data.draft))
+  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || new Date(b.data.pubDate ?? 0).getTime() - new Date(a.data.pubDate ?? 0).getTime());
+const totalPages = Math.ceil(allArticles.length / pageSize);
+
+export async function getStaticPaths() {
+  const entries = await getCollection('articles', ({ data }) => !data.draft);
+  const totalPagesForPaths = Math.ceil(entries.length / 9);
+  return Array.from({ length: totalPagesForPaths - 1 }, (_, index) => ({ params: { page: String(index + 2) } }));
+}
+
+const page = Number(Astro.params.page);
+const articles = allArticles.slice((page - 1) * pageSize, page * pageSize);
+const title = `Artikel K3 dan HSE, halaman ${page} | Wawasan Keselamatan Kerja ${site.name}`;
+const description = `Halaman ${page} artikel dan wawasan praktis mengenai keselamatan dan kesehatan kerja, manajemen risiko, kompetensi, dan penerapan HSE.`;
+const canonical = new URL(`/artikel/halaman/${page}/`, site.domain).href;
+const graph = createPageGraph({
+  url: canonical,
+  title,
+  description,
+  breadcrumbs: [
+    { name: 'Beranda', item: new URL('/', site.domain).href },
+    { name: 'Artikel', item: new URL('/artikel/', site.domain).href },
+    { name: `Halaman ${page}`, item: canonical },
+  ],
+  primaryEntity: createItemList(articles.map((article) => ({ name: article.data.title, url: new URL(`/artikel/${article.id}/`, site.domain).href })), `${canonical}#articles`),
+});
+---
+<ArticleCatalog articles={articles} currentPage={page} totalPages={totalPages} totalArticles={allArticles.length} title={title} description={description} canonical={canonical} jsonLd={graph} />
