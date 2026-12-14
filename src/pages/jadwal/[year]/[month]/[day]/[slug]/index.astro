@@ -120,6 +120,9 @@ const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.progra
 </div></section>}
 {schedule.participantRequirements.length > 0 && <section class="catalog-section" id="persyaratan-peserta" aria-labelledby="schedule-requirements-title"><div class="catalog-container">
 <div class="catalog-section-heading"><div><p class="catalog-overline">PERSYARATAN PESERTA</p><h2 id="schedule-requirements-title">Persyaratan mengikuti jadwal ini</h2></div><p>Periksa persyaratan berikut sebelum mengonfirmasi pendaftaran.</p></div>
-<div class="editorial-faq">{schedule.participantRequirements.map((requirement, index) => <details><summary>Persyaratan {index + 1}</summary><p>{requirement}</p></details>)}</div>
+<div class="schedule-requirements-panel">
+<div class="schedule-requirements-summary"><strong>{schedule.participantRequirements.length} hal yang perlu disiapkan</strong><span>Gunakan daftar ini untuk memeriksa kesiapan peserta sebelum menghubungi tim Adyuta.</span></div>
+<ol class="schedule-requirements-list">{schedule.participantRequirements.map((requirement, index) => <li><span class="schedule-requirement-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><div><h3>Persyaratan peserta</h3><p>{requirement}</p></div></li>)}</ol>
+</div>
 </div></section>}
 </SiteLayout>
