@@ -16,13 +16,12 @@ const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;
 const pageTitle = `Jadwal Pelatihan ${schedule.program} ${year} - ${dateLabel}`;
 const pageDescription = `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}. Informasi jadwal, durasi, dan pendaftaran pelatihan dari ${site.name}.`;
-const scheduleHeroImage = schedule.programSlug === 'petugas-damkar-kelas-a'
-  ? '/images/hero/hero-pelatihan-petugas-damkar-kelas-a.webp'
-  : undefined;
-const scheduleHeroImageUrl = scheduleHeroImage ? new URL(scheduleHeroImage, site.domain).href : undefined;
-const scheduleHeroImageAlt = scheduleHeroImage
-  ? `Jadwal Pelatihan ${schedule.program} ${dateLabel} di ${site.trainingVenue.name}`
-  : undefined;
+const trainingHeroSlug = schedule.programSlug === 'calon-ahli-k3-listrik'
+  ? 'ahli-k3-listrik'
+  : schedule.programSlug;
+const scheduleHeroImage = `/images/hero/hero-pelatihan-${trainingHeroSlug}.webp`;
+const scheduleHeroImageUrl = new URL(scheduleHeroImage, site.domain).href;
+const scheduleHeroImageAlt = schedule.imageAlt ?? `Pelaksanaan pelatihan ${schedule.program} pada ${dateLabel} di ${site.trainingVenue.name}.`;
 const trainingEntries = await getCollection('trainings');
 const trainingEntry = trainingEntries.find((entry) => entry.data.id === schedule.trainingId);
 const courseUrl = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain).href;
