@@ -189,6 +189,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'guide',
     showTariff: false,
   },
+
+  'perpanjangan-sio-operator-dump-truck': {
+    category: 'Perpanjangan Lisensi K3 Operator Dump Truck',
+    productName: 'Perpanjangan Lisensi K3 Operator Dump Truck',
+    activation: 'guide',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
