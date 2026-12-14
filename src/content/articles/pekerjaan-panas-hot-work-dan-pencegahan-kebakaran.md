@@ -1,5 +1,5 @@
 ---
-id: 9838
+id: 9844
 ulid: "01M9C1K40000000000000000E8"
 title: "Hot Work: Pengendalian Risiko Kebakaran Saat Pengelasan dan Pemotongan"
 description: "Pelajari bahaya pekerjaan panas, pemeriksaan area, izin kerja, pengamanan bahan mudah terbakar, ventilasi, fire watch, dan pemeriksaan setelah pekerjaan selesai."
