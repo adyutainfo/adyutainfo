@@ -147,6 +147,13 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'consultation',
     showTariff: false,
   },
+
+  'perpanjangan-sio-operator-tower-crane': {
+    category: 'Lisensi K3 Operator Tower Crane',
+    productName: 'Perpanjangan Lisensi K3 Operator Tower Crane',
+    activation: 'consultation',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
