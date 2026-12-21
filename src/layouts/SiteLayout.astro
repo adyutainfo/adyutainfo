@@ -142,7 +142,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
     </header>
         <nav class="catalog-nav mobile-dock" id="catalog-navigation" aria-label="Navigasi utama" data-navigation>
           {navItems.map((item) => (
-            <a href={item.href} aria-current={item.key === active ? 'page' : undefined} class:list={['mobile-dock-item', item.key === 'jadwal' && 'mobile-dock-item--primary', item.key === active && 'is-active']}>
+            <a href={item.href} aria-current={item.key && item.key === currentNavKey ? 'page' : undefined} class:list={['mobile-dock-item', item.key === 'jadwal' && 'mobile-dock-item--primary', item.key && item.key === currentNavKey && 'is-active']}>
               <span class="mobile-dock-icon" aria-hidden="true">
                 {item.key === 'program' && <svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5V6.8c0-.8.7-1.5 1.5-1.5H20v14.2H5.5A1.5 1.5 0 0 1 4 18zM4 17h16M8 9h8M8 12h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>}
                 {item.key === 'layanan' && <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 19.5 7v5.2c0 4.4-3.1 7.2-7.5 8.8-4.4-1.6-7.5-4.4-7.5-8.8V7L12 3.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.7 12 2.1 2.1 4.6-4.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>}
