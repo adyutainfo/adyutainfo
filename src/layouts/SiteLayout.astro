@@ -131,6 +131,14 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
           <img src={site.logo.horizontalDark} alt={`Logo ${site.name}`} width="48" height="48" />
           <span class="brand-wordmark" aria-hidden="true"><strong>ADYUTA</strong><small>BUANA MANDIRI</small></span>
         </a>
+        <nav class="catalog-nav desktop-nav" aria-label="Navigasi utama">
+          {navItems.map((item) => (
+            <a href={item.href} aria-current={item.key === active ? 'page' : undefined} class:list={[item.key === active && 'is-active']}>{item.label}</a>
+          ))}
+        </nav>
+        <a class="catalog-header-cta" href={whatsappLink(contactMessage)} target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
         <nav class="catalog-nav mobile-dock" id="catalog-navigation" aria-label="Navigasi utama" data-navigation>
           {navItems.map((item) => (
             <a href={item.href} aria-current={item.key === active ? 'page' : undefined} class:list={['mobile-dock-item', item.key === 'jadwal' && 'mobile-dock-item--primary', item.key === active && 'is-active']}>
@@ -145,9 +153,6 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
             </a>
           ))}
         </nav>
-        <a class="catalog-header-cta" href={whatsappLink(contactMessage)} target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
-      </div>
-    </header>
     <main id="konten"><slot /></main>
     <footer class="catalog-footer">
       <div class="catalog-container catalog-footer-main">
