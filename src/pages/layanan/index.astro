@@ -53,7 +53,7 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style:
 <style>
   .service-card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     margin-top: 30px;
     border-top: 1px solid #dfe5e9;
     border-left: 1px solid #dfe5e9;
@@ -90,6 +90,7 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style:
   .service-catalog-card:focus-within { outline: 2px solid #e9781c; outline-offset: -2px; }
   @media (max-width: 900px) {
     /* Two-column checkerboard: alternate both across and down. */
+    .service-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .service-catalog-card:nth-child(n) { background: #f7f9f9; }
     .service-catalog-card:nth-child(4n + 2),
     .service-catalog-card:nth-child(4n + 3) { background: #fff; }
