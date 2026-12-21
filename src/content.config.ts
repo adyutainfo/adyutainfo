@@ -104,11 +104,6 @@ const articles = defineCollection({
   schema: z.object(editorialFields),
 });
 
-const guides = defineCollection({
-  loader: glob({ base: './src/content/guides', pattern: '**/*.md' }),
-  schema: z.object(editorialFields),
-});
-
 const services = defineCollection({
   loader: glob({ base: './src/content/services', pattern: '**/*.md' }),
   schema: z.object({
@@ -146,4 +141,4 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { trainings, articles, guides, schedules, services, pages };
+export const collections = { trainings, articles, schedules, services, pages };
