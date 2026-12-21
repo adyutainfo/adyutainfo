@@ -105,11 +105,11 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
         return;
       }
       const pageLink = (page: number, label: string, disabled = false, current = false) =>
-        disabled
-          ? `<span class="catalog-pagination-link is-disabled" aria-hidden="true">${label}</span>`
-          : `<button class="catalog-pagination-link" type="button" data-page="${page}" ${current ? 'aria-current="page"' : ''}>${label}</button>`;
-      const pages = Array.from({ length: totalPages }, (_, index) => index + 1)
-        .map((page) => `<li>${pageLink(page, String(page), false, page === currentPage)}</li>`).join('');
+        `<button class="catalog-pagination-link${disabled ? ' is-disabled' : ''}" type="button" data-page="${page}" ${disabled ? 'disabled' : ''} ${current ? `aria-current="page" aria-label="Halaman ${page} dari ${totalPages}"` : ''}>${label}</button>`;
+      const firstPage = Math.max(1, currentPage - 2);
+      const lastPage = Math.min(totalPages, currentPage + 2);
+      const pages = Array.from({ length: lastPage - firstPage + 1 }, (_, index) => firstPage + index)
+        .map((page) => `<li class="${Math.abs(page - currentPage) === 2 ? 'is-distant' : Math.abs(page - currentPage) === 1 ? 'is-neighbor' : ''}">${pageLink(page, String(page), false, page === currentPage)}</li>`).join('');
       pagination.innerHTML = `
         ${pageLink(currentPage - 1, 'Sebelumnya', currentPage === 1)}
         <ol aria-label="Pilih halaman">${pages}</ol>
@@ -155,7 +155,8 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
       if (!Number.isInteger(page) || page < 1 || page > totalPages) return;
       currentPage = page;
       renderPage();
-      document.querySelector('#schedule-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      pagination.querySelector<HTMLButtonElement>(`button[data-page="${currentPage}"]`)?.focus({ preventScroll: true });
+      document.querySelector('#schedule-list')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     });
 
     searchInput?.addEventListener('input', filterSchedules);
@@ -183,7 +184,7 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
   .schedule-calendar-page .schedule-calendar-toolbar .catalog-search:focus,
   .schedule-calendar-page .schedule-calendar-toolbar .catalog-select:focus { outline: 2px solid #f5a15a; outline-offset: 2px; border-color: #c45d0d; }
   .schedule-calendar-page .schedule-status-legend { margin: 26px 0 14px; padding: 10px 0; border-bottom: 1px solid #e5eaed; color: #526174; }
-  .schedule-calendar-page .schedule-list { gap: 0; border-top: 1px solid #dfe5e9; border-left: 1px solid #dfe5e9; }
+  .schedule-calendar-page .schedule-list { gap: 0; scroll-margin-top: 170px; border-top: 1px solid #dfe5e9; border-left: 1px solid #dfe5e9; }
   .schedule-calendar-page .schedule-card { min-height: 126px; margin-bottom: 0; border: 0; border-right: 1px solid #dfe5e9; border-bottom: 1px solid #dfe5e9; border-radius: 0; background: #fff; transition: background .2s ease, box-shadow .2s ease, transform .2s ease; }
   .schedule-calendar-page .schedule-card:nth-child(odd) { background: #f7f9f9; }
   .schedule-calendar-page .schedule-card:hover { position: relative; z-index: 1; transform: translateY(-3px); background: #fff; box-shadow: 0 16px 28px #17263a14; }
@@ -192,15 +193,24 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
   .schedule-calendar-page .schedule-card-body h2 a:hover { color: #c45d0d; }
   .schedule-calendar-page .schedule-card-facts a { font-weight: 800; }
   .schedule-calendar-page .schedule-pagination { margin-top: 28px; }
-  .schedule-calendar-page .schedule-pagination button { cursor: pointer; font: inherit; }
-  .schedule-calendar-page .schedule-pagination button[aria-current="page"] { color: #fff; border-color: #17263a; background: #17263a; }
+  .schedule-calendar-page .schedule-pagination[hidden] { display: none; }
+  :global(.schedule-pagination button) { cursor: pointer; font: inherit; }
+  :global(.schedule-pagination button:disabled) { cursor: default; }
+  :global(.schedule-pagination button[aria-current="page"]) { color: #fff; border-color: #17263a; background: #17263a; }
   .schedule-calendar-page .schedule-data-note { max-width: 780px; padding-top: 18px; border-top: 1px solid #e5eaed; }
   .schedule-calendar-page .catalog-empty { border-style: solid; border-color: #e5c4a8; border-radius: 0; background: #fff8f1; }
   @media (max-width: 700px) {
     .schedule-calendar-page .schedule-calendar-hero::after { right: 14px; bottom: 18px; font-size: 72px; }
     .schedule-calendar-page .schedule-calendar-toolbar { position: static; }
     .schedule-calendar-page .schedule-status-legend { margin-top: 20px; }
+    .schedule-calendar-page .schedule-list { scroll-margin-top: 86px; }
     .schedule-calendar-page .schedule-card { min-height: 0; }
+  }
+  @media (max-width: 600px) {
+    :global(.schedule-pagination li.is-distant) { display: none; }
+  }
+  @media (max-width: 400px) {
+    :global(.schedule-pagination li.is-neighbor) { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     .schedule-calendar-page .schedule-card { transition: none; }
