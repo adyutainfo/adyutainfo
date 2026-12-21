@@ -73,6 +73,7 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
       <div class="schedule-list" id="schedule-list">
         {schedules.map((schedule) => <ScheduleCard schedule={schedule} today={today} />)}
       </div>
+      <nav class="catalog-pagination schedule-pagination" id="schedule-pagination" aria-label="Navigasi halaman jadwal" hidden></nav>
       <div class="catalog-empty" id="schedule-empty" hidden>
         <strong>Jadwal tidak ditemukan.</strong>
         <p>Coba ubah kata kunci atau pilihan filter Anda.</p>
@@ -89,21 +90,53 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
     const cards = [...document.querySelectorAll<HTMLElement>('.schedule-card')];
     const count = document.querySelector<HTMLElement>('#schedule-count');
     const empty = document.querySelector<HTMLElement>('#schedule-empty');
+    const pagination = document.querySelector<HTMLElement>('#schedule-pagination');
     const resetButtons = document.querySelectorAll<HTMLButtonElement>('#reset-filters, [data-reset-filters]');
+    const pageSize = 10;
+    let currentPage = 1;
+    let filteredCards = [...cards];
+
+    const renderPagination = () => {
+      if (!pagination) return;
+      const totalPages = Math.ceil(filteredCards.length / pageSize);
+      pagination.hidden = totalPages <= 1;
+      if (totalPages <= 1) {
+        pagination.innerHTML = '';
+        return;
+      }
+      const pageLink = (page: number, label: string, disabled = false, current = false) =>
+        disabled
+          ? `<span class="catalog-pagination-link is-disabled" aria-hidden="true">${label}</span>`
+          : `<button class="catalog-pagination-link" type="button" data-page="${page}" ${current ? 'aria-current="page"' : ''}>${label}</button>`;
+      const pages = Array.from({ length: totalPages }, (_, index) => index + 1)
+        .map((page) => `<li>${pageLink(page, String(page), false, page === currentPage)}</li>`).join('');
+      pagination.innerHTML = `
+        ${pageLink(currentPage - 1, 'Sebelumnya', currentPage === 1)}
+        <ol aria-label="Pilih halaman">${pages}</ol>
+        ${pageLink(currentPage + 1, 'Berikutnya', currentPage === totalPages)}
+      `;
+    };
+
+    const renderPage = () => {
+      const start = (currentPage - 1) * pageSize;
+      const visibleCards = new Set(filteredCards.slice(start, start + pageSize));
+      cards.forEach((card) => { card.hidden = !visibleCards.has(card); });
+      renderPagination();
+    };
 
     const filterSchedules = () => {
       const query = searchInput?.value.trim().toLocaleLowerCase('id') ?? '';
-      let visible = 0;
-      cards.forEach((card) => {
+      filteredCards = cards.filter((card) => {
         const matchesQuery = !query || (card.dataset.search ?? '').includes(query);
         const matchesMonth = !monthFilter?.value || card.dataset.month === monthFilter.value;
         const matchesField = !fieldFilter?.value || card.dataset.field === fieldFilter.value;
         const matchesSource = !sourceFilter?.value || card.dataset.source === sourceFilter.value;
-        card.hidden = !(matchesQuery && matchesMonth && matchesField && matchesSource);
-        if (!card.hidden) visible++;
+        return matchesQuery && matchesMonth && matchesField && matchesSource;
       });
-      if (count) count.textContent = `${visible} dari ${cards.length} jadwal`;
-      if (empty) empty.hidden = visible > 0;
+      currentPage = 1;
+      if (count) count.textContent = `${filteredCards.length} dari ${cards.length} jadwal`;
+      if (empty) empty.hidden = filteredCards.length > 0;
+      renderPage();
     };
 
     const resetFilters = () => {
@@ -114,11 +147,23 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
       filterSchedules();
     };
 
+    pagination?.addEventListener('click', (event) => {
+      const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-page]');
+      if (!button) return;
+      const page = Number(button.dataset.page);
+      const totalPages = Math.ceil(filteredCards.length / pageSize);
+      if (!Number.isInteger(page) || page < 1 || page > totalPages) return;
+      currentPage = page;
+      renderPage();
+      document.querySelector('#schedule-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
     searchInput?.addEventListener('input', filterSchedules);
     monthFilter?.addEventListener('change', filterSchedules);
     fieldFilter?.addEventListener('change', filterSchedules);
     sourceFilter?.addEventListener('change', filterSchedules);
     resetButtons.forEach((button) => button.addEventListener('click', resetFilters));
+    filterSchedules();
   </script>
   </div>
 </SiteLayout>
@@ -146,6 +191,9 @@ const whatsappMessage = 'Halo Adyuta, saya ingin bertanya mengenai jadwal dan ke
   .schedule-calendar-page .schedule-card-body h2 a { color: #17263a; }
   .schedule-calendar-page .schedule-card-body h2 a:hover { color: #c45d0d; }
   .schedule-calendar-page .schedule-card-facts a { font-weight: 800; }
+  .schedule-calendar-page .schedule-pagination { margin-top: 28px; }
+  .schedule-calendar-page .schedule-pagination button { cursor: pointer; font: inherit; }
+  .schedule-calendar-page .schedule-pagination button[aria-current="page"] { color: #fff; border-color: #17263a; background: #17263a; }
   .schedule-calendar-page .schedule-data-note { max-width: 780px; padding-top: 18px; border-top: 1px solid #e5eaed; }
   .schedule-calendar-page .catalog-empty { border-style: solid; border-color: #e5c4a8; border-radius: 0; background: #fff8f1; }
   @media (max-width: 700px) {
