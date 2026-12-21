@@ -51,13 +51,59 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style:
   <section class="catalog-cta-band"><div class="catalog-container"><div><p class="catalog-overline">KONSULTASI AWAL GRATIS</p><h2>Belum yakin kategori dokumen yang perlu diperpanjang?</h2><p>Tim Adyuta dapat membantu pemeriksaan awal kebutuhan Anda.</p></div><a href="/#kontak" class="catalog-button-light">Hubungi tim Adyuta <span aria-hidden="true">↗</span></a></div></section>
 </SiteLayout>
 <style>
-  .service-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin-top: 30px; border-top: 1px solid #dfe5e9; border-left: 1px solid #dfe5e9; }
-  .service-catalog-card { display: flex; min-height: 260px; flex-direction: column; align-items: flex-start; padding: 28px; border-right: 1px solid #dfe5e9; border-bottom: 1px solid #dfe5e9; background: #fff; }
-  .service-catalog-card:nth-child(odd) { background: #f7f9f9; }
+  .service-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    margin-top: 30px;
+    border-top: 1px solid #dfe5e9;
+    border-left: 1px solid #dfe5e9;
+  }
+  .service-catalog-card {
+    display: flex;
+    min-height: 260px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    border-right: 1px solid #dfe5e9;
+    border-bottom: 1px solid #dfe5e9;
+    background: #f7f9f9;
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease, background-color .22s ease;
+  }
+  /* Three-column checkerboard: each new row reverses the previous row. */
+  .service-catalog-card:nth-child(6n + 2),
+  .service-catalog-card:nth-child(6n + 4),
+  .service-catalog-card:nth-child(6n + 6) { background: #fff; }
   .service-catalog-card h2 { margin: 10px 0; color: #17263a; font-size: 23px; line-height: 1.25; }
   .service-catalog-card h2 a { color: inherit; text-decoration: none; }
   .service-catalog-card > p:not(.catalog-overline) { color: #586779; }
   .service-card-price { margin-top: auto; padding-top: 16px; color: #17263a !important; font-size: 22px; font-weight: 800; }
   .service-card-price span { color: #697687; font-size: 12px; font-weight: 500; }
   .service-catalog-card .catalog-card-link { margin-top: 18px; }
+  .service-catalog-card:hover,
+  .service-catalog-card:focus-within {
+    position: relative;
+    z-index: 1;
+    transform: translateY(-4px);
+    border-color: #e9781c;
+    box-shadow: 0 14px 30px rgb(23 38 58 / 12%);
+  }
+  .service-catalog-card:focus-within { outline: 2px solid #e9781c; outline-offset: -2px; }
+  @media (max-width: 900px) {
+    /* Two-column checkerboard: alternate both across and down. */
+    .service-catalog-card:nth-child(n) { background: #f7f9f9; }
+    .service-catalog-card:nth-child(4n + 2),
+    .service-catalog-card:nth-child(4n + 3) { background: #fff; }
+  }
+  @media (max-width: 700px) {
+    /* Single-column layout alternates vertically. */
+    .service-catalog-card:nth-child(n) { background: #f7f9f9; }
+    .service-catalog-card:nth-child(even) { background: #fff; }
+    .service-catalog-card:hover,
+    .service-catalog-card:focus-within { transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .service-catalog-card { transition: none; }
+    .service-catalog-card:hover,
+    .service-catalog-card:focus-within { transform: none; }
+  }
 </style>
