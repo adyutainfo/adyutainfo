@@ -32,7 +32,7 @@ const navItems = [
   { label: 'Kontak', href: '/kontak/', key: 'kontak' },
 ];
 
-const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai program pelatihan K3.';
+const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai layanan dan program pelatihan K3.';
 const pathname = Astro.url.pathname;
 const currentNavKey = active ?? (pathname.startsWith('/artikel/') ? 'artikel' : pathname.startsWith('/kontak/') ? 'kontak' : undefined);
 const programPath = /^\/pelatihan\/([^/]+)\/?$/.exec(pathname);
@@ -132,7 +132,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
           <img src={site.logo.horizontalDark} alt={`Logo ${site.name}`} width="48" height="48" />
           <span class="brand-wordmark" aria-hidden="true"><strong>ADYUTA</strong><small>BUANA MANDIRI</small></span>
         </a>
-        <nav class="catalog-nav desktop-nav" aria-label="Navigasi utama">
+        <nav class="catalog-nav" aria-label="Navigasi utama" data-navigation>
           {navItems.map((item) => (
             <a href={item.href} aria-current={item.key && item.key === currentNavKey ? 'page' : undefined} class:list={[item.key && item.key === currentNavKey && 'is-active']}>{item.label}</a>
           ))}
