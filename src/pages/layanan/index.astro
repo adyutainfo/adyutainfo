@@ -108,4 +108,23 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', { style:
     .service-catalog-card:hover,
     .service-catalog-card:focus-within { transform: none; }
   }
+
+  /* Decorative leaf motif: layanan uses only the bottom-left asset in its CTA. */
+  .catalog-cta-band { position: relative; overflow: hidden; isolation: isolate; }
+  .catalog-cta-band::before {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 0;
+    width: min(30vw, 340px);
+    aspect-ratio: 1392 / 756;
+    background: url('/images/adyuta-leaf-pattern-bottom-left.svg') left bottom / contain no-repeat;
+    content: "";
+    pointer-events: none;
+    opacity: .85;
+  }
+  .catalog-cta-band > .catalog-container { position: relative; z-index: 1; }
+  @media (max-width: 700px) {
+    .catalog-cta-band::before { width: 48vw; opacity: .5; }
+  }
 </style>

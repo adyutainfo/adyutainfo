@@ -424,4 +424,23 @@ const structuredData = createPageGraph({
     .editorial-home .training-row:hover { padding-inline: 0; }
     .editorial-home .schedule-agenda .home-schedule-row { min-height: 100px; }
   }
+
+  /* Decorative leaf motif: beranda uses only the top-right asset. */
+  .editorial-home .hero-stage { overflow: hidden; }
+  .editorial-home .hero-stage::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 0;
+    width: min(34vw, 390px);
+    aspect-ratio: 1392 / 756;
+    background: url('/images/adyuta-leaf-pattern-top-right.svg') top right / contain no-repeat;
+    content: "";
+    pointer-events: none;
+    opacity: .9;
+  }
+  .editorial-home .hero-stage-grid { position: relative; z-index: 1; }
+  @media (max-width: 680px) {
+    .editorial-home .hero-stage::after { width: 42vw; opacity: .65; }
+  }
 </style>
