@@ -10,7 +10,7 @@ interface Props {
   title: string;
   description: string;
   canonical: string;
-  active?: 'program' | 'jadwal' | 'kategori' | 'layanan';
+  active?: 'program' | 'jadwal' | 'layanan';
   jsonLd?: Record<string, unknown>;
   ogType?: 'website' | 'article';
   publishedAt?: string;
@@ -25,13 +25,10 @@ const { title, description, canonical, active, jsonLd, ogType = 'website', publi
 const documentTitle = `${title} | ${site.legalName}`;
 const pageJsonLd = jsonLd ?? createPageGraph({ url: canonical, title, description, breadcrumbs: breadcrumbItems });
 const navItems = [
-  { label: 'Beranda', href: '/' },
   { label: 'Program', href: '/pelatihan/', key: 'program' },
   { label: 'Layanan', href: '/layanan/', key: 'layanan' },
   { label: 'Jadwal', href: '/jadwal/', key: 'jadwal' },
-  { label: 'Kategori', href: '/kategori/', key: 'kategori' },
   { label: 'Artikel', href: '/artikel/' },
-  { label: 'Panduan', href: '/panduan/' },
   { label: 'Kontak', href: '/kontak/' },
 ];
 
@@ -40,7 +37,7 @@ const pathname = Astro.url.pathname;
 const programPath = /^\/pelatihan\/([^/]+)\/?$/.exec(pathname);
 const schedulePath = /^\/jadwal\/(\d{4})\/(\d{2})\/(\d{2})\/([^/]+)\/?$/.exec(pathname);
 const articlePath = /^\/artikel\/([^/]+)\/?$/.exec(pathname);
-const guidePath = /^\/panduan\/([^/]+)\/?$/.exec(pathname);
+
 const [footerCatalog, footerScheduleData] = await Promise.all([loadTrainingCatalog(), loadScheduleData()]);
 const footerToday = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
 let footerProgram = programPath ? footerCatalog.find((item) => item.slug === programPath[1]) : undefined;
@@ -74,10 +71,8 @@ if (footerProgram) {
     label: formatScheduleDate(item.startDate, item.endDate),
     href: `/jadwal/${item.startDate.slice(0, 4)}/${item.startDate.slice(5, 7)}/${item.startDate.slice(8, 10)}/${item.slug}/`,
   }));
-} else if (articlePath || guidePath) {
-  const collection = articlePath ? 'articles' : 'guides';
-  const slug = (articlePath ?? guidePath)?.[1];
-  const entries = await getCollection(collection, ({ data }) => !data.draft);
+} else if (articlePath) {
+  const entries = await getCollection('articles', ({ data }) => !data.draft);
   const entry = entries.find((item) => item.id === slug);
   if (entry) {
     const related = footerCatalog.filter((item) => entry.data.relatedTrainingIds.includes(item.trainingId)).slice(0, 3);
@@ -168,7 +163,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
         <div class="catalog-footer-column">
           <h2>WAWASAN & KONTAK</h2>
           {footerRelatedArticles.map((item) => <a href={`/artikel/${item.id}/`}>{item.data.title}</a>)}
-          <a href="/artikel/">Artikel K3</a><a href="/panduan/">Panduan K3</a>
+          <a href="/artikel/">Artikel K3</a>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">{site.whatsappDisplay}</a>
         </div>
