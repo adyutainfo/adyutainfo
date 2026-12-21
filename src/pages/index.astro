@@ -58,6 +58,16 @@ const structuredData = createPageGraph({
           <img src={site.logo.horizontalDark} alt={`Logo ${site.name}`} width="48" height="48" />
           <span class="brand-wordmark" aria-hidden="true"><strong>ADYUTA</strong><small>BUANA MANDIRI</small></span>
         </a>
+        <nav class="catalog-nav desktop-nav" aria-label="Navigasi utama">
+          <a href="/pelatihan/">Program</a>
+          <a href="/layanan/">Layanan</a>
+          <a href="/jadwal/">Jadwal</a>
+          <a href="/artikel/">Artikel</a>
+          <a href="/kontak/">Kontak</a>
+        </nav>
+        <a class="catalog-header-cta" href={whatsappLink(contactMessage)} target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
         <nav class="catalog-nav mobile-dock" id="catalog-navigation" aria-label="Navigasi utama" data-navigation>
           <a class="mobile-dock-item" href="/pelatihan/"><span class="mobile-dock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5V6.8c0-.8.7-1.5 1.5-1.5H20v14.2H5.5A1.5 1.5 0 0 1 4 18zM4 17h16M8 9h8M8 12h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mobile-dock-label">Program</span></a>
           <a class="mobile-dock-item" href="/layanan/"><span class="mobile-dock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 19.5 7v5.2c0 4.4-3.1 7.2-7.5 8.8-4.4-1.6-7.5-4.4-7.5-8.8V7L12 3.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.7 12 2.1 2.1 4.6-4.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mobile-dock-label">Layanan</span></a>
@@ -65,9 +75,6 @@ const structuredData = createPageGraph({
           <a class="mobile-dock-item" href="/artikel/"><span class="mobile-dock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 3.8h8l4 4v12.4H6zM14 3.8v4.5h4M9 12h6M9 15.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mobile-dock-label">Artikel</span></a>
           <a class="mobile-dock-item" href="/kontak/"><span class="mobile-dock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6.5h16v11H4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m4.8 7.3 7.2 5.8 7.2-5.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mobile-dock-label">Kontak</span></a>
         </nav>
-        <a class="catalog-header-cta" href={whatsappLink(contactMessage)} target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
-      </div>
-    </header>
 
     <main id="konten" class="editorial-home page-composition page-composition-home">
       <HeroSection class="hero hero-stage" image="/images/hero/hero-beranda.webp" imageAlt="Tim Adyuta Buana Mandiri dalam lingkungan pelatihan K3" imageFallback="/images/hero-pelatihan-k3.webp">
