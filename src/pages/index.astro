@@ -425,22 +425,22 @@ const structuredData = createPageGraph({
     .editorial-home .schedule-agenda .home-schedule-row { min-height: 100px; }
   }
 
-  /* Decorative leaf motif: beranda uses only the top-right asset. */
-  .editorial-home .hero-stage { overflow: hidden; }
-  .editorial-home .hero-stage::after {
+  /* Decorative leaf motif: place it in the services section, away from the hero photograph. */
+  .editorial-home .services-section { position: relative; overflow: hidden; }
+  .editorial-home .services-section::before {
     position: absolute;
     top: 0;
     right: 0;
     z-index: 0;
-    width: min(34vw, 390px);
+    width: min(28vw, 320px);
     aspect-ratio: 1392 / 756;
     background: url('/images/adyuta-leaf-pattern-top-right.svg') top right / contain no-repeat;
     content: "";
     pointer-events: none;
-    opacity: .9;
+    opacity: .42;
   }
-  .editorial-home .hero-stage-grid { position: relative; z-index: 1; }
+  .editorial-home .service-layout { position: relative; z-index: 1; }
   @media (max-width: 680px) {
-    .editorial-home .hero-stage::after { width: 42vw; opacity: .65; }
+    .editorial-home .services-section::before { width: 42vw; opacity: .28; }
   }
 </style>
