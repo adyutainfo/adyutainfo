@@ -86,7 +86,7 @@ async function processContent(dir, collection) {
   }
 }
 
-for (const collection of ['articles', 'guides', 'services', 'pages']) {
+for (const collection of ['articles', 'services', 'pages']) {
   try {
     await processContent(path.join(contentRoot, collection), collection);
   } catch (err) {

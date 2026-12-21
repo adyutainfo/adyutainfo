@@ -75,7 +75,7 @@ for (const file of scheduleFiles) {
   const id = Number(yaml.match(/^trainingId:\s*(\d+)\s*$/m)?.[1]);
   if (!trainingIds.has(id)) throw new Error(file + ': trainingId ' + id + ' tidak memiliki master pelatihan.');
 }
-for (const collection of ['articles', 'guides']) {
+for (const collection of ['articles']) {
   const directory = path.join(root, 'src/content', collection);
   const files = await walk(directory);
   await validateRelations(files, collection, trainingIds, scheduleIds);

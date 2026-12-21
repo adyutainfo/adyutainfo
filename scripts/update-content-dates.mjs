@@ -3,7 +3,7 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const root = process.cwd();
-const collections = ['articles', 'guides', 'pages', 'services'];
+const collections = ['articles', 'pages', 'services'];
 const gitNames = (args) => execFileSync('git', args, {
   cwd: root,
   encoding: 'utf8',
@@ -56,7 +56,6 @@ if (changedContent.length === 0) {
 // yang berubah supaya tanggal "terakhir diperbarui" pada listing tetap akurat.
 const listingPages = {
   'src/content/articles/': ['src/content/pages/artikel.md', 'src/content/pages/home.md'],
-  'src/content/guides/': ['src/content/pages/panduan.md', 'src/content/pages/home.md'],
   'src/content/services/': ['src/content/pages/layanan.md', 'src/content/pages/home.md'],
 };
 

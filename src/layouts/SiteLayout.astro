@@ -73,7 +73,7 @@ if (footerProgram) {
   }));
 } else if (articlePath) {
   const entries = await getCollection('articles', ({ data }) => !data.draft);
-  const entry = entries.find((item) => item.id === slug);
+  const entry = entries.find((item) => item.id === articlePath[1]);
   if (entry) {
     const related = footerCatalog.filter((item) => entry.data.relatedTrainingIds.includes(item.trainingId)).slice(0, 3);
     footerProgramLinks = related.map((item) => ({ label: item.title, href: `/pelatihan/${item.slug}/` }));

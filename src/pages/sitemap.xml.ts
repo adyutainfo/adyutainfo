@@ -7,12 +7,11 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = new Map<string, string | undefined>();
   const add = (path: string, lastmod?: string) => urls.set(`${origin}${path}`, lastmod);
 
-  const [programs, schedules, trainingEntries, articles, guides, services, pages] = await Promise.all([
+  const [programs, schedules, trainingEntries, articles, services, pages] = await Promise.all([
     loadTrainingCatalog(),
     loadScheduleData(),
     getCollection('trainings'),
     getCollection('articles', ({ data }) => !data.draft),
-    getCollection('guides', ({ data }) => !data.draft),
     getCollection('services', ({ data }) => !data.draft),
     getCollection('pages', ({ data }) => !data.draft),
   ]);
@@ -27,7 +26,6 @@ export const GET: APIRoute = async ({ site }) => {
   add('/kategori/', pageLastmod('kategori'));
   add('/jadwal/', pageLastmod('jadwal'));
   add('/artikel/', pageLastmod('artikel'));
-  add('/panduan/', pageLastmod('panduan'));
   add('/layanan/', pageLastmod('layanan'));
   add('/kontak/', pageLastmod('kontak'));
 
@@ -52,7 +50,6 @@ export const GET: APIRoute = async ({ site }) => {
   for (const day of days) add(`/jadwal/${day}/`);
 
   for (const article of articles) add(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate);
-  for (const guide of guides) add(`/panduan/${guide.id}/`, guide.data.updatedDate ?? guide.data.pubDate);
   for (const service of services) add(`/layanan/${service.data.serviceSlug}/`, service.data.updatedDate ?? service.data.pubDate);
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
