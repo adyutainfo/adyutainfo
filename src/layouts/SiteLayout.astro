@@ -10,7 +10,7 @@ interface Props {
   title: string;
   description: string;
   canonical: string;
-  active?: 'program' | 'jadwal' | 'layanan';
+  active?: 'program' | 'jadwal' | 'layanan' | 'artikel' | 'kontak';
   jsonLd?: Record<string, unknown>;
   ogType?: 'website' | 'article';
   publishedAt?: string;
@@ -28,12 +28,13 @@ const navItems = [
   { label: 'Program', href: '/pelatihan/', key: 'program' },
   { label: 'Layanan', href: '/layanan/', key: 'layanan' },
   { label: 'Jadwal', href: '/jadwal/', key: 'jadwal' },
-  { label: 'Artikel', href: '/artikel/' },
-  { label: 'Kontak', href: '/kontak/' },
+  { label: 'Artikel', href: '/artikel/', key: 'artikel' },
+  { label: 'Kontak', href: '/kontak/', key: 'kontak' },
 ];
 
 const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai program pelatihan K3.';
 const pathname = Astro.url.pathname;
+const currentNavKey = active ?? (pathname.startsWith('/artikel/') ? 'artikel' : pathname.startsWith('/kontak/') ? 'kontak' : undefined);
 const programPath = /^\/pelatihan\/([^/]+)\/?$/.exec(pathname);
 const schedulePath = /^\/jadwal\/(\d{4})\/(\d{2})\/(\d{2})\/([^/]+)\/?$/.exec(pathname);
 const articlePath = /^\/artikel\/([^/]+)\/?$/.exec(pathname);
@@ -133,7 +134,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
         </a>
         <nav class="catalog-nav desktop-nav" aria-label="Navigasi utama">
           {navItems.map((item) => (
-            <a href={item.href} aria-current={item.key === active ? 'page' : undefined} class:list={[item.key === active && 'is-active']}>{item.label}</a>
+            <a href={item.href} aria-current={item.key && item.key === currentNavKey ? 'page' : undefined} class:list={[item.key && item.key === currentNavKey && 'is-active']}>{item.label}</a>
           ))}
         </nav>
         <a class="catalog-header-cta" href={whatsappLink(contactMessage)} target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
