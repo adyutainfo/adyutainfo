@@ -17,7 +17,7 @@ export async function getStaticPaths() {
 
 const page = Number(Astro.params.page);
 const articles = allArticles.slice((page - 1) * pageSize, page * pageSize);
-const title = `Artikel K3 dan HSE, halaman ${page} | Wawasan Keselamatan Kerja ${site.name}`;
+const title = `Artikel K3 dan HSE, halaman ${page} | Wawasan Keselamatan Kerja`;
 const description = `Halaman ${page} artikel dan wawasan praktis mengenai keselamatan dan kesehatan kerja, manajemen risiko, kompetensi, dan penerapan HSE.`;
 const canonical = new URL(`/artikel/halaman/${page}/`, site.domain).href;
 const graph = createPageGraph({

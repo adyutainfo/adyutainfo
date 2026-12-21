@@ -32,6 +32,11 @@ for (const file of pages) {
   if (titleTags.length !== 1) failures.push(`${page}: expected exactly one <title>, found ${titleTags.length}`);
   const titleText = decodeHtmlEntities(titleTags[0]?.[1].replace(/<[^>]*>/g, '')).trim();
   if (!titleText) failures.push(`${page}: <title> must not be empty`);
+  const titleParts = titleText.split(' | ');
+  const suffix = titleParts.at(-1);
+  if (titleParts.length > 1 && suffix && titleParts.slice(0, -1).join(' | ').includes(suffix)) {
+    failures.push(`${page}: document title repeats its final suffix`);
+  }
 
   const noindex = /<meta\b(?=[^>]*\bname=["']robots["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)[^>]*>/i.test(html);
 

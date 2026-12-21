@@ -12,7 +12,7 @@ const items = services.map((service) => {
   const tariff = getPublicServiceTariff(service.data.serviceSlug);
   return { service, manifest, tariff };
 });
-const title = `Layanan Perpanjangan Lisensi dan SKP K3 | ${site.name}`;
+const title = 'Layanan Perpanjangan Lisensi dan SKP K3';
 const description = 'Informasi layanan perpanjangan SKP Ahli K3 dan Lisensi K3/SIO, konsultasi awal, ruang lingkup pendampingan, serta informasi administrasi melalui PT Adyuta Buana Mandiri.';
 const canonical = new URL('/layanan/', site.domain).href;
 const graph = createPageGraph({

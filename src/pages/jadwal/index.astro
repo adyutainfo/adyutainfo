@@ -8,7 +8,7 @@ import { site, whatsappLink } from '../../config/site';
 const schedules = await loadScheduleData();
 const years = [...new Set(schedules.map((item) => item.startDate.slice(0, 4)))];
 const yearLabel = years.join(' / ') || '2027';
-const title = `Jadwal Pelatihan ${yearLabel} | ${site.name}`;
+const title = `Jadwal Pelatihan ${yearLabel}`;
 const description = `Kalender jadwal program pelatihan K3 dan Pesawat Angkat dan Angkut (PAA) Adyuta tahun ${yearLabel}.`;
 const canonical = new URL('/jadwal/', site.domain).href;
 const months = [...new Set(schedules.map((item) => item.startDate.slice(0, 7)))];

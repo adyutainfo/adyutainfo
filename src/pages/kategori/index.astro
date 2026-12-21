@@ -6,7 +6,7 @@ import { site } from '../../config/site';
 import { createPageGraph, createItemList } from '../../lib/structured-data';
 const programs = await loadTrainingCatalog();
 const groups = [...new Map(programs.map((program) => [program.categorySlug, { slug: program.categorySlug, title: program.category, programs: programs.filter((item) => item.categorySlug === program.categorySlug) }])).values()].sort((a, b) => a.title.localeCompare(b.title, 'id'));
-const title = `Kategori Program | ${site.name}`;
+const title = 'Kategori Program';
 const description = 'Jelajahi program pelatihan berdasarkan bidang kompetensi K3 dan PAA.';
 const canonical = new URL('/kategori/', site.domain).href;
 const graph = createPageGraph({ url: canonical, title, description, pageType: 'CollectionPage', breadcrumbs: [{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Kategori', item: canonical }], primaryEntity: createItemList(groups.map((group) => ({ name: group.title, url: new URL('/kategori/' + group.slug + '/', site.domain).href })), canonical + '#categories') });
