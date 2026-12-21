@@ -16,10 +16,10 @@ const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' 
 const monthKey = `${year}-${month}`;
 const canonical = new URL(`/jadwal/${year}/${month}/`, site.domain).href;
 ---
-<SiteLayout title={`Jadwal Pelatihan ${formatMonth(monthKey)} | ${site.name}`} description={`Arsip jadwal pelatihan Adyuta bulan ${formatMonth(monthKey)}.`} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(monthKey), item: canonical }]}>
+<SiteLayout title={`Jadwal Pelatihan K3 ${formatMonth(monthKey)} | ${site.name}`} description={`Arsip jadwal pelatihan K3 Adyuta bulan ${formatMonth(monthKey)}, mencakup program dan informasi pelaksanaan.`} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(monthKey), item: canonical }]}>
 <section class="catalog-hero"><div class="catalog-container">
 <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span>{formatMonth(monthKey)}</p>
-<p class="catalog-overline">ARSIP BULANAN</p><h1>Jadwal pelatihan {formatMonth(monthKey)}.</h1>
+<p class="catalog-overline">ARSIP BULANAN</p><h1>Jadwal pelatihan K3 {formatMonth(monthKey)}.</h1>
 <p class="catalog-lead">Seluruh jadwal pelatihan yang dimulai pada bulan ini.</p>
 <div class="catalog-hero-stats"><span><strong>{schedules.length}</strong> jadwal tersedia</span></div>
 </div></section>
