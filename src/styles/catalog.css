@@ -10,8 +10,8 @@
 .catalog-header-inner{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .catalog-brand,.catalog-footer-brand,.footer-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
 .catalog-brand img,.catalog-footer-brand img,.footer-brand img{display:block;width:48px;height:48px;object-fit:contain}
-.brand-wordmark{display:grid;width:max-content;gap:2px;line-height:1}
-.brand-wordmark strong{display:block;width:100%;color:#111c2d;font:850 18px/1 var(--font-display);letter-spacing:0;text-align:justify;text-align-last:justify}
+.brand-wordmark{display:grid;gap:2px;line-height:1}
+.brand-wordmark strong{display:block;color:#111c2d;font:850 18px/1 var(--font-display);letter-spacing:.38em}
 .brand-wordmark small{display:block;color:#e9781c;font:800 12px/1 var(--font-body);letter-spacing:.13em;white-space:nowrap}
 .catalog-footer .brand-wordmark strong,.site-footer .brand-wordmark strong{color:#fff}
 .catalog-nav{display:flex;align-items:center;gap:clamp(14px,2.3vw,30px)}
