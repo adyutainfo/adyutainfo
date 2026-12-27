@@ -45,8 +45,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Kereta dan Wahana adalah proses administrasi untuk memperpanjang kewenangan personel yang mengoperasikan kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif beserta rangkaiannya, dan peralatan lain yang sejenis. Pemeriksaan kategori peralatan, kualifikasi operator, masa berlaku lisensi, serta kesesuaian data perusahaan perlu dilakukan sebelum permohonan disiapkan."
   - type: heading
     level: 2
     text: "Dasar aturan dan cakupan kategori"
