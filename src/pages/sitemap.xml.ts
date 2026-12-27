@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { loadScheduleData, loadTrainingCatalog, slugify } from '../lib/training-catalog';
+import { loadScheduleData, loadTrainingCatalog } from '../lib/training-catalog';
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.toString().replace(/\/$/, '') ?? 'https://adyuta.info';
@@ -39,9 +39,9 @@ export const GET: APIRoute = async ({ site }) => {
   addPage('kontak', '/kontak/');
 
   const indexableTrainings = trainingEntries.filter((entry) => isIndexable(entry.data) && Boolean(entry.body?.trim()));
-  const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => slugify(entry.data.title)));
-  const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.updatedDate ?? entry.data.pubDate]));
-  const trainingCanonicalBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.canonicalURL]));
+  const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => entry.id));
+  const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [entry.id, entry.data.updatedDate ?? entry.data.pubDate]));
+  const trainingCanonicalBySlug = new Map(indexableTrainings.map((entry) => [entry.id, entry.data.canonicalURL]));
   for (const program of programs) if (indexableProgramSlugs.has(program.slug)) addCanonical(`/pelatihan/${program.slug}/`, trainingLastmodBySlug.get(program.slug), trainingCanonicalBySlug.get(program.slug));
   const indexablePrograms = programs.filter((program) => indexableProgramSlugs.has(program.slug));
   for (const category of new Set(indexablePrograms.map((program) => program.categorySlug))) add(`/kategori/${category}/`);
