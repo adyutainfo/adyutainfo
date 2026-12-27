@@ -120,6 +120,44 @@ Halaman glosarium menghasilkan schema.org `DefinedTerm`. Nama, kode istilah, des
 - Detail program yang belum memiliki isi editorial substantif diberi `noindex,follow` dan tidak dimasukkan ke sitemap. Setelah narasi program disusun dan ditinjau, halaman dapat dibuka untuk indeks dengan menambahkan konten Markdown yang layak.
 - Gambar konten harus mempunyai alt text yang menjelaskan fungsi atau isi gambar.
 
+### Override metadata melalui frontmatter
+
+Semua koleksi konten yang menggunakan schema di `src/content.config.ts` menerima field SEO opsional berikut. Field ini boleh dipakai pada `trainings`, `articles`, `schedules`, `services`, dan `pages`.
+
+| Field | Fungsi | Nilai fallback |
+| --- | --- | --- |
+| `title` | Judul utama halaman dan dasar judul dokumen | Wajib diisi |
+| `description` | Meta description halaman | Wajib diisi sesuai schema koleksi |
+| `canonicalURL` | Canonical absolut untuk kasus khusus | URL halaman saat ini |
+| `ogTitle` | Judul Open Graph | Judul dokumen |
+| `ogDescription` | Deskripsi Open Graph | `description` |
+| `ogImage` | Gambar Open Graph | Gambar sosial halaman atau `/images/og-default.webp` |
+| `twitterTitle` | Judul Twitter Card | `ogTitle` |
+| `twitterDescription` | Deskripsi Twitter Card | `ogDescription` |
+| `twitterImage` | Gambar Twitter Card | `ogImage` |
+| `robots` | Instruksi pengindeksan, misalnya `noindex,follow` | Tidak ditulis; mesin pencari memakai default `index,follow` |
+
+Contoh override khusus:
+
+```yaml
+canonicalURL: "https://adyuta.info/artikel/contoh/"
+ogTitle: "Judul untuk pratinjau berbagi"
+ogDescription: "Deskripsi ringkas yang disiapkan khusus untuk pratinjau sosial."
+ogImage: "/images/og/artikel-contoh.webp"
+twitterTitle: "Judul Twitter yang berbeda"
+twitterDescription: "Deskripsi Twitter yang berbeda bila memang diperlukan."
+twitterImage: "/images/og/artikel-contoh-twitter.webp"
+robots: "noindex,follow"
+```
+
+Ketentuan:
+- Semua field override bersifat opsional. Jangan mengisi `canonicalURL` jika halaman menggunakan URL kanonisnya sendiri.
+- `canonicalURL` wajib berupa URL absolut HTTP atau HTTPS. Gunakan hanya untuk kebutuhan canonical lintas URL yang memang disengaja.
+- `ogImage` dan `twitterImage` wajib menunjuk ke gambar raster PNG, JPEG, WebP, atau GIF; SVG tidak digunakan untuk preview sosial.
+- `robots` yang mengandung `noindex` atau bernilai `none` menghilangkan canonical link dan mengecualikan halaman dari sitemap.
+- Nilai Twitter dapat berbeda dari Open Graph jika ada alasan distribusi yang jelas. Jika tidak, biarkan fallback otomatis.
+- Jangan menambahkan meta keywords. Google tidak menggunakan meta keywords untuk pengindeksan atau pemeringkatan.
+
 ## Pemeriksaan sebelum merge/deploy
 
 Jalankan:
