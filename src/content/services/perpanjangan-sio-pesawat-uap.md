@@ -51,8 +51,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Pesawat Uap adalah layanan konsultasi dan pendampingan administrasi bagi pemegang Lisensi K3 Operator Pesawat Uap kelas I atau kelas II yang akan memperpanjang masa berlaku kewenangannya. PT. Adyuta Buana Mandiri membantu memeriksa jenis peralatan, kelas lisensi, masa berlaku, dokumen, dan status tempat kerja sebelum langkah administrasi ditentukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
