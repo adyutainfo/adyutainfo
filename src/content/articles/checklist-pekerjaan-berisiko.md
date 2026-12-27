@@ -2,7 +2,8 @@
 id: 11
 ulid: "01M9C1K400000000000000000B"
 title: "Checklist Perencanaan Pekerjaan Berisiko: Sebelum Aktivitas Dimulai"
-description: "Kerangka pemeriksaan untuk membantu tim meninjau ruang lingkup pekerjaan, bahaya, pengendalian, kompetensi, koordinasi, dan kesiapsiagaan sebelum pekerjaan dimulai."
+description: "Checklist Perencanaan Pekerjaan Berisiko: Sebelum Aktivitas Dimulai adalah Daftar pemeriksaan terstruktur untuk meninjau ruang lingkup, bahaya, pengendalian, kompetensi personel, koordinasi, kesiapsiagaan darurat, dan persetujuan sebelum aktivitas berisiko dimulai."
+metaDescription: "Checklist Perencanaan Pekerjaan Berisiko: Sebelum Aktivitas Dimulai adalah daftar pemeriksaan sebelum pekerjaan berisiko dilaksanakan."
 excerpt: "Gunakan pertanyaan terstruktur untuk memastikan pekerjaan direncanakan berdasarkan kondisi aktual, bukan hanya kebiasaan atau dokumen lama."
 pubDate: "2026-12-09T04:00:00Z"
 updatedDate: "2026-12-09T04:30:00Z"
