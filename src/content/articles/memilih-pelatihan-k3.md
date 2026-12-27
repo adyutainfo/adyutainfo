@@ -2,7 +2,8 @@
 id: 2
 ulid: "01M9C1K4000000000000000002"
 title: "Cara Memilih Pelatihan K3 yang Tepat untuk Kebutuhan Perusahaan"
-description: "Panduan praktis memetakan risiko pekerjaan, kebutuhan kompetensi, persyaratan program, dan kesiapan peserta sebelum memilih pelatihan K3."
+description: "Cara Memilih Pelatihan K3 yang Tepat untuk Kebutuhan Perusahaan adalah Proses menentukan program pembelajaran keselamatan kerja berdasarkan tugas, bahaya pekerjaan, kebutuhan kompetensi, persyaratan peserta, dan tujuan organisasi."
+metaDescription: "Cara Memilih Pelatihan K3 yang Tepat untuk Kebutuhan Perusahaan adalah proses mencocokkan program dengan risiko dan kompetensi pekerjaan."
 excerpt: "Pelatihan yang tepat dimulai dari analisis pekerjaan dan risiko, bukan sekadar memilih judul kelas yang paling dikenal."
 pubDate: "2026-12-09T02:00:00Z"
 updatedDate: "2026-12-09T02:30:00Z"
