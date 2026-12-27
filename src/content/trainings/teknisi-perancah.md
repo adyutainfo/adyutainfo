@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000018"
 title: "Pelatihan Teknisi Perancah"
 draft: false
 categorySlug: "Ketinggian"
-description: "Pelatihan Teknisi Perancah membahas pemilihan material, persiapan lokasi, pemasangan simple dan complex scaffold, pembongkaran, inspeksi, serta K3 pekerjaan pada ketinggian berdasarkan SKKNI Operasi Scaffolding Nomor 46 Tahun 2022."
+description: "Pelatihan Teknisi Perancah adalah program pembinaan untuk membekali personel dengan pengetahuan dan keterampilan teknis dalam pemasangan, perubahan, pemeriksaan, pemeliharaan, dan pembongkaran perancah sesuai rancangan, kapasitas, prosedur kerja, serta persyaratan keselamatan."
+metaDescription: "Pelatihan Teknisi Perancah adalah program pembinaan untuk membekali personel dengan pengetahuan dan keterampilan teknis dalam pemasangan, perubahan,…"
 excerpt: "Pembinaan teknis bagi pekerja yang memasang, mengubah, memeriksa, dan membongkar perancah dengan mengacu pada unit kompetensi SKKNI 46/2022 serta ketentuan K3 konstruksi dan pekerjaan pada ketinggian."
 definition: "Pelatihan Teknisi Perancah adalah program pembinaan untuk membekali personel dengan pengetahuan dan keterampilan teknis dalam pemasangan, perubahan, pemeriksaan, pemeliharaan, dan pembongkaran perancah sesuai rancangan, kapasitas, prosedur kerja, serta persyaratan keselamatan."
 glossary:
