@@ -63,6 +63,10 @@ for (const file of await walk(root)) {
   }
 
   const types = (type) => nodes.filter((node) => hasType(node, type));
+  for (const howTo of types('HowTo')) {
+    if (howTo['@id'] !== `${pageUrl}#how-to`) failures.push(`${page}: HowTo @id must use the shared page fragment`);
+    if (howTo.mainEntityOfPage) failures.push(`${page}: HowTo must use the same top-level graph shape as other content types`);
+  }
   for (const requiredType of ['Organization', 'WebPage']) {
     if (types(requiredType).length !== 1) {
       failures.push(`${page}: expected exactly one ${requiredType} node, found ${types(requiredType).length}`);

@@ -108,11 +108,10 @@ export function courseEventId(courseUrl: string, startDate: string): string {
 export function createHowToNode(input: HowToInput, pageUrl: string): Record<string, unknown> {
   return {
     '@type': 'HowTo',
-    '@id': `${pageUrl}#how-to-register`,
+    '@id': `${pageUrl}#how-to`,
     name: input.name,
     description: input.description,
     inLanguage: 'id-ID',
-    mainEntityOfPage: { '@id': pageUrl },
     step: input.steps.map((step, index) => ({
       '@type': 'HowToStep',
       position: index + 1,
@@ -487,20 +486,7 @@ export function createServiceGraph({
   }
 
   if (howTo && howTo.steps.length >= 2) {
-    graph.push({
-      '@type': 'HowTo',
-      '@id': `${canonicalUrl}#how-to`,
-      name: howTo.name,
-      description: howTo.description,
-      inLanguage: 'id-ID',
-      step: howTo.steps.map((step, index) => ({
-        '@type': 'HowToStep',
-        position: index + 1,
-        name: step.name,
-        text: step.text,
-        ...(step.url ? { url: step.url } : {}),
-      })),
-    });
+    graph.push(createHowToNode(howTo, canonicalUrl));
   }
 
   if (definition) {
