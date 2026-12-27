@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001D"
 title: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II)"
 draft: false
 categorySlug: "Ketinggian"
-description: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah pembinaan lanjutan bagi pekerja akses tali yang telah memenuhi persyaratan TKPK I dan pengalaman kerja. Program ini memperkuat kompetensi pembuatan angkur mandiri, pengawasan TKPK I, sistem jalur penambat tingkat lanjut, pemanjatan struktur, serta pertolongan darurat pada ketinggian untuk tim kerja."
+description: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah pembinaan lanjutan bagi pekerja akses tali yang telah memenuhi persyaratan TKPK I dan pengalaman kerja."
 metaDescription: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah pembinaan lanjutan bagi pekerja akses tali yang telah memenuhi persyaratan TKPK I dan…"
 excerpt: "Pembinaan Tenaga Kerja Pada Ketinggian Tingkat 2 selama 35 JP untuk sistem angkur tingkat lanjut, pengawasan TKPK I, teknik rescue korban pada tali, pemanjatan lanjutan, dan perlindungan pihak ketiga."
 definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II) adalah pembinaan lanjutan bagi pekerja akses tali yang telah memenuhi persyaratan TKPK I dan pengalaman kerja. Program ini memperkuat kompetensi pembuatan angkur mandiri, pengawasan TKPK I, sistem jalur penambat tingkat lanjut, pemanjatan struktur, serta pertolongan darurat pada ketinggian untuk tim kerja."
