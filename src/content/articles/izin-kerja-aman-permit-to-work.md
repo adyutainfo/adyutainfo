@@ -2,7 +2,8 @@
 id: 9839
 ulid: "01M9C1K40000000000000000E3"
 title: "Permit to Work: Fungsi Izin Kerja pada Aktivitas Berisiko"
-description: "Pahami fungsi permit to work, jenis pekerjaan yang perlu dikendalikan, pemeriksaan sebelum izin diterbitkan, dan cara menjaga koordinasi selama pekerjaan berlangsung."
+description: "Permit to Work: Fungsi Izin Kerja pada Aktivitas Berisiko adalah Mekanisme formal untuk mengendalikan pekerjaan tertentu melalui pemeriksaan bahaya, penetapan tindakan pencegahan, otorisasi, dan komunikasi antar pihak selama pekerjaan berlangsung."
+metaDescription: "Permit to Work: Fungsi Izin Kerja pada Aktivitas Berisiko adalah mekanisme otorisasi dan koordinasi untuk mengendalikan pekerjaan berisiko."
 excerpt: "Izin kerja adalah alat koordinasi dan pengendalian, bukan pengganti identifikasi bahaya atau pengawasan di lapangan."
 pubDate: "2026-12-13T18:00:00Z"
 updatedDate: "2026-12-13T18:30:00Z"
