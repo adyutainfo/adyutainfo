@@ -15,8 +15,22 @@ const identityFields = {
   ulid: z.string().regex(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/, 'ULID harus valid dan terdiri dari 26 karakter.'),
 };
 
+const seoFields = {
+  canonicalURL: z.string().url().optional(),
+  ogTitle: z.string().min(3).max(200).optional(),
+  ogDescription: z.string().min(20).max(320).optional(),
+  ogImage: z.string().min(1).optional(),
+  twitterTitle: z.string().min(3).max(200).optional(),
+  twitterDescription: z.string().min(20).max(320).optional(),
+  twitterImage: z.string().min(1).optional(),
+  robots: z.string().min(1).max(120).optional(),
+};
+
+
+
 const editorialFields = {
   ...identityFields,
+  ...seoFields,
   ...publicationDateFields,
   contentBlocks: z.array(contentBlockSchema).default([]),
   title: z.string().min(3),
@@ -37,6 +51,7 @@ const trainings = defineCollection({
   loader: glob({ base: './src/content/trainings', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
+    ...seoFields,
     pubDate: utcDateTime,
     updatedDate: utcDateTime,
     title: z.string().min(3),
