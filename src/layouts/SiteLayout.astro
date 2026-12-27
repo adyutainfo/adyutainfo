@@ -45,7 +45,7 @@ else if (scheduleMatch) seoData = (await getCollection('schedules', ({ data }) =
 else seoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === pathname)?.data;
 const canonicalHref = seoData?.canonicalURL ?? canonical;
 const robotsContent = seoData?.robots ?? (noindex ? 'noindex,follow' : undefined);
-const isNoindex = /(?:^|,)\s*(?:noindex|none)\b/i.test(robotsContent ?? '');
+const isNoindex = /\b(?:noindex|none)\b/i.test(robotsContent ?? '');
 const ogTitle = seoData?.ogTitle ?? documentTitle;
 const ogDescription = seoData?.ogDescription ?? description;
 const ogImage = new URL(seoData?.ogImage ?? socialImage ?? '/images/og-default.webp', site.domain).href;
