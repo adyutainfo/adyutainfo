@@ -2,7 +2,8 @@
 id: 9844
 ulid: "01M9C1K40000000000000000E8"
 title: "Hot Work: Pengendalian Risiko Kebakaran Saat Pengelasan dan Pemotongan"
-description: "Pelajari bahaya pekerjaan panas, pemeriksaan area, izin kerja, pengamanan bahan mudah terbakar, ventilasi, fire watch, dan pemeriksaan setelah pekerjaan selesai."
+description: "Hot Work: Pengendalian Risiko Kebakaran Saat Pengelasan dan Pemotongan adalah Aktivitas yang menghasilkan panas, percikan, atau nyala api dan memerlukan pemeriksaan area, pengendalian sumber mudah terbakar, izin kerja, serta kesiapan pemadaman."
+metaDescription: "Pekerjaan Panas (Hot Work) dan Pencegahan Kebakaran adalah pengendalian risiko api dan percikan selama pekerjaan."
 excerpt: "Percikan pengelasan dapat memicu kebakaran di area lain. Pemeriksaan perlu mencakup ruang tersembunyi dan sisi berlawanan dari permukaan kerja."
 pubDate: "2026-12-13T18:00:08Z"
 updatedDate: "2026-12-13T18:30:38Z"
