@@ -25,6 +25,7 @@ export interface TrainingSchedule {
   scheduleCta: { eyebrow?: string; title: string; text: string; whatsappLabel: string; trainingLabel: string } | undefined;
   pubDate: string;
   updatedDate: string;
+  robots?: string;
 }
 
 export interface TrainingProgram {
@@ -89,6 +90,7 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
       scheduleCta: data.scheduleCta,
       pubDate: data.pubDate,
       updatedDate: data.updatedDate,
+      robots: data.robots,
     } satisfies TrainingSchedule;
   }).filter((item): item is TrainingSchedule => item !== null);
   if (missingRelations.length) throw new Error(`Jadwal memiliki relasi pelatihan yang tidak ditemukan: ${missingRelations.join(', ')}`);
