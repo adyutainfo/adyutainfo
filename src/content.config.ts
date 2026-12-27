@@ -18,7 +18,7 @@ const identityFields = {
 const seoFields = {
   canonicalURL: z.string().url().refine((value) => /^https?:\/\//i.test(value), 'Canonical URL harus menggunakan HTTP atau HTTPS.').optional(),
   ogTitle: z.string().min(3).max(200).optional(),
-  ogDescription: z.string().min(20).max(320).optional(),
+  metaDescription: z.string().min(20).max(320).optional(),
   ogImage: z.string().regex(/\.(png|jpe?g|webp|gif)(?:[?#].*)?$/i, 'Gambar Open Graph harus berupa raster image.').optional(),
   twitterTitle: z.string().min(3).max(200).optional(),
   twitterDescription: z.string().min(20).max(320).optional(),
