@@ -37,8 +37,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah layanan konsultasi dan pendampingan administrasi bagi Ahli K3 PAA yang akan memperpanjang Surat Keputusan Penunjukan (SKP) dan Kartu Tanda Kewenangan. Ketentuan masa berlaku, dokumen perpanjangan, serta batas waktu pengajuan diatur secara khusus dalam Permenaker Nomor 8 Tahun 2020."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
