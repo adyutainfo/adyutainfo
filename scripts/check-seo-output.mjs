@@ -38,7 +38,7 @@ for (const file of pages) {
     failures.push(`${page}: document title repeats its final suffix`);
   }
 
-  const noindex = /<meta\b(?=[^>]*\bname=["']robots["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)[^>]*>/i.test(html);
+  const noindex = /<meta\b(?=[^>]*\bname=["']robots["'])(?=[^>]*\bcontent=["'][^"']*\b(?:noindex|none)\b)[^>]*>/i.test(html);
 
   const descriptionTags = (html.match(/<meta\b[^>]*>/gi) ?? [])
     .filter((tag) => getAttr(tag, 'name')?.toLowerCase() === 'description');
