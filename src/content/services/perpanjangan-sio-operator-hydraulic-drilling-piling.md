@@ -43,8 +43,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane adalah proses administrasi untuk memperpanjang Lisensi K3 personel yang mengoperasikan hydraulic drilling rig dan/atau piling crane (mesin pancang) sesuai kategori Pesawat Angkat. Sebelum permohonan disiapkan, jenis dan fungsi unit, dokumen teknis, nomenklatur sertifikat kompetensi, identitas operator, perusahaan pemohon, serta masa berlaku lisensi perlu dicocokkan."
   - type: heading
     level: 2
     text: "Dasar aturan dan klasifikasi operator"
