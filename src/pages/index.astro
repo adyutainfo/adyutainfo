@@ -14,11 +14,19 @@ const featuredArticles = (await getCollection('articles', ({ data }) => !data.dr
 const pageTitle = `${site.name} | Pelatihan K3 & Konsultansi HSE`;
 const pageDescription = 'PT Adyuta Buana Mandiri menyediakan informasi dan layanan pelatihan K3 serta konsultansi HSE untuk mendukung kompetensi dan keselamatan kerja. Berbasis di Cilegon, Banten.';
 const canonicalUrl = new URL('/', site.domain).href;
-const socialImage = new URL('/images/og-default.webp', site.domain).href;
+const homeSeoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === '/')?.data;
+const canonicalHref = homeSeoData?.canonicalURL ?? canonicalUrl;
+const robotsContent = homeSeoData?.robots;
+const ogTitle = homeSeoData?.ogTitle ?? pageTitle;
+const ogDescription = homeSeoData?.ogDescription ?? pageDescription;
+const socialImage = new URL(homeSeoData?.ogImage ?? '/images/og-default.webp', site.domain).href;
+const twitterTitle = homeSeoData?.twitterTitle ?? ogTitle;
+const twitterDescription = homeSeoData?.twitterDescription ?? ogDescription;
+const twitterImage = new URL(homeSeoData?.twitterImage ?? homeSeoData?.ogImage ?? '/images/og-default.webp', site.domain).href;
 const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address.full)}`;
 const contactMessage = 'Halo PT Adyuta Buana Mandiri, saya ingin mendapatkan informasi mengenai layanan dan program pelatihan K3.';
 const structuredData = createPageGraph({
-  url: canonicalUrl,
+  url: canonicalHref,
   title: pageTitle,
   description: pageDescription,
 });
@@ -31,23 +39,24 @@ const structuredData = createPageGraph({
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={pageDescription} />
     <meta name="theme-color" content="#101a2b" />
-    <link rel="canonical" href={canonicalUrl} />
+    {!robotsContent?.toLowerCase().includes('noindex') && <link rel="canonical" href={canonicalHref} />}
+    {robotsContent && <meta name="robots" content={robotsContent} />}
     <link rel="icon" type="image/png" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
     <link rel="preload" as="image" href={site.logo.horizontalDark} />
     <title>{pageTitle}</title>
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:site_name" content={site.name} />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={pageDescription} />
-    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={ogTitle} />
+    <meta property="og:description" content={ogDescription} />
+    <meta property="og:url" content={canonicalHref} />
     <meta property="og:image" content={socialImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={pageTitle} />
-    <meta name="twitter:description" content={pageDescription} />
-    <meta name="twitter:image" content={socialImage} />
+    <meta name="twitter:title" content={twitterTitle} />
+    <meta name="twitter:description" content={twitterDescription} />
+    <meta name="twitter:image" content={twitterImage} />
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>
   <body>
