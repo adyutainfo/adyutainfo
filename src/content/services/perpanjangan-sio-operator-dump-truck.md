@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Perpanjangan Lisensi K3 Operator Dump Truck"
 serviceSlug: "perpanjangan-sio-operator-dump-truck"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-dump-truck.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Dump Truck adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Dump Truck untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Dump Truck adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apakah Operator dump truck termasuk Operator Pesawat Angkut?"
     answer: "Ya. Pasal 151 huruf d Permenaker 8/2020 secara eksplisit memasukkan dump truck dalam kelompok Operator truk sebagai bagian dari Operator Pesawat Angkut."
