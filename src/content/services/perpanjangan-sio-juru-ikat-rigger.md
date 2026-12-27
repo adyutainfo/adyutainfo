@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Juru Ikat (Rigger)"
 serviceSlug: "perpanjangan-sio-juru-ikat-rigger"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-juru-ikat-rigger.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Juru Ikat (Rigger) adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Juru Ikat (Rigger) untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Juru Ikat (Rigger) adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Berapa masa berlaku Lisensi K3 Juru Ikat (Rigger)?"
     answer: "Pasal 162 ayat (2) Permenaker Nomor 8 Tahun 2020 menetapkan Lisensi K3 Teknisi, Operator, dan Juru Ikat (rigger) berlaku selama 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
