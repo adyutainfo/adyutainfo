@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan SKP Ahli K3 PAA"
 serviceSlug: "perpanjangan-skp-ahli-k3-paa"
 heroImage: "/images/hero/hero-layanan-perpanjangan-skp-ahli-k3-paa.webp"
-heroImageAlt: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah ilustrasi proses pemeriksaan dokumen SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Berapa masa berlaku SKP Ahli K3 PAA?"
     answer: "Berdasarkan Pasal 162 ayat (1) Permenaker 8 Tahun 2020, SKP dan Kartu Tanda Kewenangan Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut berlaku 3 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
