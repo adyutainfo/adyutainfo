@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000000Z"
 title: "Pelatihan Operator PTP II"
 draft: false
 categorySlug: "PTP"
-description: "Pelatihan Operator PTP II adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan Pesawat Tenaga dan Produksi dalam batas kewenangan kelas II sesuai kategori peralatannya. Peserta mempelajari penggerak mula, mesin perkakas dan produksi konvensional, tanur, pemeriksaan praoperasi, pengamanan mesin, pengendalian bahaya, serta kewajiban operator menurut ketentuan K3."
+description: "Pelatihan Operator PTP II adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan Pesawat Tenaga dan Produksi dalam batas kewenangan kelas II sesuai kategori peralatannya."
 metaDescription: "Pelatihan Operator PTP II adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan Pesawat Tenaga dan Produksi dalam batas kewenangan kelas…"
 excerpt: "Pembinaan K3 operator Pesawat Tenaga dan Produksi dengan penekanan pada perbedaan kategori, batas kewenangan kelas II, pengecualian operator nonkelas, persyaratan Lisensi K3, dan pengoperasian aman."
 definition: "Pelatihan Operator PTP II adalah program pembinaan bagi personel yang dipersiapkan mengoperasikan Pesawat Tenaga dan Produksi dalam batas kewenangan kelas II sesuai kategori peralatannya. Peserta mempelajari penggerak mula, mesin perkakas dan produksi konvensional, tanur, pemeriksaan praoperasi, pengamanan mesin, pengendalian bahaya, serta kewajiban operator menurut ketentuan K3."
