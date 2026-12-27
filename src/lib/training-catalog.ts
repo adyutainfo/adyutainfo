@@ -25,8 +25,8 @@ export interface TrainingSchedule {
   scheduleCta: { eyebrow?: string; title: string; text: string; whatsappLabel: string; trainingLabel: string } | undefined;
   pubDate: string;
   updatedDate: string;
-  robots?: string;
-  canonicalURL?: string;
+  robots: string | undefined;
+  canonicalURL: string | undefined;
 }
 
 export interface TrainingProgram {
