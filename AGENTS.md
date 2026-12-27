@@ -127,3 +127,10 @@ To update antislop later: `npx antislop-ai --update`, or run `npx antislop-ai` a
 - Use `metaDescription` for both the HTML `<meta name="description">` and Open Graph `og:description`. Do not introduce a separate `ogDescription` field.
 - When `metaDescription` is absent on legacy records, fall back to `description` for both metadata tags until the record is updated.
 - Do not add `longDescription` or `keyAnswer`; the existing content and FAQ structures already serve those purposes.
+
+## Main image alt text
+
+- The primary/main image for each content record must have a concise, meaningful alt text that begins with the exact content title followed by ` adalah ...`.
+- Write the alt text as a short, distinct sentence describing the subject represented by the main image. It must not copy or paraphrase the record's `metaDescription` sentence.
+- Keep the alt text specific to the image and its subject; do not add promotional language, company names, keyword stuffing, or generic phrases such as `gambar` or `foto`.
+- This rule applies to the main image only. Other images must use alt text that accurately describes their own visual content and context.
