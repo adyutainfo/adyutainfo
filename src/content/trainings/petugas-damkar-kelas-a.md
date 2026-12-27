@@ -4,7 +4,7 @@ ulid: "01M9C1K4000000000000000010"
 title: "Pelatihan Petugas Damkar Kelas A"
 draft: false
 categorySlug: "Kebakaran"
-description: "Pelatihan Petugas Damkar Kelas A adalah nama program katalog untuk kursus teknis penanggulangan kebakaran Paket A (tingkat Ahli Madya) berdasarkan KEP.186/MEN/1999. Peserta mempelajari penilaian risiko, desain keselamatan kebakaran, pengendalian asap, pemodelan, audit, dan evaluasi sistem proteksi sebagai bekal fungsi Ahli K3 Spesialis Penanggulangan Kebakaran."
+description: "Pelatihan Petugas Damkar Kelas A adalah nama program katalog untuk kursus teknis penanggulangan kebakaran Paket A (tingkat Ahli Madya) berdasarkan KEP.186/MEN/1999."
 metaDescription: "Pelatihan Petugas Damkar Kelas A adalah nama program katalog untuk kursus teknis penanggulangan kebakaran Paket A (tingkat Ahli Madya) berdasarkan KEP."
 excerpt: "Kursus teknis Paket A (Ahli Madya) untuk bidang penanggulangan kebakaran di tempat kerja, dengan kurikulum 60 JP dan prasyarat jenjang Paket D, C, serta B."
 definition: "Pelatihan Petugas Damkar Kelas A adalah nama program katalog untuk kursus teknis penanggulangan kebakaran Paket A (tingkat Ahli Madya) berdasarkan KEP.186/MEN/1999. Peserta mempelajari penilaian risiko, desain keselamatan kebakaran, pengendalian asap, pemodelan, audit, dan evaluasi sistem proteksi sebagai bekal fungsi Ahli K3 Spesialis Penanggulangan Kebakaran."
