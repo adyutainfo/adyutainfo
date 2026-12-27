@@ -43,8 +43,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi PTP adalah layanan konsultasi dan pendampingan administrasi bagi pemegang Lisensi K3 Operator atau Teknisi bidang Pesawat Tenaga dan Produksi yang akan memperpanjang masa berlaku lisensinya. Adyuta membantu memeriksa kategori personel, jenis dan kualifikasi lisensi, masa berlaku, kelengkapan dokumen, serta status perusahaan pengusul sebelum pengajuan dilakukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
