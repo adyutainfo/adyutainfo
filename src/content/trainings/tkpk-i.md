@@ -4,7 +4,8 @@ ulid: "01M9C1K400000000000000001C"
 title: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I)"
 draft: false
 categorySlug: "Ketinggian"
-description: "Pelatihan TKPK I membekali pekerja akses tali mengenali bahaya, memeriksa peralatan, memahami simpul dan angkur dasar, melakukan manuver pada tali serta pemanjatan struktur, dan menjalankan pertolongan diri sesuai Permenaker 9 Tahun 2016. Kurikulum pembinaannya berjumlah 30 JP."
+description: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) adalah program pembinaan dasar bagi pekerja akses tali untuk mengenali bahaya, memilih dan memeriksa peralatan, memahami simpul serta angkur dasar, melakukan manuver pada tali dan pemanjatan struktur, serta menjalankan pertolongan diri sesuai batas kewenangannya."
+metaDescription: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) adalah program pembinaan dasar bagi pekerja akses tali untuk mengenali bahaya, memilih dan…"
 excerpt: "Pembinaan TKPK I selama 30 JP untuk dasar akses tali: identifikasi bahaya, suspension intolerance, pemeriksaan peralatan, simpul dan angkur dasar, manuver tali, pemanjatan struktur, serta pertolongan diri."
 definition: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I) adalah program pembinaan dasar bagi pekerja akses tali untuk mengenali bahaya, memilih dan memeriksa peralatan, memahami simpul serta angkur dasar, melakukan manuver pada tali dan pemanjatan struktur, serta menjalankan pertolongan diri sesuai batas kewenangannya."
 glossary:
