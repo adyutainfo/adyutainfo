@@ -2,7 +2,8 @@
 id: 9837
 ulid: "01M9C1K40000000000000000E1"
 title: "Job Safety Analysis (JSA): Mengurai Bahaya pada Setiap Langkah Kerja"
-description: "Panduan menyusun Job Safety Analysis dengan memecah pekerjaan menjadi langkah, mengenali bahaya, menentukan pengendalian, dan meninjau ulang analisis saat kondisi berubah."
+description: "Job Safety Analysis (JSA): Mengurai Bahaya pada Setiap Langkah Kerja adalah Metode analisis yang menguraikan pekerjaan menjadi langkah-langkah, mengenali bahaya pada setiap langkah, dan menetapkan pengendalian yang sesuai dengan kondisi kerja."
+metaDescription: "Job Safety Analysis (JSA): Mengurai Bahaya pada Setiap Langkah Kerja adalah metode untuk mengenali bahaya dan pengendalian pada tiap langkah pekerjaan."
 excerpt: "JSA membuat pembahasan keselamatan lebih dekat dengan urutan pekerjaan yang benar-benar dilakukan oleh pekerja."
 pubDate: "2026-12-13T18:00:03Z"
 updatedDate: "2026-12-13T18:30:31Z"
