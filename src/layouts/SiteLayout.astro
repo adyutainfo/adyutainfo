@@ -45,6 +45,7 @@ else if (scheduleMatch) seoData = (await getCollection('schedules', ({ data }) =
 else seoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === pathname)?.data;
 const canonicalHref = seoData?.canonicalURL ?? canonical;
 const robotsContent = seoData?.robots ?? (noindex ? 'noindex,follow' : undefined);
+const isNoindex = /(?:^|,)\\s*(?:noindex|none)\\b/i.test(robotsContent ?? '');
 const ogTitle = seoData?.ogTitle ?? documentTitle;
 const ogDescription = seoData?.ogDescription ?? description;
 const ogImage = new URL(seoData?.ogImage ?? socialImage ?? '/images/og-default.webp', site.domain).href;
@@ -121,7 +122,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#101a2b" />
-    {!robotsContent?.toLowerCase().includes('noindex') && <link rel="canonical" href={canonicalHref} />}
+    {!isNoindex && <link rel="canonical" href={canonicalHref} />}
     {robotsContent && <meta name="robots" content={robotsContent} />}
     <link rel="icon" type="image/png" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
     <title>{documentTitle}</title>
