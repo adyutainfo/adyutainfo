@@ -287,6 +287,12 @@ try {
   if (!sitemap.includes('<urlset') || !sitemap.includes('</urlset>')) failures.push('sitemap.xml has an invalid urlset envelope.');
   const locations = [...sitemap.matchAll(/<loc>([\s\S]*?)<\/loc>/gi)];
   if (locations.length === 0) failures.push('sitemap.xml contains no <loc> entries.');
+  for (const [, rawLastmod] of sitemap.matchAll(/<lastmod>([\s\S]*?)<\/lastmod>/gi)) {
+    const lastmod = decodeXml(rawLastmod.trim());
+    if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(lastmod) || Number.isNaN(Date.parse(lastmod)) || new Date(lastmod).toISOString().replace(/\.000Z$/, 'Z') !== lastmod) {
+      failures.push(`sitemap.xml lastmod must be a valid UTC timestamp with second precision: ${lastmod}`);
+    }
+  }
   const seenLocations = new Set();
   const sitemapOrigins = new Set();
   for (const [, location] of locations) {
