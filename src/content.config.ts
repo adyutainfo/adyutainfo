@@ -52,7 +52,6 @@ const trainings = defineCollection({
   schema: z.object({
     ...identityFields,
     ...seoFields,
-    ...seoFields,
     pubDate: utcDateTime,
     updatedDate: utcDateTime,
     title: z.string().min(3),
