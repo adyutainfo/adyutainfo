@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Personal Basket"
 serviceSlug: "perpanjangan-sio-operator-personal-basket"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-personal-basket.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Personal Basket adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Personal Basket untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Personal Basket adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa yang dimaksud Operator Personal Basket?"
     answer: "Dalam Pasal 151 huruf c Permenaker 8/2020, Operator personal basket mencakup Operator manlift/boomlift, scissor lift, hydraulic stairs, dan peralatan lain yang sejenis."
