@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000016"
 title: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas"
 draft: false
 categorySlug: "Ruang Terbatas"
-description: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas membahas pengukuran dan pemantauan gas atmosfer berbahaya, interpretasi hasil, formulir bebas gas, pemantauan sebelum dan selama pekerjaan, serta lisensi sesuai Permenaker 11 Tahun 2023."
+description: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan untuk membekali personel melakukan pengukuran atmosfer kerja di ruang terbatas, memahami karakteristik gas berbahaya, menggunakan dan memeriksa detektor, menafsirkan hasil pengukuran, serta mendukung keputusan pengendalian sebelum dan selama pekerjaan."
+metaDescription: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan untuk membekali personel melakukan pengukuran atmosfer kerja di ruang terbatas,…"
 excerpt: "Pembinaan bagi personel yang ditunjuk mengukur dan memantau atmosfer ruang terbatas, dengan fokus pada alat deteksi, parameter gas, validitas hasil, pelaporan, dan rekomendasi kondisi aman."
 definition: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan untuk membekali personel melakukan pengukuran atmosfer kerja di ruang terbatas, memahami karakteristik gas berbahaya, menggunakan dan memeriksa detektor, menafsirkan hasil pengukuran, serta mendukung keputusan pengendalian sebelum dan selama pekerjaan."
 glossary:
