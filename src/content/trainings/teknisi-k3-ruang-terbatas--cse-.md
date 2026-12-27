@@ -4,7 +4,8 @@ ulid: "01KC9A3R8M4P2R6T9V3W5X1Y0B"
 title: "Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 draft: false
 categorySlug: "Ruang Terbatas"
-description: "Pelatihan Teknisi K3 Ruang Terbatas membahas identifikasi bahaya, pengamanan instalasi dan peralatan, izin masuk, isolasi energi, ventilasi, pemeriksaan, pemeliharaan, serta kewenangan teknisi menurut Permenaker 11 Tahun 2023."
+description: "Pelatihan Teknisi K3 Ruang Terbatas (CSE) adalah program pembinaan untuk menyiapkan personel melaksanakan pekerjaan masuk ruang terbatas secara terkendali, dengan memahami identifikasi bahaya, izin masuk, pengujian atmosfer, isolasi energi, komunikasi, pemantauan, dan prosedur penyelamatan."
+metaDescription: "Pelatihan Teknisi K3 Ruang Terbatas (CSE) adalah program pembinaan untuk menyiapkan personel melaksanakan pekerjaan masuk ruang terbatas secara…"
 excerpt: "Pembinaan teknis bagi personel yang menangani pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan pemeriksaan instalasi serta peralatan ruang terbatas."
 definition: "Pelatihan Teknisi K3 Ruang Terbatas (CSE) adalah program pembinaan untuk menyiapkan personel melaksanakan pekerjaan masuk ruang terbatas secara terkendali, dengan memahami identifikasi bahaya, izin masuk, pengujian atmosfer, isolasi energi, komunikasi, pemantauan, dan prosedur penyelamatan."
 glossary:
