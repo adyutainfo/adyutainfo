@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator"
 serviceSlug: "perpanjangan-lisensi-elevator-eskalator"
 heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-elevator-eskalator.webp"
-heroImageAlt: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator adalah ilustrasi pemeriksaan lisensi operator, teknisi, dan dokumen penunjukan ahli K3 pada bidang elevator dan eskalator"
+heroImageAlt: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa yang dicakup dalam layanan Perpanjangan SIO dan SKP K3 Elevator dan Eskalator?"
     answer: "Halaman ini menjelaskan dua jalur administrasi yang berbeda: perpanjangan Lisensi K3 Teknisi atau Operator Elevator dan Eskalator (SIO) serta pemeriksaan dan pendampingan administrasi perpanjangan SKP Ahli K3 bidang Elevator dan Eskalator. Persyaratan keduanya tidak boleh dicampur."
