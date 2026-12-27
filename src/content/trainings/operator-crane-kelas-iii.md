@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001H"
 title: "Pelatihan Operator Crane Kelas III"
 draft: false
 categorySlug: "PAA"
-description: "Pelatihan Operator Crane Kelas III adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan keran angkat sesuai jenis dan batas kualifikasi Kelas III. Pembelajaran mencakup dasar K3, pengenalan unit, pemeriksaan harian, pemahaman beban, penggunaan perangkat keselamatan, pengoperasian aman, komunikasi dengan rigger, serta evaluasi teori dan praktik."
+description: "Pelatihan Operator Crane Kelas III adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan keran angkat sesuai jenis dan batas kualifikasi Kelas III."
 metaDescription: "Pelatihan Operator Crane Kelas III adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan keran angkat sesuai jenis dan batas…"
 excerpt: "Pembinaan operator keran angkat Kelas III untuk memahami batas kualifikasi, mengenali komponen dan perangkat pengaman, memeriksa unit, mengendalikan gerakan, serta berkoordinasi dengan rigger dalam pekerjaan pengangkatan."
 contentStatus: "needs-review"
