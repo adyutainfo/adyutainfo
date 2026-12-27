@@ -2,7 +2,8 @@
 id: 9836
 ulid: "01M9C1K40000000000000000E0"
 title: "Near Miss K3: Mengapa Kejadian Nyaris Celaka Perlu Dilaporkan"
-description: "Pelajari arti near miss, informasi yang perlu dicatat, cara menindaklanjuti laporan, dan bagaimana perusahaan mengubah kejadian nyaris celaka menjadi perbaikan pengendalian risiko."
+description: "Near Miss K3: Mengapa Kejadian Nyaris Celaka Perlu Dilaporkan adalah Proses melaporkan kejadian yang hampir menimbulkan cedera, kerusakan, atau gangguan agar penyebab dan kelemahan pengendalian dapat ditinjau sebelum terjadi insiden."
+metaDescription: "Melaporkan Near Miss K3 adalah proses mencatat kejadian nyaris celaka untuk mencegah insiden serupa."
 excerpt: "Kejadian tanpa korban tetap dapat mengungkap kelemahan pengendalian. Pelaporan near miss membantu perusahaan belajar sebelum terjadi cedera atau kerusakan."
 pubDate: "2026-12-13T18:00:04Z"
 updatedDate: "2026-12-13T18:30:36Z"
