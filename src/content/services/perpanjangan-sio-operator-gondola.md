@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Angkat dan Pesawat Angkut"
 serviceSlug: "perpanjangan-sio-operator-gondola"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-gondola.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Gondola adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Gondola untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Gondola adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 Operator Gondola?"
     answer: "Lisensi K3 Operator Gondola adalah bukti kewenangan bagi tenaga kerja yang mengoperasikan gondola. Dalam Permenaker Nomor 8 Tahun 2020, gondola termasuk kategori personal platform bersama passenger hoist dan peralatan sejenis."
