@@ -47,8 +47,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Tower Crane adalah layanan konsultasi dan pendampingan administrasi bagi tenaga kerja pemegang Lisensi K3 Operator Tower Crane yang akan memperpanjang masa berlaku kewenangannya. PT. Adyuta Buana Mandiri membantu memeriksa jenis keran menara, tinggi menara, kelas lisensi, masa berlaku, kesesuaian sertifikat kompetensi, dan status tempat kerja sebelum langkah administrasi ditentukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
