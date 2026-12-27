@@ -5,15 +5,16 @@ import { loadScheduleData, loadTrainingCatalog, slugify } from '../lib/training-
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.toString().replace(/\/$/, '') ?? 'https://adyuta.info';
   const urls = new Map<string, string | undefined>();
+  const isIndexable = (data: { draft?: boolean; robots?: string }) => !data.draft && !/(?:^|,)\\s*(?:noindex|none)\\b/i.test(data.robots ?? '');
   const add = (path: string, lastmod?: string) => urls.set(`${origin}${path}`, lastmod);
 
   const [programs, schedules, trainingEntries, articles, services, pages] = await Promise.all([
     loadTrainingCatalog(),
     loadScheduleData(),
     getCollection('trainings'),
-    getCollection('articles', ({ data }) => !data.draft),
-    getCollection('services', ({ data }) => !data.draft),
-    getCollection('pages', ({ data }) => !data.draft),
+    getCollection('articles', ({ data }) => isIndexable(data)),
+    getCollection('services', ({ data }) => isIndexable(data)),
+    getCollection('pages', ({ data }) => isIndexable(data)),
   ]);
 
   const pageLastmod = (slug: string) => {
@@ -29,7 +30,7 @@ export const GET: APIRoute = async ({ site }) => {
   add('/layanan/', pageLastmod('layanan'));
   add('/kontak/', pageLastmod('kontak'));
 
-  const indexableTrainings = trainingEntries.filter((entry) => !entry.data.draft && Boolean(entry.body?.trim()));
+  const indexableTrainings = trainingEntries.filter((entry) => isIndexable(entry.data) && Boolean(entry.body?.trim()));
   const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => slugify(entry.data.title)));
   const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.updatedDate ?? entry.data.pubDate]));
   for (const program of programs) if (indexableProgramSlugs.has(program.slug)) add(`/pelatihan/${program.slug}/`, trainingLastmodBySlug.get(program.slug));
@@ -38,7 +39,7 @@ export const GET: APIRoute = async ({ site }) => {
   const years = new Set<string>();
   const months = new Set<string>();
   const days = new Set<string>();
-  for (const schedule of schedules) {
+  for (const schedule of schedules.filter(isIndexable)) {
     const [year, month, day] = schedule.startDate.split('-');
     years.add(year);
     months.add(`${year}/${month}`);
