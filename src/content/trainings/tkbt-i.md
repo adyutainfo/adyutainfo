@@ -4,7 +4,8 @@ ulid: "01M9C1K400000000000000001A"
 title: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I)"
 draft: false
 categorySlug: "Ketinggian"
-description: "Pelatihan TKBT I membekali tenaga kerja untuk bekerja pada lantai kerja tetap atau sementara dan menggunakan tangga dengan sistem pencegahan jatuh sesuai Permenaker 9 Tahun 2016, dengan kurikulum resmi 10 JP."
+description: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian untuk mengenali bahaya jatuh, memilih akses dan sistem perlindungan, memeriksa peralatan, serta mengikuti prosedur kerja aman dan tanggap darurat."
+metaDescription: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian untuk…"
 excerpt: "Pembinaan Tenaga Kerja Bangunan Tinggi Tingkat 1 selama 10 JP untuk memahami bahaya jatuh, lantai kerja, perlindungan kolektif, work restraint, faktor jatuh, dan penggunaan tangga."
 definition: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I) adalah program pembinaan bagi pekerja yang melaksanakan pekerjaan pada ketinggian untuk mengenali bahaya jatuh, memilih akses dan sistem perlindungan, memeriksa peralatan, serta mengikuti prosedur kerja aman dan tanggap darurat."
 glossary:
