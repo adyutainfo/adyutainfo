@@ -134,3 +134,10 @@ To update antislop later: `npx antislop-ai --update`, or run `npx antislop-ai` a
 - Write the alt text as a short, distinct sentence describing the subject represented by the main image. It must not copy or paraphrase the record's `metaDescription` sentence.
 - Keep the alt text specific to the image and its subject; do not add promotional language, company names, keyword stuffing, or generic phrases such as `gambar` or `foto`.
 - This rule applies to the main image only. Other images must use alt text that accurately describes their own visual content and context.
+
+## Tool optimasi gambar di server ini
+
+- CLI `imagemin` dan `sharp` tersedia untuk user `aapanel` di `/home/aapanel/.local/bin/` dan dapat dipakai dari repo ini. Periksa dengan `command -v imagemin` dan `command -v sharp`; gunakan path absolut bila `PATH` sesi tidak memuat direktori tersebut.
+- Ikuti skrip, pipeline, dan aturan aset gambar repo ini jika sudah ada. Gunakan CLI bersama untuk pekerjaan optimasi atau konversi gambar yang belum dicakup alur repo.
+- Tulis hasil ke path terpisah, periksa ukuran dan tampilan gambar, lalu pilih aset yang akan dipakai. Jangan menimpa gambar sumber tanpa kebutuhan yang jelas.
+- Instalasi ini hanya tersedia di server ini. Jika optimasi menjadi bagian dari build atau CI, catat dependensinya di repo agar proses dapat dijalankan di lingkungan lain.
