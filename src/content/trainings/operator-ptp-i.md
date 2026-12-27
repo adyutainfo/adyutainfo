@@ -4,7 +4,8 @@ ulid: "01M9C1K400000000000000000Y"
 title: "Pelatihan Operator PTP I"
 draft: false
 categorySlug: "PTP"
-description: "Pelatihan Operator PTP I membahas klasifikasi operator Pesawat Tenaga dan Produksi kelas I, batas kewenangan penggerak mula, mesin perkakas dan produksi CNC, serta tanur sesuai Permenaker 38 Tahun 2016."
+description: "Pelatihan Operator PTP I adalah program pembinaan untuk memahami klasifikasi operator Pesawat Tenaga dan Produksi, batas kewenangan tiap kategori kelas I, bahaya dan pengamanan mesin, pemeriksaan sebelum operasi, serta tanggung jawab operator dalam menjalankan peralatan secara aman sesuai ketentuan K3."
+metaDescription: "Pelatihan Operator PTP I adalah program pembinaan untuk memahami klasifikasi operator Pesawat Tenaga dan Produksi, batas kewenangan tiap kategori kelas I,…"
 excerpt: "Pembinaan K3 bidang Pesawat Tenaga dan Produksi kelas I dengan penekanan pada perbedaan kategori operator, persyaratan lisensi, pengendalian bahaya, dan penentuan ruang lingkup peralatan."
 definition: "Pelatihan Operator PTP I adalah program pembinaan untuk memahami klasifikasi operator Pesawat Tenaga dan Produksi, batas kewenangan tiap kategori kelas I, bahaya dan pengamanan mesin, pemeriksaan sebelum operasi, serta tanggung jawab operator dalam menjalankan peralatan secara aman sesuai ketentuan K3."
 glossary:
