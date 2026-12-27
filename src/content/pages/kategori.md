@@ -3,6 +3,7 @@ id: 9832
 ulid: "01M9SY2H71G5Y72WVNJWX0T79S"
 title: "Kategori Pelatihan"
 description: "Kategori program pelatihan K3 untuk memudahkan pencarian berdasarkan bidang kompetensi dan kebutuhan pekerjaan."
+metaDescription: "Kategori pelatihan K3 berdasarkan bidang kompetensi dan kebutuhan pekerjaan."
 pageSlug: "kategori"
 path: "/kategori/"
 menuLabel: "Kategori"
