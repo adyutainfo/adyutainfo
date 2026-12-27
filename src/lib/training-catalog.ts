@@ -26,6 +26,7 @@ export interface TrainingSchedule {
   pubDate: string;
   updatedDate: string;
   robots?: string;
+  canonicalURL?: string;
 }
 
 export interface TrainingProgram {
@@ -91,6 +92,7 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
       pubDate: data.pubDate,
       updatedDate: data.updatedDate,
       robots: data.robots,
+      canonicalURL: data.canonicalURL,
     } satisfies TrainingSchedule;
   }).filter((item): item is TrainingSchedule => item !== null);
   if (missingRelations.length) throw new Error(`Jadwal memiliki relasi pelatihan yang tidak ditemukan: ${missingRelations.join(', ')}`);
