@@ -41,8 +41,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah layanan konsultasi dan pendampingan administrasi bagi Teknisi K3 yang akan memperpanjang lisensi untuk menjalankan pekerjaan sesuai kewenangannya pada Elevator dan Eskalator. Adyuta membantu memeriksa kategori lisensi, masa berlaku, dokumen persyaratan, bukti pengalaman dan kompetensi, serta status perusahaan pengusul sebelum proses pengajuan dilakukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
