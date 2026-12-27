@@ -60,7 +60,7 @@ export const GET: APIRoute = async ({ site }) => {
   for (const month of months) add(`/jadwal/${month}/`);
   for (const day of days) add(`/jadwal/${day}/`);
 
-  for (const article of articles) addCanonical(`/artikel/${article.data.id}/`, article.data.updatedDate ?? article.data.pubDate, article.data.canonicalURL);
+  for (const article of articles) addCanonical(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate, article.data.canonicalURL);
   for (const service of services) addCanonical(`/layanan/${service.data.serviceSlug}/`, service.data.updatedDate ?? service.data.pubDate, service.data.canonicalURL);
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
