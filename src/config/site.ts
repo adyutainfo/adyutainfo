@@ -52,6 +52,7 @@ export const site = {
     youtube: 'https://www.youtube.com/@adyutabuanamandiri',
   },
   domain,
+  googleSiteVerification: 'yGrEMUypX-3uIg3khhcYoO1ORdYshNSvSaVudqqk5ds',
   logo: {
     horizontalLight: '/images/adyuta-buana-mandiri-logo-mark-48.webp',
     horizontalDark: '/images/adyuta-buana-mandiri-logo-mark-48.webp',
