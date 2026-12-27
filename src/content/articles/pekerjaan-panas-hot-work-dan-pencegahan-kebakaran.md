@@ -6,7 +6,7 @@ description: "Hot Work: Pengendalian Risiko Kebakaran Saat Pengelasan dan Pemoto
 metaDescription: "Pekerjaan Panas (Hot Work) dan Pencegahan Kebakaran adalah pengendalian risiko api dan percikan selama pekerjaan."
 excerpt: "Percikan pengelasan dapat memicu kebakaran di area lain. Pemeriksaan perlu mencakup ruang tersembunyi dan sisi berlawanan dari permukaan kerja."
 pubDate: "2026-12-13T18:00:08Z"
-updatedDate: "2026-12-13T18:30:38Z"
+updatedDate: "2026-12-27T13:21:14Z"
 author: "Tim Editorial Adyuta"
 category: "Pencegahan Kebakaran"
 tags: ["hot work", "pengelasan", "fire watch", "pencegahan kebakaran"]
@@ -30,6 +30,7 @@ contentBlocks:
     level: 2
     text: "Pemeriksaan sebelum pekerjaan dimulai"
   - type: "checklist"
+    schemaType: ItemList
     title: "Daftar periksa hot work"
     items: ["Pastikan pekerjaan memang perlu dilakukan di lokasi tersebut.", "Identifikasi dan amankan bahan mudah terbakar serta sumber penyalaan lain.", "Periksa sisi berlawanan dinding, lantai, atau struktur yang menerima panas.", "Pastikan peralatan, kabel, selang, regulator, dan sambungan dalam kondisi layak.", "Periksa ventilasi dan kemungkinan paparan asap atau gas.", "Pastikan alat pemadam dan sarana alarm tersedia sesuai penilaian risiko.", "Tentukan kebutuhan izin kerja dan petugas pemantau kebakaran.", "Pastikan personel memahami batas pekerjaan dan prosedur darurat."]
   - type: "heading"
@@ -50,6 +51,7 @@ contentBlocks:
     level: 2
     text: "Setelah pekerjaan selesai"
   - type: "steps"
+    schemaType: HowTo
     title: "Penutupan pekerjaan panas"
     items: [{"title":"Hentikan sumber panas","text":"Matikan dan amankan peralatan sesuai prosedur."}, {"title":"Periksa area kerja","text":"Cari bara, asap, material panas, atau tanda pembakaran pada area terbuka dan ruang tersembunyi yang relevan."}, {"title":"Lanjutkan pemantauan","text":"Lakukan fire watch atau pemeriksaan lanjutan selama periode yang ditetapkan oleh prosedur dan penilaian risiko."}, {"title":"Tutup izin","text":"Catat hasil pemeriksaan, temuan, dan konfirmasi bahwa area dapat diserahkan kembali."}]
   - type: "note"
@@ -57,6 +59,7 @@ contentBlocks:
     title: "Perhatian pada tangki dan bejana bekas"
     text: "Jangan melakukan pekerjaan panas pada wadah bekas sebelum dipastikan aman melalui pembersihan, isolasi, pemeriksaan, dan pengujian yang sesuai. Residu dapat menghasilkan uap mudah terbakar atau beracun."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -78,5 +81,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"OSHA: Welding, Cutting, and Brazing, 29 CFR 1910.252","url":"https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252"}, {"label":"OSHA: Hot Work in Oil and Gas","url":"https://www.osha.gov/etools/oil-and-gas/general-safety/hot-work-welding"}]
 ---

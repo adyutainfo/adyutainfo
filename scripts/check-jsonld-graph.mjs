@@ -152,8 +152,28 @@ for (const file of await walk(root)) {
   if (isSchedulePage && (instances.length !== 1 || courses.length !== 1)) {
     failures.push(`${page}: schedule detail must contain exactly one Course and one CourseInstance node`);
   }
-  if (isArticlePage && types('Article').length !== 1) {
-    failures.push(`${page}: article detail must contain exactly one Article node`);
+  if (isArticlePage) {
+    if (types('Article').length !== 1) failures.push(`${page}: article detail must contain exactly one Article node`);
+    if (types('BreadcrumbList').length !== 1) failures.push(`${page}: article detail must contain exactly one BreadcrumbList node`);
+    if (types('FAQPage').length !== 1) failures.push(`${page}: article detail must contain exactly one FAQPage node`);
+    for (const [type, fragment] of [['FAQPage', '#faq'], ['ItemList', '#item-list']]) {
+      for (const node of types(type)) {
+        if (node['@id'] !== `${pageUrl}${fragment}`) failures.push(`${page}: ${type} @id must use the page fragment`);
+      }
+    }
+    if (types('HowTo').length > 1 || types('ItemList').length > 1) {
+      failures.push(`${page}: article detail must contain at most one HowTo and ItemList node each`);
+    }
+    for (const howTo of types('HowTo')) {
+      if (!howTo.name || !Array.isArray(howTo.step) || howTo.step.length < 2 || howTo.step.some((step) => !step.name || !step.text)) {
+        failures.push(`${page}: article HowTo requires a name and at least two named steps with text`);
+      }
+    }
+    for (const list of types('ItemList')) {
+      if (!list.name || !Array.isArray(list.itemListElement) || list.numberOfItems !== list.itemListElement.length || list.itemListElement.length < 2) {
+        failures.push(`${page}: article ItemList requires a name and matching list items`);
+      }
+    }
   }
 
   for (const course of courses) {

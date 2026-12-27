@@ -6,7 +6,7 @@ description: "K3 Ruang Terbatas: Pemeriksaan Wajib Sebelum Pekerja Masuk adalah 
 metaDescription: "K3 Ruang Terbatas Sebelum Masuk adalah proses memastikan bahaya, izin, dan kesiapan penyelamatan sebelum masuk."
 excerpt: "Ruang terbatas dapat memiliki bahaya yang tidak terlihat dari pintu masuk. Penilaian, izin, pemantauan, dan rencana penyelamatan harus disiapkan sebelum masuk."
 pubDate: "2026-12-13T18:00:06Z"
-updatedDate: "2026-12-13T18:30:32Z"
+updatedDate: "2026-12-27T13:21:07Z"
 author: "Tim Editorial Adyuta"
 category: "Keselamatan Kerja"
 tags: ["ruang terbatas", "confined space", "izin masuk", "deteksi gas"]
@@ -34,6 +34,7 @@ contentBlocks:
     level: 2
     text: "Pengendalian sebelum masuk"
   - type: "steps"
+    schemaType: HowTo
     title: "Persiapan masuk ruang terbatas"
     items: [{"title":"Identifikasi dan klasifikasikan ruang","text":"Tentukan karakteristik ruang, potensi bahaya, pekerjaan yang akan dilakukan, dan klasifikasi sesuai ketentuan yang berlaku."}, {"title":"Batasi akses","text":"Pasang pengamanan dan informasi agar orang yang tidak berkepentingan tidak memasuki ruang."}, {"title":"Isolasi sumber bahaya","text":"Amankan jalur masuk material, energi, peralatan bergerak, dan sumber lain sesuai prosedur isolasi."}, {"title":"Lakukan pemeriksaan atmosfer","text":"Pengukuran dilakukan dengan alat yang sesuai dan oleh personel yang kompeten. Titik serta urutan pengukuran harus mempertimbangkan karakteristik ruang."}, {"title":"Terbitkan izin masuk","text":"Pastikan ruang lingkup, personel, hasil pemeriksaan, pengendalian, komunikasi, dan kondisi penghentian tercatat."}, {"title":"Siapkan personel dan penyelamatan","text":"Tetapkan petugas di luar ruang, komunikasi, peralatan, akses penyelamatan, dan tim yang mampu menjalankan rencana."}, {"title":"Pantau selama pekerjaan","text":"Lakukan pemantauan sesuai penilaian risiko dan prosedur. Hentikan pekerjaan bila kondisi berubah atau batas aman tidak terpenuhi."}]
   - type: "heading"
@@ -56,6 +57,7 @@ contentBlocks:
   - type: "paragraph"
     text: "Permenaker Nomor 11 Tahun 2023 mengatur K3 di ruang terbatas, termasuk klasifikasi, pembatasan akses, izin masuk, prosedur kerja aman, peralatan, dan personel K3. Organisasi harus membaca naskah peraturan dan menilai penerapannya pada ruang serta aktivitas yang dikelola."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -77,5 +79,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"JDIH Kemnaker: Permenaker Nomor 11 Tahun 2023","url":"https://jdih.kemnaker.go.id/peraturan/detail/2412/peraturan-menteri-nomor-11-tahun-2023"}, {"label":"OSHA: Permit-Required Confined Spaces","url":"https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146"}]
 ---

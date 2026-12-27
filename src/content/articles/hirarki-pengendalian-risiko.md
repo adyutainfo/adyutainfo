@@ -6,7 +6,7 @@ description: "Hierarki Pengendalian Risiko K3: Mengapa APD Bukan Selalu Jawaban 
 metaDescription: "Hierarki Pengendalian Risiko K3: Mengapa APD Bukan Selalu Jawaban Pertama adalah urutan pilihan untuk mengendalikan bahaya, dari eliminasi hingga APD."
 excerpt: "Pengendalian yang kuat berupaya mengurangi bahaya dari sumbernya, bukan hanya meminta pekerja lebih berhati-hati."
 pubDate: "2026-12-09T03:00:00Z"
-updatedDate: "2026-12-09T03:30:00Z"
+updatedDate: "2026-12-27T13:21:04Z"
 author: "Tim Editorial Adyuta"
 category: "Manajemen Risiko"
 tags: ["hierarki pengendalian", "K3", "APD", "HIRADC"]
@@ -103,6 +103,7 @@ contentBlocks:
   - type: paragraph
     text: "Jangan menganggap risiko sudah terkendali hanya karena tindakan telah dicatat. Periksa kondisi aktual di lapangan."
   - type: heading
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: heading

@@ -6,7 +6,7 @@ description: "Job Safety Analysis (JSA): Mengurai Bahaya pada Setiap Langkah Ker
 metaDescription: "Job Safety Analysis (JSA): Mengurai Bahaya pada Setiap Langkah Kerja adalah metode untuk mengenali bahaya dan pengendalian pada tiap langkah pekerjaan."
 excerpt: "JSA membuat pembahasan keselamatan lebih dekat dengan urutan pekerjaan yang benar-benar dilakukan oleh pekerja."
 pubDate: "2026-12-13T18:00:03Z"
-updatedDate: "2026-12-13T18:30:31Z"
+updatedDate: "2026-12-27T13:21:06Z"
 author: "Tim Editorial Adyuta"
 category: "Analisis Risiko"
 tags: ["JSA", "JHA", "analisis pekerjaan", "identifikasi bahaya"]
@@ -31,6 +31,7 @@ contentBlocks:
     level: 2
     text: "Langkah menyusun JSA"
   - type: "steps"
+    schemaType: HowTo
     title: "Urutan analisis pekerjaan"
     items: [{"title":"Pilih pekerjaan","text":"Tentukan ruang lingkup yang jelas, lokasi, peralatan, personel, dan batas awal serta akhir pekerjaan."}, {"title":"Amati pekerjaan","text":"Amati beberapa pelaksanaan bila variasi cara kerja mungkin terjadi. Konfirmasikan urutan dengan pekerja yang berpengalaman."}, {"title":"Uraikan langkah","text":"Tuliskan langkah utama secara berurutan. Hindari langkah terlalu luas yang menyembunyikan bahaya, tetapi jangan memecahnya menjadi gerakan yang tidak bermakna."}, {"title":"Identifikasi bahaya","text":"Pada setiap langkah, tinjau sumber bahaya, siapa yang dapat terpapar, bagaimana paparan terjadi, dan akibat yang mungkin timbul."}, {"title":"Tentukan pengendalian","text":"Pilih tindakan yang menghilangkan atau mengurangi bahaya. Pertimbangkan perubahan metode, rekayasa, isolasi, pengaturan kerja, dan APD sesuai kebutuhan."}, {"title":"Validasi di lapangan","text":"Bahas rancangan dengan pekerja dan pengawas. Pastikan pengendalian dapat diterapkan dengan alat, waktu, dan kondisi yang tersedia."}, {"title":"Tinjau ulang","text":"Perbarui JSA ketika langkah, alat, material, personel, atau lingkungan kerja berubah, atau ketika insiden menunjukkan analisis sebelumnya belum memadai."}]
   - type: "heading"
@@ -45,6 +46,7 @@ contentBlocks:
   - type: "paragraph"
     text: "JSA yang baik ringkas tetapi spesifik. Pekerja dapat mengenali pekerjaan yang dibahas, memahami bahaya di tiap langkah, dan mengetahui pengendalian yang harus tersedia sebelum melanjutkan. Hindari menyalin satu formulir untuk semua pekerjaan tanpa memeriksa perbedaan kondisi lapangan."
   - type: "checklist"
+    schemaType: ItemList
     title: "Pemeriksaan mutu JSA"
     items: ["Langkah kerja mengikuti urutan aktual.", "Bahaya ditulis secara spesifik, bukan hanya kata umum seperti 'kecelakaan'.", "Pengendalian menjelaskan tindakan dan kondisi yang harus dipenuhi.", "Pekerja pelaksana ikut meninjau analisis.", "Penanggung jawab pengendalian diketahui.", "JSA ditinjau ulang ketika terjadi perubahan."]
   - type: "heading"
@@ -53,6 +55,7 @@ contentBlocks:
   - type: "paragraph"
     text: "HIRADC biasanya digunakan untuk mengelola bahaya dan risiko pada lingkup proses atau organisasi. JSA memperinci satu pekerjaan menjadi langkah-langkah. Jika pekerjaan memerlukan izin kerja, hasil JSA dapat menjadi masukan untuk menentukan bahaya, pengendalian, personel, dan pemeriksaan yang harus dipastikan sebelum izin diterbitkan. Dokumen-dokumen tersebut harus saling konsisten."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -74,5 +77,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"OSHA: Job Hazard Analysis Worksheet","url":"https://www.osha.gov/sites/default/files/Job_Hazard_Analysis_Worksheet.pdf"}, {"label":"OSHA: Job Hazard Analysis Resource Guide","url":"https://www.osha.gov/sites/default/files/resource_jha_guide.pdf"}]
 ---

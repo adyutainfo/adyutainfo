@@ -6,7 +6,7 @@ description: "Rencana Tanggap Darurat K3: Menyiapkan Evakuasi Sebelum Insiden ad
 metaDescription: "Rencana Tanggap Darurat dan Evakuasi K3 adalah pengaturan respons dan evakuasi saat keadaan darurat."
 excerpt: "Rencana darurat harus dapat dijalankan oleh orang di lokasi, bukan hanya tersimpan sebagai dokumen."
 pubDate: "2026-12-13T18:00:05Z"
-updatedDate: "2026-12-14T17:04:52Z"
+updatedDate: "2026-12-27T13:21:15Z"
 author: "Tim Editorial Adyuta"
 category: "Kesiapsiagaan Darurat"
 tags: ["tanggap darurat", "evakuasi", "simulasi darurat", "K3"]
@@ -29,6 +29,7 @@ contentBlocks:
     level: 2
     text: "Elemen penting dalam rencana"
   - type: "checklist"
+    schemaType: ItemList
     title: "Isi rencana tanggap darurat"
     items: ["Jenis keadaan darurat dan kriteria aktivasi.", "Cara memberi alarm dan menyampaikan informasi.", "Tanggung jawab pengambil keputusan dan koordinator darurat.", "Jalur evakuasi, pintu keluar, dan alternatif jika jalur utama terhalang.", "Lokasi titik kumpul dan cara melakukan pendataan orang.", "Prosedur untuk pekerja, kontraktor, pengunjung, dan orang yang membutuhkan bantuan.", "Kontak bantuan eksternal dan cara menghubungi layanan darurat.", "Peralatan darurat, lokasi, inspeksi, dan personel yang ditugaskan.", "Prosedur pelaporan, pemulihan, dan evaluasi setelah kejadian."]
   - type: "heading"
@@ -50,6 +51,7 @@ contentBlocks:
   - type: "paragraph"
     text: "Latihan membantu menguji apakah alarm terdengar, jalur dapat dilalui, peran dipahami, dan pendataan berjalan. Skenario latihan sebaiknya sesuai risiko lokasi dan tidak menciptakan bahaya baru. Beri tahu pihak terkait, kendalikan aktivitas yang berjalan, dan siapkan penghentian latihan jika kondisi tidak aman."
   - type: "steps"
+    schemaType: HowTo
     title: "Siklus peningkatan kesiapsiagaan"
     items: [{"title":"Rencanakan skenario","text":"Pilih skenario yang relevan dan tetapkan tujuan yang ingin diuji."}, {"title":"Sampaikan informasi latihan","text":"Atur komunikasi agar latihan tidak disalahartikan sebagai kejadian nyata oleh pihak yang tidak terlibat."}, {"title":"Jalankan latihan","text":"Amati waktu respons, pemahaman peran, kondisi jalur, dan kesulitan yang muncul."}, {"title":"Lakukan evaluasi","text":"Kumpulkan masukan pekerja dan catat bagian yang tidak berjalan sesuai rencana."}, {"title":"Tindak lanjuti","text":"Tetapkan tindakan perbaikan, penanggung jawab, dan waktu penyelesaian. Uji kembali bagian penting setelah diperbaiki."}]
   - type: "note"
@@ -57,6 +59,7 @@ contentBlocks:
     title: "Evakuasi atau penanganan awal?"
     text: "Keputusan apakah pekerja harus segera mengungsi atau melakukan tindakan awal bergantung pada bahaya, kompetensi, peralatan, dan rencana yang ditetapkan. Jangan menugaskan pekerja menghadapi bahaya yang melampaui kemampuan dan perlindungannya."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -78,5 +81,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"OSHA: Emergency Action Plans","url":"https://www.osha.gov/etools/evacuation-plans-procedures/need"}, {"label":"OSHA: Fire Prevention Plan","url":"https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/fire-prevention"}]
 ---

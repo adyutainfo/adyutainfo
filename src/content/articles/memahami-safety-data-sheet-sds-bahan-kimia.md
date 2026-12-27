@@ -6,7 +6,7 @@ description: "Safety Data Sheet (SDS): Cara Membaca Informasi Bahaya Bahan Kimia
 metaDescription: "Memahami Safety Data Sheet (SDS) Bahan Kimia adalah panduan membaca informasi bahaya dan penanganan bahan kimia."
 excerpt: "SDS membantu pekerja memahami bahaya dan tindakan pencegahan bahan kimia. Dokumen ini harus tersedia dan sesuai dengan produk yang digunakan."
 pubDate: "2026-12-13T18:00:07Z"
-updatedDate: "2026-12-13T18:30:37Z"
+updatedDate: "2026-12-27T13:21:12Z"
 author: "Tim Editorial Adyuta"
 category: "Keselamatan Bahan Kimia"
 tags: ["SDS", "safety data sheet", "bahan kimia", "GHS"]
@@ -35,6 +35,7 @@ contentBlocks:
     level: 2
     text: "Cara menggunakan SDS dalam pekerjaan"
   - type: "steps"
+    schemaType: HowTo
     title: "Dari dokumen ke pengendalian"
     items: [{"title":"Pastikan produk cocok","text":"Cocokkan nama produk, pemasok, dan identitas pada SDS dengan bahan yang diterima dan digunakan."}, {"title":"Baca identifikasi bahaya","text":"Perhatikan klasifikasi, piktogram, kata sinyal, dan jalur paparan yang relevan."}, {"title":"Tinjau cara penanganan","text":"Periksa ventilasi, larangan pencampuran, kondisi penyimpanan, dan tindakan untuk mencegah tumpahan."}, {"title":"Tentukan pengendalian","text":"Gunakan informasi SDS bersama penilaian risiko untuk menentukan substitusi, sistem tertutup, ventilasi, prosedur, dan APD."}, {"title":"Siapkan respons darurat","text":"Pastikan pekerja mengetahui tindakan awal, lokasi peralatan, prosedur tumpahan, dan jalur meminta bantuan."}, {"title":"Perbarui informasi","text":"Periksa versi SDS ketika produk atau pemasok berubah dan pastikan dokumen mudah diakses oleh pekerja yang memerlukan."}]
   - type: "heading"
@@ -48,6 +49,7 @@ contentBlocks:
     title: "SDS harus dibaca sesuai konteks"
     text: "Rekomendasi SDS perlu dievaluasi terhadap proses dan kondisi aktual. Pemilihan bahan sarung tangan, respirator, atau sistem ventilasi memerlukan penilaian kesesuaian, bukan sekadar menyalin satu kalimat."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -69,5 +71,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"OSHA: Hazard Communication","url":"https://www.osha.gov/hazcom/"}, {"label":"OSHA: Safety Data Sheets","url":"https://www.osha.gov/hazcom/safety-data-sheets"}]
 ---

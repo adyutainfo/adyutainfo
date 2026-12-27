@@ -50,7 +50,7 @@ export interface TrainingEventInput {
 
 export interface HowToInput {
   name: string;
-  description: string;
+  description?: string;
   steps: Array<{ name: string; text: string; url?: string }>;
 }
 
@@ -110,7 +110,7 @@ export function createHowToNode(input: HowToInput, pageUrl: string): Record<stri
     '@type': 'HowTo',
     '@id': `${pageUrl}#how-to`,
     name: input.name,
-    description: input.description,
+    ...(input.description ? { description: input.description } : {}),
     inLanguage: 'id-ID',
     step: input.steps.map((step, index) => ({
       '@type': 'HowToStep',

@@ -6,7 +6,7 @@ description: "Keselamatan Listrik di Tempat Kerja: Pemeriksaan Sebelum Menggunak
 metaDescription: "Keselamatan Listrik di Tempat Kerja adalah pengendalian bahaya listrik untuk mencegah sengatan, luka bakar, dan kebakaran."
 excerpt: "Kabel rusak, sambungan tidak sesuai, dan pekerjaan tanpa isolasi dapat menimbulkan sengatan, luka bakar, atau kebakaran."
 pubDate: "2026-12-13T18:00:01Z"
-updatedDate: "2026-12-13T18:30:34Z"
+updatedDate: "2026-12-27T13:21:09Z"
 author: "Tim Editorial Adyuta"
 category: "Keselamatan Listrik"
 tags: ["K3 listrik", "bahaya listrik", "instalasi listrik", "inspeksi peralatan"]
@@ -30,6 +30,7 @@ contentBlocks:
     level: 2
     text: "Pemeriksaan sebelum menggunakan peralatan"
   - type: "checklist"
+    schemaType: ItemList
     title: "Pemeriksaan visual awal"
     items: ["Kabel tidak terkelupas, terjepit, atau mengalami kerusakan.", "Steker dan konektor tidak retak, longgar, atau menunjukkan bekas panas.", "Pelindung dan penutup peralatan terpasang dengan benar.", "Peralatan sesuai untuk lingkungan dan tujuan penggunaannya.", "Area kerja tidak memiliki genangan atau kondisi yang meningkatkan risiko.", "Kabel tidak melintang di jalur yang dapat menyebabkan tersandung atau rusak.", "Label, identitas, dan status pemeriksaan dapat dikenali sesuai sistem perusahaan."]
   - type: "heading"
@@ -43,6 +44,7 @@ contentBlocks:
     level: 2
     text: "Jika menemukan peralatan yang rusak"
   - type: "steps"
+    schemaType: HowTo
     title: "Tindakan awal terhadap kondisi tidak aman"
     items: [{"title":"Hentikan penggunaan","text":"Jangan terus menggunakan peralatan yang menunjukkan kerusakan atau perilaku tidak normal."}, {"title":"Amankan area","text":"Cegah orang lain menggunakan peralatan dan beri informasi statusnya sesuai prosedur."}, {"title":"Laporkan","text":"Sampaikan lokasi, identitas peralatan, dan jenis kerusakan kepada penanggung jawab."}, {"title":"Periksa dan perbaiki","text":"Pemeriksaan serta perbaikan dilakukan oleh personel yang kompeten dengan metode yang sesuai."}, {"title":"Verifikasi sebelum digunakan kembali","text":"Pastikan perbaikan, pengujian, dan persetujuan penggunaan kembali telah dilakukan sesuai prosedur."}]
   - type: "heading"
@@ -55,6 +57,7 @@ contentBlocks:
     title: "Jangan memperbaiki peralatan listrik tanpa kewenangan"
     text: "Pemeriksaan visual oleh pengguna tidak sama dengan pemeriksaan teknis instalasi. Pekerjaan perbaikan, pengujian, dan pengukuran harus dilakukan oleh personel yang kompeten dan berwenang."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -76,5 +79,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"JDIH Kemnaker: Permenaker Nomor 12 Tahun 2015","url":"https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-nomor-12-tahun-2015"}]
 ---

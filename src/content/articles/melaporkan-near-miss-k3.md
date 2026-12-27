@@ -6,7 +6,7 @@ description: "Near Miss K3: Mengapa Kejadian Nyaris Celaka Perlu Dilaporkan adal
 metaDescription: "Melaporkan Near Miss K3 adalah proses mencatat kejadian nyaris celaka untuk mencegah insiden serupa."
 excerpt: "Kejadian tanpa korban tetap dapat mengungkap kelemahan pengendalian. Pelaporan near miss membantu perusahaan belajar sebelum terjadi cedera atau kerusakan."
 pubDate: "2026-12-13T18:00:04Z"
-updatedDate: "2026-12-13T18:30:36Z"
+updatedDate: "2026-12-27T13:21:11Z"
 author: "Tim Editorial Adyuta"
 category: "Budaya Keselamatan"
 tags: ["near miss", "pelaporan bahaya", "investigasi insiden", "K3"]
@@ -33,12 +33,14 @@ contentBlocks:
   - type: "paragraph"
     text: "Laporan awal sebaiknya mudah dibuat dan tidak membebani pelapor dengan formulir yang terlalu rumit. Catat fakta yang dapat diamati, bukan dugaan atau penilaian terhadap orang. Informasi tambahan dapat dikumpulkan oleh tim yang melakukan pemeriksaan."
   - type: "checklist"
+    schemaType: ItemList
     title: "Isi minimum laporan awal"
     items: ["Tanggal, waktu, dan lokasi kejadian.", "Aktivitas yang sedang berlangsung dan peralatan yang terlibat.", "Urutan singkat kejadian berdasarkan pengamatan.", "Bahaya yang terlihat dan potensi akibatnya.", "Pengendalian yang tersedia pada saat kejadian.", "Tindakan segera yang sudah dilakukan.", "Nama saksi atau pelapor jika identitas diperlukan dalam sistem perusahaan."]
   - type: "heading"
     level: 2
     text: "Cara menindaklanjuti laporan"
   - type: "steps"
+    schemaType: HowTo
     title: "Alur pembelajaran dari near miss"
     items: [{"title":"Amankan kondisi","text":"Hentikan aktivitas bila masih ada paparan yang tidak terkendali, amankan area, dan beri tahu pihak yang bertanggung jawab."}, {"title":"Kumpulkan fakta","text":"Periksa lokasi, peralatan, catatan kerja, dan keterangan saksi. Pisahkan fakta yang diamati dari asumsi."}, {"title":"Analisis penyebab","text":"Telusuri faktor teknis, prosedural, organisasi, lingkungan, dan koordinasi yang memungkinkan kejadian terjadi."}, {"title":"Tetapkan tindakan","text":"Pilih tindakan yang mengurangi bahaya dari sumbernya. Tentukan penanggung jawab dan waktu penyelesaian."}, {"title":"Verifikasi efektivitas","text":"Periksa kondisi setelah tindakan diterapkan dan pastikan masalah tidak berpindah ke bagian lain."}, {"title":"Bagikan pembelajaran","text":"Sampaikan informasi yang relevan kepada pekerja dan unit lain tanpa mempermalukan atau menyalahkan pelapor."}]
   - type: "heading"
@@ -51,6 +53,7 @@ contentBlocks:
     title: "Jangan menunda penanganan bahaya"
     text: "Jika laporan menunjukkan bahaya yang masih berlangsung, lakukan pengamanan sesuai prosedur perusahaan terlebih dahulu. Investigasi administratif tidak boleh menunda tindakan untuk melindungi orang."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -72,5 +75,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"OSHA: Hazard Identification and Assessment","url":"https://www.osha.gov/safety-management/hazard-identification"}]
 ---

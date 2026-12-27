@@ -35,6 +35,16 @@ test('schema menolak block steps yang tidak memiliki isi', () => {
   assert.equal(contentBlockSchema.safeParse({ type: 'steps', items: [] }).success, false);
 });
 
+test('schema menerima penanda JSON-LD pada blok artikel yang sesuai', () => {
+  for (const block of [
+    { type: 'heading', level: 2, text: 'Pertanyaan umum', schemaType: 'FAQPage' },
+    { type: 'steps', title: 'Langkah aman', items: [{ title: 'Periksa', text: 'Periksa lokasi.' }], schemaType: 'HowTo' },
+    { type: 'checklist', title: 'Daftar periksa', items: ['Lokasi'], schemaType: 'ItemList' },
+    { type: 'sourceLinks', items: [{ label: 'Panduan', url: 'https://example.com' }], schemaProperty: 'citation' },
+  ]) assert.equal(contentBlockSchema.safeParse(block).success, true, block.type);
+  assert.equal(contentBlockSchema.safeParse({ type: 'steps', items: [{ title: 'A', text: 'B' }], schemaType: 'FAQPage' }).success, false);
+});
+
 test('renderer dan structured content expose shared editorial block wrappers', () => {
   assert.match(blockRenderer, /editorial-block--\$\{block\.type\}/);
   assert.match(blockRenderer, /class:list=/);

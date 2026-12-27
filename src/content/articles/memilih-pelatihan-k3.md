@@ -6,7 +6,7 @@ description: "Cara Memilih Pelatihan K3 yang Tepat untuk Kebutuhan Perusahaan ad
 metaDescription: "Cara Memilih Pelatihan K3 yang Tepat untuk Kebutuhan Perusahaan adalah proses mencocokkan program dengan risiko dan kompetensi pekerjaan."
 excerpt: "Pelatihan yang tepat dimulai dari analisis pekerjaan dan risiko, bukan sekadar memilih judul kelas yang paling dikenal."
 pubDate: "2026-12-09T02:00:00Z"
-updatedDate: "2026-12-09T02:30:00Z"
+updatedDate: "2026-12-27T13:21:13Z"
 author: "Tim Editorial Adyuta"
 category: "Perencanaan Pelatihan"
 tags: ["pelatihan K3", "kompetensi", "manajemen risiko", "HSE"]
@@ -140,6 +140,7 @@ contentBlocks:
           - "Penerapan"
           - "Bagaimana perusahaan menindaklanjuti hasil pelatihan?"
   - type: heading
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: heading

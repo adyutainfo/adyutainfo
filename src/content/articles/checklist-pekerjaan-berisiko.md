@@ -6,7 +6,7 @@ description: "Checklist Perencanaan Pekerjaan Berisiko: Sebelum Aktivitas Dimula
 metaDescription: "Checklist Perencanaan Pekerjaan Berisiko: Sebelum Aktivitas Dimulai adalah daftar pemeriksaan sebelum pekerjaan berisiko dilaksanakan."
 excerpt: "Gunakan pertanyaan terstruktur untuk memastikan pekerjaan direncanakan berdasarkan kondisi aktual, bukan hanya kebiasaan atau dokumen lama."
 pubDate: "2026-12-09T04:00:00Z"
-updatedDate: "2026-12-09T04:30:00Z"
+updatedDate: "2026-12-27T13:21:03Z"
 author: "Tim Editorial Adyuta"
 category: "Perencanaan Kerja Aman"
 tags: ["checklist K3", "HIRADC", "izin kerja", "pengendalian risiko"]
@@ -98,6 +98,7 @@ contentBlocks:
   - type: paragraph
     text: "Catat temuan, tindakan, penanggung jawab, batas waktu, dan pihak yang menyetujui. Dokumen harus membantu tim mengendalikan pekerjaan, bukan sekadar menjadi bukti administrasi."
   - type: heading
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering muncul"
   - type: heading

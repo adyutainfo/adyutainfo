@@ -6,7 +6,7 @@ description: "Keselamatan Kerja di Ketinggian: Perencanaan Sebelum Naik adalah P
 metaDescription: "Keselamatan Kerja di Ketinggian adalah upaya mencegah jatuh melalui perencanaan, sistem pelindung, dan pengawasan."
 excerpt: "Pencegahan jatuh dimulai dari perencanaan metode kerja dan perlindungan kolektif, bukan hanya memakai sabuk pengaman."
 pubDate: "2026-12-13T18:00:09Z"
-updatedDate: "2026-12-13T18:30:33Z"
+updatedDate: "2026-12-27T13:21:08Z"
 author: "Tim Editorial Adyuta"
 category: "Keselamatan Kerja"
 tags: ["bekerja di ketinggian", "perlindungan jatuh", "perancah", "TKBT"]
@@ -29,6 +29,7 @@ contentBlocks:
     level: 2
     text: "Urutan perencanaan pekerjaan"
   - type: "steps"
+    schemaType: HowTo
     title: "Pemeriksaan sebelum pekerjaan dimulai"
     items: [{"title":"Tinjau kemungkinan menghindari kerja di ketinggian","text":"Pertimbangkan apakah pekerjaan dapat dilakukan dari permukaan tanah atau menggunakan metode yang mengurangi kebutuhan akses."}, {"title":"Pilih sarana akses","text":"Tentukan tangga, perancah, platform kerja, atau sistem akses lain berdasarkan tugas, durasi, beban, dan kondisi lokasi."}, {"title":"Tentukan perlindungan jatuh","text":"Prioritaskan perlindungan kolektif seperti pagar pengaman atau platform aman jika sesuai. Sistem personal harus dirancang dan digunakan sesuai kebutuhan."}, {"title":"Periksa peralatan dan titik angkur","text":"Pastikan komponen, konektor, jalur pengaman, dan titik angkur sesuai spesifikasi serta telah diperiksa oleh personel yang kompeten."}, {"title":"Kendalikan area bawah","text":"Batasi akses, amankan material, dan cegah benda jatuh ke jalur pekerja atau publik."}, {"title":"Siapkan penyelamatan","text":"Tentukan cara meminta bantuan, peralatan, personel, dan metode penyelamatan yang realistis untuk lokasi tersebut."}]
   - type: "heading"
@@ -54,6 +55,7 @@ contentBlocks:
   - type: "paragraph"
     text: "Permenaker Nomor 9 Tahun 2016 mengatur K3 dalam pekerjaan pada ketinggian. Organisasi perlu memeriksa ketentuan lengkap, ruang lingkup pekerjaan, persyaratan kompetensi, dan kewajiban yang berlaku untuk aktivitasnya. Artikel ini merupakan panduan pengantar dan bukan pengganti evaluasi teknis atau pembacaan peraturan."
   - type: "heading"
+    schemaType: FAQPage
     level: 2
     text: "Pertanyaan yang sering diajukan"
   - type: "heading"
@@ -75,5 +77,6 @@ contentBlocks:
     level: 2
     text: "Referensi"
   - type: "sourceLinks"
+    schemaProperty: citation
     items: [{"label":"JDIH Kemnaker: Permenaker Nomor 9 Tahun 2016","url":"https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-nomor-9-tahun-2016"}]
 ---
