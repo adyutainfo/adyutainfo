@@ -39,8 +39,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Juru Ikat (Rigger) adalah layanan konsultasi dan pendampingan administrasi bagi personel Juru Ikat yang akan memperpanjang lisensi K3 sebagai bukti kewenangan dalam pekerjaan pengikatan muatan pada kegiatan Pesawat Angkat dan Pesawat Angkut. Adyuta membantu memeriksa masa berlaku, sertifikat kompetensi, dokumen kesehatan, identitas, serta kebutuhan administrasi perusahaan sebelum pengajuan dilakukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
