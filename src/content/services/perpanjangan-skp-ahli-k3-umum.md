@@ -33,8 +33,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan SKP Ahli K3 Umum adalah layanan konsultasi dan pendampingan administrasi bagi pemegang Surat Keputusan Penunjukan Ahli K3 Umum yang perlu mengurus perpanjangan dokumennya. Adyuta membantu pemeriksaan awal kebutuhan, penyiapan administrasi, dan proses pengajuan sesuai SOP serta akses resmi yang berlaku."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
