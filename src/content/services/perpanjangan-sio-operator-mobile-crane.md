@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Angkat dan Pesawat Angkut"
 serviceSlug: "perpanjangan-sio-operator-mobile-crane"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-mobile-crane.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Mobile Crane adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Mobile Crane untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Mobile Crane adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 Operator Mobile Crane?"
     answer: "Lisensi K3 Operator Mobile Crane adalah bukti kewenangan personel untuk mengoperasikan mobile crane sesuai jenis alat, kapasitas, dan kelas yang tercantum pada lisensi. Dalam Permenaker Nomor 8 Tahun 2020, mobile crane termasuk kelompok keran angkat pada Pesawat Angkat."
