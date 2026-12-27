@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001J"
 title: "Pelatihan Operator Crane Kelas II"
 draft: false
 categorySlug: "PAA"
-description: "Pelatihan Operator Crane Kelas II adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan keran angkat dalam batas kewenangan Kelas II. Pembelajaran mencakup karakteristik unit, kapasitas dan konfigurasi, pemeriksaan praoperasi, pengendalian gerakan, komunikasi dengan rigger, serta pencegahan kecelakaan pengangkatan."
+description: "Pelatihan Operator Crane Kelas II adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan keran angkat dalam batas kewenangan Kelas II."
 metaDescription: "Pelatihan Operator Crane Kelas II adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan keran angkat dalam batas kewenangan Kelas II."
 excerpt: "Pembinaan operator keran angkat Kelas II untuk memahami batas kewenangan, membaca kapasitas sesuai jenis dan konfigurasi crane, memeriksa perangkat keselamatan, serta mengoordinasikan pengangkatan dan membimbing Operator Kelas III."
 contentStatus: "needs-review"
