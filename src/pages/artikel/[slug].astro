@@ -45,7 +45,7 @@ const catalogPrograms = await loadTrainingCatalog();
 const relatedPrograms = catalogPrograms.filter((program) => article.data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} jsonLd={graph} ogType="article" publishedAt={article.data.pubDate} modifiedAt={article.data.updatedDate ?? article.data.pubDate} articleSection={article.data.category} articleTags={article.data.tags}>
-  <HeroSection class="catalog-hero catalog-hero--image catalog-detail-hero" image="/images/hero/hero-artikel.webp" imageAlt={`Pembahasan ${article.data.title} untuk mendukung penerapan keselamatan kerja`}>
+  <HeroSection class="catalog-hero catalog-hero--image catalog-detail-hero" image="/images/hero/hero-artikel.webp" imageAlt={`${article.data.title} adalah topik K3 yang dijelaskan melalui prinsip, langkah, dan contoh penerapan di tempat kerja.`}>
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/artikel/">Artikel</a><span>/</span>{article.data.title}</p>
       <p class="catalog-overline">{article.data.category ?? 'Wawasan K3'}{article.data.pubDate ? ` · ${new Date(article.data.pubDate).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jakarta'})}` : ''}</p>
