@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000017"
 title: "Pelatihan Teknisi K3 Listrik"
 draft: false
 categorySlug: "Listrik"
-description: "Pelatihan Teknisi K3 Listrik untuk memahami bahaya kelistrikan, persyaratan instalasi, prosedur pemasangan dan pemeliharaan yang aman, pengendalian energi, serta praktik kerja sesuai kewenangan."
+description: "Pelatihan Teknisi K3 Listrik adalah program pembinaan untuk membekali tenaga teknis dengan pengetahuan dan keterampilan menerapkan keselamatan pada pemasangan serta pemeliharaan instalasi, perlengkapan, dan peralatan listrik, termasuk pengenalan bahaya, prosedur kerja aman, pengendalian energi, dan penggunaan alat ukur sesuai kewenangan."
+metaDescription: "Pelatihan Teknisi K3 Listrik adalah program pembinaan untuk membekali tenaga teknis dengan pengetahuan dan keterampilan menerapkan keselamatan pada…"
 excerpt: "Bangun pemahaman teknis K3 listrik melalui materi regulasi, instalasi pembangkitan hingga pemanfaatan, sistem proteksi, pembumian, pengukuran, P3K, dan praktik."
 definition: "Pelatihan Teknisi K3 Listrik adalah program pembinaan untuk membekali tenaga teknis dengan pengetahuan dan keterampilan menerapkan keselamatan pada pemasangan serta pemeliharaan instalasi, perlengkapan, dan peralatan listrik, termasuk pengenalan bahaya, prosedur kerja aman, pengendalian energi, dan penggunaan alat ukur sesuai kewenangan."
 glossary:
