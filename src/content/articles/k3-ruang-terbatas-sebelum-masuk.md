@@ -2,7 +2,8 @@
 id: 9841
 ulid: "01M9C1K40000000000000000E5"
 title: "K3 Ruang Terbatas: Pemeriksaan Wajib Sebelum Pekerja Masuk"
-description: "Kenali karakteristik ruang terbatas, bahaya atmosfer dan fisik, izin masuk, isolasi, pemantauan, personel pendukung, serta kesiapan penyelamatan."
+description: "K3 Ruang Terbatas: Pemeriksaan Wajib Sebelum Pekerja Masuk adalah Proses pemeriksaan dan pengendalian sebelum seseorang memasuki ruang terbatas, termasuk identifikasi bahaya atmosfer, isolasi energi, izin masuk, komunikasi, dan kesiapan penyelamatan."
+metaDescription: "K3 Ruang Terbatas Sebelum Masuk adalah proses memastikan bahaya, izin, dan kesiapan penyelamatan sebelum masuk."
 excerpt: "Ruang terbatas dapat memiliki bahaya yang tidak terlihat dari pintu masuk. Penilaian, izin, pemantauan, dan rencana penyelamatan harus disiapkan sebelum masuk."
 pubDate: "2026-12-13T18:00:06Z"
 updatedDate: "2026-12-13T18:30:32Z"
