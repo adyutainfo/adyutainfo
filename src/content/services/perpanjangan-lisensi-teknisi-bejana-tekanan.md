@@ -39,8 +39,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi Teknisi Bejana Tekanan dan Tangki Timbun adalah layanan konsultasi dan pendampingan administrasi bagi teknisi yang akan memperpanjang Lisensi K3 untuk melaksanakan pekerjaan pada Bejana Tekanan dan Tangki Timbun. Adyuta membantu memeriksa masa berlaku, kesesuaian dokumen, bukti kompetensi, hubungan kerja dengan perusahaan pengusul, serta kebutuhan administrasi sebelum pengajuan dilakukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
