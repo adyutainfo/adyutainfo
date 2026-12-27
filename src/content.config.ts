@@ -19,10 +19,10 @@ const seoFields = {
   canonicalURL: z.string().url().optional(),
   ogTitle: z.string().min(3).max(200).optional(),
   ogDescription: z.string().min(20).max(320).optional(),
-  ogImage: z.string().regex(/\\.(png|jpe?g|webp|gif)(?:[?#].*)?$/i, 'Gambar Open Graph harus berupa raster image.').optional(),
+  ogImage: z.string().regex(/\.(png|jpe?g|webp|gif)(?:[?#].*)?$/i, 'Gambar Open Graph harus berupa raster image.').optional(),
   twitterTitle: z.string().min(3).max(200).optional(),
   twitterDescription: z.string().min(20).max(320).optional(),
-  twitterImage: z.string().regex(/\\.(png|jpe?g|webp|gif)(?:[?#].*)?$/i, 'Gambar Twitter harus berupa raster image.').optional(),
+  twitterImage: z.string().regex(/\.(png|jpe?g|webp|gif)(?:[?#].*)?$/i, 'Gambar Twitter harus berupa raster image.').optional(),
   robots: z.string().min(1).max(120).optional(),
 };
 
