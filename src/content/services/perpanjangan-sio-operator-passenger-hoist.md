@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Passenger Hoist"
 serviceSlug: "perpanjangan-sio-operator-passenger-hoist"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-passenger-hoist.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Passenger Hoist adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Passenger Hoist untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Passenger Hoist adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa kategori Passenger Hoist menurut Permenaker 8/2020?"
     answer: "Pasal 21 huruf d menempatkan passenger hoist dan gondola dalam kelompok personal platform sebagai Pesawat Angkat. Operator passenger hoist disebut secara khusus dalam Pasal 145 huruf d."
