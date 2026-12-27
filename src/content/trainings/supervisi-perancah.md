@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000015"
 title: "Pelatihan Supervisi Perancah"
 draft: false
 categorySlug: "Ketinggian"
-description: "Pelatihan Supervisi Perancah mengacu pada program Pengawas Scaffolding KKNI Jenjang 5 dari Kemnaker, dengan 40 JP berbasis SKKNI 46 Tahun 2022 untuk perencanaan, pemeriksaan gambar, pengawasan operasi, verifikasi pemasangan, pengendalian risiko, dan pelaporan."
+description: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh secara terencana."
+metaDescription: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah,…"
 excerpt: "Pembinaan kompetensi Pengawas Scaffolding KKNI Jenjang 5 dengan 40 jam pelajaran, 9 unit kompetensi, serta fokus pada gambar kerja, jadwal, inspeksi, kelayakan struktur, dan komunikasi teknis."
 definition: "Pelatihan Supervisi Perancah adalah program pembinaan untuk meningkatkan kemampuan personel merencanakan, mengawasi, dan mengevaluasi pekerjaan perancah, termasuk kesesuaian konstruksi, akses, stabilitas, pemeriksaan, penggunaan, serta pengendalian risiko jatuh dan runtuh secara terencana."
 glossary:
