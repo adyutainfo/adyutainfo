@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { loadScheduleData, loadTrainingCatalog } from '../lib/training-catalog';
 import { resolveSiteUrl } from '../../scripts/site-url.mjs';
+import { hasTrainingEditorialContent } from '../lib/training-editorial';
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.toString().replace(/\/$/, '') ?? resolveSiteUrl();
@@ -39,7 +40,7 @@ export const GET: APIRoute = async ({ site }) => {
   addPage('layanan', '/layanan/');
   addPage('kontak', '/kontak/');
 
-  const indexableTrainings = trainingEntries.filter((entry) => isIndexable(entry.data) && Boolean(entry.body?.trim()));
+  const indexableTrainings = trainingEntries.filter((entry) => isIndexable(entry.data) && hasTrainingEditorialContent(entry));
   const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => entry.id));
   const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [entry.id, entry.data.updatedDate ?? entry.data.pubDate]));
   const trainingCanonicalBySlug = new Map(indexableTrainings.map((entry) => [entry.id, entry.data.canonicalURL]));
@@ -62,6 +63,7 @@ export const GET: APIRoute = async ({ site }) => {
   for (const day of days) add(`/jadwal/${day}/`);
 
   for (const article of articles) addCanonical(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate, article.data.canonicalURL);
+  for (let page = 2; page <= Math.ceil(articles.length / 9); page++) add(`/artikel/halaman/${page}/`);
   for (const service of services) addCanonical(`/layanan/${service.data.serviceSlug}/`, service.data.updatedDate ?? service.data.pubDate, service.data.canonicalURL);
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');

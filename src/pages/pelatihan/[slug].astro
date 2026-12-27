@@ -5,6 +5,7 @@ import TrainingDetailRenderer from '../../components/shared/TrainingDetailRender
 import { loadTrainingCatalog, scheduleDescription } from '../../lib/training-catalog';
 import { site } from '../../config/site';
 import { courseInstanceId, createCourseGraph } from '../../lib/structured-data';
+import { hasTrainingEditorialContent } from '../../lib/training-editorial';
 
 export async function getStaticPaths() {
   const [programs, editorialEntries, pageEntries] = await Promise.all([
@@ -98,14 +99,7 @@ const graph = createCourseGraph({
   faq: programEntry && !programEntry.data.draft ? programEntry.data.faq : [],
   howTo,
 });
-const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && (
-  programEntry.data.contentBlocks.length > 0 ||
-  programEntry.data.audience.length > 0 ||
-  programEntry.data.learningOutcomes.length > 0 ||
-  programEntry.data.learningScope.length > 0 ||
-  programEntry.data.prerequisites.length > 0 ||
-  programEntry.data.faq.length > 0
-));
+const hasEditorialContent = hasTrainingEditorialContent(programEntry);
 const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph} noindex={!hasEditorialContent}>

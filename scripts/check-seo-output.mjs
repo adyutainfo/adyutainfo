@@ -1,5 +1,6 @@
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
+import { PRODUCTION_SITE_URL } from './site-url.mjs';
 
 const root = path.resolve('dist');
 const failures = [];
@@ -308,6 +309,9 @@ try {
       failures.push(`sitemap.xml URL has no matching indexable page canonical: ${sitemapUrl.href}`);
     }
   }
+  for (const canonicalUrl of canonicalUrls) {
+    if (!seenLocations.has(canonicalUrl)) failures.push(`Indexable page canonical is missing from sitemap.xml: ${canonicalUrl}`);
+  }
   if (sitemapOrigins.size > 1) failures.push('sitemap.xml URLs must all use the same origin.');
   if (robotsSitemapUrl && sitemapOrigins.size === 1 && robotsSitemapUrl.origin !== [...sitemapOrigins][0]) {
     failures.push('robots.txt Sitemap URL origin does not match sitemap.xml URL origin.');
@@ -338,6 +342,9 @@ if (process.env.VERCEL_ENV === 'production' || process.env.REQUIRE_PUBLIC_SITE_U
   }
   if (placeholderHosts.size > 0) {
     failures.push(`Production build uses a placeholder site origin (${[...placeholderHosts].join(', ')}). Set SITE_URL to the public URL (or expose VERCEL_PROJECT_PRODUCTION_URL) before deploying.`);
+  }
+  if (process.env.VERCEL_ENV === 'production' && robotsSitemapUrl?.origin !== new URL(PRODUCTION_SITE_URL).origin) {
+    failures.push(`Production build must use ${PRODUCTION_SITE_URL} for canonical URLs and sitemap.xml. Check SITE_URL in the hosting environment.`);
   }
 }
 
