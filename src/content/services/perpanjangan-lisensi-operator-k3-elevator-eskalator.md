@@ -45,8 +45,6 @@ tags:
   - "Perpanjangan Lisensi"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Panduan Perpanjangan Lisensi Operator K3 Elevator dan Eskalator adalah panduan untuk memeriksa masa berlaku Lisensi K3, kelengkapan dokumen personel, kesesuaian kompetensi, dan status perusahaan pemohon sebelum permohonan perpanjangan diajukan. Ketentuan utama layanan ini mengacu pada Peraturan Menteri Ketenagakerjaan Nomor 6 Tahun 2017 tentang Keselamatan dan Kesehatan Kerja Elevator dan Eskalator."
   - type: heading
     level: 2
     text: "Ruang lingkup Operator K3 Elevator dan Eskalator"
