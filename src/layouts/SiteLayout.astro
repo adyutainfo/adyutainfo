@@ -49,7 +49,8 @@ const robotsContent = noindex
   : seoData?.robots;
 const isNoindex = /\b(?:noindex|none)\b/i.test(robotsContent ?? '');
 const ogTitle = seoData?.ogTitle ?? documentTitle;
-const ogDescription = seoData?.ogDescription ?? description;
+const metaDescription = seoData?.metaDescription ?? description;
+const ogDescription = metaDescription;
 const ogImage = new URL(seoData?.ogImage ?? socialImage ?? '/images/og-default.webp', site.domain).href;
 const twitterTitle = seoData?.twitterTitle ?? ogTitle;
 const twitterDescription = seoData?.twitterDescription ?? ogDescription;
@@ -128,7 +129,7 @@ if (!footerScheduleLinks.length) footerScheduleLinks = footerScheduleData.filter
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <meta name="theme-color" content="#101a2b" />
     {!isNoindex && <link rel="canonical" href={canonicalHref} />}
     {robotsContent && <meta name="robots" content={robotsContent} />}
