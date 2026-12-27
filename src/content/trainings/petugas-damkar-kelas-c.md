@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000012"
 title: "Pelatihan Petugas Damkar Kelas C"
 draft: false
 categorySlug: "Kebakaran"
-description: "Pelatihan Petugas Damkar Kelas C mengacu pada Paket C atau tingkat Dasar II dalam KEP.186/MEN/1999 bagi anggota Regu Penanggulangan Kebakaran. Materinya meliputi pencegahan, sistem proteksi, evakuasi, pemeliharaan peralatan, tanggap darurat, pertolongan pertama, serta praktik pemadaman dan penyelamatan."
+description: "Pelatihan Petugas Damkar Kelas C adalah pembinaan teknis Paket C tingkat Dasar II untuk anggota Regu Penanggulangan Kebakaran, dengan materi pencegahan, sistem proteksi, evakuasi, pemeliharaan peralatan, tanggap darurat, pertolongan pertama, serta praktik pemadaman dan penyelamatan."
+metaDescription: "Pelatihan Petugas Damkar Kelas C adalah pembinaan teknis Paket C tingkat Dasar II untuk anggota Regu Penanggulangan Kebakaran, dengan materi pencegahan,…"
 excerpt: "Pembinaan Paket C (Dasar II) untuk anggota Regu Penanggulangan Kebakaran, dengan kurikulum resmi 60 JP dan prasyarat kursus Dasar I (Paket D)."
 definition: "Pelatihan Petugas Damkar Kelas C adalah pembinaan teknis Paket C tingkat Dasar II untuk anggota Regu Penanggulangan Kebakaran, dengan materi pencegahan, sistem proteksi, evakuasi, pemeliharaan peralatan, tanggap darurat, pertolongan pertama, serta praktik pemadaman dan penyelamatan."
 glossary:
