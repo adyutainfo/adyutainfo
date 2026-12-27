@@ -140,7 +140,7 @@ Semua koleksi konten yang menggunakan schema di `src/content.config.ts` menerima
 Contoh override khusus:
 
 ```yaml
-canonicalURL: "https://adyuta.info/path-kanonis/"
+canonicalURL: "https://www.adyuta.id/path-kanonis/"
 ogTitle: "Judul untuk pratinjau berbagi"
 ogDescription: "Deskripsi ringkas yang disiapkan khusus untuk pratinjau sosial."
 ogImage: "/images/og/artikel-contoh.webp"

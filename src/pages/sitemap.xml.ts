@@ -1,9 +1,10 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { loadScheduleData, loadTrainingCatalog } from '../lib/training-catalog';
+import { resolveSiteUrl } from '../../scripts/site-url.mjs';
 
 export const GET: APIRoute = async ({ site }) => {
-  const origin = site?.toString().replace(/\/$/, '') ?? 'https://adyuta.info';
+  const origin = site?.toString().replace(/\/$/, '') ?? resolveSiteUrl();
   const urls = new Map<string, string | undefined>();
   const isIndexable = (data: { draft?: boolean; robots?: string }) => !data.draft && !/\b(?:noindex|none)\b/i.test(data.robots ?? '');
   const add = (path: string, lastmod?: string) => urls.set(`${origin}${path}`, lastmod);

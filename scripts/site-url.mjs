@@ -9,7 +9,7 @@
  * Fallback wajib domain produksi; domain `.lan` tidak boleh bocor ke sitemap,
  * canonical, og:url, maupun JSON-LD.
  */
-export const PRODUCTION_SITE_URL = 'https://adyuta.info';
+export const PRODUCTION_SITE_URL = 'https://www.adyuta.id';
 
 export function resolveSiteUrl(env = process.env) {
   const explicit = env.SITE_URL?.trim();

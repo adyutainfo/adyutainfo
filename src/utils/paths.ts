@@ -1,6 +1,8 @@
+import { resolveSiteUrl } from '../../scripts/site-url.mjs';
+
 export function canonicalUrl(path: string, domain?: string): string {
   const cleanPath = path.startsWith('/') ? path : '/' + path;
-  const base = domain || 'https://adyuta.info';
+  const base = domain || resolveSiteUrl();
   return new URL(cleanPath, base).toString();
 }
 

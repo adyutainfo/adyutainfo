@@ -1,7 +1,8 @@
 import type { APIRoute } from 'astro';
+import { resolveSiteUrl } from '../../scripts/site-url.mjs';
 
 export const GET: APIRoute = ({ site }) => {
-  const origin = site?.toString().replace(/\/$/, '') ?? 'https://adyuta.info';
+  const origin = site?.toString().replace(/\/$/, '') ?? resolveSiteUrl();
   return new Response(`User-agent: *
 Allow: /
 
