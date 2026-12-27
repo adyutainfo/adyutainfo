@@ -52,6 +52,7 @@ const trainings = defineCollection({
   schema: z.object({
     ...identityFields,
     ...seoFields,
+    ...seoFields,
     pubDate: utcDateTime,
     updatedDate: utcDateTime,
     title: z.string().min(3),
@@ -78,6 +79,7 @@ const schedules = defineCollection({
   loader: glob({ base: './src/content/schedule-items', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
+    ...seoFields,
     title: z.string().min(3),
     scheduleSlug: z.string().min(1),
     draft: z.boolean().default(false),
@@ -123,6 +125,7 @@ const services = defineCollection({
   loader: glob({ base: './src/content/services', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
+    ...seoFields,
     ...publicationDateFields,
     title: z.string().min(3),
     description: z.string().min(40).max(320),
@@ -143,6 +146,7 @@ const pages = defineCollection({
   loader: glob({ base: './src/content/pages', pattern: '**/*.md' }),
   schema: z.object({
     ...identityFields,
+    ...seoFields,
     title: z.string().min(3),
     description: z.string().min(40).max(320),
     pageSlug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
