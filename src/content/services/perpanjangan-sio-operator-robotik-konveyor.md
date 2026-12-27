@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Robotik dan Konveyor"
 serviceSlug: "perpanjangan-sio-operator-robotik-konveyor"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-robotik-konveyor.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Robotik dan Konveyor untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Peralatan apa yang termasuk kategori Operator Robotik dan Konveyor?"
     answer: "Pasal 151 huruf e Permenaker 8/2020 menyebut Automated Guided Vehicle, sabuk berjalan, ban berjalan, rantai berjalan, dan peralatan lain yang sejenis."
