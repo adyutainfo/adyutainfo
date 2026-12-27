@@ -117,3 +117,13 @@ Only an explicit choice of antislop during or after selects a session mode. A re
 If the mode is unresolved, ask during/after and end the response; wait for the answer before any UI review, planning, or concept. For read-only tasks, put the active-mode notice only at the start of the final answer, never in progress messages. For editing tasks, announce before the first edit and omit it from the final answer.
 To update antislop later: `npx antislop-ai --update`, or run `npx antislop-ai` and pick Overwrite them.
 <!-- antislop:end -->
+
+## Definition-led descriptions and SEO metadata
+
+- Every content record's `description` must be a substantive, relatively complete general definition of the subject. Write it as an objective explanation, not promotional copy.
+- Every content record's `description` must begin with the exact content title followed by ` adalah ...` (for example, `Perpanjangan SKP Ahli K3 Umum adalah ...`).
+- Add `metaDescription` as a separate frontmatter field for the concise SEO description. It must also begin with the exact content title followed by ` adalah ...`, but summarize the definition more briefly and naturally for search snippets.
+- Keep `description` more detailed than `metaDescription`. Do not turn either field into a company advertisement, sales pitch, service CTA, or provider-specific claim. Use the general definition of the subject; do not append wording such as `melalui PT. Adyuta Buana Mandiri`.
+- Use `metaDescription` for both the HTML `<meta name="description">` and Open Graph `og:description`. Do not introduce a separate `ogDescription` field.
+- When `metaDescription` is absent on legacy records, fall back to `description` for both metadata tags until the record is updated.
+- Do not add `longDescription` or `keyAnswer`; the existing content and FAQ structures already serve those purposes.
