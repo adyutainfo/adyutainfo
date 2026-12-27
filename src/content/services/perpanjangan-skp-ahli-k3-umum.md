@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan SKP Ahli K3"
 serviceSlug: "perpanjangan-skp-ahli-k3-umum"
 heroImage: "/images/hero/hero-layanan-perpanjangan-skp-ahli-k3-umum.webp"
-heroImageAlt: "Perpanjangan SKP Ahli K3 Umum adalah ilustrasi proses pemeriksaan dokumen SKP Ahli K3 Umum untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan SKP Ahli K3 Umum adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apakah konsultasi awal dikenakan biaya?"
     answer: "Tidak. Konsultasi awal diberikan gratis untuk membantu mengidentifikasi kebutuhan dan status dokumen sebelum penawaran pendampingan disampaikan."
