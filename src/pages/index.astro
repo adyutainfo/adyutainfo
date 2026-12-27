@@ -17,7 +17,7 @@ const canonicalUrl = new URL('/', site.domain).href;
 const homeSeoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === '/')?.data;
 const canonicalHref = homeSeoData?.canonicalURL ?? canonicalUrl;
 const robotsContent = homeSeoData?.robots;
-const isNoindex = /(?:^|,)\\s*(?:noindex|none)\\b/i.test(robotsContent ?? '');
+const isNoindex = /(?:^|,)\s*(?:noindex|none)\b/i.test(robotsContent ?? '');
 const ogTitle = homeSeoData?.ogTitle ?? pageTitle;
 const ogDescription = homeSeoData?.ogDescription ?? pageDescription;
 const socialImage = new URL(homeSeoData?.ogImage ?? '/images/og-default.webp', site.domain).href;
