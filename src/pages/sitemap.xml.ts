@@ -7,6 +7,11 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = new Map<string, string | undefined>();
   const isIndexable = (data: { draft?: boolean; robots?: string }) => !data.draft && !/(?:^|,)\s*(?:noindex|none)\b/i.test(data.robots ?? '');
   const add = (path: string, lastmod?: string) => urls.set(`${origin}${path}`, lastmod);
+  const addCanonical = (path: string, lastmod?: string, canonicalURL?: string) => {
+    const expectedCanonical = new URL(path, origin).href;
+    if (canonicalURL && canonicalURL !== expectedCanonical) return;
+    add(path, lastmod);
+  };
 
   const [programs, schedules, trainingEntries, articles, services, pages] = await Promise.all([
     loadTrainingCatalog(),
@@ -17,23 +22,23 @@ export const GET: APIRoute = async ({ site }) => {
     getCollection('pages', ({ data }) => isIndexable(data)),
   ]);
 
-  const pageLastmod = (slug: string) => {
-    const page = pages.find((entry) => entry.data.pageSlug === slug);
-    return page?.data.updatedDate ?? page?.data.pubDate;
-  };
+  const pageEntry = (slug: string) => pages.find((entry) => entry.data.pageSlug === slug);
+  const pageLastmod = (slug: string) => pageEntry(slug)?.data.updatedDate ?? pageEntry(slug)?.data.pubDate;
+  const addPage = (slug: string, path: string) => addCanonical(path, pageLastmod(slug), pageEntry(slug)?.data.canonicalURL);
 
-  add('/', pageLastmod('beranda'));
-  add('/pelatihan/', pageLastmod('pelatihan'));
-  add('/kategori/', pageLastmod('kategori'));
-  add('/jadwal/', pageLastmod('jadwal'));
-  add('/artikel/', pageLastmod('artikel'));
-  add('/layanan/', pageLastmod('layanan'));
-  add('/kontak/', pageLastmod('kontak'));
+  addPage('beranda', '/');
+  addPage('pelatihan', '/pelatihan/');
+  addPage('kategori', '/kategori/');
+  addPage('jadwal', '/jadwal/');
+  addPage('artikel', '/artikel/');
+  addPage('layanan', '/layanan/');
+  addPage('kontak', '/kontak/');
 
   const indexableTrainings = trainingEntries.filter((entry) => isIndexable(entry.data) && Boolean(entry.body?.trim()));
   const indexableProgramSlugs = new Set(indexableTrainings.map((entry) => slugify(entry.data.title)));
   const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.updatedDate ?? entry.data.pubDate]));
-  for (const program of programs) if (indexableProgramSlugs.has(program.slug)) add(`/pelatihan/${program.slug}/`, trainingLastmodBySlug.get(program.slug));
+  const trainingCanonicalBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.canonicalURL]));
+  for (const program of programs) if (indexableProgramSlugs.has(program.slug)) addCanonical(`/pelatihan/${program.slug}/`, trainingLastmodBySlug.get(program.slug), trainingCanonicalBySlug.get(program.slug));
   for (const category of new Set(programs.map((program) => program.categorySlug))) add(`/kategori/${category}/`);
 
   const years = new Set<string>();
@@ -44,14 +49,14 @@ export const GET: APIRoute = async ({ site }) => {
     years.add(year);
     months.add(`${year}/${month}`);
     days.add(`${year}/${month}/${day}`);
-    add(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`, schedule.updatedDate ?? schedule.pubDate);
+    addCanonical(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`, schedule.updatedDate ?? schedule.pubDate, schedule.canonicalURL);
   }
   for (const year of years) add(`/jadwal/${year}/`);
   for (const month of months) add(`/jadwal/${month}/`);
   for (const day of days) add(`/jadwal/${day}/`);
 
-  for (const article of articles) add(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate);
-  for (const service of services) add(`/layanan/${service.data.serviceSlug}/`, service.data.updatedDate ?? service.data.pubDate);
+  for (const article of articles) addCanonical(`/artikel/${article.data.id}/`, article.data.updatedDate ?? article.data.pubDate, article.data.canonicalURL);
+  for (const service of services) addCanonical(`/layanan/${service.data.serviceSlug}/`, service.data.updatedDate ?? service.data.pubDate, service.data.canonicalURL);
 
   const escapeXml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls.entries()].map(([url, lastmod]) => `  <url><loc>${escapeXml(url)}</loc>${lastmod ? `<lastmod>${lastmod.slice(0,10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
