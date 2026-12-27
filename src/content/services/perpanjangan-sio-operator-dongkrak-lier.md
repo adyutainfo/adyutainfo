@@ -44,8 +44,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Dongkrak dan Lier adalah proses administrasi untuk memperpanjang Lisensi K3 personel yang mengoperasikan lier, dongkrak hidraulik, dongkrak pneumatik, post lift, truck lift, car lift, dan peralatan lain yang sejenis. Sebelum pengajuan disiapkan, jenis alat, fungsi, sertifikat kompetensi, identitas operator, perusahaan pemohon, dan masa berlaku lisensi perlu dicocokkan."
   - type: heading
     level: 2
     text: "Dasar aturan dan cakupan peralatan"
