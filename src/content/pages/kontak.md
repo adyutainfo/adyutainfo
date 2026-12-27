@@ -3,6 +3,7 @@ id: 9835
 ulid: "01M9SY2H725CZ5DWWV6D0AJ79F"
 title: "Kontak"
 description: "Informasi kontak PT Adyuta Buana Mandiri untuk konsultasi program pelatihan K3, jadwal, dan kebutuhan layanan."
+metaDescription: "Informasi kontak PT Adyuta Buana Mandiri untuk pertanyaan pelatihan K3 dan kebutuhan layanan."
 pageSlug: "kontak"
 path: "/kontak/"
 menuLabel: "Kontak"
