@@ -1,6 +1,7 @@
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { PRODUCTION_SITE_URL } from './site-url.mjs';
+import { isVerificationHtml } from './is-verification-html.mjs';
 
 const root = path.resolve('dist');
 const failures = [];
@@ -21,7 +22,7 @@ try {
 }
 
 const files = await walk(root);
-const pages = files.filter((file) => file.endsWith('.html'));
+const pages = files.filter((file) => file.endsWith('.html') && !isVerificationHtml(file, root));
 if (pages.length === 0) failures.push('No HTML pages found in build output.');
 
 for (const file of pages) {

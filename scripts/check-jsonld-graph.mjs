@@ -1,5 +1,6 @@
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
+import { isVerificationHtml } from './is-verification-html.mjs';
 
 const root = path.resolve('dist');
 const failures = [];
@@ -16,7 +17,7 @@ try {
 }
 
 for (const file of await walk(root)) {
-  if (!file.endsWith('.html')) continue;
+  if (!file.endsWith('.html') || isVerificationHtml(file, root)) continue;
   pagesChecked++;
   const page = path.relative(root, file).split(path.sep).join('/');
   const html = await readFile(file, 'utf8');

@@ -1,6 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { countH1 } from './html-structure.mjs';
+import { isVerificationHtml } from './is-verification-html.mjs';
 
 const root = path.resolve('dist');
 const failures = [];
@@ -17,7 +18,7 @@ async function walk(directory) {
 }
 
 try {
-  const pages = await walk(root);
+  const pages = (await walk(root)).filter((file) => !isVerificationHtml(file, root));
   if (pages.length === 0) failures.push('Tidak ada halaman HTML di dist/.');
   for (const file of pages) {
     const html = await readFile(file, 'utf8');
