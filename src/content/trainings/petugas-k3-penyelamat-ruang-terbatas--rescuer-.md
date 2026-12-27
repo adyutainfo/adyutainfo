@@ -4,7 +4,7 @@ ulid: "01M9C1K4000000000000000014"
 title: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
 draft: false
 categorySlug: "Ruang Terbatas"
-description: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembinaan bagi pekerja yang dipersiapkan dan ditunjuk untuk menjalankan fungsi penyelamatan di ruang terbatas, dengan fokus pada bahaya, rencana darurat, koordinasi tim, metode evakuasi, serta kesiapan dan penggunaan peralatan penyelamatan sesuai kompetensi."
+description: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembinaan bagi pekerja yang dipersiapkan dan ditunjuk untuk menjalankan fungsi penyelamatan di ruang terbatas, dengan fokus pada bahaya, rencana darurat, koordinasi tim, metode evakuasi, serta kesiapan dan penggunaan peralatan penyelamatan sesuai kompet…"
 metaDescription: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembinaan bagi pekerja yang dipersiapkan dan ditunjuk untuk menjalankan fungsi…"
 excerpt: "Pembinaan bagi personel yang ditunjuk melakukan penyelamatan di ruang terbatas, dengan fokus pada kesiapan tim, rencana darurat, peralatan, koordinasi, dan batas kewenangan."
 definition: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembinaan bagi pekerja yang dipersiapkan dan ditunjuk untuk menjalankan fungsi penyelamatan di ruang terbatas, dengan fokus pada bahaya, rencana darurat, koordinasi tim, metode evakuasi, serta kesiapan dan penggunaan peralatan penyelamatan sesuai kompetensi."
