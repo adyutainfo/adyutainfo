@@ -45,8 +45,6 @@ tags:
   - "Perpanjangan Lisensi"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Panduan Perpanjangan Lisensi K3 Operator Forklift adalah panduan untuk memeriksa jenis forklift, kelas kewenangan, kapasitas alat, masa berlaku lisensi, dan dokumen yang diperlukan sebelum permohonan perpanjangan diajukan. Pemeriksaan harus mengacu pada jenis dan kualifikasi yang tercantum pada Lisensi K3 serta sertifikat kompetensi, bukan hanya pada sebutan umum alat di tempat kerja."
   - type: heading
     level: 2
     text: "Forklift dalam klasifikasi Pesawat Angkut"
