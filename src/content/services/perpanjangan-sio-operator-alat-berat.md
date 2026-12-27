@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Perpanjangan Lisensi K3 Operator Alat Berat"
 serviceSlug: "perpanjangan-sio-operator-alat-berat"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-alat-berat.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Alat Berat adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Alat Berat untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Alat Berat adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa yang dimaksud Operator Alat Berat dalam Permenaker 8 Tahun 2020?"
     answer: "Pasal 151 huruf a memasukkan Operator forklift, reach stackers, telehandler, excavator, excavator grapple, backhoe, loader, dozer, traktor, grader, concrete paver, asphalt paver, asphalt sprayer, asphalt finisher, compactor roller/vibrator roller, dan peralatan sejenis ke kelompok Operator Pesawat Angkut."
