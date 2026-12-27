@@ -2,7 +2,8 @@
 id: 9845
 ulid: "01M9C1K40000000000000000E9"
 title: "Rencana Tanggap Darurat K3: Menyiapkan Evakuasi Sebelum Insiden"
-description: "Panduan menyusun rencana tanggap darurat, mengenali skenario, menentukan peran, jalur evakuasi, titik kumpul, komunikasi, dan evaluasi latihan."
+description: "Rencana Tanggap Darurat K3: Menyiapkan Evakuasi Sebelum Insiden adalah Pengaturan peran, komunikasi, sumber daya, jalur evakuasi, dan tindakan respons untuk menghadapi keadaan darurat di tempat kerja."
+metaDescription: "Rencana Tanggap Darurat dan Evakuasi K3 adalah pengaturan respons dan evakuasi saat keadaan darurat."
 excerpt: "Rencana darurat harus dapat dijalankan oleh orang di lokasi, bukan hanya tersimpan sebagai dokumen."
 pubDate: "2026-12-13T18:00:05Z"
 updatedDate: "2026-12-14T17:04:52Z"
