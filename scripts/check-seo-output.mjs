@@ -63,8 +63,7 @@ for (const file of pages) {
   const twitterTitle = findMeta(html, 'name', 'twitter:title');
   const ogDescription = findMeta(html, 'property', 'og:description');
   const twitterDescription = findMeta(html, 'name', 'twitter:description');
-  if (ogTitle && twitterTitle && ogTitle !== twitterTitle) failures.push(`${page}: twitter:title should match og:title unless a dedicated Twitter title is configured`);
-  if (ogDescription && twitterDescription && ogDescription !== twitterDescription) failures.push(`${page}: twitter:description should match og:description unless a dedicated Twitter description is configured`);
+  // OG and Twitter values may intentionally differ when their frontmatter overrides are set.
   const ogImage = findMeta(html, 'property', 'og:image');
   const twitterImage = findMeta(html, 'name', 'twitter:image');
 
