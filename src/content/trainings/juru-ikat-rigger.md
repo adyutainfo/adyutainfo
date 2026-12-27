@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001G"
 title: "Pelatihan Juru Ikat (Rigger)"
 draft: false
 categorySlug: "PAA"
-description: "Pelatihan Juru Ikat (Rigger) adalah program pembinaan bagi tenaga kerja yang dipersiapkan untuk melakukan pengikatan muatan atau barang dan mendukung pengaturan pengoperasian pesawat angkat secara aman. Pekerjaan ini tidak cukup dilakukan dengan mengetahui cara memasang sling pada kait. Juru Ikat harus memahami karakteristik muatan, mengetahui titik angkat dan pusat gravitasi, memilih alat bantu dengan kapasitas yang sesuai, memeriksa kondisi perlengkapan, menerapkan metode pengikatan, serta berkomunikasi dengan operator selama pengangkatan."
+description: "Pelatihan Juru Ikat (Rigger) adalah program pembinaan bagi tenaga kerja yang dipersiapkan untuk melakukan pengikatan muatan atau barang dan mendukung pengaturan pengoperasian pesawat angkat secara aman. Pekerjaan ini tidak cukup dilakukan dengan mengetahui cara memasang sling pada kait."
 metaDescription: "Pelatihan Juru Ikat (Rigger) adalah program pembinaan bagi tenaga kerja yang dipersiapkan untuk melakukan pengikatan muatan atau barang dan mendukung…"
 excerpt: "Pembinaan calon Juru Ikat untuk memahami keseluruhan proses rigging: mengenali muatan, memverifikasi berat dan titik angkat, memilih serta memeriksa alat bantu berdasarkan WLL dan konfigurasi, memasang pengikatan, berkoordinasi dengan operator, mengendalikan area kerja, dan mencatat pekerjaan."
 contentStatus: "needs-review"
