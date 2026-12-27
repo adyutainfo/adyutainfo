@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Pesawat Angkat dan Pesawat Angkut"
 serviceSlug: "perpanjangan-sio-operator-tower-crane"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-tower-crane.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Tower Crane adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Tower Crane untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Tower Crane adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa yang dimaksud dengan Lisensi K3 Operator Tower Crane?"
     answer: "Lisensi K3 Operator Tower Crane adalah bukti kewenangan personel untuk mengoperasikan keran menara sesuai jenis dan kualifikasi yang tercantum pada lisensi serta sertifikat kompetensinya."
