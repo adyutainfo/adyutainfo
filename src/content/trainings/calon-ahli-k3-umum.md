@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000000S"
 title: "Pelatihan Calon Ahli K3 Umum"
 draft: false
 categorySlug: "Umum"
-description: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan. Peserta mempelajari bagaimana mengenali kondisi berbahaya, menilai risiko, memeriksa penerapan persyaratan K3, mencatat ketidaksesuaian, dan menyampaikan rekomendasi perbaikan kepada pihak yang bertanggung jawab."
+description: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan."
 metaDescription: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3)…"
 excerpt: "Pembinaan lintas bidang untuk menyiapkan personel memahami pengawasan K3, mengenali bahaya, menilai risiko, memeriksa kondisi kerja, dan menyusun rekomendasi perbaikan."
 definition: "Pelatihan Calon Ahli K3 Umum adalah program pembinaan bagi personel yang dipersiapkan untuk memahami pengawasan keselamatan dan kesehatan kerja (K3) secara lintas bidang. Cakupannya tidak terbatas pada penggunaan alat pelindung diri atau penyampaian prosedur keselamatan. Peserta mempelajari bagaimana mengenali kondisi berbahaya, menilai risiko, memeriksa penerapan persyaratan K3, mencatat ketidaksesuaian, dan menyampaikan rekomendasi perbaikan kepada pihak yang bertanggung jawab."
