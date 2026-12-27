@@ -2,7 +2,8 @@
 id: 9843
 ulid: "01M9C1K40000000000000000E7"
 title: "Keselamatan Listrik di Tempat Kerja: Pemeriksaan Sebelum Menggunakan Peralatan"
-description: "Panduan mengenali bahaya listrik, memeriksa kondisi peralatan, mengendalikan akses, dan memastikan pekerjaan listrik dilakukan oleh personel yang kompeten."
+description: "Keselamatan Listrik di Tempat Kerja: Pemeriksaan Sebelum Menggunakan Peralatan adalah Prinsip pengendalian bahaya listrik melalui identifikasi sumber energi, isolasi, pemeriksaan instalasi, penggunaan peralatan sesuai, dan kompetensi personel."
+metaDescription: "Keselamatan Listrik di Tempat Kerja adalah pengendalian bahaya listrik untuk mencegah sengatan, luka bakar, dan kebakaran."
 excerpt: "Kabel rusak, sambungan tidak sesuai, dan pekerjaan tanpa isolasi dapat menimbulkan sengatan, luka bakar, atau kebakaran."
 pubDate: "2026-12-13T18:00:01Z"
 updatedDate: "2026-12-13T18:30:34Z"
