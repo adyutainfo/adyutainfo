@@ -44,8 +44,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Dump Truck adalah proses administrasi untuk memperpanjang kewenangan personel yang mengoperasikan dump truck sebagai bagian dari kelompok Operator truk dalam kategori Pesawat Angkut. Jenis kendaraan dan dokumen kompetensi perlu diperiksa agar permohonan menggunakan kategori personel yang tepat."
   - type: heading
     level: 2
     text: "Dasar aturan dan status ketentuan"
