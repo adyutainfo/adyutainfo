@@ -79,6 +79,10 @@ for (const file of await walk(root)) {
       failures.push(`${page}: expected exactly one ${requiredType} node, found ${types(requiredType).length}`);
     }
   }
+  const webSites = types('WebSite');
+  if (webSites.length !== (page === 'index.html' ? 1 : 0)) {
+    failures.push(`${page}: WebSite must appear only on the homepage`);
+  }
 
   const courses = types('Course');
   const instances = types('CourseInstance');

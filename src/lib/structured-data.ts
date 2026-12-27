@@ -241,9 +241,10 @@ export function createPageGraph({
   pageType = 'WebPage',
   primaryImage,
 }: PageGraphOptions): Record<string, unknown> {
+  const isHomePage = url === homeUrl;
   const graph: Record<string, unknown>[] = [
     organizationNode(),
-    websiteNode(),
+    ...(isHomePage ? [websiteNode()] : []),
     {
       '@type': pageType === 'WebPage' ? 'WebPage' : [pageType, 'WebPage'],
       '@id': url,
@@ -251,7 +252,7 @@ export function createPageGraph({
       name: title,
       description,
       inLanguage: 'id-ID',
-      isPartOf: { '@id': websiteId },
+      ...(isHomePage ? { isPartOf: { '@id': websiteId } } : {}),
       about: { '@id': organizationId },
       ...(primaryImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: primaryImage } } : {}),
       ...(primaryEntity?.['@id'] ? { mainEntity: { '@id': primaryEntity['@id'] } } : {}),
