@@ -19,12 +19,16 @@ export const GET: APIRoute = async ({ site }) => {
     getCollection('trainings'),
     getCollection('articles', ({ data }) => isIndexable(data)),
     getCollection('services', ({ data }) => isIndexable(data)),
-    getCollection('pages', ({ data }) => isIndexable(data)),
+    getCollection('pages'),
   ]);
 
   const pageEntry = (slug: string) => pages.find((entry) => entry.data.pageSlug === slug);
   const pageLastmod = (slug: string) => pageEntry(slug)?.data.updatedDate ?? pageEntry(slug)?.data.pubDate;
-  const addPage = (slug: string, path: string) => addCanonical(path, pageLastmod(slug), pageEntry(slug)?.data.canonicalURL);
+  const addPage = (slug: string, path: string) => {
+    const page = pageEntry(slug);
+    if (page && !isIndexable(page.data)) return;
+    addCanonical(path, pageLastmod(slug), page?.data.canonicalURL);
+  };
 
   addPage('beranda', '/');
   addPage('pelatihan', '/pelatihan/');
@@ -39,7 +43,8 @@ export const GET: APIRoute = async ({ site }) => {
   const trainingLastmodBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.updatedDate ?? entry.data.pubDate]));
   const trainingCanonicalBySlug = new Map(indexableTrainings.map((entry) => [slugify(entry.data.title), entry.data.canonicalURL]));
   for (const program of programs) if (indexableProgramSlugs.has(program.slug)) addCanonical(`/pelatihan/${program.slug}/`, trainingLastmodBySlug.get(program.slug), trainingCanonicalBySlug.get(program.slug));
-  for (const category of new Set(programs.map((program) => program.categorySlug))) add(`/kategori/${category}/`);
+  const indexablePrograms = programs.filter((program) => indexableProgramSlugs.has(program.slug));
+  for (const category of new Set(indexablePrograms.map((program) => program.categorySlug))) add(`/kategori/${category}/`);
 
   const years = new Set<string>();
   const months = new Set<string>();
