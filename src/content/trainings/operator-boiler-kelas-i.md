@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000000T"
 title: "Pelatihan Operator Boiler Kelas I"
 draft: false
 categorySlug: "PUBT"
-description: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan melayani dan mengoperasikan ketel uap sesuai kualifikasi kelas I. Peserta mempelajari prinsip kerja, pengendalian tekanan, air umpan, pembakaran, perlengkapan keselamatan, pemeriksaan, pencatatan parameter, serta respons terhadap gangguan dan keadaan darurat."
+description: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan melayani dan mengoperasikan ketel uap sesuai kualifikasi kelas I."
 metaDescription: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan melayani dan mengoperasikan ketel uap sesuai kualifikasi kelas I."
 excerpt: "Pembinaan Operator Pesawat Uap kelas I dengan alokasi materi 60 JP atau penyesuaian sesuai kebutuhan menurut Lampiran II Permenaker Nomor 4 Tahun 2025, mencakup dasar K3, pengoperasian, pemeriksaan, dan evaluasi."
 definition: "Pelatihan Operator Boiler Kelas I adalah program pembinaan bagi personel yang dipersiapkan melayani dan mengoperasikan ketel uap sesuai kualifikasi kelas I. Peserta mempelajari prinsip kerja, pengendalian tekanan, air umpan, pembakaran, perlengkapan keselamatan, pemeriksaan, pencatatan parameter, serta respons terhadap gangguan dan keadaan darurat."
