@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Panduan Lisensi K3 Pesawat Angkut"
 serviceSlug: "perpanjangan-lisensi-operator-forklift"
 heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-operator-forklift.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Forklift adalah ilustrasi pemeriksaan lisensi operator forklift dan dokumen pendukung perpanjangan"
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Forklift adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apakah forklift termasuk Pesawat Angkat atau Pesawat Angkut?"
     answer: "Permenaker Nomor 8 Tahun 2020 menempatkan forklift/lifttruck dalam kelompok Pesawat Angkut, khususnya alat berat, pada Pasal 151 huruf a. Ini berbeda dari keran angkat seperti mobile crane atau overhead crane."
