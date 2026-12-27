@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi Teknisi K3 Elevator dan Eskalator"
 serviceSlug: "perpanjangan-lisensi-teknisi-k3-elevator-eskalator"
 heroImage: "/images/hero/hero-layanan-perpanjangan-lisensi-teknisi-k3-elevator-eskalator.webp"
-heroImageAlt: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah ilustrasi proses pemeriksaan dokumen Lisensi Teknisi K3 Elevator dan Eskalator untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Berapa lama masa berlaku Lisensi K3 Teknisi Elevator dan Eskalator?"
     answer: "Pasal 60 ayat (1) Permenaker Nomor 6 Tahun 2017 menetapkan masa berlaku lisensi selama 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama."
