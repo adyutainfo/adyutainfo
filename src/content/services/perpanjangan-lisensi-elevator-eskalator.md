@@ -49,8 +49,6 @@ tags:
   - "Keselamatan Elevator dan Eskalator"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator adalah panduan untuk memeriksa dua jenis dokumen kewenangan personel yang berbeda, yaitu Lisensi K3 Teknisi atau Operator Elevator dan Eskalator serta Surat Keputusan Penunjukan (SKP) Ahli K3 bidang Elevator dan Eskalator. PT. Adyuta Buana Mandiri membantu pemeriksaan awal dokumen dan pendampingan administrasi sesuai jalur yang berlaku; persyaratan SIO tidak boleh diterapkan begitu saja pada SKP, atau sebaliknya."
   - type: heading
     level: 2
     text: "Dua jalur administrasi yang berbeda"
