@@ -2,7 +2,8 @@
 id: 9840
 ulid: "01M9C1K40000000000000000E4"
 title: "Keselamatan Kerja di Ketinggian: Perencanaan Sebelum Naik"
-description: "Panduan mengenali bahaya jatuh, memilih metode akses, memeriksa sistem perlindungan, mengatur area bawah, dan menyiapkan rencana penyelamatan pekerjaan di ketinggian."
+description: "Keselamatan Kerja di Ketinggian: Perencanaan Sebelum Naik adalah Penerapan langkah pencegahan jatuh dan pengendalian risiko saat pekerja melakukan aktivitas pada tempat atau posisi dengan potensi jatuh dari ketinggian."
+metaDescription: "Keselamatan Kerja di Ketinggian adalah upaya mencegah jatuh melalui perencanaan, sistem pelindung, dan pengawasan."
 excerpt: "Pencegahan jatuh dimulai dari perencanaan metode kerja dan perlindungan kolektif, bukan hanya memakai sabuk pengaman."
 pubDate: "2026-12-13T18:00:09Z"
 updatedDate: "2026-12-13T18:30:33Z"
