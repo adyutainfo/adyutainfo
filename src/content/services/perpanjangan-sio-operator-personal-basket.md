@@ -45,8 +45,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Personal Basket adalah proses administrasi untuk memperpanjang kewenangan personel yang mengoperasikan manlift/boomlift, scissor lift, hydraulic stairs, dan peralatan sejenis. Kategori alat, sertifikat kompetensi, masa berlaku lisensi, serta data perusahaan perlu dicocokkan sebelum permohonan disiapkan."
   - type: heading
     level: 2
     text: "Dasar aturan dan ruang lingkup"
