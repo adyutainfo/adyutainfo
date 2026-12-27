@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001F"
 title: "Pelatihan Operator Alat Berat"
 draft: false
 categorySlug: "PAA"
-description: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta menyiapkan, memeriksa, dan mengoperasikan unit sesuai fungsi, metode kerja, manual pabrikan, kapasitas, kondisi lapangan, serta persyaratan keselamatan dan kesehatan kerja. Kompetensi mencakup keterampilan teknis, pengenalan bahaya, pengendalian risiko, komunikasi kerja, dan penghentian operasi saat kondisi tidak aman."
+description: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta menyiapkan, memeriksa, dan mengoperasikan unit sesuai fungsi, metode kerja, manual pabrikan, kapasitas, kondisi lapangan, serta persyaratan keselamatan dan kesehatan kerja."
 metaDescription: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta menyiapkan, memeriksa, dan mengoperasikan unit sesuai…"
 excerpt: "Pembinaan operator alat berat yang menghubungkan kompetensi teknis pengoperasian dengan K3: mulai dari pemeriksaan unit, persiapan lokasi, pengendalian blind spot, teknik kerja sesuai fungsi alat, hingga parkir, perawatan harian, dan pelaporan."
 definition: "Pelatihan Operator Alat Berat adalah program pembelajaran teori dan praktik untuk membekali peserta menyiapkan, memeriksa, dan mengoperasikan unit sesuai fungsi, metode kerja, manual pabrikan, kapasitas, kondisi lapangan, serta persyaratan keselamatan dan kesehatan kerja. Kompetensi mencakup keterampilan teknis, pengenalan bahaya, pengendalian risiko, komunikasi kerja, dan penghentian operasi saat kondisi tidak aman."
