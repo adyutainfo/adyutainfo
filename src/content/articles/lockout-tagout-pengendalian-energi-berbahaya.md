@@ -2,7 +2,8 @@
 id: 9838
 ulid: "01M9C1K40000000000000000E2"
 title: "Lockout Tagout (LOTO): Mencegah Mesin Aktif Saat Perawatan"
-description: "Kenali prinsip pengendalian energi berbahaya, tahapan isolasi, verifikasi kondisi aman, dan koordinasi pekerja sebelum perawatan mesin dilakukan."
+description: "Lockout Tagout (LOTO): Mencegah Mesin Aktif Saat Perawatan adalah Prosedur pengendalian energi berbahaya dengan mengisolasi sumber energi, mengunci titik isolasi, memberi tanda, dan memverifikasi kondisi aman sebelum pekerjaan dilakukan."
+metaDescription: "Lockout Tagout: Pengendalian Energi Berbahaya adalah prosedur isolasi dan verifikasi energi sebelum pekerjaan dimulai."
 excerpt: "Mematikan tombol mesin belum tentu menghilangkan seluruh energi. Pengendalian energi perlu dilakukan dan diverifikasi sesuai prosedur peralatan."
 pubDate: "2026-12-13T18:00:02Z"
 updatedDate: "2026-12-13T18:30:35Z"
