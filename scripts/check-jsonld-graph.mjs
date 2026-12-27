@@ -63,6 +63,13 @@ for (const file of await walk(root)) {
   }
 
   const types = (type) => nodes.filter((node) => hasType(node, type));
+  const webPages = types('WebPage');
+  for (const webPage of webPages) {
+    if (webPage.breadcrumb) failures.push(`${page}: WebPage must keep BreadcrumbList as a separate top-level node`);
+  }
+  for (const breadcrumb of types('BreadcrumbList')) {
+    if (breadcrumb['@id'] !== `${pageUrl}#breadcrumb`) failures.push(`${page}: BreadcrumbList @id must use the page fragment`);
+  }
   for (const howTo of types('HowTo')) {
     if (howTo['@id'] !== `${pageUrl}#how-to`) failures.push(`${page}: HowTo @id must use the shared page fragment`);
     if (howTo.mainEntityOfPage) failures.push(`${page}: HowTo must use the same top-level graph shape as other content types`);

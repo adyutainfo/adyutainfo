@@ -254,7 +254,6 @@ export function createPageGraph({
       isPartOf: { '@id': websiteId },
       about: { '@id': organizationId },
       ...(primaryImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: primaryImage } } : {}),
-      ...(breadcrumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
       ...(primaryEntity?.['@id'] ? { mainEntity: { '@id': primaryEntity['@id'] } } : {}),
       ...(mentionedTerms.length ? { mentions: mentionedTerms.map((term) => ({ '@id': termFragmentId(url, term.id) })) } : {}),
     },
