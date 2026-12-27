@@ -37,8 +37,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan SKP Ahli K3 Elevator dan Eskalator adalah layanan konsultasi dan pendampingan administrasi bagi Ahli K3 yang memerlukan pemeriksaan status penunjukan dan pengurusan dokumen lanjutan. Adyuta membantu memeriksa dokumen yang dimiliki, riwayat penugasan, kompetensi, dan kebutuhan administrasi sebelum proses pengajuan ditentukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
