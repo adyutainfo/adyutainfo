@@ -44,8 +44,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Alat Berat adalah proses administrasi untuk memperpanjang kewenangan personel yang mengoperasikan alat berat dalam kelompok Pesawat Angkut. Jenis alat perlu diidentifikasi secara tepat karena Permenaker Nomor 8 Tahun 2020 membedakan kategori alat berat, termasuk jenis yang menggunakan klasifikasi kelas dan jenis yang tidak menggunakan kelas I atau II."
   - type: heading
     level: 2
     text: "Dasar aturan dan status ketentuan"
