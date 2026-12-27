@@ -2,7 +2,8 @@
 id: 9842
 ulid: "01M9C1K40000000000000000E6"
 title: "Safety Data Sheet (SDS): Cara Membaca Informasi Bahaya Bahan Kimia"
-description: "Pelajari fungsi Safety Data Sheet, informasi penting pada 16 bagiannya, cara menggunakannya saat penyimpanan dan penanganan bahan kimia, serta batas penggunaannya."
+description: "Safety Data Sheet (SDS): Cara Membaca Informasi Bahaya Bahan Kimia adalah Dokumen informasi keselamatan yang menjelaskan identitas, bahaya, penanganan, penyimpanan, paparan, pertolongan pertama, dan tindakan darurat terkait bahan kimia."
+metaDescription: "Memahami Safety Data Sheet (SDS) Bahan Kimia adalah panduan membaca informasi bahaya dan penanganan bahan kimia."
 excerpt: "SDS membantu pekerja memahami bahaya dan tindakan pencegahan bahan kimia. Dokumen ini harus tersedia dan sesuai dengan produk yang digunakan."
 pubDate: "2026-12-13T18:00:07Z"
 updatedDate: "2026-12-13T18:30:37Z"
