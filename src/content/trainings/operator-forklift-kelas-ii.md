@@ -4,7 +4,7 @@ ulid: "01M9C1K400000000000000001E"
 title: "Pelatihan Operator Forklift Kelas II"
 draft: false
 categorySlug: "PAA"
-description: "Pelatihan Operator Forklift Kelas II adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan forklift dan jenis pesawat angkut sekelasnya sesuai batas kewenangan Kelas II. Materi mencakup dasar K3, pengenalan unit, tenaga penggerak dan hidraulik, perangkat keselamatan, perkiraan berat beban, pengoperasian aman, serta pemeriksaan dan perawatan harian."
+description: "Pelatihan Operator Forklift Kelas II adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan forklift dan jenis pesawat angkut sekelasnya sesuai batas kewenangan Kelas II."
 metaDescription: "Pelatihan Operator Forklift Kelas II adalah program pembinaan bagi tenaga kerja yang dipersiapkan mengoperasikan forklift dan jenis pesawat angkut…"
 excerpt: "Pembinaan operator pesawat angkut untuk mengenali unit dan kapasitasnya, memeriksa kondisi sebelum operasi, memperkirakan berat beban, menggunakan perangkat keselamatan, serta menjalankan forklift dengan aman di area kerja."
 contentStatus: "needs-review"
