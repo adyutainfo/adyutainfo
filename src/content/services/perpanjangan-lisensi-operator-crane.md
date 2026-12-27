@@ -49,8 +49,6 @@ tags:
   - "Perpanjangan Lisensi"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Panduan Perpanjangan Lisensi K3 Operator Crane adalah panduan untuk mengenali jenis keran angkat, mencocokkan kelas kewenangan Operator dengan kapasitas atau tinggi menara, memeriksa masa berlaku lisensi, dan menyiapkan dokumen perpanjangan. Istilah crane mencakup berbagai jenis alat dengan karakteristik dan parameter kualifikasi yang tidak selalu sama. Karena itu, pemeriksaan harus dimulai dari jenis alat yang tercantum pada Lisensi K3 dan sertifikat kompetensi, bukan hanya dari sebutan umum crane."
   - type: heading
     level: 2
     text: "Kenali jenis crane sebelum memeriksa kelas"
