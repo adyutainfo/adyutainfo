@@ -46,8 +46,6 @@ tags:
   - "Permenaker 8 Tahun 2020"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah proses administrasi untuk memperpanjang kewenangan personel yang mengoperasikan Automated Guided Vehicle (AGV), sabuk berjalan, ban berjalan, rantai berjalan, dan peralatan lain yang sejenis. Sebelum permohonan disiapkan, jenis peralatan harus dipastikan masuk kelompok Operator Robotik dan Konveyor, kualifikasi operator harus sesuai, dan masa berlaku lisensi perlu diperiksa."
   - type: heading
     level: 2
     text: "Dasar aturan dan cakupan peralatan"
