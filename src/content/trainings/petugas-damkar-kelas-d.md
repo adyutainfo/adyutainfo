@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000013"
 title: "Pelatihan Petugas Damkar Kelas D"
 draft: false
 categorySlug: "Kebakaran"
-description: "Pelatihan Petugas Damkar Kelas D mengacu pada Paket D atau tingkat Dasar I dalam KEP.186/MEN/1999, untuk Petugas Peran Kebakaran dengan materi dasar K3, teori api, pencegahan, sistem proteksi, prosedur darurat, dan praktik APAR/hidran selama 25 JP."
+description: "Pelatihan Petugas Damkar Kelas D adalah kursus teknis penanggulangan kebakaran Paket D tingkat Dasar I bagi Petugas Peran Kebakaran, yang membekali peserta dengan dasar K3, pencegahan, teori api, pengenalan sistem proteksi, prosedur darurat, serta praktik pemadaman awal menggunakan APAR dan hidran."
+metaDescription: "Pelatihan Petugas Damkar Kelas D adalah kursus teknis penanggulangan kebakaran Paket D tingkat Dasar I bagi Petugas Peran Kebakaran, yang membekali…"
 excerpt: "Pembinaan tingkat Dasar I (Paket D) bagi Petugas Peran Kebakaran, dengan 25 jam pelajaran untuk identifikasi bahaya, pemadaman tahap awal, evakuasi, dan pengamanan lokasi."
 definition: "Pelatihan Petugas Damkar Kelas D adalah kursus teknis penanggulangan kebakaran Paket D tingkat Dasar I bagi Petugas Peran Kebakaran, yang membekali peserta dengan dasar K3, pencegahan, teori api, pengenalan sistem proteksi, prosedur darurat, serta praktik pemadaman awal menggunakan APAR dan hidran."
 glossary:
