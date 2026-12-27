@@ -4,7 +4,8 @@ ulid: "01M9C1K4000000000000000011"
 title: "Pelatihan Petugas Damkar Kelas B"
 draft: false
 categorySlug: "Kebakaran"
-description: "Pelatihan Petugas Damkar Kelas B mengacu pada Paket B atau tingkat Ahli K3 Pratama dalam KEP.186/MEN/1999. Materinya berfokus pada perencanaan proteksi kebakaran, inspeksi, pengawasan K3, pelaporan, dan koordinasi Koordinator Unit Penanggulangan Kebakaran."
+description: "Pelatihan Petugas Damkar Kelas B adalah pembinaan teknis Paket B tingkat Ahli K3 Pratama untuk menyiapkan Koordinator Unit Penanggulangan Kebakaran dalam merencanakan program, mengoordinasikan respons awal, menginspeksi bahaya, dan mengusulkan sarana serta anggaran."
+metaDescription: "Pelatihan Petugas Damkar Kelas B adalah pembinaan teknis Paket B tingkat Ahli K3 Pratama untuk menyiapkan Koordinator Unit Penanggulangan Kebakaran dalam…"
 excerpt: "Pembinaan Paket B (Ahli K3 Pratama) untuk fungsi Koordinator Unit Penanggulangan Kebakaran, dengan kurikulum resmi 60 jam pelajaran dan prasyarat Paket D serta Paket C."
 definition: "Pelatihan Petugas Damkar Kelas B adalah pembinaan teknis Paket B tingkat Ahli K3 Pratama untuk menyiapkan Koordinator Unit Penanggulangan Kebakaran dalam merencanakan program, mengoordinasikan respons awal, menginspeksi bahaya, dan mengusulkan sarana serta anggaran."
 glossary:
