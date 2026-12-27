@@ -4,7 +4,8 @@ ulid: "01M9C1K400000000000000000W"
 title: "Pelatihan Operator Penggerak Mula Kelas I"
 draft: false
 categorySlug: "PTP"
-description: "Pelatihan Operator Penggerak Mula Kelas I membahas persyaratan operator, kewenangan mengoperasikan motor bakar dan turbin di atas 214,47 HP, pengawasan operator Kelas II, pemeriksaan, sistem pengaman, dan operasi aman berdasarkan Permenaker 38 Tahun 2016."
+description: "Pelatihan Operator Penggerak Mula Kelas I adalah pembinaan K3 bagi personel yang dipersiapkan mengoperasikan motor bakar atau turbin berkapasitas lebih dari 214,47 HP, mengendalikan risiko operasi, memeriksa perlengkapan pengaman, serta mengawasi dan membimbing operator Kelas II sesuai Permenaker 38 Tahun 2016."
+metaDescription: "Pelatihan Operator Penggerak Mula Kelas I adalah pembinaan K3 bagi personel yang dipersiapkan mengoperasikan motor bakar atau turbin berkapasitas lebih…"
 excerpt: "Pembinaan K3 bagi personel yang dipersiapkan mengoperasikan penggerak mula berkapasitas lebih dari 214,47 HP sekaligus memahami pengawasan operator Kelas II, sistem proteksi, pemeriksaan, dan pengendalian kondisi abnormal."
 definition: "Pelatihan Operator Penggerak Mula Kelas I adalah pembinaan K3 bagi personel yang dipersiapkan mengoperasikan motor bakar atau turbin berkapasitas lebih dari 214,47 HP, mengendalikan risiko operasi, memeriksa perlengkapan pengaman, serta mengawasi dan membimbing operator Kelas II sesuai Permenaker 38 Tahun 2016."
 glossary:
