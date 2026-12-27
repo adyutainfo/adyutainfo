@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja"
 serviceSlug: "perpanjangan-sio-operator-alat-angkat-pengatur-posisi"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator-alat-angkat-pengatur-posisi.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apa dasar kategori Operator Alat Angkat Pengatur Posisi Benda Kerja?"
     answer: "Pasal 145 huruf c Permenaker 8/2020 mengatur Operator alat angkat pengatur posisi benda kerja yang terdiri atas Operator rotator, robotik, takel, dan peralatan lain yang sejenis."
