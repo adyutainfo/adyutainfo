@@ -17,6 +17,7 @@ const canonicalUrl = new URL('/', site.domain).href;
 const homeSeoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === '/')?.data;
 const canonicalHref = homeSeoData?.canonicalURL ?? canonicalUrl;
 const robotsContent = homeSeoData?.robots;
+const isNoindex = /(?:^|,)\\s*(?:noindex|none)\\b/i.test(robotsContent ?? '');
 const ogTitle = homeSeoData?.ogTitle ?? pageTitle;
 const ogDescription = homeSeoData?.ogDescription ?? pageDescription;
 const socialImage = new URL(homeSeoData?.ogImage ?? '/images/og-default.webp', site.domain).href;
@@ -39,7 +40,7 @@ const structuredData = createPageGraph({
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={pageDescription} />
     <meta name="theme-color" content="#101a2b" />
-    {!robotsContent?.toLowerCase().includes('noindex') && <link rel="canonical" href={canonicalHref} />}
+    {!isNoindex && <link rel="canonical" href={canonicalHref} />}
     {robotsContent && <meta name="robots" content={robotsContent} />}
     <link rel="icon" type="image/png" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
     <link rel="preload" as="image" href={site.logo.horizontalDark} />
