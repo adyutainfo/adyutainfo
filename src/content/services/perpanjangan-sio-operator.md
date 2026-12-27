@@ -36,8 +36,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 / SIO Operator adalah layanan konsultasi awal dan pendampingan administrasi bagi operator atau perusahaan yang perlu mengurus perpanjangan dokumen kewenangan operator K3. Sebelum proses ditentukan, tim Adyuta memeriksa nama dokumen, rumpun peralatan, jenis alat, kelas atau kualifikasi, masa berlaku, serta status data pemegang."
   - type: heading
     level: 2
     text: "Kenali dokumen dan klasifikasi operator"
