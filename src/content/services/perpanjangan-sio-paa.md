@@ -46,8 +46,6 @@ tags:
   - "Layanan K3"
 draft: false
 contentBlocks:
-  - type: paragraph
-    text: "Perpanjangan Lisensi K3 Operator PAA adalah layanan konsultasi dan pendampingan administrasi bagi pemegang Lisensi K3 Operator Pesawat Angkat atau Pesawat Angkut yang akan memperpanjang masa berlaku lisensinya. Adyuta membantu memeriksa jenis alat, kualifikasi Operator, masa berlaku, kelengkapan dokumen, serta kesesuaian perusahaan pengusul sebelum pengajuan dilakukan."
   - type: heading
     level: 2
     text: "Ruang lingkup layanan"
