@@ -11,7 +11,7 @@ author: "Tim Editorial Adyuta"
 category: "Layanan Lisensi K3 Operator"
 serviceSlug: "perpanjangan-sio-operator"
 heroImage: "/images/hero/hero-layanan-perpanjangan-sio-operator.webp"
-heroImageAlt: "Perpanjangan Lisensi K3 / SIO Operator adalah ilustrasi proses pemeriksaan dokumen Lisensi K3 / SIO Operator untuk pengajuan perpanjangan."
+heroImageAlt: "Perpanjangan Lisensi K3 / SIO Operator adalah ilustrasi pemeriksaan dokumen dan persyaratan terkait."
 faq:
   - question: "Apakah konsultasi awal perpanjangan SIO dikenakan biaya?"
     answer: "Tidak. Konsultasi awal gratis dan ditangani Rita pada pukul 09.00–17.00 WIB untuk mengidentifikasi jenis dokumen, rumpun alat, kelas atau kualifikasi, serta status masa berlaku."
