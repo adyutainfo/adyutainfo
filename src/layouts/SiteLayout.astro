@@ -44,7 +44,9 @@ else if (trainingMatch) seoData = (await getCollection('trainings', ({ data }) =
 else if (scheduleMatch) seoData = (await getCollection('schedules', ({ data }) => !data.draft)).find((entry) => entry.data.startDate === scheduleMatch[1] + '-' + scheduleMatch[2] + '-' + scheduleMatch[3] && entry.data.scheduleSlug === scheduleMatch[4])?.data;
 else seoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === pathname)?.data;
 const canonicalHref = seoData?.canonicalURL ?? canonical;
-const robotsContent = seoData?.robots ?? (noindex ? 'noindex,follow' : undefined);
+const robotsContent = noindex
+  ? (seoData?.robots && /\b(?:noindex|none)\b/i.test(seoData.robots) ? seoData.robots : 'noindex,follow')
+  : seoData?.robots;
 const isNoindex = /\b(?:noindex|none)\b/i.test(robotsContent ?? '');
 const ogTitle = seoData?.ogTitle ?? documentTitle;
 const ogDescription = seoData?.ogDescription ?? description;
