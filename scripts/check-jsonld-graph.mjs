@@ -5,6 +5,8 @@ const root = path.resolve('dist');
 const failures = [];
 let pagesChecked = 0;
 let graphsChecked = 0;
+const programConnections = new Map();
+const scheduleConnections = [];
 
 try {
   await stat(root);
@@ -73,6 +75,13 @@ for (const file of await walk(root)) {
   const isSchedulePage = /^jadwal\/\d{4}\/\d{2}\/\d{2}\/[^/]+\/index\.html$/.test(page);
   const isArticlePage = /^artikel\/[^/]+\/index\.html$/.test(page);
 
+  if (isTrainingPage && courses.length === 1) {
+    programConnections.set(courses[0].url, { page, course: courses[0], instances, events: types('Event') });
+  }
+  if (isSchedulePage && courses.length === 1 && instances.length === 1) {
+    scheduleConnections.push({ page, course: courses[0], instance: instances[0], events: types('Event') });
+  }
+
   if (isTrainingPage && courses.length !== 1) {
     failures.push(`${page}: training detail must contain exactly one Course node`);
   }
@@ -95,11 +104,11 @@ for (const file of await walk(root)) {
     }
 
     const howTos = types('HowTo');
-    if (howTos.length > 1) {
-      failures.push(`${page}: graph must contain at most one HowTo node`);
-    } else if (howTos.length === 1 && (!Array.isArray(howTos[0]?.step) || howTos[0].step.length < 2)) {
-      failures.push(`${page}: HowTo must contain at least two steps when supplied by frontmatter`);
-    } else if (howTos.length === 1 && howTos[0].step.some((step) => !step.name || !step.text)) {
+    if (howTos.length !== 1) {
+      failures.push(`${page}: training detail must contain exactly one HowTo node`);
+    } else if (!Array.isArray(howTos[0]?.step) || howTos[0].step.length < 2) {
+      failures.push(`${page}: HowTo must contain at least two visible steps`);
+    } else if (howTos[0].step.some((step) => !step.name || !step.text)) {
       failures.push(`${page}: every HowToStep must contain name and text`);
     }
 
@@ -165,6 +174,33 @@ for (const file of await walk(root)) {
   for (const faq of types('FAQPage')) {
     if (!Array.isArray(faq.mainEntity) || faq.mainEntity.length === 0) {
       failures.push(`${page}: FAQPage must contain at least one visible Question`);
+    }
+  }
+}
+
+for (const { page, course, instance, events } of scheduleConnections) {
+  const program = programConnections.get(course.url);
+  if (!program) {
+    failures.push(`${page}: linked Course page is missing: ${course.url}`);
+    continue;
+  }
+  if (course['@id'] !== program.course['@id']) failures.push(`${page}: Course @id differs from ${program.page}`);
+  const programInstance = program.instances.find((item) => item['@id'] === instance['@id']);
+  if (!programInstance) {
+    failures.push(`${page}: CourseInstance @id is not present in ${program.page}`);
+  } else if (['name', 'url', 'startDate', 'endDate'].some((key) => instance[key] !== programInstance[key])) {
+    failures.push(`${page}: CourseInstance details differ from ${program.page}`);
+  }
+  if (!program.course.hasCourseInstance?.some((item) => item['@id'] === instance['@id'])) {
+    failures.push(`${page}: program Course does not reference this CourseInstance`);
+  }
+  if (events.length !== 1) {
+    failures.push(`${page}: schedule detail must contain exactly one Event`);
+  } else {
+    const event = program.events.find((item) => item['@id'] === events[0]['@id']);
+    if (!event) failures.push(`${page}: Event @id is not present in ${program.page}`);
+    else if (['name', 'description', 'url', 'startDate', 'endDate'].some((key) => events[0][key] !== event[key])) {
+      failures.push(`${page}: Event details differ from ${program.page}`);
     }
   }
 }

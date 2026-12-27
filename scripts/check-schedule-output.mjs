@@ -25,8 +25,7 @@ for (const file of schedulePages) {
     failures.push(`${page}: missing <h1>`);
   } else {
     const h1Text = clean(h1);
-    if (!h1Text.startsWith('Jadwal Pelatihan ')) failures.push(`${page}: H1 must start with "Jadwal Pelatihan "`);
-    if (!h1Text.includes(' - ')) failures.push(`${page}: H1 must include date range separator " - "`);
+    if (!h1Text.startsWith('Jadwal ')) failures.push(`${page}: H1 must start with "Jadwal "`);
   }
 
   const lead = matchOne(html, /<p\b[^>]*class="[^"]*\bcatalog-lead\b[^"]*"[^>]*>([\s\S]*?)<\/p>/i);
@@ -43,7 +42,8 @@ for (const file of schedulePages) {
   if (!titleText) {
     failures.push(`${page}: missing <title>`);
   } else {
-    if (!titleText.includes('Jadwal Pelatihan ')) failures.push(`${page}: title must include "Jadwal Pelatihan "`);
+    if (!titleText.startsWith('Jadwal ')) failures.push(`${page}: title must start with "Jadwal "`);
+    if (h1 && !titleText.startsWith(`${clean(h1)} | `)) failures.push(`${page}: title must match H1 with the site suffix`);
     const parts = titleText.split(' | ').map((p) => p.trim()).filter(Boolean);
     const seen = new Set();
     for (const part of parts) {
@@ -59,8 +59,10 @@ for (const file of schedulePages) {
 
   const ogTitle = findMeta(html, 'property', 'og:title');
   const twitterTitle = findMeta(html, 'name', 'twitter:title');
+  const ogDescription = findMeta(html, 'property', 'og:description');
   if (titleText && ogTitle && titleText !== ogTitle) failures.push(`${page}: og:title does not match title`);
   if (titleText && twitterTitle && titleText !== twitterTitle) failures.push(`${page}: twitter:title does not match title`);
+  if (description && ogDescription !== description) failures.push(`${page}: og:description does not match meta description`);
 
   const jsonLdBlocks = [...html.matchAll(/<script\b(?=[^>]*\btype=["']application\/ld\+json["'])[^>]*>([\s\S]*?)<\/script>/gi)];
   for (const block of jsonLdBlocks) {
@@ -68,18 +70,13 @@ for (const file of schedulePages) {
       const payload = JSON.parse(block[1]);
       const nodes = collectNodes(payload);
       const webPage = nodes.find((n) => hasType(n, 'WebPage'));
-      if (webPage && typeof webPage.name === 'string' && !webPage.name.includes('Jadwal Pelatihan ')) {
-        failures.push(`${page}: JSON-LD WebPage.name must include "Jadwal Pelatihan "`);
-      }
+      if (!webPage || webPage.name !== titleText) failures.push(`${page}: JSON-LD WebPage.name must match title`);
+      if (!webPage || webPage.description !== description) failures.push(`${page}: JSON-LD WebPage.description must match meta description`);
       for (const event of nodes.filter((n) => hasType(n, 'Event'))) {
-        if (typeof event.name !== 'string' || !event.name.includes('Jadwal Pelatihan ')) {
-          failures.push(`${page}: JSON-LD Event.name must include "Jadwal Pelatihan "`);
-        }
+        if (event.name !== clean(h1 ?? '')) failures.push(`${page}: JSON-LD Event.name must match H1`);
       }
       for (const instance of nodes.filter((n) => hasType(n, 'CourseInstance'))) {
-        if (typeof instance.name !== 'string' || !instance.name.includes('Jadwal Pelatihan ')) {
-          failures.push(`${page}: JSON-LD CourseInstance.name must include "Jadwal Pelatihan "`);
-        }
+        if (instance.name !== clean(h1 ?? '')) failures.push(`${page}: JSON-LD CourseInstance.name must match H1`);
       }
     } catch (error) {
       failures.push(`${page}: invalid JSON-LD (${error instanceof Error ? error.message : String(error)})`);

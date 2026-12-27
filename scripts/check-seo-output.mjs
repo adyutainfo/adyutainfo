@@ -63,7 +63,9 @@ for (const file of pages) {
   const twitterTitle = findMeta(html, 'name', 'twitter:title');
   const ogDescription = findMeta(html, 'property', 'og:description');
   const twitterDescription = findMeta(html, 'name', 'twitter:description');
-  // OG and Twitter values may intentionally differ when their frontmatter overrides are set.
+  if (ogTitle !== titleText) failures.push(`${page}: og:title must match title`);
+  if (twitterTitle !== titleText) failures.push(`${page}: twitter:title must match title`);
+  if (description && ogDescription !== description) failures.push(`${page}: og:description must match meta description`);
   const ogImage = findMeta(html, 'property', 'og:image');
   const twitterImage = findMeta(html, 'name', 'twitter:image');
 
@@ -158,6 +160,11 @@ for (const file of pages) {
       failures.push(`${page}: invalid JSON-LD (${error instanceof Error ? error.message : String(error)})`);
     }
   }
+  const webPageNode = pageJsonLdObjects.find((node) =>
+    node['@type'] === 'WebPage' || (Array.isArray(node['@type']) && node['@type'].includes('WebPage'))
+  );
+  if (!webPageNode || webPageNode.name !== titleText) failures.push(`${page}: JSON-LD WebPage.name must match title`);
+  if (!webPageNode || webPageNode.description !== description) failures.push(`${page}: JSON-LD WebPage.description must match meta description`);
 
   const expectedTermsByPage = {
     'layanan/konsultasi-perizinan-lingkungan/index.html': [

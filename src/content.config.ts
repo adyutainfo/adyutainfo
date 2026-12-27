@@ -154,6 +154,10 @@ const pages = defineCollection({
     menuOrder: z.number().int().positive(),
     draft: z.boolean().default(false),
     contentBlocks: z.array(contentBlockSchema).default([]),
+    registrationHowTo: z.object({
+      description: z.string().min(10),
+      steps: z.array(z.object({ name: z.string().min(3), text: z.string().min(10) })).min(2),
+    }).optional(),
     pubDate: utcDateTime,
     updatedDate: utcDateTime,
   }),

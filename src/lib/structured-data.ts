@@ -30,6 +30,7 @@ export interface CourseInstanceInput {
   url: string;
   startDate: string;
   endDate: string;
+  description?: string;
   courseMode?: string;
   location?: Record<string, unknown>;
 }
@@ -95,6 +96,14 @@ export interface ServiceGraphOptions {
 const homeUrl = new URL('/', site.domain).href;
 export const organizationId = `${homeUrl}#organization`;
 export const websiteId = `${homeUrl}#website`;
+
+export function courseInstanceId(courseUrl: string, startDate: string): string {
+  return `${courseUrl}#course-instance-${startDate}`;
+}
+
+export function courseEventId(courseUrl: string, startDate: string): string {
+  return `${courseUrl}#event-${startDate}`;
+}
 
 export function createHowToNode(input: HowToInput, pageUrl: string): Record<string, unknown> {
   return {
@@ -166,6 +175,7 @@ export function createTrainingEvent(input: TrainingEventInput): Record<string, u
     startDate: input.startDate,
     endDate: input.endDate,
     url: input.url,
+    ...(input.aboutId ? { about: { '@id': input.aboutId } } : {}),
     eventStatus: 'https://schema.org/EventScheduled',
     location: trainingVenuePlace(),
     organizer: { '@id': organizationId },
@@ -307,18 +317,21 @@ export function createCourseGraph({
     startDate: instance.startDate,
     endDate: instance.endDate,
     url: instance.url,
+    inLanguage: 'id-ID',
+    about: { '@id': courseId },
     ...(instance.courseMode ? { courseMode: instance.courseMode } : {}),
     location: instance.location ?? trainingVenuePlace(),
   }));
 
   const events = instances.map((instance) => ({
     '@type': 'Event',
-    '@id': instance.id.replace(/#course-instance/, '#event'),
+    '@id': courseEventId(course.url, instance.startDate),
     name: instance.name,
-    description: `Pelaksanaan ${course.name} di ${site.trainingVenue.name}.`,
+    description: instance.description ?? `Pelaksanaan ${course.name} di ${site.trainingVenue.name}.`,
     startDate: instance.startDate,
     endDate: instance.endDate,
     url: instance.url,
+    about: { '@id': courseId },
     eventStatus: 'https://schema.org/EventScheduled',
     location: instance.location ?? trainingVenuePlace(),
     organizer: { '@id': organizationId },
@@ -383,20 +396,7 @@ export function createCourseGraph({
   }
 
   if (howTo && howTo.steps.length >= 2) {
-    graph.push({
-      '@type': 'HowTo',
-      '@id': `${canonicalUrl}#how-to-register`,
-      name: howTo.name,
-      description: howTo.description,
-      inLanguage: 'id-ID',
-      step: howTo.steps.map((step, index) => ({
-        '@type': 'HowToStep',
-        position: index + 1,
-        name: step.name,
-        text: step.text,
-        ...(step.url ? { url: step.url } : {}),
-      })),
-    });
+    graph.push(createHowToNode(howTo, canonicalUrl));
   }
 
   if (definition) {

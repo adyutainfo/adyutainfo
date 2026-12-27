@@ -20,8 +20,9 @@ interface Props {
   breadcrumbItems?: Array<{ name: string; item: string }>;
   socialImage?: string;
   noindex?: boolean;
+  seoData?: Record<string, unknown>;
 }
-const { title, description, canonical, active, jsonLd, ogType = 'website', publishedAt, modifiedAt, articleSection, articleTags = [], breadcrumbItems = [], socialImage, noindex = false } = Astro.props;
+const { title, description, canonical, active, jsonLd, ogType = 'website', publishedAt, modifiedAt, articleSection, articleTags = [], breadcrumbItems = [], socialImage, noindex = false, seoData: suppliedSeoData } = Astro.props;
 const documentTitle = `${title} | ${site.legalName}`;
 const navItems = [
   { label: 'Program', href: '/pelatihan/', key: 'program' },
@@ -37,31 +38,41 @@ const articleMatch = /^\/artikel\/(\d+)\/?$/.exec(pathname);
 const serviceMatch = /^\/layanan\/([^/]+)\/?$/.exec(pathname);
 const trainingMatch = /^\/pelatihan\/([^/]+)\/?$/.exec(pathname);
 const scheduleMatch = /^\/jadwal\/(\d{4})\/(\d{2})\/(\d{2})\/([^/]+)\/?$/.exec(pathname);
-let seoData: Record<string, any> | undefined;
-if (articleMatch) seoData = (await getCollection('articles', ({ data }) => !data.draft)).find((entry) => String(entry.data.id) === articleMatch[1])?.data;
-else if (serviceMatch) seoData = (await getCollection('services', ({ data }) => !data.draft)).find((entry) => entry.data.serviceSlug === serviceMatch[1])?.data;
-else if (trainingMatch) seoData = (await getCollection('trainings', ({ data }) => !data.draft)).find((entry) => slugify(entry.data.title) === trainingMatch[1])?.data;
-else if (scheduleMatch) seoData = (await getCollection('schedules', ({ data }) => !data.draft)).find((entry) => entry.data.startDate === scheduleMatch[1] + '-' + scheduleMatch[2] + '-' + scheduleMatch[3] && entry.data.scheduleSlug === scheduleMatch[4])?.data;
-else seoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === pathname)?.data;
+let seoData: Record<string, any> | undefined = suppliedSeoData;
+if (!seoData && articleMatch) seoData = (await getCollection('articles', ({ data }) => !data.draft)).find((entry) => String(entry.data.id) === articleMatch[1])?.data;
+else if (!seoData && serviceMatch) seoData = (await getCollection('services', ({ data }) => !data.draft)).find((entry) => entry.data.serviceSlug === serviceMatch[1])?.data;
+else if (!seoData && trainingMatch) seoData = (await getCollection('trainings', ({ data }) => !data.draft)).find((entry) => slugify(entry.data.title) === trainingMatch[1])?.data;
+else if (!seoData && scheduleMatch) seoData = (await getCollection('schedules', ({ data }) => !data.draft)).find((entry) => entry.data.startDate === scheduleMatch[1] + '-' + scheduleMatch[2] + '-' + scheduleMatch[3] && entry.data.scheduleSlug === scheduleMatch[4])?.data;
+else if (!seoData) seoData = (await getCollection('pages', ({ data }) => !data.draft)).find((entry) => entry.data.path === pathname)?.data;
 const canonicalHref = seoData?.canonicalURL ?? canonical;
 const robotsContent = noindex
   ? (seoData?.robots && /\b(?:noindex|none)\b/i.test(seoData.robots) ? seoData.robots : 'noindex,follow')
   : seoData?.robots;
 const isNoindex = /\b(?:noindex|none)\b/i.test(robotsContent ?? '');
-const ogTitle = seoData?.ogTitle ?? documentTitle;
+const ogTitle = documentTitle;
 const metaDescription = seoData?.metaDescription ?? description;
 const ogDescription = metaDescription;
 const ogImage = new URL(seoData?.ogImage ?? socialImage ?? '/images/og-default.webp', site.domain).href;
-const twitterTitle = seoData?.twitterTitle ?? ogTitle;
+const twitterTitle = documentTitle;
 const twitterDescription = seoData?.twitterDescription ?? ogDescription;
 const twitterImage = new URL(seoData?.twitterImage ?? seoData?.ogImage ?? socialImage ?? '/images/og-default.webp', site.domain).href;
 const replaceCanonical = (value: any): any => {
   if (value === canonical) return canonicalHref;
+  if (typeof value === 'string' && value.startsWith(`${canonical}#`)) return `${canonicalHref}${value.slice(canonical.length)}`;
   if (Array.isArray(value)) return value.map(replaceCanonical);
   if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, replaceCanonical(item)]));
   return value;
 };
-const pageJsonLd = jsonLd ? replaceCanonical(jsonLd) : createPageGraph({ url: canonicalHref, title, description, breadcrumbs: breadcrumbItems });
+const sourceJsonLd = jsonLd ? replaceCanonical(jsonLd) : createPageGraph({ url: canonicalHref, title, description, breadcrumbs: breadcrumbItems });
+const pageJsonLd = {
+  ...sourceJsonLd,
+  '@graph': Array.isArray(sourceJsonLd['@graph'])
+    ? sourceJsonLd['@graph'].map((node: Record<string, unknown>) => {
+        const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
+        return types.includes('WebPage') ? { ...node, name: documentTitle, description: metaDescription } : node;
+      })
+    : sourceJsonLd['@graph'],
+};
 const currentNavKey = active ?? (pathname.startsWith('/artikel/') ? 'artikel' : pathname.startsWith('/kontak/') ? 'kontak' : undefined);
 const programPath = /^\/pelatihan\/([^/]+)\/?$/.exec(pathname);
 const schedulePath = /^\/jadwal\/(\d{4})\/(\d{2})\/(\d{2})\/([^/]+)\/?$/.exec(pathname);

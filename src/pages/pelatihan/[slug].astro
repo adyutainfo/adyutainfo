@@ -2,26 +2,31 @@
 import { getCollection } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import TrainingDetailRenderer from '../../components/shared/TrainingDetailRenderer.astro';
-import { loadTrainingCatalog } from '../../lib/training-catalog';
+import { loadTrainingCatalog, scheduleDescription } from '../../lib/training-catalog';
 import { site } from '../../config/site';
-import { createCourseGraph } from '../../lib/structured-data';
+import { courseInstanceId, createCourseGraph } from '../../lib/structured-data';
 
 export async function getStaticPaths() {
-  const [programs, editorialEntries] = await Promise.all([
+  const [programs, editorialEntries, pageEntries] = await Promise.all([
     loadTrainingCatalog(),
     getCollection('trainings'),
+    getCollection('pages'),
   ]);
+  const registrationHowTo = pageEntries.find((entry) => entry.data.path === '/pelatihan/')?.data.registrationHowTo;
+  if (!registrationHowTo) throw new Error('Data tahapan pendaftaran program tidak ditemukan.');
   return programs.map((program) => ({
     params: { slug: program.slug },
     props: {
       program,
       programEntry: editorialEntries.find((entry) => entry.data.id === program.trainingId),
+      registrationHowTo,
     },
   }));
 }
 
-const { program, programEntry } = Astro.props;
+const { program, programEntry, registrationHowTo } = Astro.props;
 const displayTitle = programEntry?.data.title ?? program.title;
+const howTo = { name: `Cara mengikuti ${displayTitle}`, ...registrationHowTo };
 const trainingHeroImages: Record<string, string> = {
   'calon-ahli-k3-listrik': '/images/hero/hero-pelatihan-ahli-k3-listrik.webp',
   'calon-ahli-k3-umum': '/images/hero/hero-pelatihan-calon-ahli-k3-umum.webp',
@@ -69,8 +74,9 @@ const breadcrumbs = [
 const courseInstances = program.schedules.map((schedule) => {
   const scheduleUrl = new URL(`/jadwal/${schedule.startDate.slice(0, 4)}/${schedule.startDate.slice(5, 7)}/${schedule.startDate.slice(8, 10)}/${schedule.slug}/`, site.domain).href;
   return {
-    id: `${canonical}#course-instance-${schedule.startDate}`,
-    name: `${displayTitle} — ${schedule.dateLabel}`,
+    id: courseInstanceId(canonical, schedule.startDate),
+    name: schedule.title,
+    description: scheduleDescription(schedule),
     url: scheduleUrl,
     startDate: schedule.startDate,
     endDate: schedule.endDate,
@@ -90,6 +96,7 @@ const graph = createCourseGraph({
   definition: programEntry?.data.definition,
   glossary: programEntry?.data.glossary ?? [],
   faq: programEntry && !programEntry.data.draft ? programEntry.data.faq : [],
+  howTo,
 });
 const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && (
   programEntry.data.contentBlocks.length > 0 ||
@@ -102,5 +109,5 @@ const hasEditorialContent = Boolean(programEntry && !programEntry.data.draft && 
 const relatedArticles = await getCollection('articles', ({ data }) => !data.draft && data.relatedTrainingIds.includes(program.trainingId));
 ---
 <SiteLayout title={title} description={description} canonical={canonical} active="program" jsonLd={graph} noindex={!hasEditorialContent}>
-  <TrainingDetailRenderer program={program} programEntry={programEntry} relatedArticles={relatedArticles} categoryUrl={categoryUrl} heroImage={detailHeroImage} heroImageAlt={detailHeroImageAlt} />
+  <TrainingDetailRenderer program={program} programEntry={programEntry} relatedArticles={relatedArticles} categoryUrl={categoryUrl} heroImage={detailHeroImage} heroImageAlt={detailHeroImageAlt} howTo={howTo} />
 </SiteLayout>

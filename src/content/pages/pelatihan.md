@@ -10,6 +10,17 @@ menuLabel: "Program"
 menuOrder: 2
 draft: false
 contentBlocks: []
+registrationHowTo:
+  description: "Ikuti tahapan berikut sebelum memastikan keikutsertaan."
+  steps:
+    - name: "Sampaikan kebutuhan pelatihan"
+      text: "Hubungi tim Adyuta dan jelaskan kebutuhan kompetensi, bidang pekerjaan, serta latar belakang calon peserta."
+    - name: "Verifikasi persyaratan program"
+      text: "Konfirmasikan persyaratan peserta, dokumen, kurikulum, mekanisme evaluasi, dan dokumen akhir yang berlaku untuk angkatan yang akan diikuti."
+    - name: "Konfirmasikan jadwal dan biaya"
+      text: "Pilih jadwal yang tersedia, lalu minta konfirmasi tanggal pelaksanaan, biaya, fasilitas, dan ketentuan kelas sebelum melakukan pendaftaran."
+    - name: "Kirim data pendaftaran"
+      text: "Isi nama lengkap dan nomor WhatsApp pada formulir pendaftaran di halaman ini, tentukan jadwal jika sudah dipilih, lalu kirim melalui WhatsApp. Periksa kembali pesan sebelum mengirimkannya."
 pubDate: "2026-01-01T00:12:11Z"
-updatedDate: "2026-01-01T00:12:12Z"
+updatedDate: "2026-12-27T12:40:03Z"
 ---

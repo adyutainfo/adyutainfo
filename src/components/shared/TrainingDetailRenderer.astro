@@ -13,9 +13,10 @@ interface Props {
   categoryUrl: string;
   heroImage?: string;
   heroImageAlt?: string;
+  howTo: { name: string; description: string; steps: Array<{ name: string; text: string }> };
 }
 
-const { program, programEntry, relatedArticles, categoryUrl, heroImage, heroImageAlt } = Astro.props;
+const { program, programEntry, relatedArticles, categoryUrl, heroImage, heroImageAlt, howTo } = Astro.props;
 const sourceContentBlocks = programEntry && !programEntry.data.draft ? programEntry.data.contentBlocks : [];
 // Definition is already displayed as the catalog lead below the H1; omit its duplicate from the editorial body.
 const contentBlocks = sourceContentBlocks.filter((block) => !(programEntry && block.type === 'paragraph' && block.text === programEntry.data.definition));
@@ -101,12 +102,9 @@ const message = `Halo Adyuta, saya ingin informasi mengenai ${displayTitle}, ter
 
 <section class="catalog-section editorial-howto" aria-labelledby="howto-title">
   <div class="catalog-container">
-    <div class="catalog-section-heading"><div><p class="catalog-overline">ALUR PENDAFTARAN</p><h2 id="howto-title">Cara mengikuti {displayTitle}</h2></div><p>Ikuti tahapan berikut sebelum memastikan keikutsertaan.</p></div>
+    <div class="catalog-section-heading"><div><p class="catalog-overline">ALUR PENDAFTARAN</p><h2 id="howto-title">{howTo.name}</h2></div><p>{howTo.description}</p></div>
     <ol class="editorial-howto-steps">
-      <li><h3>Sampaikan kebutuhan pelatihan</h3><p>Hubungi tim Adyuta dan jelaskan kebutuhan kompetensi, bidang pekerjaan, serta latar belakang calon peserta.</p></li>
-      <li><h3>Verifikasi persyaratan program</h3><p>Konfirmasikan persyaratan peserta, dokumen, kurikulum, mekanisme evaluasi, dan dokumen akhir yang berlaku untuk angkatan yang akan diikuti.</p></li>
-      <li><h3>Konfirmasikan jadwal dan biaya</h3><p>Pilih jadwal yang tersedia, lalu minta konfirmasi tanggal pelaksanaan, biaya, fasilitas, dan ketentuan kelas sebelum melakukan pendaftaran.</p></li>
-      <li><h3>Kirim data pendaftaran</h3><p>Isi nama lengkap dan nomor WhatsApp pada formulir pendaftaran di halaman ini, tentukan jadwal jika sudah dipilih, lalu kirim melalui WhatsApp. Periksa kembali pesan sebelum mengirimkannya.</p></li>
+      {howTo.steps.map((step) => <li><h3>{step.name}</h3><p>{step.text}</p></li>)}
     </ol>
   </div>
 </section>

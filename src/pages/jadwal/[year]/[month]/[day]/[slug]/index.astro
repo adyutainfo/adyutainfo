@@ -1,12 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import SiteLayout from '../../../../../../layouts/SiteLayout.astro';
-import { loadScheduleData, formatScheduleDate, formatMonth } from '../../../../../../lib/training-catalog';
+import { loadScheduleData, formatScheduleDate, formatMonth, scheduleDescription } from '../../../../../../lib/training-catalog';
 import { site, whatsappLink } from '../../../../../../config/site';
 import ScheduleCta from '../../../../../../components/shared/ScheduleCta.astro';
 import ScheduleCard from '../../../../../../components/shared/ScheduleCard.astro';
 import StructuredContent from '../../../../../../components/shared/StructuredContent.astro';
-import { createFaqNode, createHowToNode, createPageGraph, createRequirementListNode, createTrainingEvent, trainingVenuePlace } from '../../../../../../lib/structured-data';
+import { courseEventId, courseInstanceId, createFaqNode, createHowToNode, createPageGraph, createRequirementListNode, createTrainingEvent, trainingVenuePlace } from '../../../../../../lib/structured-data';
 export async function getStaticPaths() {
  const schedules=await loadScheduleData();
  return schedules.map((schedule)=>{const [year,month,day]=schedule.startDate.split('-');return {params:{year,month,day,slug:schedule.slug},props:{schedule,allSchedules:schedules}};});
@@ -27,8 +27,8 @@ const relatedArticles = (await getCollection('articles', ({ data }) => !data.dra
   .slice(0, 3);
 const dateLabel=formatScheduleDate(schedule.startDate,schedule.endDate);
 const canonical=new URL(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`,site.domain).href;
-const pageTitle = `Jadwal Pelatihan ${schedule.program} ${year} - ${dateLabel}`;
-const pageDescription = `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}. Informasi jadwal, durasi, dan pendaftaran pelatihan dari ${site.name}.`;
+const pageTitle = schedule.title;
+const effectiveDescription = scheduleDescription(schedule);
 const trainingHeroSlug = schedule.programSlug === 'calon-ahli-k3-listrik'
   ? 'ahli-k3-listrik'
   : schedule.programSlug === 'petugas-k3-penyelamat-ruang-terbatas--rescuer-'
@@ -38,17 +38,17 @@ const trainingHeroSlug = schedule.programSlug === 'calon-ahli-k3-listrik'
   : schedule.programSlug;
 const scheduleHeroImage = `/images/hero/hero-pelatihan-${trainingHeroSlug}.webp`;
 const scheduleHeroImageUrl = new URL(scheduleHeroImage, site.domain).href;
-const scheduleHeroImageAlt = schedule.imageAlt ?? `Pelaksanaan pelatihan ${schedule.program} pada ${dateLabel} di ${site.trainingVenue.name}.`;
+const scheduleHeroImageAlt = `Pelaksanaan pelatihan ${schedule.program} pada ${dateLabel} di ${site.trainingVenue.name}.`;
 const trainingEntries = await getCollection('trainings');
 const trainingEntry = trainingEntries.find((entry) => entry.data.id === schedule.trainingId);
 const courseUrl = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain).href;
 const courseId = `${courseUrl}#course`;
-const instanceId = `${canonical}#course-instance`;
+const instanceId = courseInstanceId(courseUrl, schedule.startDate);
 const courseNode = {
   '@type': 'Course',
   '@id': courseId,
   name: trainingEntry?.data.title ?? schedule.program,
-  description: trainingEntry?.data.description ?? trainingEntry?.data.excerpt ?? pageDescription,
+  description: trainingEntry?.data.definition ?? effectiveDescription,
   url: courseUrl,
   inLanguage: 'id-ID',
   provider: { '@id': new URL('/#organization', site.domain).href },
@@ -57,7 +57,7 @@ const courseNode = {
 const instanceNode = {
   '@type': 'CourseInstance',
   '@id': instanceId,
-  name: `Jadwal Pelatihan ${schedule.program} — ${dateLabel}`,
+  name: pageTitle,
   url: canonical,
   startDate: schedule.startDate,
   endDate: schedule.endDate,
@@ -66,9 +66,9 @@ const instanceNode = {
   location: trainingVenuePlace(),
 };
 const eventNode = createTrainingEvent({
-  id: `${canonical}#event`,
-  name: `Jadwal Pelatihan ${schedule.program} — ${dateLabel}`,
-  description: `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}.`,
+  id: courseEventId(courseUrl, schedule.startDate),
+  name: pageTitle,
+  description: effectiveDescription,
   url: canonical,
   startDate: schedule.startDate,
   endDate: schedule.endDate,
@@ -78,7 +78,7 @@ const eventNode = createTrainingEvent({
 const structuredData = createPageGraph({
   url: canonical,
   title: pageTitle,
-  description: pageDescription,
+  description: effectiveDescription,
   primaryImage: scheduleHeroImageUrl,
   breadcrumbs: [
     { name: 'Beranda', item: new URL('/', site.domain).href },
@@ -104,12 +104,12 @@ if (schedule.participantRequirements.length > 0) {
 const message=`Halo Adyuta, saya ingin bertanya tentang jadwal ${schedule.program} tanggal ${dateLabel}.`;
 const trainingHref = new URL(`/pelatihan/${schedule.trainingSlug}/`, site.domain).href;
 ---
-<SiteLayout title={pageTitle} description={pageDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} socialImage={scheduleHeroImageUrl} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
+<SiteLayout title={pageTitle} description={effectiveDescription} canonical={canonical} active="jadwal" jsonLd={structuredData} socialImage={scheduleHeroImageUrl} seoData={schedule} breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(`${year}-${month}`), item: new URL(`/jadwal/${year}/${month}/`, site.domain).href }, { name: day, item: new URL(`/jadwal/${year}/${month}/${day}/`, site.domain).href }, { name: schedule.program, item: canonical }]}>
 <section class:list={["catalog-hero", "catalog-detail-hero", scheduleHeroImage && "catalog-detail-hero--image"]}>
 {scheduleHeroImage && <img class="catalog-detail-hero-image" src={scheduleHeroImage} alt={scheduleHeroImageAlt} width="1536" height="900" fetchpriority="high" />}
 <div class="catalog-container">
 <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span><a href={`/jadwal/${year}/${month}/`}>{formatMonth(`${year}-${month}`)}</a><span>/</span><a href={`/jadwal/${year}/${month}/${day}/`}>{day}</a><span>/</span>{schedule.program}</p>
-<p class="catalog-overline">{schedule.sourceLabel}{schedule.field?` / ${schedule.field}`:''}</p><h1>{`Jadwal Pelatihan ${schedule.program} - ${dateLabel}`}</h1>
+<p class="catalog-overline">{schedule.sourceLabel}{schedule.field?` / ${schedule.field}`:''}</p><h1>{pageTitle}</h1>
 <p class="catalog-lead">{`Jadwal Pelatihan ${schedule.program} Tanggal ${dateLabel} ${site.name}`}</p>
 <div class="catalog-hero-stats"><span><strong>{status}</strong> status jadwal</span>{schedule.duration&&<span><strong>{schedule.duration}</strong> hari pelatihan</span>}{schedule.jp&&<span><strong>{schedule.jp}</strong> JP</span>}</div>
 <a class="catalog-button" href={whatsappLink(message)} target="_blank" rel="noopener noreferrer">Tanyakan jadwal ini <span aria-hidden="true">↗</span></a>

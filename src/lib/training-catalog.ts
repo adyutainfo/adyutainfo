@@ -1,7 +1,9 @@
 import { getCollection } from 'astro:content';
+import { site } from '../config/site';
 
 export interface TrainingSchedule {
   id: string;
+  title: string;
   trainingId: number;
   trainingSlug: string;
   slug: string;
@@ -27,6 +29,9 @@ export interface TrainingSchedule {
   updatedDate: string;
   robots: string | undefined;
   canonicalURL: string | undefined;
+  metaDescription: string | undefined;
+  ogImage: string | undefined;
+  twitterImage: string | undefined;
 }
 
 export interface TrainingProgram {
@@ -68,6 +73,7 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
     const sourceLabel = data.source === 'paa' ? 'Pesawat Angkat dan Angkut (PAA)' : 'Pelatihan K3';
     return {
       id: String(data.id),
+      title: data.title,
       trainingId: data.trainingId,
       trainingSlug: training.id,
       slug: data.scheduleSlug,
@@ -93,6 +99,9 @@ export async function loadScheduleData(): Promise<TrainingSchedule[]> {
       updatedDate: data.updatedDate,
       robots: data.robots,
       canonicalURL: data.canonicalURL,
+      metaDescription: data.metaDescription,
+      ogImage: data.ogImage,
+      twitterImage: data.twitterImage,
     } satisfies TrainingSchedule;
   }).filter((item): item is TrainingSchedule => item !== null);
   if (missingRelations.length) throw new Error(`Jadwal memiliki relasi pelatihan yang tidak ditemukan: ${missingRelations.join(', ')}`);
@@ -126,6 +135,11 @@ export async function loadTrainingCatalog(): Promise<TrainingProgram[]> {
 export function formatScheduleDate(start: string, end: string): string {
   if (!start || !end) return '';
   return start === end ? displayDate(start) : `${displayDate(start)} – ${displayDate(end)}`;
+}
+
+export function scheduleDescription(schedule: Pick<TrainingSchedule, 'program' | 'startDate' | 'endDate' | 'metaDescription'>): string {
+  const dateLabel = formatScheduleDate(schedule.startDate, schedule.endDate);
+  return schedule.metaDescription ?? `Jadwal Pelatihan ${schedule.program} tanggal ${dateLabel} di ${site.trainingVenue.name}. Informasi jadwal, durasi, dan pendaftaran pelatihan dari ${site.name}.`;
 }
 
 export function formatMonth(value: string): string {
