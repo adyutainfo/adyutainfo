@@ -5,7 +5,7 @@ import { loadScheduleData, loadTrainingCatalog, slugify } from '../lib/training-
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.toString().replace(/\/$/, '') ?? 'https://adyuta.info';
   const urls = new Map<string, string | undefined>();
-  const isIndexable = (data: { draft?: boolean; robots?: string }) => !data.draft && !/(?:^|,)\\s*(?:noindex|none)\\b/i.test(data.robots ?? '');
+  const isIndexable = (data: { draft?: boolean; robots?: string }) => !data.draft && !/(?:^|,)\s*(?:noindex|none)\b/i.test(data.robots ?? '');
   const add = (path: string, lastmod?: string) => urls.set(`${origin}${path}`, lastmod);
 
   const [programs, schedules, trainingEntries, articles, services, pages] = await Promise.all([
