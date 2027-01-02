@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas A"
 pubDate: "2026-12-14T13:30:11Z"
-updatedDate: "2026-12-14T13:30:12Z"
+updatedDate: "2027-01-01T02:00:04Z"
 
 
 
