@@ -1,27 +1,245 @@
 ---
 import SiteLayout from '../../../../layouts/SiteLayout.astro';
 import ScheduleCard from '../../../../components/shared/ScheduleCard.astro';
-import { loadScheduleData, formatMonth } from '../../../../lib/training-catalog';
-import { site } from '../../../../config/site';
+import { loadScheduleData, formatMonth, formatScheduleDate } from '../../../../lib/training-catalog';
+import { createPageGraph, createFaqNode } from '../../../../lib/structured-data';
+import { site, whatsappLink } from '../../../../config/site';
+
 export async function getStaticPaths() {
-  const schedules = await loadScheduleData();
-  const keys = [...new Set(schedules.map((s) => s.startDate.slice(0, 7)))];
+  const allSchedules = await loadScheduleData();
+  const keys = [...new Set(allSchedules.map((schedule) => schedule.startDate.slice(0, 7)))];
   return keys.map((key) => {
     const [year, month] = key.split('-');
-    return { params: { year, month }, props: { year, month, schedules: schedules.filter((s) => s.startDate.startsWith(key)) } };
+    return {
+      params: { year, month },
+      props: {
+        year,
+        month,
+        schedules: allSchedules.filter((schedule) => schedule.startDate.startsWith(key)),
+      },
+    };
   });
 }
+
 const { year, month, schedules } = Astro.props;
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
 const monthKey = `${year}-${month}`;
+const monthName = formatMonth(monthKey);
 const canonical = new URL(`/jadwal/${year}/${month}/`, site.domain).href;
+const title = `Jadwal Pelatihan K3 ${monthName}`;
+const fields = [...new Set(schedules.map((schedule) => schedule.field).filter(Boolean))]
+  .sort((a, b) => a.localeCompare(b, 'id'));
+const programs = [...new Set(schedules.map((schedule) => schedule.program))];
+const trainingCount = schedules.filter((schedule) => schedule.source === 'training').length;
+const paaCount = schedules.filter((schedule) => schedule.source === 'paa').length;
+const dateGroups = [
+  { key: 'awal', title: 'Jadwal pelatihan pada awal bulan', description: 'Periksa program yang memulai pelaksanaan pada tanggal 1–10. Setiap kartu memuat rentang tanggal, durasi, bidang, dan tautan menuju informasi lengkap.', schedules: schedules.filter((schedule) => Number(schedule.startDate.slice(8, 10)) <= 10) },
+  { key: 'tengah', title: 'Jadwal pelatihan pada pertengahan bulan', description: 'Kelompok ini berisi program yang dimulai pada tanggal 11–20. Perhatikan tanggal mulai dan akhir agar dapat menyesuaikannya dengan agenda pekerjaan.', schedules: schedules.filter((schedule) => Number(schedule.startDate.slice(8, 10)) >= 11 && Number(schedule.startDate.slice(8, 10)) <= 20) },
+  { key: 'akhir', title: 'Jadwal pelatihan pada akhir bulan', description: 'Berikut program yang memulai pelaksanaan pada tanggal 21 hingga akhir bulan. Buka detail masing-masing jadwal untuk membaca persyaratan dan informasi pendaftaran.', schedules: schedules.filter((schedule) => Number(schedule.startDate.slice(8, 10)) >= 21) },
+].filter((group) => group.schedules.length > 0);
+const faq = [
+  {
+    question: `Pelatihan K3 apa saja yang tersedia pada ${monthName}?`,
+    answer: `Terdapat ${schedules.length} jadwal pelaksanaan pada ${monthName}, mencakup ${programs.length} nama program. Daftar lengkap beserta tanggal dan bidangnya ditampilkan pada halaman ini. Buka kartu program untuk melihat informasi setiap jadwal.`,
+  },
+  {
+    question: 'Bagaimana cara mengetahui persyaratan setiap pelatihan?',
+    answer: 'Pilih kartu jadwal yang sesuai, kemudian buka halaman detailnya. Informasi persyaratan peserta, durasi, tanggal pelaksanaan, dan keterangan program dapat diperiksa pada halaman detail tersebut.',
+  },
+  {
+    question: 'Apakah tanggal pada kalender ini merupakan tanggal mulai pelatihan?',
+    answer: 'Pengelompokan bulan dan periode pada halaman ini didasarkan pada tanggal mulai yang tercatat untuk setiap jadwal. Rentang tanggal pelaksanaan ditampilkan pada masing-masing kartu.',
+  },
+  {
+    question: 'Bagaimana cara memastikan ketersediaan kelas sebelum mendaftar?',
+    answer: 'Hubungi tim PT. Adyuta Buana Mandiri melalui kanal konsultasi yang tersedia untuk mengonfirmasi ketersediaan kelas, kuota, persyaratan, dan proses pendaftaran sebelum melakukan pemesanan.',
+  },
+  {
+    question: 'Apakah perusahaan dapat menanyakan kebutuhan pelatihan untuk beberapa peserta?',
+    answer: 'Perusahaan dapat menghubungi tim Adyuta untuk membicarakan kebutuhan kompetensi dan rencana pelatihan bagi peserta. Rincian program dan pelaksanaannya perlu dikonfirmasi sesuai kebutuhan perusahaan.',
+  },
+];
+const jsonLd = createPageGraph({
+  url: canonical,
+  title,
+  description: `Kalender ${schedules.length} jadwal pelatihan K3 dan Pesawat Angkat dan Angkut pada ${monthName}. Temukan program, tanggal pelaksanaan, durasi, dan informasi pendaftaran dari PT. Adyuta Buana Mandiri.`,
+  pageType: 'CollectionPage',
+  breadcrumbs: [
+    { name: 'Beranda', item: new URL('/', site.domain).href },
+    { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href },
+    { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href },
+    { name: monthName, item: canonical },
+  ],
+});
+const itemList = {
+  '@type': 'ItemList',
+  '@id': `${canonical}#jadwal-pelatihan`,
+  name: `Daftar jadwal pelatihan ${monthName}`,
+  description: `Daftar ${schedules.length} jadwal pelatihan yang dimulai pada ${monthName}.`,
+  numberOfItems: schedules.length,
+  itemListOrder: 'https://schema.org/ItemListOrderAscending',
+  itemListElement: schedules.map((schedule, index) => {
+    const detailUrl = new URL(`/jadwal/${schedule.startDate.slice(0, 4)}/${schedule.startDate.slice(5, 7)}/${schedule.startDate.slice(8, 10)}/${schedule.slug}/`, site.domain).href;
+    return {
+      '@type': 'ListItem',
+      position: index + 1,
+      name: schedule.program,
+      url: detailUrl,
+      item: { '@type': 'Event', name: schedule.program, startDate: schedule.startDate, endDate: schedule.endDate, url: detailUrl },
+    };
+  }),
+};
+jsonLd['@graph'].push(itemList, createFaqNode(faq, canonical));
+const description = `Lihat ${schedules.length} jadwal pelatihan K3 pada ${monthName}. Bandingkan program, bidang, tanggal pelaksanaan, durasi, dan akses informasi pendaftaran.`;
+const whatsappMessage = `Halo PT. Adyuta Buana Mandiri, saya ingin bertanya mengenai jadwal pelatihan K3 bulan ${monthName}.`;
 ---
-<SiteLayout title={`Jadwal Pelatihan K3 ${formatMonth(monthKey)}`} description={`Arsip jadwal pelatihan K3 Adyuta bulan ${formatMonth(monthKey)}, mencakup program dan informasi pelaksanaan.`} canonical={canonical} active="jadwal" breadcrumbItems={[{ name: 'Beranda', item: new URL('/', site.domain).href }, { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href }, { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href }, { name: formatMonth(monthKey), item: canonical }]}>
-<section class="catalog-hero"><div class="catalog-container">
-<p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span>{formatMonth(monthKey)}</p>
-<p class="catalog-overline">ARSIP BULANAN</p><h1>Jadwal pelatihan K3 {formatMonth(monthKey)}.</h1>
-<p class="catalog-lead">Seluruh jadwal pelatihan yang dimulai pada bulan ini.</p>
-<div class="catalog-hero-stats"><span><strong>{schedules.length}</strong> jadwal tersedia</span></div>
-</div></section>
-<section class="catalog-section"><div class="catalog-container"><div class="schedule-list">{schedules.map((schedule) => <ScheduleCard schedule={schedule} today={today} />)}</div></div></section>
+
+<SiteLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  active="jadwal"
+  jsonLd={jsonLd}
+  breadcrumbItems={[
+    { name: 'Beranda', item: new URL('/', site.domain).href },
+    { name: 'Jadwal', item: new URL('/jadwal/', site.domain).href },
+    { name: year, item: new URL(`/jadwal/${year}/`, site.domain).href },
+    { name: monthName, item: canonical },
+  ]}
+>
+  <section class="catalog-hero">
+    <div class="catalog-container">
+      <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span>{monthName}</p>
+      <p class="catalog-overline">KALENDER PELATIHAN / {year}</p>
+      <h1>Jadwal Pelatihan K3 {monthName}.</h1>
+      <p class="catalog-lead">
+        Kalender pelatihan K3 {monthName} memuat {schedules.length} jadwal pelaksanaan dari {programs.length} program.
+        Halaman ini membantu calon peserta dan perusahaan membandingkan pilihan program, bidang kompetensi, serta periode pelaksanaan
+        sebelum membuka informasi persyaratan dan pendaftaran pada setiap jadwal.
+      </p>
+      <p>
+        Jadwal yang ditampilkan mencakup {trainingCount} jadwal pelatihan K3{paaCount ? ` serta ${paaCount} jadwal terkait Pesawat Angkat dan Angkut (PAA)` : ''}.
+        Gunakan daftar berdasarkan periode di bawah untuk menemukan tanggal mulai yang sesuai dengan rencana Anda.
+        Tanggal dan ketersediaan kelas dapat berubah, sehingga konfirmasi kepada tim Adyuta tetap diperlukan sebelum mendaftar.
+      </p>
+      <div class="catalog-hero-stats">
+        <span><strong>{schedules.length}</strong> jadwal tersedia</span>
+        <span><strong>{programs.length}</strong> program</span>
+        <span><strong>{fields.length}</strong> bidang kompetensi</span>
+      </div>
+      <a class="catalog-button" href={whatsappLink(whatsappMessage)} target="_blank" rel="noopener noreferrer">Tanyakan ketersediaan kelas <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">CAKUPAN PROGRAM</p><h2>Pilihan bidang pelatihan pada {monthName}</h2></div>
+        <p>Jadwal bulan ini dikelompokkan berdasarkan bidang yang tercantum pada data program. Buka detail program untuk memahami ruang lingkup kompetensi dan ketentuan pesertanya.</p>
+      </div>
+      <div class="catalog-grid">
+        {fields.map((field) => {
+          const fieldSchedules = schedules.filter((schedule) => schedule.field === field);
+          const fieldPrograms = [...new Set(fieldSchedules.map((schedule) => schedule.program))];
+          return (
+            <article class="catalog-card">
+              <p class="catalog-overline">{fieldSchedules.length} jadwal</p>
+              <h3>{field}</h3>
+              <p>{fieldPrograms.length} program tercantum pada bidang ini. Periksa tanggal dan detail setiap program pada daftar jadwal di bawah.</p>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">KALENDER PELAKSANAAN</p><h2>Jadwal pelatihan berdasarkan periode</h2></div>
+        <p>Seluruh {schedules.length} jadwal tetap ditampilkan. Pengelompokan berikut hanya membantu membaca kalender berdasarkan tanggal mulai, bukan mengubah urutan atau ketersediaan program.</p>
+      </div>
+      {dateGroups.map((group) => (
+        <section class="catalog-subsection" aria-labelledby={`periode-${group.key}`}>
+          <div class="catalog-section-heading">
+            <div><h2 id={`periode-${group.key}`}>{group.title}</h2></div>
+            <p>{group.description}</p>
+          </div>
+          <div class="schedule-list">
+            {group.schedules.map((schedule) => <ScheduleCard schedule={schedule} today={today} />)}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">PANDUAN PESERTA</p><h2>Hal yang perlu diperhatikan sebelum memilih jadwal</h2></div>
+        <p>Memilih tanggal saja belum cukup. Pastikan program yang dipilih sesuai dengan tugas pekerjaan, kebutuhan kompetensi, dan ketentuan peserta.</p>
+      </div>
+      <div class="catalog-grid">
+        <article class="catalog-card">
+          <h3>Pastikan kesesuaian program</h3>
+          <p>Periksa nama program dan bidangnya. Pastikan pelatihan yang dipilih relevan dengan pekerjaan atau kompetensi yang dibutuhkan.</p>
+        </article>
+        <article class="catalog-card">
+          <h3>Periksa tanggal dan durasi</h3>
+          <p>Bandingkan tanggal mulai, rentang pelaksanaan, dan durasi pada kartu jadwal. Sesuaikan dengan agenda kerja maupun ketersediaan peserta.</p>
+        </article>
+        <article class="catalog-card">
+          <h3>Baca persyaratan peserta</h3>
+          <p>Setiap program dapat memiliki persyaratan berbeda. Buka halaman detail jadwal untuk memeriksa dokumen dan ketentuan sebelum mendaftar.</p>
+        </article>
+        <article class="catalog-card">
+          <h3>Konfirmasikan ketersediaan</h3>
+          <p>Hubungi tim Adyuta untuk memastikan kuota, informasi pelaksanaan terbaru, dan tahapan pendaftaran sebelum mengambil keputusan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">LANGKAH PENDAFTARAN</p><h2>Cara menggunakan kalender jadwal pelatihan</h2></div>
+        <p>Ikuti langkah berikut untuk menemukan informasi program dan melanjutkan konsultasi pendaftaran.</p>
+      </div>
+      <ol class="catalog-steps">
+        <li><strong>Pilih bidang atau program.</strong> Tentukan pelatihan berdasarkan kebutuhan pekerjaan dan kompetensi yang ingin dipenuhi.</li>
+        <li><strong>Bandingkan tanggal pelaksanaan.</strong> Periksa rentang tanggal dan durasi pada kartu jadwal yang tersedia.</li>
+        <li><strong>Buka detail jadwal.</strong> Pelajari persyaratan peserta, informasi program, dan keterangan pelaksanaan pada halaman detail.</li>
+        <li><strong>Konfirmasi kepada Adyuta.</strong> Tanyakan ketersediaan kelas, kuota, dan proses pendaftaran melalui kanal kontak resmi.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">PERTANYAAN UMUM</p><h2>FAQ jadwal pelatihan {monthName}</h2></div>
+        <p>Jawaban ringkas untuk membantu memahami kalender dan informasi pendaftaran.</p>
+      </div>
+      <div class="catalog-faq">
+        {faq.map((item) => (
+          <details class="catalog-faq-item">
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="catalog-container">
+      <div class="catalog-section-heading">
+        <div><p class="catalog-overline">KONSULTASI & PENDAFTARAN</p><h2>Butuh bantuan memilih jadwal?</h2></div>
+        <p>Tim PT. Adyuta Buana Mandiri dapat membantu menjelaskan pilihan program, persyaratan, dan informasi pelaksanaan berdasarkan kebutuhan Anda.</p>
+      </div>
+      <a class="catalog-button" href={whatsappLink(whatsappMessage)} target="_blank" rel="noopener noreferrer">Konsultasikan jadwal melalui WhatsApp <span aria-hidden="true">↗</span></a>
+      <p class="schedule-data-note">Informasi jadwal bersumber dari kalender pelatihan Adyuta dan dapat berubah. Konfirmasikan ketersediaan kelas, kuota, persyaratan, dan detail pendaftaran kepada tim kami.</p>
+    </div>
+  </section>
 </SiteLayout>
