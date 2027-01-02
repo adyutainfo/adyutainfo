@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator PTP II"
 pubDate: "2026-12-14T14:14:01Z"
-updatedDate: "2026-12-14T14:14:02Z"
+updatedDate: "2026-12-31T04:00:05Z"
 
 
 
