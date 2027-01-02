@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-01-01T00:08:25Z"
-updatedDate: "2026-01-01T00:08:26Z"
+updatedDate: "2026-12-31T00:00:11Z"
 imageAlt: "Pengawas perancah memeriksa gambar kerja, kestabilan struktur, dan perlindungan pekerja."
 howTo:
   name: "Cara mengikuti supervisi perancah"
