@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-01-01T00:08:29Z"
-updatedDate: "2026-01-01T00:08:30Z"
+updatedDate: "2026-12-31T00:00:13Z"
 imageAlt: "Teknisi K3 Ruang Terbatas memeriksa izin masuk, isolasi energi, ventilasi, dan kondisi kerja."
 howTo:
   name: "Cara mengikuti teknisi k3 ruang terbatas cse"
