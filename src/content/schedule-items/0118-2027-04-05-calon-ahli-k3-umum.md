@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-12-14T13:30:13Z"
-updatedDate: "2026-12-14T13:30:14Z"
+updatedDate: "2026-12-29T03:00:01Z"
 
 
 
