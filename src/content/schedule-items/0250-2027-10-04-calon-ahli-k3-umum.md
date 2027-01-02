@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Calon Ahli K3 Umum"
 pubDate: "2026-01-01T00:06:37Z"
-updatedDate: "2026-01-01T00:06:38Z"
+updatedDate: "2026-12-29T00:00:01Z"
 imageAlt: "Pelatihan Calon Ahli K3 Umum membahas pengawasan norma K3, identifikasi bahaya, penilaian risiko, dan SMK3."
 howTo:
   name: "Cara mengikuti Calon Ahli K3 Umum"
