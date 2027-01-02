@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas I"
 pubDate: "2026-01-01T00:06:01Z"
-updatedDate: "2026-01-01T00:06:02Z"
+updatedDate: "2026-12-29T08:00:01Z"
 imageAlt: "Peserta pelatihan Operator Boiler Kelas I mempelajari pengoperasian ketel uap dan perlengkapan keselamatannya."
 howTo:
   name: "Cara mengikuti Operator Boiler Kelas I ini memuat pembinaan personel untuk memahami pengoperasian ketel uap sesuai kualifikasi kelas I, termasuk pengendalian tekanan, kualitas air umpan, pembakaran, perlengkapan keselamatan, pemeriksaan, dan respons gangguan. pada jadwal Adyuta"
