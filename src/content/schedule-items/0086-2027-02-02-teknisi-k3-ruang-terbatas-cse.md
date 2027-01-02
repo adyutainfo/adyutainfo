@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi K3 Ruang Terbatas (CSE)"
 pubDate: "2026-12-14T11:42:05Z"
-updatedDate: "2026-12-14T11:43:05Z"
+updatedDate: "2027-01-01T00:10:13Z"
 
 
 
