@@ -51,7 +51,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-12-14T12:00:18Z"
-updatedDate: "2026-12-14T12:00:19Z"
+updatedDate: "2027-01-02T00:00:20Z"
 
 
 
