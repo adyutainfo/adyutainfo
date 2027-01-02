@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-01-01T00:06:11Z"
-updatedDate: "2026-01-01T00:06:12Z"
+updatedDate: "2026-12-30T08:00:04Z"
 imageAlt: "Pelatihan Teknisi Perancah membahas pemasangan, pemeriksaan, perubahan, dan pembongkaran struktur scaffolding secara aman."
 howTo:
   name: "Cara mengikuti Teknisi Perancah pada jadwal Adyuta"
