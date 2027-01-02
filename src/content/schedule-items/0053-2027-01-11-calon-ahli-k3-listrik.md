@@ -55,7 +55,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"
 pubDate: "2026-12-14T11:16:43Z"
-updatedDate: "2026-12-14T11:16:44Z"
+updatedDate: "2027-01-02T00:00:02Z"
 
 
 
