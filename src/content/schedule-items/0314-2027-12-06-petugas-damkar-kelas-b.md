@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas B"
 pubDate: "2026-01-01T00:08:45Z"
-updatedDate: "2026-01-01T00:08:46Z"
+updatedDate: "2026-12-31T00:00:21Z"
 imageAlt: "Peserta Petugas Damkar Kelas B membahas inspeksi bahaya, perencanaan proteksi, dan koordinasi Unit Penanggulangan Kebakaran."
 howTo:
   name: "Cara mengikuti Petugas Damkar Kelas B"
