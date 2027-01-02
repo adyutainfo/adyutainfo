@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-12-14T14:29:01Z"
-updatedDate: "2026-12-14T14:29:02Z"
+updatedDate: "2026-12-30T05:00:04Z"
 
 
 
