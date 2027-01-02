@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas I"
 pubDate: "2026-01-01T00:06:45Z"
-updatedDate: "2026-01-01T00:06:46Z"
+updatedDate: "2026-12-29T00:00:05Z"
 imageAlt: "Pelatihan Operator Boiler Kelas I membahas pengoperasian ketel uap berkapasitas besar, pengendalian tekanan, dan sistem keselamatan."
 howTo:
   name: "Cara mengikuti pelatihan Operator Boiler Kelas I"
