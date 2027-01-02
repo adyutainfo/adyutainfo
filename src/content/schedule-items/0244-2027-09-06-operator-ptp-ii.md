@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator PTP II"
 pubDate: "2026-01-01T00:06:25Z"
-updatedDate: "2026-01-01T00:06:26Z"
+updatedDate: "2026-12-31T08:00:05Z"
 imageAlt: "Pelatihan Operator PTP II membahas kategori pesawat tenaga dan produksi, pengamanan mesin, dan pemeriksaan praoperasi."
 howTo:
   name: "Cara mengikuti Operator PTP II"
