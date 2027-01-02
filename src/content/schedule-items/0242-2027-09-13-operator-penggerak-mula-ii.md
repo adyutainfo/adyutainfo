@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas II"
 pubDate: "2026-01-01T00:06:21Z"
-updatedDate: "2026-01-01T00:06:22Z"
+updatedDate: "2026-12-31T08:00:03Z"
 imageAlt: "Peserta pelatihan Operator Penggerak Mula II mempelajari pemeriksaan dan pengoperasian motor bakar atau turbin."
 howTo:
   name: "Cara mengikuti Operator Penggerak Mula II"
