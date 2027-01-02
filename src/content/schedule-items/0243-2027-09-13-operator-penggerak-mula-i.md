@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas I"
 pubDate: "2026-01-01T00:06:23Z"
-updatedDate: "2026-01-01T00:06:24Z"
+updatedDate: "2026-12-31T08:00:04Z"
 imageAlt: "Peserta pelatihan Operator Penggerak Mula I mempelajari pengoperasian penggerak mula berkapasitas besar dan pengendalian risikonya."
 howTo:
   name: "Cara mengikuti Operator Penggerak Mula I"
