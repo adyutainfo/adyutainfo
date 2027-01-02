@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-01-01T00:06:55Z"
-updatedDate: "2026-01-01T00:06:56Z"
+updatedDate: "2026-12-29T00:00:10Z"
 imageAlt: "Pelatihan Teknisi Perancah membahas pemilihan material, persiapan lokasi, pemasangan, pemeriksaan, dan pembongkaran scaffolding."
 howTo:
   name: "Cara mengikuti pelatihan Teknisi Perancah"
