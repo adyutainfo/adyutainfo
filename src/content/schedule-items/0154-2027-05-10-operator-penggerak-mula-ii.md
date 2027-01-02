@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Penggerak Mula Kelas II"
 pubDate: "2026-12-14T14:12:01Z"
-updatedDate: "2026-12-14T14:12:02Z"
+updatedDate: "2026-12-31T04:00:03Z"
 
 
 
