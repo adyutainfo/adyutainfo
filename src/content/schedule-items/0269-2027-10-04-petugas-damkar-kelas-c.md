@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Petugas Damkar Kelas C"
 pubDate: "2026-01-01T00:07:15Z"
-updatedDate: "2026-01-01T00:07:16Z"
+updatedDate: "2026-12-29T00:00:20Z"
 imageAlt: "Peserta Petugas Damkar Kelas C mempraktikkan kerja regu, evakuasi, pertolongan pertama, dan sistem proteksi kebakaran."
 howTo:
   name: "Cara mengikuti Petugas Damkar Kelas C"
