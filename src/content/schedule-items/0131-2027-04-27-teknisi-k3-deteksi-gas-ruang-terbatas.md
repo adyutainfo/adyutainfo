@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas"
 pubDate: "2026-12-14T13:31:09Z"
-updatedDate: "2026-12-14T13:32:09Z"
+updatedDate: "2026-12-31T03:00:02Z"
 
 
 
