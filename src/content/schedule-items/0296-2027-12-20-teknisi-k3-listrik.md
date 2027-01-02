@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-01-01T00:08:09Z"
-updatedDate: "2026-01-01T00:08:10Z"
+updatedDate: "2026-12-31T00:00:03Z"
 imageAlt: "Peserta Teknisi K3 Listrik mempelajari pemeriksaan instalasi dan prosedur kerja kelistrikan yang aman."
 howTo:
   name: "Cara mengikuti Teknisi K3 Listrik"
