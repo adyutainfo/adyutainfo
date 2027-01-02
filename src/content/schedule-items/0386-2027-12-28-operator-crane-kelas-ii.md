@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Crane Kelas II"
 pubDate: "2026-01-01T00:11:09Z"
-updatedDate: "2026-01-01T00:11:10Z"
+updatedDate: "2026-12-31T00:00:27Z"
 imageAlt: "Peserta Operator Crane Kelas II mempelajari load chart, radius kerja, konfigurasi crane, penumpu, dan pemeriksaan unit."
 howTo:
   name: "Panduan mengikuti pembinaan 0386"
