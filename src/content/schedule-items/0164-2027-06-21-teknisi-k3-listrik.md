@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi K3 Listrik"
 pubDate: "2026-12-14T14:22:01Z"
-updatedDate: "2026-12-14T14:22:02Z"
+updatedDate: "2026-12-29T05:00:03Z"
 
 
 
