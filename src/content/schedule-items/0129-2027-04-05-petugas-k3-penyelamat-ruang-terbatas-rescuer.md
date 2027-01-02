@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
 pubDate: "2026-12-14T13:31:07Z"
-updatedDate: "2026-12-14T13:32:07Z"
+updatedDate: "2026-12-30T03:00:06Z"
 
 
 
