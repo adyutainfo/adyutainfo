@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Forklift Kelas II"
 pubDate: "2026-01-01T00:09:13Z"
-updatedDate: "2026-01-01T00:09:14Z"
+updatedDate: "2027-01-01T02:00:05Z"
 imageAlt: "Peserta Operator Forklift Kelas II mempelajari pemeriksaan unit, kapasitas angkat, kestabilan muatan, dan jalur operasi aman."
 howTo:
   name: "Cara mengikuti Operator Forklift Kelas II"
