@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Supervisi Perancah"
 pubDate: "2026-01-01T00:06:13Z"
-updatedDate: "2026-01-01T00:06:14Z"
+updatedDate: "2026-12-30T08:00:05Z"
 imageAlt: "Pelatihan Supervisi Perancah membahas pemeriksaan gambar kerja, stabilitas scaffolding, inspeksi, dan pengawasan pekerjaan."
 howTo:
   name: "Cara mengikuti Supervisi Perancah pada jadwal Adyuta"
