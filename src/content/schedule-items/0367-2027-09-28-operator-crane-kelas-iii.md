@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Crane Kelas III"
 pubDate: "2026-01-01T00:10:31Z"
-updatedDate: "2026-01-01T00:10:32Z"
+updatedDate: "2027-01-02T08:00:04Z"
 imageAlt: "Peserta Operator Crane Kelas III mempelajari pemeriksaan harian, kapasitas unit, perangkat pengaman, dan komunikasi dengan rigger."
 howTo:
   name: "Panduan mengikuti pembinaan Operator Crane Kelas III"
