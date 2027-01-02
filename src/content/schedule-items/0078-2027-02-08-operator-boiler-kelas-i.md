@@ -53,7 +53,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Boiler Kelas I"
 pubDate: "2026-12-14T13:00:12Z"
-updatedDate: "2026-12-14T13:00:13Z"
+updatedDate: "2027-01-01T00:10:05Z"
 
 
 
