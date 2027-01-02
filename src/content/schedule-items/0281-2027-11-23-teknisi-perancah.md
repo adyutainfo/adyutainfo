@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Teknisi Perancah"
 pubDate: "2026-01-01T00:07:39Z"
-updatedDate: "2026-01-01T00:07:40Z"
+updatedDate: "2026-12-30T00:00:10Z"
 imageAlt: "Peserta Teknisi Perancah mempelajari materi, pengendalian risiko, dan praktik keselamatan sesuai program pelatihan."
 howTo:
   name: "Cara mengikuti Teknisi Perancah"
