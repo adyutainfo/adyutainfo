@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Juru Ikat (Rigger)"
 pubDate: "2026-01-01T00:09:53Z"
-updatedDate: "2026-01-01T00:09:54Z"
+updatedDate: "2027-01-02T05:00:02Z"
 imageAlt: "Peserta Juru Ikat Rigger mempraktikkan pemeriksaan sling, penentuan titik angkat, dan koordinasi pengangkatan."
 howTo:
   name: "Panduan mengikuti pembinaan Juru Ikat (Rigger)"
