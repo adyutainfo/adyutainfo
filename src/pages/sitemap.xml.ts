@@ -58,9 +58,24 @@ export const GET: APIRoute = async ({ site }) => {
     days.add(`${year}/${month}/${day}`);
     addCanonical(`/jadwal/${year}/${month}/${day}/${schedule.slug}/`, schedule.updatedDate ?? schedule.pubDate, schedule.canonicalURL);
   }
-  for (const year of years) add(`/jadwal/${year}/`);
-  for (const month of months) add(`/jadwal/${month}/`);
-  for (const day of days) add(`/jadwal/${day}/`);
+  const latestScheduleLastmod = (items: typeof schedules) => items.reduce<string | undefined>((latest, schedule) => {
+    const candidate = schedule.updatedDate ?? schedule.pubDate;
+    return candidate && (!latest || candidate > latest) ? candidate : latest;
+  }, undefined);
+  const indexableSchedules = schedules.filter(isIndexable);
+  for (const year of years) {
+    const yearSchedules = indexableSchedules.filter((schedule) => schedule.startDate.startsWith(`${year}-`));
+    add(`/jadwal/${year}/`, latestScheduleLastmod(yearSchedules));
+  }
+  for (const month of months) {
+    const monthKey = month.replace('/', '-');
+    const monthSchedules = indexableSchedules.filter((schedule) => schedule.startDate.startsWith(`${monthKey}-`));
+    add(`/jadwal/${month}/`, latestScheduleLastmod(monthSchedules));
+  }
+  for (const day of days) {
+    const daySchedules = indexableSchedules.filter((schedule) => schedule.startDate.startsWith(day.replaceAll('/', '-') ));
+    add(`/jadwal/${day}/`, latestScheduleLastmod(daySchedules));
+  }
 
   for (const article of articles) addCanonical(`/artikel/${article.id}/`, article.data.updatedDate ?? article.data.pubDate, article.data.canonicalURL);
   for (let page = 2; page <= Math.ceil(articles.length / 9); page++) add(`/artikel/halaman/${page}/`);
