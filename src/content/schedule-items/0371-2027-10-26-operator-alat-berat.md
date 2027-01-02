@@ -23,7 +23,7 @@ scheduleCta:
   whatsappLabel: "Tanyakan jadwal ini"
   trainingLabel: "Lihat program Pelatihan Operator Alat Berat"
 pubDate: "2026-01-01T00:10:39Z"
-updatedDate: "2026-01-01T00:10:40Z"
+updatedDate: "2026-12-29T00:00:24Z"
 imageAlt: "Peserta Operator Alat Berat memeriksa excavator dan unit kerja, attachment, blind spot, serta kondisi medan operasi."
 howTo:
   name: "Panduan mengikuti pembinaan Operator Alat Berat"
