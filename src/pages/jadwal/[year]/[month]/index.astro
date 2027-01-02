@@ -108,7 +108,8 @@ const whatsappMessage = `Halo PT. Adyuta Buana Mandiri, saya ingin bertanya meng
     { name: monthName, item: canonical },
   ]}
 >
-  <div class="page-composition page-composition-monthly-schedule">\n  <section class="catalog-hero">
+  <div class="page-composition page-composition-monthly-schedule">
+  <section class="catalog-hero">
     <div class="catalog-container">
       <p class="catalog-breadcrumb"><a href="/">Beranda</a><span>/</span><a href="/jadwal/">Jadwal</a><span>/</span><a href={`/jadwal/${year}/`}>{year}</a><span>/</span>{monthName}</p>
       <p class="catalog-overline">KALENDER PELATIHAN / {year}</p>
@@ -243,4 +244,25 @@ const whatsappMessage = `Halo PT. Adyuta Buana Mandiri, saya ingin bertanya meng
       <p class="schedule-data-note">Informasi jadwal bersumber dari kalender pelatihan Adyuta dan dapat berubah. Konfirmasikan ketersediaan kelas, kuota, persyaratan, dan detail pendaftaran kepada tim kami.</p>
     </div>
   </section>
-</div>\n  <style>\n    .page-composition-monthly-schedule .catalog-hero { padding-block: clamp(56px, 7vw, 88px); }\n    .page-composition-monthly-schedule .catalog-hero .catalog-container > p:not(.catalog-overline):not(.catalog-lead):not(.catalog-breadcrumb) { max-width: 760px; margin-top: 16px; color: #536174; font-size: 14px; line-height: 1.85; }\n    .page-composition-monthly-schedule .catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }\n    .page-composition-monthly-schedule .catalog-card { display: flex; flex-direction: column; min-height: 190px; padding: 24px; border: 1px solid #dfe5e9; border-radius: 12px; background: #fff; }\n    .page-composition-monthly-schedule .catalog-card h3 { margin: 8px 0 10px; color: #17263a; font: 700 20px/1.25 var(--font-display); }\n    .page-composition-monthly-schedule .catalog-card p:not(.catalog-overline) { margin: 0; color: #657285; font-size: 13px; line-height: 1.8; }\n    .page-composition-monthly-schedule .catalog-subsection { margin-top: 44px; }\n    .page-composition-monthly-schedule .catalog-subsection .catalog-section-heading { margin-bottom: 22px; }\n    .page-composition-monthly-schedule .catalog-subsection .catalog-section-heading h2 { font-size: clamp(23px, 2.7vw, 32px); }\n    .page-composition-monthly-schedule .catalog-steps { display: grid; gap: 16px; padding-left: 24px; color: #536174; line-height: 1.8; }\n    .page-composition-monthly-schedule .catalog-steps li { padding-left: 8px; }\n    .page-composition-monthly-schedule .catalog-steps strong { color: #17263a; }\n    .page-composition-monthly-schedule .catalog-faq { display: grid; gap: 10px; }\n    .page-composition-monthly-schedule .catalog-faq-item { padding: 18px 20px; border: 1px solid #dfe5e9; border-radius: 10px; background: #fff; }\n    .page-composition-monthly-schedule .catalog-faq-item summary { color: #17263a; font-weight: 700; cursor: pointer; }\n    .page-composition-monthly-schedule .catalog-faq-item p { margin: 12px 0 0; color: #657285; font-size: 13px; line-height: 1.8; }\n    .page-composition-monthly-schedule .schedule-data-note { max-width: 760px; margin-top: 28px; color: #657285; font-size: 12px; line-height: 1.8; }\n    @media (max-width: 760px) { .page-composition-monthly-schedule .catalog-grid { grid-template-columns: 1fr; } .page-composition-monthly-schedule .catalog-card { min-height: 0; } }\n  </style>\n</SiteLayout>
+</div>
+  <style>
+    .page-composition-monthly-schedule .catalog-hero { padding-block: clamp(56px, 7vw, 88px); }
+    .page-composition-monthly-schedule .catalog-hero .catalog-container > p:not(.catalog-overline):not(.catalog-lead):not(.catalog-breadcrumb) { max-width: 760px; margin-top: 16px; color: #536174; font-size: 14px; line-height: 1.85; }
+    .page-composition-monthly-schedule .catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .page-composition-monthly-schedule .catalog-card { display: flex; flex-direction: column; min-height: 190px; padding: 24px; border: 1px solid #dfe5e9; border-radius: 12px; background: #fff; }
+    .page-composition-monthly-schedule .catalog-card h3 { margin: 8px 0 10px; color: #17263a; font: 700 20px/1.25 var(--font-display); }
+    .page-composition-monthly-schedule .catalog-card p:not(.catalog-overline) { margin: 0; color: #657285; font-size: 13px; line-height: 1.8; }
+    .page-composition-monthly-schedule .catalog-subsection { margin-top: 44px; }
+    .page-composition-monthly-schedule .catalog-subsection .catalog-section-heading { margin-bottom: 22px; }
+    .page-composition-monthly-schedule .catalog-subsection .catalog-section-heading h2 { font-size: clamp(23px, 2.7vw, 32px); }
+    .page-composition-monthly-schedule .catalog-steps { display: grid; gap: 16px; padding-left: 24px; color: #536174; line-height: 1.8; }
+    .page-composition-monthly-schedule .catalog-steps li { padding-left: 8px; }
+    .page-composition-monthly-schedule .catalog-steps strong { color: #17263a; }
+    .page-composition-monthly-schedule .catalog-faq { display: grid; gap: 10px; }
+    .page-composition-monthly-schedule .catalog-faq-item { padding: 18px 20px; border: 1px solid #dfe5e9; border-radius: 10px; background: #fff; }
+    .page-composition-monthly-schedule .catalog-faq-item summary { color: #17263a; font-weight: 700; cursor: pointer; }
+    .page-composition-monthly-schedule .catalog-faq-item p { margin: 12px 0 0; color: #657285; font-size: 13px; line-height: 1.8; }
+    .page-composition-monthly-schedule .schedule-data-note { max-width: 760px; margin-top: 28px; color: #657285; font-size: 12px; line-height: 1.8; }
+    @media (max-width: 760px) { .page-composition-monthly-schedule .catalog-grid { grid-template-columns: 1fr; } .page-composition-monthly-schedule .catalog-card { min-height: 0; } }
+  </style>
+</SiteLayout>
